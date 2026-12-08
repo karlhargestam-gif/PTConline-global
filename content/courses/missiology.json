@@ -107,6 +107,20 @@
           },
           "format": "PDF",
           "href": "/assets/resources/shorthand-gospel.pdf"
+        },
+        {
+          "kind": "note",
+          "title": {
+            "en": "Reaching the Unreached",
+            "es": "Reaching the Unreached",
+            "pt": "Reaching the Unreached"
+          },
+          "href": "/resources/gods-story/",
+          "text": {
+            "en": "Visit, survey, return, and share God's Story.",
+            "es": "Visite, haga la encuesta, regrese y comparta God's Story.",
+            "pt": "Visite, faça a pesquisa, volte e compartilhe God's Story."
+          }
         }
       ],
       "kind": "section"

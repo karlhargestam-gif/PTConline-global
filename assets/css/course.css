@@ -595,3 +595,64 @@ a.button.secondary,
 }
 .privacy-note h3 { margin: 0 0 8px; font-size: 1rem; }
 .privacy-note p { margin: 6px 0; }
+
+.path-steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 8px 0 var(--space-block);
+  padding: 0;
+  list-style: none;
+}
+.prose .path-step {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e6e0d6;
+  border-top: 4px solid var(--brand);
+  border-radius: 6px;
+}
+.path-num {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--brand);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.path-step h2 {
+  margin: 0;
+  font-size: var(--size-h3);
+  line-height: var(--leading-heading);
+}
+.path-step p { margin: 0; max-width: none; }
+.path-step .button { max-width: 100%; }
+.path-step .hint { font-weight: 600; }
+.rhythm,
+.story-notes { margin: 0 0 var(--space-block); }
+.rhythm { padding: 0; list-style: none; }
+.prose .rhythm li {
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid #e6e0d6;
+  max-width: 66ch;
+}
+.prose .rhythm li:first-child { border-top: 0; padding-top: 0; }
+.story-notes { padding-left: 1.2rem; }
+.prose .story-notes li { margin: 6px 0; }
+@media (min-width: 820px) {
+  .path-steps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+  }
+}
