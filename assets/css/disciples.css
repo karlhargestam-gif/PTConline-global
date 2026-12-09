@@ -1,5 +1,63 @@
 /* Disciples Making Disciples. Uses the shared type scale and brand tokens. */
 
+.dmd-masthead { padding-top: 0; }
+
+.dmd-hero {
+  position: relative;
+  margin: 0 calc(var(--gutter) * -1) var(--space-block);
+  background: #181410;
+}
+
+.dmd-hero img {
+  display: block;
+  width: 100%;
+  height: clamp(200px, 34vw, 420px);
+  object-fit: cover;
+  object-position: center;
+}
+
+.dmd-hero-copy {
+  position: static;
+  padding: 18px var(--gutter) 22px;
+  background: #102033;
+}
+
+.dmd-hero .kicker { color: #F6F3EE; }
+.dmd-hero h1 {
+  color: #ffffff;
+  max-width: 16em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.dmd-hero-credit {
+  margin: 10px 0 0;
+  color: #F6F3EE;
+  font-size: var(--size-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.dmd-slide { margin: 0 0 var(--space-block); }
+.dmd-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #ffffff;
+}
+.dmd-slide figcaption {
+  margin: 8px 0 0;
+  color: #59554F;
+  font-size: var(--size-small);
+  font-weight: 700;
+}
+
+.dmd-lang-note {
+  margin-top: -8px;
+  color: #59554F;
+  font-size: var(--size-small);
+}
+
 .dmd-frame {
   max-width: 66ch;
   margin: var(--space-block) 0 0;
@@ -70,7 +128,8 @@
 .dmd-stats,
 .dmd-tools,
 .dmd-fast,
-.dmd-files {
+.dmd-files,
+.dmd-flow {
   display: grid;
   grid-template-columns: 1fr;
   gap: 12px;
@@ -82,7 +141,8 @@
 .prose .dmd-tools li,
 .prose .dmd-fast li,
 .prose .dmd-files li,
-.prose .dmd-tree li {
+.prose .dmd-tree li,
+.prose .dmd-flow li {
   max-width: none;
   margin: 0;
 }
@@ -131,6 +191,69 @@
   font-weight: 400;
   line-height: var(--leading-heading);
 }
+
+.dmd-stats {
+  gap: 0;
+  background: #332D26;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.dmd-stats li {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  color: #F6F3EE;
+  border-top: 1px solid rgba(246, 243, 238, 0.16);
+}
+.dmd-stat-num {
+  color: #ffffff;
+  font-size: var(--size-h1);
+}
+.prose .dmd-stats p { color: #F6F3EE; }
+
+.dmd-mark { display: block; width: 104px; height: auto; }
+.dmd-flow li {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e6e0d6;
+  border-left: 4px solid var(--brand);
+  border-radius: 6px;
+  padding: 14px;
+}
+.dmd-flow .dmd-node-title { margin-bottom: 4px; }
+
+.dmd-file {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+}
+.dmd-file picture { display: block; min-width: 0; }
+.dmd-file img {
+  display: block;
+  width: 104px;
+  height: 136px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 4px;
+  background: #ffffff;
+}
+.dmd-file:first-child img { object-position: top center; height: 156px; }
+
+.dmd #coach {
+  margin-left: calc(var(--gutter) * -1);
+  margin-right: calc(var(--gutter) * -1);
+  padding: var(--space-block) var(--gutter) var(--space-section);
+  background: #332D26;
+  color: #F6F3EE;
+}
+.prose.dmd #coach h2,
+.prose.dmd #coach p { color: #F6F3EE; }
+.prose.dmd #coach p { max-width: 40rem; }
+.dmd #coach .button { margin-top: 4px; }
 
 .prose .dmd-stats p,
 .prose .dmd-steps p,
@@ -276,10 +399,10 @@
 @media (min-width: 720px) {
   .dmd-questions,
   .dmd-tools,
-  .dmd-fast,
-  .dmd-files { grid-template-columns: 1fr 1fr; }
+  .dmd-fast { grid-template-columns: 1fr 1fr; }
   .dmd-questions { grid-template-columns: 1fr; }
   .dmd-stats { grid-template-columns: 1fr 1fr; }
+  .dmd-stats li:nth-child(odd) { border-right: 1px solid rgba(246, 243, 238, 0.16); }
   .prose .dmd-rhythm li { grid-template-columns: 9rem minmax(0, 1fr); align-items: baseline; }
 }
 
@@ -288,12 +411,15 @@
   .dmd-tools,
   .dmd-fast { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .dmd-files { grid-template-columns: 1fr 1fr; }
-  .dmd-tree { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-  .dmd-tree li,
-  .dmd-tree li:first-child,
-  .dmd-tree li:last-child { border-radius: 6px; border-top: 4px solid var(--brand); }
-}
-
-@media (min-width: 1100px) {
-  .dmd-stats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .dmd-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dmd-flow li {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    border-left: 1px solid #e6e0d6;
+    border-top: 4px solid var(--brand);
+  }
+  .dmd-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .dmd-stats li { border-top: 0; border-right: 1px solid rgba(246, 243, 238, 0.16); }
+  .dmd-stats li:last-child { border-right: 0; }
 }

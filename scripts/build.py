@@ -11,6 +11,7 @@ Usage (from the repository root):
 import argparse
 import html
 import json
+import math
 import re
 from pathlib import Path
 from urllib.parse import quote, urlsplit
@@ -1514,6 +1515,61 @@ class Site:
             raise SystemExit(f"disciples copy missing {lang}")
         return node[lang]
 
+    def dmd_picture(self, name, alt, width, height, lazy=True):
+        extra = ' loading="lazy"' if lazy else ' fetchpriority="high"'
+        return (
+            "<picture>"
+            f'<source type="image/webp" srcset="/assets/disciples/{name}.webp">'
+            f'<img src="/assets/disciples/{name}.jpg" alt="{esc(alt)}" width="{width}" height="{height}"{extra} decoding="async">'
+            "</picture>"
+        )
+
+    def dmd_diagram(self, block, lang):
+        dots = []
+        for i in range(12):
+            angle = -math.pi / 2 + i * (2 * math.pi / 12)
+            x = 70 + 46 * math.cos(angle)
+            y = 70 + 46 * math.sin(angle)
+            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="#d42a1b"/>')
+        you = (
+            '<svg class="dmd-mark" viewBox="0 0 140 140" aria-hidden="true">'
+            + "".join(dots)
+            + '<circle cx="70" cy="70" r="20" fill="#332D26"/>'
+            + '<text x="70" y="75" text-anchor="middle" fill="#F6F3EE" font-size="14" font-family="Open Sans, sans-serif">12</text>'
+            + "</svg>"
+        )
+        field = []
+        for row in range(12):
+            for col in range(12):
+                field.append(f'<rect x="{4+col*8}" y="{4+row*8}" width="4.5" height="4.5" rx="1" fill="#332D26"/>')
+        many = (
+            '<svg class="dmd-mark dmd-mark-grid" viewBox="0 0 104 104" aria-hidden="true">'
+            + "".join(field)
+            + "</svg>"
+        )
+        again = (
+            '<svg class="dmd-mark" viewBox="0 0 140 72" aria-hidden="true">'
+            '<path d="M6 40c14-18 22-18 36 0s22 18 36 0 22-18 36 0" fill="none" stroke="#d42a1b" stroke-width="4" stroke-linecap="round"/>'
+            '<circle cx="118" cy="22" r="12" fill="#332D26"/>'
+            "</svg>"
+        )
+        marks = (you, many, again)
+        items = []
+        for mark, node in zip(marks, block["nodes"]):
+            items.append(
+                "<li>"
+                f"{mark}"
+                f'<span class="dmd-node-title">{esc(self.tx(node["title"], lang))}</span>'
+                f'<p>{esc(self.tx(node["text"], lang))}</p>'
+                "</li>"
+            )
+        return (
+            '<figure class="dmd-wide">'
+            f'<figcaption>{esc(self.tx(block["caption"], lang))}</figcaption>'
+            f'<ol class="dmd-flow">{"".join(items)}</ol>'
+            "</figure>"
+        )
+
     def dmd_block(self, block, lang, data):
         kind = block["type"]
         if kind == "p":
@@ -1558,25 +1614,22 @@ class Site:
         if kind == "link":
             note = ""
             if block.get("note"):
-                note = f'<p>{esc(self.tx(block["note"], lang))}</p>'
+                note_text = str(self.tx(block["note"], lang) or "").strip()
+                if note_text:
+                    note = f'<p class="dmd-lang-note">{esc(note_text)}</p>'
             return (
                 f'<p><a href="{esc(block["href"])}">{esc(self.tx(block["text"], lang))}</a></p>'
                 f"{note}"
             )
-        if kind == "diagram":
-            nodes = "".join(
-                "<li>"
-                f'<span class="dmd-node-title">{esc(self.tx(node["title"], lang))}</span>'
-                f'<p>{esc(self.tx(node["text"], lang))}</p>'
-                "</li>"
-                for node in block["nodes"]
-            )
+        if kind == "slide":
             return (
-                '<figure class="dmd-wide">'
-                f'<figcaption>{esc(self.tx(block["caption"], lang))}</figcaption>'
-                f'<ol class="dmd-tree">{nodes}</ol>'
-                "</figure>"
+                '<figure class="dmd-slide">'
+                + self.dmd_picture(block["name"], self.tx(block["alt"], lang), 1400, 787)
+                + f'<figcaption>{esc(self.tx(block["credit"], lang))}</figcaption>'
+                + "</figure>"
             )
+        if kind == "diagram":
+            return self.dmd_diagram(block, lang)
         if kind == "quote":
             return (
                 '<blockquote class="dmd-quote">'
@@ -1621,16 +1674,29 @@ class Site:
                 ("/assets/trio12/trio-12-slides.pdf", "slidesTitle", "slidesMeta", "slidesButton"),
             )
             pdf = self.tx(data["downloadPdf"], lang)
+            thumbs = (
+                ("booklet-cover", 720, 1454, self.tx(data["heroAlt"], lang).replace("Title slide:", "Booklet cover:")),
+                ("hero", 1600, 900, self.tx(data["heroAlt"], lang)),
+            )
             items = []
-            for href, title_key, meta_key, button_key in specs:
+            for (href, title_key, meta_key, button_key), (thumb, tw, th, alt) in zip(specs, thumbs):
                 size = file_size(href)
                 label = f'{self.tx(files[button_key], lang)} ({pdf}, {size})'
+                cover_alt = alt
+                if thumb == "booklet-cover":
+                    cover_alt = {
+                        "en": "Cover of Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, by Noel E. Galvez.",
+                        "es": "Portada de Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, de Noel E. Galvez.",
+                        "pt": "Capa de Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, de Noel E. Galvez.",
+                    }[lang]
                 items.append(
-                    "<li>"
+                    "<li class=\"dmd-file\">"
+                    + self.dmd_picture(thumb, cover_alt, tw, th)
+                    + "<div>"
                     f'<p class="dmd-file-meta">{esc(self.tx(files[meta_key], lang))}</p>'
                     f'<p class="dmd-file-title">{esc(self.tx(files[title_key], lang))}</p>'
                     f'<a class="button" href="{esc(href)}" download>{esc(label)}</a>'
-                    "</li>"
+                    "</div></li>"
                 )
             return f'<ul class="dmd-files">{"".join(items)}</ul>'
         if kind == "credit":
@@ -1671,10 +1737,18 @@ class Site:
             )
             title = self.tx(data["title"], lang)
             description = self.tx(data["description"], lang)
-            body = (
-                '<header class="masthead">'
+            hero = (
+                '<figure class="dmd-hero">'
+                + self.dmd_picture("hero", self.tx(data["heroAlt"], lang), 1600, 900, lazy=False)
+                + '<figcaption class="dmd-hero-copy">'
                 f'<p class="kicker">{esc(self.tx(data["kicker"], lang))}</p>'
                 f'<h1>{esc(self.tx(data["headline"], lang))}</h1>'
+                f'<p class="dmd-hero-credit">{esc(self.tx(data["heroCredit"], lang))}</p>'
+                "</figcaption></figure>"
+            )
+            body = (
+                '<header class="masthead dmd-masthead">'
+                f"{hero}"
                 f'<p class="lead dmd-frame">{esc(self.tx(data["lead"], lang))}</p>'
                 f'<nav class="dmd-toc" aria-label="{esc(self.ui["onThisPage"][lang])}">{toc}</nav>'
                 '<article class="prose dmd">'
