@@ -1783,8 +1783,25 @@ class Site:
             index += 1
         return "".join(html)
 
-    def dmd_section_body(self, section, lang, data):
+    def dmd_blocks_for(self, section):
         blocks = section["blocks"]
+        if section["id"] == "working":
+            return [block for block in blocks if block["type"] != "stats"]
+        if section["id"] == "look":
+            skipped = False
+            kept = []
+            for block in blocks:
+                if block["type"] == "link" and not skipped:
+                    skipped = True
+                    continue
+                kept.append(block)
+            return kept
+        if section["id"] == "coach":
+            return [block for block in blocks if block["type"] != "cta"]
+        return blocks
+
+    def dmd_section_body(self, section, lang, data):
+        blocks = self.dmd_blocks_for(section)
         if section["id"] == "intro":
             paras = [block for block in blocks if block["type"] == "p"]
             rest = [block for block in blocks if block["type"] != "p"]
@@ -1834,19 +1851,42 @@ class Site:
             )
             title = self.tx(data["title"], lang)
             description = self.tx(data["description"], lang)
+            stats = next(
+                block for section in data["sections"] if section["id"] == "working"
+                for block in section["blocks"] if block["type"] == "stats"
+            )
+            cq = next(
+                block for section in data["sections"] if section["id"] == "look"
+                for block in section["blocks"] if block["type"] == "link"
+            )
+            coach = next(
+                block for section in data["sections"] if section["id"] == "coach"
+                for block in section["blocks"] if block["type"] == "cta"
+            )
+            cq_note = str(self.tx(cq.get("note"), lang) or "").strip()
+            cq_note_html = f'<p class="dmd-lang-note">{esc(cq_note)}</p>' if cq_note else ""
+            coach_href = href_for(lang, "apply") + "?interest=disciples-making-disciples"
             hero = (
-                '<figure class="dmd-hero">'
-                + self.dmd_picture("hero", self.tx(data["heroAlt"], lang), 1600, 900, lazy=False)
-                + '<figcaption class="dmd-hero-copy">'
+                '<section class="dmd-hero">'
+                '<div class="dmd-hero-grid">'
+                "<div>"
                 f'<p class="kicker">{esc(self.tx(data["kicker"], lang))}</p>'
                 f'<h1>{esc(self.tx(data["headline"], lang))}</h1>'
+                '<div class="dmd-actions">'
+                f'<a class="button" href="{esc(cq["href"])}">{esc(self.tx(cq["text"], lang))}</a>'
+                f'<a class="button" href="{esc(coach_href)}">{esc(self.tx(coach["button"], lang))}</a>'
+                "</div>"
+                f"{cq_note_html}"
                 f'<p class="dmd-hero-credit">{esc(self.tx(data["heroCredit"], lang))}</p>'
-                "</figcaption></figure>"
+                "</div>"
+                + self.dmd_block(stats, lang, data)
+                + "</div>"
+                f'<p class="lead dmd-frame">{esc(self.tx(data["lead"], lang))}</p>'
+                "</section>"
             )
             body = (
                 '<header class="masthead dmd-masthead">'
                 f"{hero}"
-                f'<p class="lead dmd-frame">{esc(self.tx(data["lead"], lang))}</p>'
                 f'<nav class="dmd-toc" aria-label="{esc(self.ui["onThisPage"][lang])}">{toc}</nav>'
                 '<article class="prose dmd">'
                 f'{"".join(sections)}'
