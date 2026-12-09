@@ -655,4 +655,5 @@ a.button.secondary,
     grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: stretch;
   }
+  .path-steps .path-step:nth-child(5) { grid-column: 1 / -1; }
 }

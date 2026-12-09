@@ -1709,9 +1709,18 @@ class Site:
                 note = (data.get("surveyNote") or "").strip()
                 if note:
                     action += f'<p class="hint">{esc(note)}</p>'
+            elif step["n"] == "3":
+                action = (
+                    f'<a class="button" href="{esc(data["rhythmHref"])}"{anchor_attrs(data["rhythmHref"])}>{esc(data["rhythmLabel"])}</a>'
+                )
             elif step["n"] == "4":
                 action = (
                     f'<a class="button" href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>{esc(data["storiesLabel"])}</a>'
+                )
+            elif step["n"] == "5":
+                action = (
+                    f'<a class="button" href="{esc(data["reportHref"])}"{anchor_attrs(data["reportHref"])}>{esc(data["reportLabel"])}</a>'
+                    "<!-- TODO: Coach contact. No existing contact link for a coach was found on PTC or pcgmission.org. Do not invent a name, address, or email. -->"
                 )
             steps.append(
                 '<li class="path-step">'

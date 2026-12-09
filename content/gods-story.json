@@ -4,7 +4,7 @@
   "kicker": "PTC",
   "lead": "A trained mission disciple from any church can give every person one chance to hear the Gospel.",
   "intro": "Go to an unreached people group. Make an initial visit, file the survey, return, and introduce the Gospel through the 29 Gospel Stories, God's Story.",
-  "pathLabel": "Four steps",
+  "pathLabel": "The path",
   "steps": [
     {
       "n": "1",
@@ -25,10 +25,19 @@
       "n": "4",
       "title": "Share God's Story",
       "text": "Tell the 29 Gospel Stories chronologically, one story a week. The stories are published on PCG Global Missions."
+    },
+    {
+      "n": "5",
+      "title": "Report back and get a coach",
+      "text": "File a field report and be connected with a coach."
     }
   ],
   "storiesLabel": "Open the 29 stories",
   "storiesHref": "https://www.pcgmission.org/one-chance/29-stories/",
+  "rhythmLabel": "Open the weekly rhythm",
+  "rhythmHref": "https://www.pcgmission.org/unreached/gods-story/#rhythm",
+  "reportLabel": "File a field report",
+  "reportHref": "https://www.pcgmission.org/o326/survey/",
   "surveyLabel": "Operation 326 survey",
   "surveyHref": "https://www.pcgmission.org/o326/survey/",
   "surveyNote": "",
