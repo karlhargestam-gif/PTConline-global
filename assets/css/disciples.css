@@ -321,6 +321,8 @@
   margin: 0 0 var(--space-block);
 }
 .prose .dmd-split-copy p,
+.prose .dmd-before p,
+.prose .dmd-after p,
 .prose .dmd-split-copy li { max-width: none; }
 .dmd-split .dmd-slide { margin-bottom: 0; }
 .dmd-panel { margin-top: 12px; }
@@ -387,6 +389,14 @@
 }
 @media (min-width: 900px) {
   .dmd-split { grid-template-columns: minmax(0, 1.12fr) minmax(260px, 0.88fr); }
+  .dmd-split-around {
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 1fr);
+    grid-template-areas: "before slide" "after slide";
+  }
+  .dmd-split-around .dmd-before { grid-area: before; }
+  .dmd-split-around .dmd-slide { grid-area: slide; }
+  .dmd-split-around .dmd-after { grid-area: after; }
+  .dmd-split-around .dmd-after:empty { display: none; }
 }
 .dmd-quote cite {
   display: block;
@@ -446,9 +456,13 @@
   text-align: center;
 }
 
-.dmd-step-name,
 .dmd-file-title,
 .dmd-node-title { overflow-wrap: break-word; }
+.dmd-step-name {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
 
 .prose figure.dmd-wide { margin: 8px 0 var(--space-block); }
 .prose figure.dmd-wide figcaption { max-width: 66ch; margin: 0 0 12px; }
@@ -464,9 +478,9 @@
 }
 
 .dmd-credit {
-  max-width: 66ch;
+  max-width: none;
   margin: var(--space-block) 0;
-  padding: 16px 18px;
+  padding: 20px 22px;
   background: #332D26;
   color: #F6F3EE;
   border-radius: 6px;
@@ -480,12 +494,19 @@
 }
 
 @media (min-width: 720px) {
-  .dmd-questions,
-  .dmd-tools,
-  .dmd-fast { grid-template-columns: 1fr 1fr; }
   .dmd-questions { grid-template-columns: 1fr; }
+  .dmd-steps { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
   .dmd-stats { grid-template-columns: 1fr 1fr; }
+  .dmd-stats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .dmd-stats li:nth-child(odd) { border-right: 1px solid rgba(246, 243, 238, 0.16); }
+  .dmd-aside {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+  .dmd-aside-form .dmd-sheet { max-width: none; }
+  .prose .dmd-aside-form > p { max-width: none; }
   .prose .dmd-rhythm li {
     grid-template-columns: minmax(8.5rem, 12rem) minmax(0, 1fr);
     align-items: baseline;
@@ -494,7 +515,6 @@
 }
 
 @media (min-width: 820px) {
-  .dmd-steps { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .dmd-tools,
   .dmd-fast { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .dmd-files { grid-template-columns: 1fr 1fr; }
@@ -510,6 +530,7 @@
   .dmd-stats li:last-child { border-right: 0; }
 }
 
-@media (min-width: 1100px) {
+@media (min-width: 1024px) {
   .dmd-stats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .dmd-stats li:last-child:nth-child(odd) { grid-column: auto; }
 }

@@ -1731,35 +1731,73 @@ class Site:
         raise SystemExit(f"unknown disciples block {kind}")
 
     def dmd_render_sequence(self, blocks, lang, data):
-        """Keep block order. Pair a slide with the copy that follows it."""
-        copy_types = {"p", "list", "steps", "tools", "fast", "questions"}
+        """Pair paragraphs with a neighbouring slide. DOM order stays the source order."""
         html = []
         index = 0
         total = len(blocks)
+
+        def paras_html(items):
+            return "".join(self.dmd_block(item, lang, data) for item in items)
+
         while index < total:
-            block = blocks[index]
-            if block["type"] == "slide":
-                following = []
-                cursor = index + 1
-                while cursor < total and blocks[cursor]["type"] in copy_types:
-                    following.append(blocks[cursor])
-                    cursor += 1
-                if following:
+            if blocks[index]["type"] == "p":
+                start = index
+                while index < total and blocks[index]["type"] == "p":
+                    index += 1
+                before = blocks[start:index]
+                if index < total and blocks[index]["type"] == "slide":
+                    slide = blocks[index]
+                    index += 1
+                    after = []
+                    while index < total and blocks[index]["type"] == "p":
+                        after.append(blocks[index])
+                        index += 1
+                    html.append(
+                        '<div class="dmd-split dmd-split-around">'
+                        f'<div class="dmd-before">{paras_html(before)}</div>'
+                        + self.dmd_block(slide, lang, data)
+                        + f'<div class="dmd-after">{paras_html(after)}</div>'
+                        + "</div>"
+                    )
+                    continue
+                html.append(paras_html(before))
+                continue
+            if blocks[index]["type"] == "slide":
+                slide = blocks[index]
+                index += 1
+                after = []
+                while index < total and blocks[index]["type"] == "p":
+                    after.append(blocks[index])
+                    index += 1
+                if after:
                     html.append(
                         '<div class="dmd-split">'
-                        + self.dmd_block(block, lang, data)
-                        + '<div class="dmd-split-copy">'
-                        + "".join(self.dmd_block(item, lang, data) for item in following)
-                        + "</div></div>"
+                        + self.dmd_block(slide, lang, data)
+                        + f'<div class="dmd-split-copy">{paras_html(after)}</div>'
+                        + "</div>"
                     )
-                    index = cursor
-                    continue
-            html.append(self.dmd_block(block, lang, data))
+                else:
+                    html.append(self.dmd_block(slide, lang, data))
+                continue
+            html.append(self.dmd_block(blocks[index], lang, data))
             index += 1
         return "".join(html)
 
     def dmd_section_body(self, section, lang, data):
         blocks = section["blocks"]
+        if section["id"] == "intro":
+            paras = [block for block in blocks if block["type"] == "p"]
+            rest = [block for block in blocks if block["type"] != "p"]
+            return (
+                '<div class="dmd-aside">'
+                '<div class="dmd-split-copy">'
+                + "".join(self.dmd_block(block, lang, data) for block in paras)
+                + "</div>"
+                + "".join(self.dmd_block(block, lang, data) for block in rest)
+                + "</div>"
+            )
+        if section["id"] == "adapt":
+            return '<div class="dmd-aside dmd-aside-form">' + self.dmd_render_sequence(blocks, lang, data) + "</div>"
         if section["id"] != "plan":
             return self.dmd_render_sequence(blocks, lang, data)
         groups = []
