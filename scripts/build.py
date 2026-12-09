@@ -1705,8 +1705,10 @@ class Site:
             if step["n"] == "2":
                 action = (
                     f'<a class="button" href="{esc(data["surveyHref"])}"{anchor_attrs(data["surveyHref"])}>{esc(data["surveyLabel"])}</a>'
-                    f'<p class="hint">{esc(data["surveyNote"])}</p>'
                 )
+                note = (data.get("surveyNote") or "").strip()
+                if note:
+                    action += f'<p class="hint">{esc(note)}</p>'
             elif step["n"] == "4":
                 action = (
                     f'<a class="button" href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>{esc(data["storiesLabel"])}</a>'
