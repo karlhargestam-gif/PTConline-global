@@ -29,7 +29,7 @@
   z-index: 1;
   display: grid;
   gap: 28px;
-  align-items: end;
+  align-items: center;
 }
 
 @media (min-width: 900px) {
@@ -66,7 +66,22 @@
 .prose .dmd-hero .dmd-stats p,
 .dmd-hero .dmd-stats p { color: #332D26; }
 
-.dmd-hero .dmd-lang-note { color: #F6F3EE; }
+.dmd-hero a.button.dmd-button-outline,
+.dmd-hero a.button.dmd-button-outline:hover,
+.dmd-hero a.button.dmd-button-outline:focus-visible {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+.dmd-hero a.button.dmd-button-outline:hover,
+.dmd-hero a.button.dmd-button-outline:focus-visible {
+  background: #ffffff;
+  color: #102033;
+}
+.dmd-hero a.button.dmd-button-outline:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
 
 .dmd-hero .dmd-frame {
   position: relative;
@@ -581,10 +596,27 @@
   .dmd-stats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .dmd-stats li:last-child:nth-child(odd) { grid-column: auto; }
   .dmd-hero .dmd-stats { grid-template-columns: 1fr 1fr; }
-  .dmd-hero .dmd-stats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
+/* Hero figures: 2013 on a full row, then four cells in a 2×2. Phones use the same grid. */
+.dmd-hero .dmd-stats {
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+}
+.dmd-hero .dmd-stats li {
+  border: 0;
+  padding: 14px 16px;
+}
+.dmd-hero .dmd-stats li:first-child { grid-column: 1 / -1; }
+.dmd-hero .dmd-stats li:last-child:nth-child(odd) { grid-column: auto; }
+
 @media (max-width: 719px) {
+  .dmd-hero { padding-top: 28px; }
+  .dmd-hero .dmd-stats li { padding: 10px 12px; }
+  .dmd-hero .dmd-stat-num {
+    font-size: 1.35rem;
+    margin-bottom: 2px;
+  }
   .dmd-actions { flex-direction: column; align-items: stretch; }
   .dmd-actions .button { width: 100%; }
 }

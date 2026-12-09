@@ -1787,15 +1787,6 @@ class Site:
         blocks = section["blocks"]
         if section["id"] == "working":
             return [block for block in blocks if block["type"] != "stats"]
-        if section["id"] == "look":
-            skipped = False
-            kept = []
-            for block in blocks:
-                if block["type"] == "link" and not skipped:
-                    skipped = True
-                    continue
-                kept.append(block)
-            return kept
         if section["id"] == "coach":
             return [block for block in blocks if block["type"] != "cta"]
         return blocks
@@ -1863,8 +1854,6 @@ class Site:
                 block for section in data["sections"] if section["id"] == "coach"
                 for block in section["blocks"] if block["type"] == "cta"
             )
-            cq_note = str(self.tx(cq.get("note"), lang) or "").strip()
-            cq_note_html = f'<p class="dmd-lang-note">{esc(cq_note)}</p>' if cq_note else ""
             coach_href = href_for(lang, "apply") + "?interest=disciples-making-disciples"
             hero = (
                 '<section class="dmd-hero">'
@@ -1874,9 +1863,8 @@ class Site:
                 f'<h1>{esc(self.tx(data["headline"], lang))}</h1>'
                 '<div class="dmd-actions">'
                 f'<a class="button" href="{esc(cq["href"])}">{esc(self.tx(cq["text"], lang))}</a>'
-                f'<a class="button" href="{esc(coach_href)}">{esc(self.tx(coach["button"], lang))}</a>'
+                f'<a class="button dmd-button-outline" href="{esc(coach_href)}">{esc(self.tx(coach["button"], lang))}</a>'
                 "</div>"
-                f"{cq_note_html}"
                 f'<p class="dmd-hero-credit">{esc(self.tx(data["heroCredit"], lang))}</p>'
                 "</div>"
                 + self.dmd_block(stats, lang, data)
