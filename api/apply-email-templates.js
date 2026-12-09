@@ -33,9 +33,9 @@ const LINKS = {
 };
 
 const TYPE_LABEL = {
-  en: { college: "College", country: "Country", school: "School", student: "Student" },
-  es: { college: "Universidad", country: "País", school: "Escuela", student: "Estudiante" },
-  pt: { college: "Faculdade", country: "País", school: "Escola", student: "Estudante" },
+  en: { college: "College", church: "Church", country: "Country", school: "School", student: "Student" },
+  es: { college: "Universidad", church: "Iglesia", country: "País", school: "Escuela", student: "Estudiante" },
+  pt: { college: "Faculdade", church: "Igreja", country: "País", school: "Escola", student: "Estudante" },
 };
 
 const COPY = {
@@ -50,6 +50,7 @@ const COPY = {
     homeLabel: "PTC home",
     next: {
       college: "What happens next: the PTC team reviews college applications and writes back to this email address. This email does not grant admission or credit. College credit stays with the college.",
+      church: "What happens next: the PTC team reviews church applications and writes back to this email address. PTC training is open worldwide.",
       country: "What happens next: the PTC team reviews country applications and writes back to this email address. PTC training is open worldwide.",
       school: "What happens next: the PTC team reviews school applications and writes back to this email address. PTC training is open worldwide.",
       student: "What happens next: you can start the open courses on PTC now, at your own pace, with no login. The PTC team also reviews your application and writes back to this email address.",
@@ -66,6 +67,7 @@ const COPY = {
     homeLabel: "Inicio de PTC",
     next: {
       college: "Qué sigue: el equipo de PTC revisa las solicitudes de universidades y responde a este correo. Este mensaje no otorga admisión ni crédito. El crédito universitario permanece en la universidad.",
+      church: "Qué sigue: el equipo de PTC revisa las solicitudes de iglesias y responde a este correo. La formación de PTC está abierta en todo el mundo.",
       country: "Qué sigue: el equipo de PTC revisa las solicitudes de países y responde a este correo. La formación de PTC está abierta en todo el mundo.",
       school: "Qué sigue: el equipo de PTC revisa las solicitudes de escuelas y responde a este correo. La formación de PTC está abierta en todo el mundo.",
       student: "Qué sigue: puede empezar ahora los cursos abiertos de PTC, a su ritmo y sin iniciar sesión. El equipo de PTC también revisa su solicitud y responde a este correo.",
@@ -82,6 +84,7 @@ const COPY = {
     homeLabel: "Início do PTC",
     next: {
       college: "O que acontece agora: a equipe do PTC revisa candidaturas de faculdades e responde a este e-mail. Esta mensagem não concede admissão nem crédito. O crédito universitário permanece na faculdade.",
+      church: "O que acontece agora: a equipe do PTC revisa candidaturas de igrejas e responde a este e-mail. A formação do PTC está aberta no mundo todo.",
       country: "O que acontece agora: a equipe do PTC revisa candidaturas de países e responde a este e-mail. A formação do PTC está aberta no mundo todo.",
       school: "O que acontece agora: a equipe do PTC revisa candidaturas de escolas e responde a este e-mail. A formação do PTC está aberta no mundo todo.",
       student: "O que acontece agora: você pode começar agora os cursos abertos do PTC, no seu ritmo e sem login. A equipe do PTC também revisa sua candidatura e responde a este e-mail.",
@@ -247,7 +250,7 @@ function previewDocument() {
   blocks.push({ title: "Staff notification, test mode", mail: renderNotice(sampleApplication("college", "en"), { test: true }) });
   blocks.push({ title: "Staff notification, live mode", mail: renderNotice(sampleApplication("college", "en"), { test: false }) });
   for (const lang of ["en", "es", "pt"]) {
-    for (const type of ["college", "country", "school", "student"]) {
+    for (const type of ["college", "church", "country", "school", "student"]) {
       blocks.push({
         title: `Auto-reply ${lang} ${type}, test mode`,
         mail: renderReply(sampleApplication(type, lang), { test: true }),
