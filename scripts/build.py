@@ -1306,10 +1306,11 @@ class Site:
                 "lead": "PTC is a global training portal for pastors, countries, and schools. Apply as a college, a country, a school, or a student.",
                 "type": "I am applying as",
                 "college": "College",
+                "church": "Church",
                 "countryType": "Country",
                 "school": "School",
                 "student": "Student",
-                "orgCollege": "College or institution name",
+                "orgCollege": "College, church or institution name",
                 "orgCountry": "National church or movement",
                 "orgSchool": "School name",
                 "orgStudent": "School or church, if any",
@@ -1354,10 +1355,11 @@ class Site:
                 "lead": "PTC es un portal mundial de formación para pastores, países y escuelas. Postule como universidad, país, escuela o estudiante.",
                 "type": "Postulo como",
                 "college": "Universidad",
+                "church": "Iglesia",
                 "countryType": "País",
                 "school": "Escuela",
                 "student": "Estudiante",
-                "orgCollege": "Nombre de la universidad o institución",
+                "orgCollege": "Nombre de la universidad, iglesia o institución",
                 "orgCountry": "Iglesia nacional o movimiento",
                 "orgSchool": "Nombre de la escuela",
                 "orgStudent": "Escuela o iglesia, si corresponde",
@@ -1402,10 +1404,11 @@ class Site:
                 "lead": "O PTC é um portal mundial de formação para pastores, países e escolas. Candidate-se como faculdade, país, escola ou estudante.",
                 "type": "Candidato-me como",
                 "college": "Faculdade",
+                "church": "Igreja",
                 "countryType": "País",
                 "school": "Escola",
                 "student": "Estudante",
-                "orgCollege": "Nome da faculdade ou instituição",
+                "orgCollege": "Nome da faculdade, igreja ou instituição",
                 "orgCountry": "Igreja nacional ou movimento",
                 "orgSchool": "Nome da escola",
                 "orgStudent": "Escola ou igreja, se houver",
@@ -1460,12 +1463,13 @@ class Site:
 <legend class="field-label">{esc(copy["type"])} {req}</legend>
 <div class="type-choices">
 <label><input type="radio" name="applicantType" value="college" required> {esc(copy["college"])}</label>
+<label><input type="radio" name="applicantType" value="church"> {esc(copy["church"])}</label>
 <label><input type="radio" name="applicantType" value="country"> {esc(copy["countryType"])}</label>
 <label><input type="radio" name="applicantType" value="school"> {esc(copy["school"])}</label>
 <label><input type="radio" name="applicantType" value="student"> {esc(copy["student"])}</label>
 </div>
 </fieldset>
-<label id="apply-org-label" for="apply-organization" data-college="{esc(copy["orgCollege"])}" data-country="{esc(copy["orgCountry"])}" data-school="{esc(copy["orgSchool"])}" data-student="{esc(copy["orgStudent"])}">{esc(copy["orgCollege"])} {req}</label>
+<label id="apply-org-label" for="apply-organization" data-college="{esc(copy["orgCollege"])}" data-church="{esc(copy["orgCollege"])}" data-country="{esc(copy["orgCountry"])}" data-school="{esc(copy["orgSchool"])}" data-student="{esc(copy["orgStudent"])}">{esc(copy["orgCollege"])} {req}</label>
 <input id="apply-organization" name="organization" type="text" required maxlength="200" autocomplete="organization">
 <label for="apply-country">{esc(copy["country"])} {req}</label>
 <input id="apply-country" name="country" type="text" required maxlength="80" autocomplete="country-name">
@@ -1946,6 +1950,7 @@ class Site:
             coach_href = href_for(lang, "apply") + "?interest=mission-disciples"
             dmd_href = href_for(lang, "disciples-making-disciples")
             courses_href = href_for(lang, "courses")
+            missiology_href = href_for(lang, "courses/missiology")
             stats = self.dmd_block({"type": "stats", "items": data["stats"]}, lang, data)
             toc = "".join(
                 f'<a href="#{esc(item["id"])}">{text(item["label"])}</a>'
@@ -1999,7 +2004,8 @@ class Site:
                 '<div class="mdmd-band">'
                 f'<h3>{text(weeks["prepTitle"])}</h3>'
                 f'<p>{text(weeks["prep"])}</p>'
-                f'{linked(courses_href, weeks["courseLink"])}'
+                f'{linked(missiology_href, weeks["startLink"])}'
+                f'{linked(courses_href, weeks["allCourses"])}'
                 "</div>"
                 '<div class="mdmd-band mdmd-go">'
                 f'<h3>{text(weeks["tripTitle"])}</h3>'
@@ -2043,6 +2049,7 @@ class Site:
                 body,
                 self.jsonld("page", lang, route, title, description),
                 "prose-page",
+                og_image=f'{self.site["host"]}/assets/og/mission-disciples-making-mission-disciples-{lang}.jpg',
                 og_alt=self.tx(data["ogAlt"], lang),
                 extra_css="/assets/css/disciples.css",
             )

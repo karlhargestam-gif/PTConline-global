@@ -24,9 +24,9 @@
 const crypto = require("crypto");
 const templates = require("./apply-email-templates");
 
-const TYPES = new Set(["college", "country", "school", "student"]);
+const TYPES = new Set(["college", "church", "country", "school", "student"]);
 const HEARD = new Set(["church", "site", "messenger", "moe", "person", "other"]);
-const ORG_REQUIRED = new Set(["college", "country", "school"]);
+const ORG_REQUIRED = new Set(["college", "church", "country", "school"]);
 const RATE_WINDOW_MS = 10 * 60 * 1000;
 const RATE_MAX = 5;
 const recent = new Map();

@@ -34,7 +34,7 @@ const ENV_KEYS = [
   "PTC_APPLY_EMAIL_CC",
   "PTC_APPLY_TEST_MODE",
 ];
-const TYPES = ["college", "country", "school", "student"];
+const TYPES = ["college", "church", "country", "school", "student"];
 const EN = {
   office: OFFICE_SENTENCE,
   dryRun: DRY_RUN_SENTENCE,
