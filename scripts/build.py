@@ -1651,9 +1651,21 @@ class Site:
         if kind == "rhythm":
             chunks = []
             for week in block["weeks"]:
-                days = "".join(f'<li>{esc(self.tx(day, lang))}</li>' for day in week["days"])
+                days = []
+                for day in week["days"]:
+                    text = self.tx(day, lang)
+                    if " — " in text:
+                        when, rest = text.split(" — ", 1)
+                        days.append(
+                            "<li>"
+                            f'<span class="dmd-when">{esc(when)}</span>'
+                            f'<span class="dmd-do"> — {esc(rest)}</span>'
+                            "</li>"
+                        )
+                    else:
+                        days.append(f"<li>{esc(text)}</li>")
                 chunks.append(f'<p class="dmd-week">{esc(self.tx(week["label"], lang))}</p>')
-                chunks.append(f'<ol class="dmd-rhythm">{days}</ol>')
+                chunks.append(f'<ol class="dmd-rhythm">{"".join(days)}</ol>')
             return "".join(chunks)
         if kind == "sheet":
             fields = []
@@ -1718,13 +1730,60 @@ class Site:
             )
         raise SystemExit(f"unknown disciples block {kind}")
 
+    def dmd_render_sequence(self, blocks, lang, data):
+        """Keep block order. Pair a slide with the copy that follows it."""
+        copy_types = {"p", "list", "steps", "tools", "fast", "questions"}
+        html = []
+        index = 0
+        total = len(blocks)
+        while index < total:
+            block = blocks[index]
+            if block["type"] == "slide":
+                following = []
+                cursor = index + 1
+                while cursor < total and blocks[cursor]["type"] in copy_types:
+                    following.append(blocks[cursor])
+                    cursor += 1
+                if following:
+                    html.append(
+                        '<div class="dmd-split">'
+                        + self.dmd_block(block, lang, data)
+                        + '<div class="dmd-split-copy">'
+                        + "".join(self.dmd_block(item, lang, data) for item in following)
+                        + "</div></div>"
+                    )
+                    index = cursor
+                    continue
+            html.append(self.dmd_block(block, lang, data))
+            index += 1
+        return "".join(html)
+
+    def dmd_section_body(self, section, lang, data):
+        blocks = section["blocks"]
+        if section["id"] != "plan":
+            return self.dmd_render_sequence(blocks, lang, data)
+        groups = []
+        current = []
+        for block in blocks:
+            if block["type"] == "h3" and current:
+                groups.append(current)
+                current = []
+            current.append(block)
+        if current:
+            groups.append(current)
+        parts = []
+        for index, group in enumerate(groups):
+            tone = "dmd-panel dmd-panel-dark" if index % 2 else "dmd-panel"
+            parts.append(f'<div class="{tone}">{self.dmd_render_sequence(group, lang, data)}</div>')
+        return "".join(parts)
+
     def render_disciples(self):
         data = json.loads((ROOT / "content/disciples-making-disciples.json").read_text(encoding="utf-8"))
         route = "disciples-making-disciples"
         for lang in LANGS:
             sections = []
             for section in data["sections"]:
-                inner = "".join(self.dmd_block(block, lang, data) for block in section["blocks"])
+                inner = self.dmd_section_body(section, lang, data)
                 sid = section["id"]
                 sections.append(
                     f'<section class="dmd-section" id="{esc(sid)}" aria-labelledby="{esc(sid)}-title">'
