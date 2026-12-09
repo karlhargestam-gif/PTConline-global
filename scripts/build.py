@@ -369,6 +369,8 @@ class Site:
             "gospel_href": "/resources/short-hand-gospel/",
             "cq_label": esc(self.ui["cqMenu"][lang]),
             "cq_href": "/ecq/",
+            "story_label": esc(self.ui["storyMenu"][lang]),
+            "story_href": "/resources/gods-story/",
             "lang_switch": self.lang_links(lang, route, english_only=english_only),
         }
         template = self.banner_home_t if home else self.banner_t
@@ -507,7 +509,7 @@ class Site:
         """BreadcrumbList for every page below the home page."""
         if not route:
             return None
-        if route == "resources/short-hand-gospel":
+        if route in ("resources/short-hand-gospel", "resources/gods-story"):
             trail = [
                 (self.ui["home"][lang], canonical_for(self.site, "en", "")),
                 (title, canonical_for(self.site, "en", route)),
@@ -1494,9 +1496,9 @@ class Site:
         self.emit(self.out_path(lang, "apply"), page)
 
     def sitemap(self):
-        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "ecq"]
+        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "ecq"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
-        english_only = {"resources/short-hand-gospel", "ecq"}
+        english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq"}
         urls = []
         for route in routes:
             codes = ("en",) if route in english_only else LANGS
@@ -1694,6 +1696,79 @@ class Site:
         )
         self.emit(self.out_path("en", route), html_page)
 
+    def render_gods_story(self):
+        route = "resources/gods-story"
+        data = json.loads((ROOT / "content/gods-story.json").read_text(encoding="utf-8"))
+        steps = []
+        for step in data["steps"]:
+            action = ""
+            if step["n"] == "2":
+                action = (
+                    "<!-- TODO: Point this button at the live Operation 326 field report survey "
+                    "on pcgmission.org when that form is published. Do not invent a survey URL. "
+                    "The sister page (likely https://www.pcgmission.org/unreached/gods-story/) is not live yet, so it is not linked. -->"
+                    f'<a class="button" href="{esc(data["surveyHref"])}"{anchor_attrs(data["surveyHref"])}>{esc(data["surveyLabel"])}</a>'
+                    f'<p class="hint">{esc(data["surveyNote"])}</p>'
+                )
+            elif step["n"] == "4":
+                action = (
+                    f'<a class="button" href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>{esc(data["storiesLabel"])}</a>'
+                )
+            steps.append(
+                '<li class="path-step">'
+                f'<span class="path-num">{esc(step["n"])}</span>'
+                f'<h2>{esc(step["title"])}</h2>'
+                f'<p>{esc(step["text"])}</p>'
+                f"{action}"
+                "</li>"
+            )
+        rhythm = "".join(
+            f'<li><strong>{esc(item["title"])}.</strong> {esc(item["text"])}</li>'
+            for item in data["rhythm"]
+        )
+        after = "".join(f'<p>{esc(paragraph)}</p>' for paragraph in data["after"])
+        notes = "".join(f"<li>{esc(item)}</li>" for item in data["notes"])
+        stories_link = (
+            f'<a href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>Open the 29 Gospel Stories</a>'
+            " on PCG Global Missions."
+        )
+        body = f'''<header class="masthead">
+<p class="kicker">{esc(data["kicker"])}</p>
+<h1>{esc(data["title"])}</h1>
+<p class="lead">{esc(data["lead"])}</p>
+<article class="prose gods-story">
+<p>{esc(data["intro"])}</p>
+<ol class="path-steps" aria-label="{esc(data["pathLabel"])}">
+{"".join(steps)}
+</ol>
+<h2>{esc(data["rhythmTitle"])}</h2>
+<p>{esc(data["rhythmIntro"])}</p>
+<ol class="rhythm">
+{rhythm}
+</ol>
+<p>{esc(data["coach"])}</p>
+<h2>{esc(data["afterTitle"])}</h2>
+{after}
+<p>{stories_link}</p>
+<h2>{esc(data["notesTitle"])}</h2>
+<ul class="story-notes">
+{notes}
+</ul>
+</article>
+</header>
+'''
+        html_page = self.document(
+            "en",
+            route,
+            data["title"],
+            data["description"],
+            body,
+            self.jsonld("page", "en", route, data["title"], data["description"]),
+            "prose-page",
+            english_only=True,
+        )
+        self.emit(self.out_path("en", route), html_page)
+
     def build(self):
         for course in self.courses:
             for lang in LANGS:
@@ -1707,6 +1782,7 @@ class Site:
             self.patch_home(lang)
             self.patch_submit(lang)
         self.render_short_hand_gospel()
+        self.render_gods_story()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")
@@ -1717,7 +1793,7 @@ class Site:
             print(f"Built {len(self.courses)} courses × {len(LANGS)} languages, plus catalog, messenger, prose and home pages.")
 
 
-LASTMOD = "2026-11-14"  # bump when generated pages change
+LASTMOD = "2026-12-08"  # bump when generated pages change
 
 
 def main():
