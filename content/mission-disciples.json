@@ -1,0 +1,127 @@
+{
+  "title": {
+    "en": "Mission Disciples Making Mission Disciples",
+    "es": "Discípulos misioneros que hacen discípulos misioneros",
+    "pt": "Discípulos missionários que fazem discípulos missionários"
+  },
+  "description": {
+    "en": "A mission cell of 12 adopts one unreached people group from Operation 326, prays, and goes. A 12-week pathway into conquest.",
+    "es": "Una célula misionera de 12 adopta un pueblo no alcanzado de Operation 326, ora y va. Una vía de 12 semanas hacia la conquista.",
+    "pt": "Uma célula missionária de 12 adota um povo não alcançado da Operation 326, ora e vai. Uma via de 12 semanas para a conquista."
+  },
+  "kicker": {
+    "en": "Mission Disciples Making Mission Disciples",
+    "es": "Discípulos misioneros que hacen discípulos misioneros",
+    "pt": "Discípulos missionários que fazem discípulos missionários"
+  },
+  "headline": {
+    "en": "Mission disciples making mission disciples",
+    "es": "Discípulos misioneros que hacen discípulos misioneros",
+    "pt": "Discípulos missionários que fazem discípulos missionários"
+  },
+  "subline": {
+    "en": "A cell of 12 prays for one unreached people group, then goes.",
+    "es": "Una célula de 12 ora por un pueblo no alcanzado y luego va.",
+    "pt": "Uma célula de 12 ora por um povo não alcançado e depois vai."
+  },
+  "lead": {
+    "en": "This is for cell-driven churches, like Ekklesia and many churches in the Philippines, that will not send people away to a school. They already make disciples. Now they make mission disciples. It is a pathway into conquest.",
+    "es": "Esto es para iglesias de células, como Ekklesia y muchas iglesias en Filipinas, que no enviarán a las personas a una escuela. Ya hacen discípulos. Ahora hacen discípulos misioneros. Es una vía hacia la conquista.",
+    "pt": "Isto é para igrejas de células, como a Ekklesia e muitas igrejas nas Filipinas, que não enviarão as pessoas para uma escola. Elas já fazem discípulos. Agora fazem discípulos missionários. É uma via para a conquista."
+  },
+  "heroCredit": {
+    "en": "Ekklesia · Mission One Eleven",
+    "es": "Ekklesia · Mission One Eleven",
+    "pt": "Ekklesia · Mission One Eleven"
+  },
+  "ogAlt": {
+    "en": "Mission disciples making mission disciples. A cell of 12 prays for one unreached people group, then goes.",
+    "es": "Discípulos misioneros que hacen discípulos misioneros. Una célula de 12 ora por un pueblo no alcanzado y luego va.",
+    "pt": "Discípulos missionários que fazem discípulos missionários. Uma célula de 12 ora por um povo não alcançado e depois vai."
+  },
+  "findGroup": {
+    "en": "Find a people group",
+    "es": "Busque un pueblo",
+    "pt": "Encontre um povo"
+  },
+  "askCoach": {
+    "en": "Ask for mission coaching",
+    "es": "Pedir acompañamiento misionero",
+    "pt": "Pedir acompanhamento missionário"
+  },
+  "stats": [
+    {"num": {"en": "12", "es": "12", "pt": "12"}, "label": {"en": "A mission cell", "es": "Una célula misionera", "pt": "Uma célula missionária"}},
+    {"num": {"en": "1", "es": "1", "pt": "1"}, "label": {"en": "Unreached people group from Operation 326", "es": "Pueblo no alcanzado de Operation 326", "pt": "Povo não alcançado da Operation 326"}},
+    {"num": {"en": "12 weeks", "es": "12 semanas", "pt": "12 semanas"}, "label": {"en": "The Mission One Eleven rhythm", "es": "El ritmo de Mission One Eleven", "pt": "O ritmo da Mission One Eleven"}},
+    {"num": {"en": "144", "es": "144", "pt": "144"}, "label": {"en": "Sent out when each of the 12 starts or joins the next cell", "es": "Enviados cuando cada uno de los 12 inicia o se une a la siguiente célula", "pt": "Enviados quando cada um dos 12 começa ou entra na próxima célula"}}
+  ],
+  "toc": [
+    {"id": "cell", "label": {"en": "The mission cell", "es": "La célula misionera", "pt": "A célula missionária"}},
+    {"id": "weeks", "label": {"en": "12 weeks", "es": "12 semanas", "pt": "12 semanas"}},
+    {"id": "map", "label": {"en": "Build, Multiply, Scatter", "es": "Build, Multiply, Scatter", "pt": "Build, Multiply, Scatter"}},
+    {"id": "home", "label": {"en": "Debrief and come home", "es": "Evaluar y volver a casa", "pt": "Avaliar e voltar para casa"}},
+    {"id": "coach", "label": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"}}
+  ],
+  "cell": {
+    "heading": {"en": "The mission cell", "es": "La célula misionera", "pt": "A célula missionária"},
+    "adopt": {"en": "A mission cell of 12 adopts one unreached people group from Operation 326 (O326).", "es": "Una célula misionera de 12 adopta un pueblo no alcanzado de Operation 326 (O326).", "pt": "Uma célula missionária de 12 adota um povo não alcançado da Operation 326 (O326)."},
+    "pray": {"en": "Instead of praying for 12 neighbors and friends, the cell prays for that unreached group, the ends of the earth (Acts 1:8).", "es": "En lugar de orar por 12 vecinos y amigos, la célula ora por ese pueblo no alcanzado, los confines de la tierra (Hechos 1:8).", "pt": "Em vez de orar por 12 vizinhos e amigos, a célula ora por esse povo não alcançado, os confins da terra (Atos 1:8)."}
+  },
+  "alongside": {
+    "heading": {"en": "Disciples Making Disciples", "es": "Discípulos que hacen discípulos", "pt": "Discípulos que fazem discípulos"},
+    "text": {"en": "This path sits alongside Pastor Ian’s Disciples Making Disciples track.", "es": "Esta vía va junto a la vía de Discípulos que hacen discípulos del pastor Ian.", "pt": "Esta via fica ao lado da via de Discípulos que fazem discípulos do pastor Ian."},
+    "link": {"en": "Open Disciples Making Disciples", "es": "Abrir Discípulos que hacen discípulos", "pt": "Abrir Discípulos que fazem discípulos"}
+  },
+  "weeks": {
+    "heading": {"en": "12 weeks", "es": "12 semanas", "pt": "12 semanas"},
+    "intro": {"en": "It runs over 12 weeks, the Mission One Eleven rhythm.", "es": "Corre durante 12 semanas, el ritmo de Mission One Eleven.", "pt": "Corre por 12 semanas, o ritmo da Mission One Eleven."},
+    "stretch": {"en": "It can stretch to 15–16 weeks when it runs with a college semester or trimester.", "es": "Puede extenderse a 15–16 semanas cuando corre con un semestre o un trimestre universitario.", "pt": "Pode estender-se a 15–16 semanas quando corre com um semestre ou um trimestre de faculdade."},
+    "listLabel": {"en": "Twelve weeks", "es": "Doce semanas", "pt": "Doze semanas"},
+    "legendPrep": {"en": "Weeks 1–6 · Preparation", "es": "Semanas 1 a 6 · Preparación", "pt": "Semanas 1 a 6 · Preparação"},
+    "legendTrip": {"en": "Weeks 7–12 · The trip", "es": "Semanas 7 a 12 · El viaje", "pt": "Semanas 7 a 12 · A viagem"},
+    "prepTitle": {"en": "Weeks 1–6, preparation", "es": "Semanas 1 a 6, preparación", "pt": "Semanas 1 a 6, preparação"},
+    "prep": {"en": "Pray daily for the group, identify it through O326, and take the Mission One Eleven course training together. Ekklesia’s fasting and consecration rhythm fits here.", "es": "Oren cada día por el grupo, identifíquenlo por medio de O326, y hagan juntos la formación de los cursos de Mission One Eleven. El ritmo de ayuno y consagración de Ekklesia encaja aquí.", "pt": "Orem cada dia pelo grupo, identifiquem-no pela O326, e façam juntos a formação dos cursos da Mission One Eleven. O ritmo de jejum e consagração da Ekklesia cabe aqui."},
+    "searchLink": {"en": "Find the people group in Operation 326", "es": "Busque el pueblo en Operation 326", "pt": "Encontre o povo na Operation 326"},
+    "courseLink": {"en": "Open the Mission One Eleven courses on PTC", "es": "Abrir los cursos de Mission One Eleven en PTC", "pt": "Abrir os cursos da Mission One Eleven no PTC"},
+    "tripTitle": {"en": "Weeks 7–12", "es": "Semanas 7 a 12", "pt": "Semanas 7 a 12"},
+    "trip": {"en": "The trip to the people group. This is the conquest.", "es": "El viaje al pueblo. Esta es la conquista.", "pt": "A viagem ao povo. Esta é a conquista."}
+  },
+  "map": {
+    "heading": {"en": "Build, Multiply, Scatter", "es": "Build, Multiply, Scatter", "pt": "Build, Multiply, Scatter"},
+    "intro": {"en": "Map this path onto Pastor Ian’s Build, Multiply, and Scatter. Build is the preparation. Multiply is the trip. Scatter is the debrief and the new cells.", "es": "Mapee esta vía sobre el Build, Multiply y Scatter del pastor Ian. Build es la preparación. Multiply es el viaje. Scatter es la evaluación y las células nuevas.", "pt": "Mapeie esta via sobre o Build, Multiply e Scatter do pastor Ian. Build é a preparação. Multiply é a viagem. Scatter é a avaliação e as células novas."},
+    "steps": [
+      {"title": {"en": "Build", "es": "Build", "pt": "Build"}, "text": {"en": "Preparation. Weeks 1–6.", "es": "Preparación. Semanas 1 a 6.", "pt": "Preparação. Semanas 1 a 6."}},
+      {"title": {"en": "Multiply", "es": "Multiply", "pt": "Multiply"}, "text": {"en": "The trip. Weeks 7–12. This is the conquest.", "es": "El viaje. Semanas 7 a 12. Esta es la conquista.", "pt": "A viagem. Semanas 7 a 12. Esta é a conquista."}},
+      {"title": {"en": "Scatter", "es": "Scatter", "pt": "Scatter"}, "text": {"en": "The debrief and the new cells.", "es": "La evaluación y las células nuevas.", "pt": "A avaliação e as células novas."}}
+    ]
+  },
+  "home": {
+    "heading": {"en": "Debrief and come home", "es": "Evaluar y volver a casa", "pt": "Avaliar e voltar para casa"},
+    "intro": {"en": "Then debrief and come home.", "es": "Luego, evaluar y volver a casa.", "pt": "Depois, avaliar e voltar para casa."},
+    "steps": [
+      {"title": {"en": "File the report", "es": "Entregue el informe", "pt": "Entregue o relatório"}, "text": {"en": "File the O326 field report.", "es": "Entregue el informe de campo de O326.", "pt": "Entregue o relatório de campo da O326."}},
+      {"title": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"}, "text": {"en": "Ask through the PTC sign-up.", "es": "Pídalo por la inscripción de PTC.", "pt": "Peça pela inscrição do PTC."}},
+      {"title": {"en": "The 12 become 144", "es": "Los 12 llegan a ser 144", "pt": "Os 12 se tornam 144"}, "text": {"en": "Each member starts or joins the next mission cell, so the 12 become 144 sent out.", "es": "Cada miembro inicia o se une a la siguiente célula misionera, de modo que los 12 llegan a ser 144 enviados.", "pt": "Cada membro começa ou entra na próxima célula missionária, de modo que os 12 se tornam 144 enviados."}}
+    ],
+    "reportLink": {"en": "File the Operation 326 field report", "es": "Entregue el informe de campo de Operation 326", "pt": "Entregue o relatório de campo da Operation 326"}
+  },
+  "englishNote": {
+    "en": "",
+    "es": "Esa página está en inglés.",
+    "pt": "Essa página está em inglês."
+  },
+  "credit": {
+    "en": "The conquest model is credited to Noel E. Galvez (Pastor Ian), Ekklesia Worldwide Publishing House. The 12-week school rhythm is credited to Mission One Eleven.",
+    "es": "El modelo de conquista se acredita a Noel E. Galvez (pastor Ian), Ekklesia Worldwide Publishing House. El ritmo escolar de 12 semanas se acredita a Mission One Eleven.",
+    "pt": "O modelo de conquista é creditado a Noel E. Galvez (pastor Ian), Ekklesia Worldwide Publishing House. O ritmo escolar de 12 semanas é creditado à Mission One Eleven."
+  },
+  "coach": {
+    "heading": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"},
+    "text": {"en": "Ask through the PTC sign-up. Tick Mission Disciples Making Mission Disciples coaching. That note is kept with the sign-up PTC already uses.", "es": "Pídalo por la inscripción de PTC. Marque el acompañamiento de Discípulos misioneros que hacen discípulos misioneros. Esa nota queda con la inscripción que PTC ya usa.", "pt": "Peça pela inscrição do PTC. Marque o acompanhamento de Discípulos missionários que fazem discípulos missionários. Essa nota fica com a inscrição que o PTC já usa."}
+  },
+  "dmdCard": {
+    "heading": {"en": "The mission path: for cell churches that want to send", "es": "La vía misionera: para iglesias de células que quieren enviar", "pt": "A via missionária: para igrejas de células que querem enviar"},
+    "text": {"en": "Cell-driven churches, like Ekklesia and many churches in the Philippines, that will not send people away to a school. They already make disciples. Now they make mission disciples. It is a pathway into conquest.", "es": "Iglesias de células, como Ekklesia y muchas iglesias en Filipinas, que no enviarán a las personas a una escuela. Ya hacen discípulos. Ahora hacen discípulos misioneros. Es una vía hacia la conquista.", "pt": "Igrejas de células, como a Ekklesia e muitas igrejas nas Filipinas, que não enviarão as pessoas para uma escola. Elas já fazem discípulos. Agora fazem discípulos missionários. É uma via para a conquista."},
+    "link": {"en": "Mission disciples making mission disciples", "es": "Discípulos misioneros que hacen discípulos misioneros", "pt": "Discípulos missionários que fazem discípulos missionários"}
+  }
+}

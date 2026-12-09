@@ -1332,6 +1332,8 @@ class Site:
                 "training": "What training do you want?",
                 "outreach": "I am interested in Disciples Making Disciples outreach coaching",
                 "outreachTraining": "Disciples Making Disciples outreach coaching",
+                "mission": "I am interested in Mission Disciples Making Mission Disciples coaching",
+                "missionTraining": "Mission Disciples Making Mission Disciples coaching",
                 "message": "Message",
                 "consent": "I agree that PTC may email me about this application and keep this record for review.",
                 "submit": "Apply to PTC",
@@ -1378,6 +1380,8 @@ class Site:
                 "training": "¿Qué formación busca?",
                 "outreach": "Me interesa el acompañamiento de alcance de Discípulos que hacen discípulos",
                 "outreachTraining": "Acompañamiento de alcance: Discípulos que hacen discípulos",
+                "mission": "Me interesa el acompañamiento de Discípulos misioneros que hacen discípulos misioneros",
+                "missionTraining": "Acompañamiento: Discípulos misioneros que hacen discípulos misioneros",
                 "message": "Mensaje",
                 "consent": "Acepto que PTC me escriba sobre esta solicitud y conserve este registro para su revisión.",
                 "submit": "Postular a PTC",
@@ -1424,6 +1428,8 @@ class Site:
                 "training": "Que formação você busca?",
                 "outreach": "Tenho interesse no acompanhamento de alcance de Discípulos que fazem discípulos",
                 "outreachTraining": "Acompanhamento de alcance: Discípulos que fazem discípulos",
+                "mission": "Tenho interesse no acompanhamento de Discípulos missionários que fazem discípulos missionários",
+                "missionTraining": "Acompanhamento: Discípulos missionários que fazem discípulos missionários",
                 "message": "Mensagem",
                 "consent": "Concordo que o PTC me escreva sobre esta candidatura e guarde este registro para revisão.",
                 "submit": "Candidatar-se ao PTC",
@@ -1447,7 +1453,7 @@ class Site:
         req = '<span class="req" aria-hidden="true">*</span>'
         body = f'''<header class="masthead"><p class="kicker">PTC</p><h1>{esc(copy["title"])}</h1><p class="lead">{esc(copy["lead"])}</p></header>
 <article class="prose catalog">
-<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-outreach-training="{esc(copy["outreachTraining"])}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
+<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-outreach-training="{esc(copy["outreachTraining"])}" data-mission-training="{esc(copy["missionTraining"])}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
 <p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
 <input type="hidden" name="lang" value="{lang}">
 <fieldset>
@@ -1484,7 +1490,7 @@ class Site:
 <input id="apply-training" name="training" type="text" required maxlength="300">
 <label for="apply-message">{esc(copy["message"])}</label>
 <textarea id="apply-message" name="message" maxlength="1000"></textarea>
-<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> {esc(copy["outreach"])}</label></li><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
+<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> {esc(copy["outreach"])}</label></li><li><label><input type="checkbox" id="apply-mission" name="mission" value="yes"> {esc(copy["mission"])}</label></li><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
 <button type="submit">{esc(copy["submit"])}</button>
 <p id="apply-status" role="status"></p>
 </form>
@@ -1825,6 +1831,7 @@ class Site:
 
     def render_disciples(self):
         data = json.loads((ROOT / "content/disciples-making-disciples.json").read_text(encoding="utf-8"))
+        mission = json.loads((ROOT / "content/mission-disciples.json").read_text(encoding="utf-8"))
         route = "disciples-making-disciples"
         for lang in LANGS:
             sections = []
@@ -1872,9 +1879,19 @@ class Site:
                 f'<p class="lead dmd-frame">{esc(self.tx(data["lead"], lang))}</p>'
                 "</section>"
             )
+            card = mission["dmdCard"]
+            mission_href = href_for(lang, "mission-disciples-making-mission-disciples")
+            path_card = (
+                '<aside class="dmd-path-card">'
+                f'<h2>{esc(self.tx(card["heading"], lang))}</h2>'
+                f'<p>{esc(self.tx(card["text"], lang))}</p>'
+                f'<a class="button" href="{esc(mission_href)}">{esc(self.tx(card["link"], lang))}</a>'
+                "</aside>"
+            )
             body = (
                 '<header class="masthead dmd-masthead">'
                 f"{hero}"
+                f"{path_card}"
                 f'<nav class="dmd-toc" aria-label="{esc(self.ui["onThisPage"][lang])}">{toc}</nav>'
                 '<article class="prose dmd">'
                 f'{"".join(sections)}'
@@ -1894,8 +1911,145 @@ class Site:
             )
             self.emit(self.out_path(lang, route), page)
 
+    def render_mission(self):
+        data = json.loads((ROOT / "content/mission-disciples.json").read_text(encoding="utf-8"))
+        route = "mission-disciples-making-mission-disciples"
+        search = "https://www.pcgmission.org/o326/"
+        survey = "https://www.pcgmission.org/o326/survey/"
+        for lang in LANGS:
+            def text(node, lang=lang):
+                return esc(self.tx(node, lang))
+
+            def steps(items):
+                lis = "".join(
+                    "<li>"
+                    f'<span class="dmd-step-name">{text(item["title"])}</span>'
+                    f'<p>{text(item["text"])}</p>'
+                    "</li>"
+                    for item in items
+                )
+                return f'<ol class="dmd-steps">{lis}</ol>'
+
+            def linked(href, label, with_note=False):
+                note = str(self.tx(data["englishNote"], lang) or "").strip()
+                note_html = f'<p class="dmd-lang-note">{esc(note)}</p>' if with_note and note else ""
+                return (
+                    f'<p><a href="{esc(href)}"{anchor_attrs(href)}>{text(label)}</a></p>'
+                    f"{note_html}"
+                )
+
+            weeks = data["weeks"]
+            week_items = "".join(
+                f'<li class="mdmd-go">{n}</li>' if n > 6 else f"<li>{n}</li>"
+                for n in range(1, 13)
+            )
+            coach_href = href_for(lang, "apply") + "?interest=mission-disciples"
+            dmd_href = href_for(lang, "disciples-making-disciples")
+            courses_href = href_for(lang, "courses")
+            stats = self.dmd_block({"type": "stats", "items": data["stats"]}, lang, data)
+            toc = "".join(
+                f'<a href="#{esc(item["id"])}">{text(item["label"])}</a>'
+                for item in data["toc"]
+            )
+            hero = (
+                '<section class="dmd-hero">'
+                '<div class="dmd-hero-grid">'
+                "<div>"
+                f'<p class="kicker">{text(data["kicker"])}</p>'
+                f'<h1>{text(data["headline"])}</h1>'
+                f'<p class="dmd-hero-sub">{text(data["subline"])}</p>'
+                '<div class="dmd-actions">'
+                f'<a class="button" href="{esc(search)}"{anchor_attrs(search)}>{text(data["findGroup"])}</a>'
+                f'<a class="button dmd-button-outline" href="{esc(coach_href)}">{text(data["askCoach"])}</a>'
+                "</div>"
+                f'<p class="dmd-hero-credit">{text(data["heroCredit"])}</p>'
+                "</div>"
+                f"{stats}"
+                "</div>"
+                f'<p class="lead dmd-frame">{text(data["lead"])}</p>'
+                "</section>"
+            )
+            cell = data["cell"]
+            beside = data["alongside"]
+            home = data["home"]
+            mapped = data["map"]
+            sections = (
+                '<section class="dmd-section" id="cell" aria-labelledby="cell-title">'
+                f'<h2 id="cell-title">{text(cell["heading"])}</h2>'
+                '<div class="dmd-aside">'
+                "<div>"
+                f'<p>{text(cell["adopt"])}</p>'
+                f'<p>{text(cell["pray"])}</p>'
+                f'{linked(search, weeks["searchLink"], with_note=True)}'
+                "</div>"
+                '<aside class="dmd-path-card">'
+                f'<h3>{text(beside["heading"])}</h3>'
+                f'<p>{text(beside["text"])}</p>'
+                f'<a class="button" href="{esc(dmd_href)}">{text(beside["link"])}</a>'
+                "</aside></div></section>"
+                '<section class="dmd-section" id="weeks" aria-labelledby="weeks-title">'
+                f'<h2 id="weeks-title">{text(weeks["heading"])}</h2>'
+                f'<p>{text(weeks["intro"])}</p>'
+                f'<ol class="mdmd-weeks" aria-label="{text(weeks["listLabel"])}">{week_items}</ol>'
+                '<p class="mdmd-legend">'
+                f'<span><i></i>{text(weeks["legendPrep"])}</span>'
+                f'<span class="mdmd-go"><i></i>{text(weeks["legendTrip"])}</span>'
+                "</p>"
+                '<div class="dmd-aside">'
+                '<div class="mdmd-band">'
+                f'<h3>{text(weeks["prepTitle"])}</h3>'
+                f'<p>{text(weeks["prep"])}</p>'
+                f'{linked(courses_href, weeks["courseLink"])}'
+                "</div>"
+                '<div class="mdmd-band mdmd-go">'
+                f'<h3>{text(weeks["tripTitle"])}</h3>'
+                f'<p>{text(weeks["trip"])}</p>'
+                "</div></div>"
+                f'<aside class="dmd-note mdmd-stretch" role="note"><p>{text(weeks["stretch"])}</p></aside>'
+                "</section>"
+                '<section class="dmd-section" id="map" aria-labelledby="map-title">'
+                f'<h2 id="map-title">{text(mapped["heading"])}</h2>'
+                f'<p>{text(mapped["intro"])}</p>'
+                f'{steps(mapped["steps"])}'
+                f'<aside class="dmd-credit"><p>{text(data["credit"])}</p></aside>'
+                "</section>"
+                '<section class="dmd-section" id="home" aria-labelledby="home-title">'
+                f'<h2 id="home-title">{text(home["heading"])}</h2>'
+                f'<p>{text(home["intro"])}</p>'
+                f'{steps(home["steps"])}'
+                f'{linked(survey, home["reportLink"], with_note=True)}'
+                "</section>"
+                '<section class="dmd-section" id="coach" aria-labelledby="coach-title">'
+                f'<h2 id="coach-title">{text(data["coach"]["heading"])}</h2>'
+                f'<p>{text(data["coach"]["text"])}</p>'
+                f'<p class="dmd-cta"><a class="button" href="{esc(coach_href)}">{text(data["askCoach"])}</a></p>'
+                "</section>"
+            )
+            title = self.tx(data["title"], lang)
+            description = self.tx(data["description"], lang)
+            body = (
+                '<header class="masthead dmd-masthead">'
+                f"{hero}"
+                f'<nav class="dmd-toc" aria-label="{esc(self.ui["onThisPage"][lang])}">{toc}</nav>'
+                '<article class="prose dmd">'
+                f"{sections}"
+                "</article></header>\n"
+            )
+            page = self.document(
+                lang,
+                route,
+                title,
+                description,
+                body,
+                self.jsonld("page", lang, route, title, description),
+                "prose-page",
+                og_alt=self.tx(data["ogAlt"], lang),
+                extra_css="/assets/css/disciples.css",
+            )
+            self.emit(self.out_path(lang, route), page)
+
     def sitemap(self):
-        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "ecq"]
+        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "ecq"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
         english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq"}
         urls = []
@@ -2182,6 +2336,7 @@ class Site:
         self.render_short_hand_gospel()
         self.render_gods_story()
         self.render_disciples()
+        self.render_mission()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")
