@@ -121,10 +121,22 @@
   var roleLabel = document.getElementById("apply-role-label");
   var status = document.getElementById("apply-status");
   var outreachBox = document.getElementById("apply-outreach");
+  var missionBox = document.getElementById("apply-mission");
   var trainingInput = document.getElementById("apply-training");
 
   function outreachTraining() {
     return form.getAttribute("data-outreach-training") || "Disciples Making Disciples outreach coaching";
+  }
+
+  function missionTraining() {
+    return form.getAttribute("data-mission-training") || "Mission Disciples Making Mission Disciples coaching";
+  }
+
+  function appendCoachingNote(data, note) {
+    var message = data.message || "";
+    if (message.indexOf(note) === -1) {
+      data.message = message ? message.replace(/\s+$/, "") + "\n" + note : note;
+    }
   }
 
   function applyOutreachFromQuery() {
@@ -134,19 +146,27 @@
     } catch (err) {
       interest = "";
     }
-    if (interest !== "disciples-making-disciples" || !outreachBox) return;
-    outreachBox.checked = true;
-    if (trainingInput && !trainingInput.value) trainingInput.value = outreachTraining();
+    if (interest === "disciples-making-disciples" && outreachBox) {
+      outreachBox.checked = true;
+      if (trainingInput && !trainingInput.value) trainingInput.value = outreachTraining();
+    }
+    if (interest === "mission-disciples" && missionBox) {
+      missionBox.checked = true;
+      if (trainingInput && !trainingInput.value) trainingInput.value = missionTraining();
+    }
   }
 
   function withOutreach(data) {
-    if (!outreachBox || !outreachBox.checked) return data;
-    var note = "Disciples Making Disciples outreach coaching: yes";
-    var message = data.message || "";
-    if (message.indexOf(note) === -1) {
-      data.message = message ? message.replace(/\s+$/, "") + "\n" + note : note;
+    var notes = [];
+    if (outreachBox && outreachBox.checked) notes.push("Disciples Making Disciples outreach coaching: yes");
+    if (missionBox && missionBox.checked) notes.push("Mission Disciples Making Mission Disciples coaching: yes");
+    for (var i = 0; i < notes.length; i++) appendCoachingNote(data, notes[i]);
+    if (!String(data.training || "").trim()) {
+      if (outreachBox && outreachBox.checked && missionBox && missionBox.checked) {
+        data.training = outreachTraining() + "; " + missionTraining();
+      } else if (missionBox && missionBox.checked) data.training = missionTraining();
+      else if (outreachBox && outreachBox.checked) data.training = outreachTraining();
     }
-    if (!String(data.training || "").trim()) data.training = outreachTraining();
     return data;
   }
 
