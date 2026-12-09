@@ -1705,8 +1705,10 @@ class Site:
             if step["n"] == "2":
                 action = (
                     f'<a class="button" href="{esc(data["surveyHref"])}"{anchor_attrs(data["surveyHref"])}>{esc(data["surveyLabel"])}</a>'
-                    f'<p class="hint">{esc(data["surveyNote"])}</p>'
                 )
+                note = (data.get("surveyNote") or "").strip()
+                if note:
+                    action += f'<p class="hint">{esc(note)}</p>'
             elif step["n"] == "4":
                 action = (
                     f'<a class="button" href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>{esc(data["storiesLabel"])}</a>'
@@ -1728,10 +1730,6 @@ class Site:
         stories_link = (
             f'<a href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>Open the 29 Gospel Stories</a>'
             " on PCG Global Missions."
-        )
-        outreach_links = " and ".join(
-            f'<a href="{esc(link["href"])}"{anchor_attrs(link["href"])}>{esc(link["label"])}</a>'
-            for link in data["outreachLinks"]
         )
         body = f'''<header class="masthead">
 <p class="kicker">{esc(data["kicker"])}</p>
@@ -1755,8 +1753,6 @@ class Site:
 <ul class="story-notes">
 {notes}
 </ul>
-<h2>{esc(data["outreachTitle"])}</h2>
-<p>{esc(data["outreachLead"])} {outreach_links}.</p>
 </article>
 </header>
 '''
