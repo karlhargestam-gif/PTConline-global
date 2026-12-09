@@ -89,13 +89,13 @@ assert.match(content.steps[0].paragraphs[5], /You will hear one church’s story
 const story = content.steps[0].story;
 assert.equal(story.title, "One church’s story: Ekklesia, Cagayan de Oro");
 assert.equal(story.paragraphs.length, 1);
-assert.match(story.paragraphs[0], /^Ekklesia is a church in Cagayan de Oro, Philippines, led by Pastor Eyan Galvez, who has come out of the PCGAMI movement\./);
+assert.match(story.paragraphs[0], /^Ekklesia, led by Pastor Ian \(Noel E\. Galvez\), is one of our fellowshipping churches\./);
 assert.doesNotMatch(story.paragraphs[0], /Pentecostal Church of God church/);
 assert.equal(story.watchLabel, "Watch Ekklesia’s story");
 assert.equal(story.watchHref, "https://www.youtube.com/watch?v=HLse_5FT1yQ");
 const storyWords = story.paragraphs[0].trim().split(/\s+/);
 assert.ok(storyWords.length >= 70 && storyWords.length <= 90, "story length " + storyWords.length);
-assert.equal((story.paragraphs[0].match(/[.!?](?:\s|$)/g) || []).length, 4);
+assert.equal((story.paragraphs[0].match(/[.!?](?:\s|$)/g) || []).length, 5);
 for (const phrase of ["G12", "Castellanos", "adopt not adapt", "one world", "Pending confirmation"]) {
   assert.equal(story.paragraphs[0].toLowerCase().includes(phrase.toLowerCase()), false, phrase);
 }
