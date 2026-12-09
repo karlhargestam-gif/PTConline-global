@@ -1,9 +1,9 @@
 {
   "title": "Reaching the Unreached: Visit, Survey, Return, Share God's Story",
-  "description": "A trained disciple visits an unreached people group, prepares a field report, returns, and shares God's Story, the 29 Gospel Stories.",
+  "description": "A trained disciple visits an unreached people group, files the survey, returns, and shares God's Story, the 29 Gospel Stories.",
   "kicker": "PTC",
   "lead": "A trained mission disciple from any church can give every person one chance to hear the Gospel.",
-  "intro": "Go to an unreached people group. Make an initial visit, prepare a field report, return, and introduce the Gospel through the 29 Gospel Stories, God's Story.",
+  "intro": "Go to an unreached people group. Make an initial visit, file the survey, return, and introduce the Gospel through the 29 Gospel Stories, God's Story.",
   "pathLabel": "Four steps",
   "steps": [
     {
@@ -14,7 +14,7 @@
     {
       "n": "2",
       "title": "Survey",
-      "text": "Use the public preparation guide to take a blank field report with you."
+      "text": "File the Operation 326 field report survey."
     },
     {
       "n": "3",
@@ -29,9 +29,9 @@
   ],
   "storiesLabel": "Open the 29 stories",
   "storiesHref": "https://www.pcgmission.org/one-chance/29-stories/",
-  "surveyLabel": "Prepare your field report",
-  "surveyHref": "https://www.pcgmission.org/o326/survey/#go",
-  "surveyNote": "Download the blank form before your visit. Online submission is not open yet.",
+  "surveyLabel": "Operation 326 survey",
+  "surveyHref": "https://www.pcgmission.org/o326/survey/",
+  "surveyNote": "The forms open after approval.",
   "rhythmTitle": "The weekly rhythm",
   "rhythmIntro": "Each meeting follows the same order.",
   "rhythm": [
@@ -64,17 +64,5 @@
     "Start with stories 1 to 4, and do not skip ahead: God and the Spirits, Creation of the World, Fall of Man, and God's Punishment and Promise.",
     "Keep the key terms fixed. Use the same words each time for God, sin, the Deliverer, and the promise.",
     "A local believer checks the translation before the group uses it."
-  ],
-  "outreachTitle": "Connected outreach resources",
-  "outreachLead": "Continue at",
-  "outreachLinks": [
-    {
-      "label": "PCG Global Missions",
-      "href": "https://www.pcgmission.org/unreached/gods-story/"
-    },
-    {
-      "label": "Mission One Eleven",
-      "href": "https://missiononeeleven.com/#after-the-school"
-    }
   ]
 }

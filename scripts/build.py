@@ -1729,10 +1729,6 @@ class Site:
             f'<a href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>Open the 29 Gospel Stories</a>'
             " on PCG Global Missions."
         )
-        outreach_links = " and ".join(
-            f'<a href="{esc(link["href"])}"{anchor_attrs(link["href"])}>{esc(link["label"])}</a>'
-            for link in data["outreachLinks"]
-        )
         body = f'''<header class="masthead">
 <p class="kicker">{esc(data["kicker"])}</p>
 <h1>{esc(data["title"])}</h1>
@@ -1755,8 +1751,6 @@ class Site:
 <ul class="story-notes">
 {notes}
 </ul>
-<h2>{esc(data["outreachTitle"])}</h2>
-<p>{esc(data["outreachLead"])} {outreach_links}.</p>
 </article>
 </header>
 '''
