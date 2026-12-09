@@ -120,6 +120,37 @@
   var role = document.getElementById("apply-role");
   var roleLabel = document.getElementById("apply-role-label");
   var status = document.getElementById("apply-status");
+  var outreachBox = document.getElementById("apply-outreach");
+  var trainingInput = document.getElementById("apply-training");
+
+  function outreachTraining() {
+    return form.getAttribute("data-outreach-training") || "Disciples Making Disciples outreach coaching";
+  }
+
+  function applyOutreachFromQuery() {
+    var interest = "";
+    try {
+      interest = new URLSearchParams(window.location.search).get("interest") || "";
+    } catch (err) {
+      interest = "";
+    }
+    if (interest !== "disciples-making-disciples" || !outreachBox) return;
+    outreachBox.checked = true;
+    if (trainingInput && !trainingInput.value) trainingInput.value = outreachTraining();
+  }
+
+  function withOutreach(data) {
+    if (!outreachBox || !outreachBox.checked) return data;
+    var note = "Disciples Making Disciples outreach coaching: yes";
+    var message = data.message || "";
+    if (message.indexOf(note) === -1) {
+      data.message = message ? message.replace(/\s+$/, "") + "\n" + note : note;
+    }
+    if (!String(data.training || "").trim()) data.training = outreachTraining();
+    return data;
+  }
+
+  applyOutreachFromQuery();
 
   function selectedType() {
     var chosen = form.querySelector('input[name="applicantType"]:checked');
@@ -158,6 +189,7 @@
       if (field.type === "checkbox") data[field.name] = field.checked ? "yes" : "";
       else data[field.name] = field.value;
     }
+    withOutreach(data);
     var button = form.querySelector("button");
     button.disabled = true;
     fetch("/api/apply", {

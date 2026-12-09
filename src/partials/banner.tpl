@@ -10,6 +10,7 @@
         <details class="resources-menu">
           <summary>{{resources_label}}</summary>
           <div class="resources-panel">
+            <a class="nav-dmd" href="{{dmd_href}}">{{dmd_label}}</a>
             <a class="nav-gospel" href="{{gospel_href}}">{{gospel_label}}</a>
             <a class="nav-cq" href="{{cq_href}}">{{cq_label}}</a>
             <a class="nav-story" href="{{story_href}}">{{story_label}}</a>

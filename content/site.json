@@ -66,6 +66,11 @@
     "contact": { "en": "Contact", "es": "Contacto", "pt": "Contato" },
     "submit": { "en": "Submit a course", "es": "Enviar un curso", "pt": "Enviar um curso" },
     "resources": { "en": "Resources", "es": "Recursos", "pt": "Recursos" },
+    "dmdMenu": {
+      "en": "Disciples Making Disciples",
+      "es": "Discípulos que hacen discípulos",
+      "pt": "Discípulos que fazem discípulos"
+    },
     "gospelMenu": { "en": "Short-hand Gospel", "es": "Short-hand Gospel", "pt": "Short-hand Gospel" },
     "cqMenu": { "en": "CQ journey", "es": "CQ journey", "pt": "CQ journey" },
     "storyMenu": { "en": "God's Story", "es": "La Historia de Dios", "pt": "A História de Deus" },
