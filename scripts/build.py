@@ -11,6 +11,7 @@ Usage (from the repository root):
 import argparse
 import html
 import json
+import math
 import re
 from pathlib import Path
 from urllib.parse import quote, urlsplit
@@ -371,6 +372,8 @@ class Site:
             "cq_href": "/ecq/",
             "story_label": esc(self.ui["storyMenu"][lang]),
             "story_href": "/resources/gods-story/",
+            "dmd_label": esc(self.ui["dmdMenu"][lang]),
+            "dmd_href": href_for(lang, "disciples-making-disciples"),
             "lang_switch": self.lang_links(lang, route, english_only=english_only),
         }
         template = self.banner_home_t if home else self.banner_t
@@ -542,7 +545,7 @@ class Site:
         """Search snippet for the head tags. Visible text keeps the full description."""
         return self.meta.get(route, {}).get(lang) or description
 
-    def document(self, lang, route, title, description, body, jsonld, main_class, english_only=False):
+    def document(self, lang, route, title, description, body, jsonld, main_class, english_only=False, og_image=None, og_alt=None, extra_css=""):
         full_title = title if title.endswith(SITE_SUFFIX[lang]) else f"{title} | {SITE_SUFFIX[lang]}"
         description = self.meta_description(lang, route, description)
         head = fill(
@@ -551,13 +554,15 @@ class Site:
                 "title": esc(full_title),
                 "description": esc(description),
                 "canonical": canonical_for(self.site, lang, route),
-                "og_image": self.site["ogImage"],
-                "og_alt": esc(self.site["ogAlt"][lang]),
+                "og_image": og_image or self.site["ogImage"],
+                "og_alt": esc(og_alt if og_alt else self.site["ogAlt"][lang]),
                 "og_locale": self.site["locale"][lang],
                 "hreflang": self.hreflang(route, english_only=english_only),
                 "jsonld": jsonld,
             },
         )
+        if extra_css:
+            head += f'\n<link rel="stylesheet" href="{esc(extra_css)}">'
         return (
             f'<!doctype html>\n<html lang="{lang}">\n<head>\n{head}\n</head>\n<body>\n'
             f'<a class="skip-link" href="#main">{esc(self.ui["skip"][lang])}</a>\n'
@@ -1325,6 +1330,8 @@ class Site:
                     ("other", "Other"),
                 ],
                 "training": "What training do you want?",
+                "outreach": "I am interested in Disciples Making Disciples outreach coaching",
+                "outreachTraining": "Disciples Making Disciples outreach coaching",
                 "message": "Message",
                 "consent": "I agree that PTC may email me about this application and keep this record for review.",
                 "submit": "Apply to PTC",
@@ -1369,6 +1376,8 @@ class Site:
                     ("other", "Otro"),
                 ],
                 "training": "¿Qué formación busca?",
+                "outreach": "Me interesa el acompañamiento de alcance de Discípulos que hacen discípulos",
+                "outreachTraining": "Acompañamiento de alcance: Discípulos que hacen discípulos",
                 "message": "Mensaje",
                 "consent": "Acepto que PTC me escriba sobre esta solicitud y conserve este registro para su revisión.",
                 "submit": "Postular a PTC",
@@ -1413,6 +1422,8 @@ class Site:
                     ("other", "Outro"),
                 ],
                 "training": "Que formação você busca?",
+                "outreach": "Tenho interesse no acompanhamento de alcance de Discípulos que fazem discípulos",
+                "outreachTraining": "Acompanhamento de alcance: Discípulos que fazem discípulos",
                 "message": "Mensagem",
                 "consent": "Concordo que o PTC me escreva sobre esta candidatura e guarde este registro para revisão.",
                 "submit": "Candidatar-se ao PTC",
@@ -1436,7 +1447,7 @@ class Site:
         req = '<span class="req" aria-hidden="true">*</span>'
         body = f'''<header class="masthead"><p class="kicker">PTC</p><h1>{esc(copy["title"])}</h1><p class="lead">{esc(copy["lead"])}</p></header>
 <article class="prose catalog">
-<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
+<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-outreach-training="{esc(copy["outreachTraining"])}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
 <p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
 <input type="hidden" name="lang" value="{lang}">
 <fieldset>
@@ -1473,7 +1484,7 @@ class Site:
 <input id="apply-training" name="training" type="text" required maxlength="300">
 <label for="apply-message">{esc(copy["message"])}</label>
 <textarea id="apply-message" name="message" maxlength="1000"></textarea>
-<ul class="checks"><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
+<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> {esc(copy["outreach"])}</label></li><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
 <button type="submit">{esc(copy["submit"])}</button>
 <p id="apply-status" role="status"></p>
 </form>
@@ -1495,8 +1506,396 @@ class Site:
         )
         self.emit(self.out_path(lang, "apply"), page)
 
+    def tx(self, node, lang):
+        if isinstance(node, str):
+            return node
+        if not isinstance(node, dict) or not str(node.get(lang) or "").strip() and node.get(lang) != "":
+            raise SystemExit(f"disciples copy missing {lang}")
+        if lang not in node:
+            raise SystemExit(f"disciples copy missing {lang}")
+        return node[lang]
+
+    def dmd_picture(self, name, alt, width, height, lazy=True):
+        extra = ' loading="lazy"' if lazy else ' fetchpriority="high"'
+        return (
+            "<picture>"
+            f'<source type="image/webp" srcset="/assets/disciples/{name}.webp">'
+            f'<img src="/assets/disciples/{name}.jpg" alt="{esc(alt)}" width="{width}" height="{height}"{extra} decoding="async">'
+            "</picture>"
+        )
+
+    def dmd_diagram(self, block, lang):
+        dots = []
+        for i in range(12):
+            angle = -math.pi / 2 + i * (2 * math.pi / 12)
+            x = 70 + 46 * math.cos(angle)
+            y = 70 + 46 * math.sin(angle)
+            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="#d42a1b"/>')
+        you = (
+            '<svg class="dmd-mark" viewBox="0 0 140 140" aria-hidden="true">'
+            + "".join(dots)
+            + '<circle cx="70" cy="70" r="20" fill="#332D26"/>'
+            + '<text x="70" y="75" text-anchor="middle" fill="#F6F3EE" font-size="14" font-family="Open Sans, sans-serif">12</text>'
+            + "</svg>"
+        )
+        field = []
+        for row in range(12):
+            for col in range(12):
+                field.append(f'<rect x="{4+col*8}" y="{4+row*8}" width="4.5" height="4.5" rx="1" fill="#332D26"/>')
+        many = (
+            '<svg class="dmd-mark dmd-mark-grid" viewBox="0 0 104 104" aria-hidden="true">'
+            + "".join(field)
+            + "</svg>"
+        )
+        again = (
+            '<svg class="dmd-mark" viewBox="0 0 140 72" aria-hidden="true">'
+            '<path d="M6 40c14-18 22-18 36 0s22 18 36 0 22-18 36 0" fill="none" stroke="#d42a1b" stroke-width="4" stroke-linecap="round"/>'
+            '<circle cx="118" cy="22" r="12" fill="#332D26"/>'
+            "</svg>"
+        )
+        marks = (you, many, again)
+        items = []
+        for mark, node in zip(marks, block["nodes"]):
+            items.append(
+                "<li>"
+                f"{mark}"
+                f'<span class="dmd-node-title">{esc(self.tx(node["title"], lang))}</span>'
+                f'<p>{esc(self.tx(node["text"], lang))}</p>'
+                "</li>"
+            )
+        return (
+            '<figure class="dmd-wide">'
+            f'<figcaption>{esc(self.tx(block["caption"], lang))}</figcaption>'
+            f'<ol class="dmd-flow">{"".join(items)}</ol>'
+            "</figure>"
+        )
+
+    def dmd_block(self, block, lang, data):
+        kind = block["type"]
+        if kind == "p":
+            return f'<p>{esc(self.tx(block["text"], lang))}</p>'
+        if kind == "callout":
+            return f'<aside class="dmd-callout"><p>{esc(self.tx(block["text"], lang))}</p></aside>'
+        if kind == "h3":
+            return f'<h3 class="dmd-h3">{esc(self.tx(block["text"], lang))}</h3>'
+        if kind == "questions":
+            items = "".join(
+                f'<li><span class="dmd-q">{i}</span>{esc(self.tx(item, lang))}</li>'
+                for i, item in enumerate(block["items"], 1)
+            )
+            return f'<ol class="dmd-questions">{items}</ol>'
+        if kind == "steps":
+            items = "".join(
+                f'<li><span class="dmd-step-name">{esc(self.tx(item, lang))}</span></li>'
+                for item in block["items"]
+            )
+            return f'<ol class="dmd-steps">{items}</ol>'
+        if kind == "stats":
+            items = "".join(
+                "<li>"
+                f'<span class="dmd-stat-num">{esc(self.tx(item["num"], lang))}</span>'
+                f'<p>{esc(self.tx(item["label"], lang))}</p>'
+                "</li>"
+                for item in block["items"]
+            )
+            return f'<ul class="dmd-stats">{items}</ul>'
+        if kind == "tools":
+            items = "".join(
+                "<li>"
+                f'<span class="dmd-tool-name">{esc(self.tx(item["title"], lang))}</span>'
+                f'<p>{esc(self.tx(item["text"], lang))}</p>'
+                "</li>"
+                for item in block["items"]
+            )
+            return f'<ul class="dmd-tools">{items}</ul>'
+        if kind == "list":
+            items = "".join(f'<li>{esc(self.tx(item, lang))}</li>' for item in block["items"])
+            return f'<ul class="dmd-list">{items}</ul>'
+        if kind == "link":
+            note = ""
+            if block.get("note"):
+                note_text = str(self.tx(block["note"], lang) or "").strip()
+                if note_text:
+                    note = f'<p class="dmd-lang-note">{esc(note_text)}</p>'
+            return (
+                f'<p><a href="{esc(block["href"])}">{esc(self.tx(block["text"], lang))}</a></p>'
+                f"{note}"
+            )
+        if kind == "slide":
+            return (
+                '<figure class="dmd-slide">'
+                + self.dmd_picture(block["name"], self.tx(block["alt"], lang), 1400, 787)
+                + f'<figcaption>{esc(self.tx(block["credit"], lang))}</figcaption>'
+                + "</figure>"
+            )
+        if kind == "diagram":
+            return self.dmd_diagram(block, lang)
+        if kind == "quote":
+            return (
+                '<blockquote class="dmd-quote">'
+                f'<p>{esc(block["text"])}</p>'
+                f'<cite>{esc(block["cite"])}</cite>'
+                "</blockquote>"
+            )
+        if kind == "fast":
+            items = "".join(
+                "<li>"
+                f'<span class="dmd-fast-when">{esc(self.tx(item["when"], lang))}</span>'
+                f'<span class="dmd-fast-title">{esc(self.tx(item["title"], lang))}</span>'
+                f'<p>{esc(self.tx(item["text"], lang))}</p>'
+                "</li>"
+                for item in block["items"]
+            )
+            note = f'<aside class="dmd-note" role="note"><p>{esc(self.tx(block["note"], lang))}</p></aside>'
+            return f'<ul class="dmd-fast">{items}</ul>{note}'
+        if kind == "rhythm":
+            chunks = []
+            for week in block["weeks"]:
+                days = []
+                for day in week["days"]:
+                    text = self.tx(day, lang)
+                    if " — " in text:
+                        when, rest = text.split(" — ", 1)
+                        days.append(
+                            "<li>"
+                            f'<span class="dmd-when">{esc(when)}</span>'
+                            f'<span class="dmd-do"> — {esc(rest)}</span>'
+                            "</li>"
+                        )
+                    else:
+                        days.append(f"<li>{esc(text)}</li>")
+                chunks.append(f'<p class="dmd-week">{esc(self.tx(week["label"], lang))}</p>')
+                chunks.append(f'<ol class="dmd-rhythm">{"".join(days)}</ol>')
+            return "".join(chunks)
+        if kind == "sheet":
+            fields = []
+            for i, prompt in enumerate(block["prompts"], 1):
+                field_id = f"dmd-note-{i}"
+                fields.append(
+                    f'<label for="{field_id}">{esc(self.tx(prompt, lang))}</label>'
+                    f'<textarea id="{field_id}" rows="4" autocomplete="off"></textarea>'
+                )
+            return (
+                f'<div class="dmd-sheet">{"".join(fields)}</div>'
+                f'<p>{esc(self.tx(block["stay"], lang))}</p>'
+            )
+        if kind == "downloads":
+            files = data["files"]
+            specs = (
+                ("/assets/trio12/trio-12-booklet.pdf", "bookletTitle", "bookletMeta", "bookletButton"),
+                ("/assets/trio12/trio-12-slides.pdf", "slidesTitle", "slidesMeta", "slidesButton"),
+            )
+            pdf = self.tx(data["downloadPdf"], lang)
+            thumbs = (
+                ("booklet-cover", 720, 1454, self.tx(data["heroAlt"], lang).replace("Title slide:", "Booklet cover:")),
+                ("hero", 1600, 900, self.tx(data["heroAlt"], lang)),
+            )
+            items = []
+            for (href, title_key, meta_key, button_key), (thumb, tw, th, alt) in zip(specs, thumbs):
+                size = file_size(href)
+                label = f'{self.tx(files[button_key], lang)} ({pdf}, {size})'
+                cover_alt = alt
+                if thumb == "booklet-cover":
+                    cover_alt = {
+                        "en": "Cover of Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, by Noel E. Galvez.",
+                        "es": "Portada de Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, de Noel E. Galvez.",
+                        "pt": "Capa de Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, de Noel E. Galvez.",
+                    }[lang]
+                items.append(
+                    "<li class=\"dmd-file\">"
+                    + self.dmd_picture(thumb, cover_alt, tw, th)
+                    + "<div>"
+                    f'<p class="dmd-file-meta">{esc(self.tx(files[meta_key], lang))}</p>'
+                    f'<p class="dmd-file-title">{esc(self.tx(files[title_key], lang))}</p>'
+                    f'<a class="button" href="{esc(href)}" download>{esc(label)}</a>'
+                    "</div></li>"
+                )
+            return f'<ul class="dmd-files">{"".join(items)}</ul>'
+        if kind == "credit":
+            credit = data["credit"]
+            local = str(self.tx(credit["local"], lang) or "").strip()
+            local_html = f"<p>{esc(local)}</p>" if local else ""
+            return (
+                '<aside class="dmd-credit">'
+                f'<p>{esc(credit["line"])}</p>'
+                f"{local_html}"
+                f'<p>{esc(self.tx(credit["also"], lang))}</p>'
+                "</aside>"
+            )
+        if kind == "cta":
+            href = href_for(lang, "apply") + "?interest=disciples-making-disciples"
+            return (
+                f'<p class="dmd-cta"><a class="button" href="{esc(href)}">'
+                f'{esc(self.tx(block["button"], lang))}</a></p>'
+            )
+        raise SystemExit(f"unknown disciples block {kind}")
+
+    def dmd_render_sequence(self, blocks, lang, data):
+        """Pair paragraphs with a neighbouring slide. DOM order stays the source order."""
+        html = []
+        index = 0
+        total = len(blocks)
+
+        def paras_html(items):
+            return "".join(self.dmd_block(item, lang, data) for item in items)
+
+        while index < total:
+            if blocks[index]["type"] == "p":
+                start = index
+                while index < total and blocks[index]["type"] == "p":
+                    index += 1
+                before = blocks[start:index]
+                if index < total and blocks[index]["type"] == "slide":
+                    slide = blocks[index]
+                    index += 1
+                    after = []
+                    while index < total and blocks[index]["type"] == "p":
+                        after.append(blocks[index])
+                        index += 1
+                    html.append(
+                        '<div class="dmd-split dmd-split-around">'
+                        f'<div class="dmd-before">{paras_html(before)}</div>'
+                        + self.dmd_block(slide, lang, data)
+                        + f'<div class="dmd-after">{paras_html(after)}</div>'
+                        + "</div>"
+                    )
+                    continue
+                html.append(paras_html(before))
+                continue
+            if blocks[index]["type"] == "slide":
+                slide = blocks[index]
+                index += 1
+                after = []
+                while index < total and blocks[index]["type"] == "p":
+                    after.append(blocks[index])
+                    index += 1
+                if after:
+                    html.append(
+                        '<div class="dmd-split">'
+                        + self.dmd_block(slide, lang, data)
+                        + f'<div class="dmd-split-copy">{paras_html(after)}</div>'
+                        + "</div>"
+                    )
+                else:
+                    html.append(self.dmd_block(slide, lang, data))
+                continue
+            html.append(self.dmd_block(blocks[index], lang, data))
+            index += 1
+        return "".join(html)
+
+    def dmd_blocks_for(self, section):
+        blocks = section["blocks"]
+        if section["id"] == "working":
+            return [block for block in blocks if block["type"] != "stats"]
+        if section["id"] == "coach":
+            return [block for block in blocks if block["type"] != "cta"]
+        return blocks
+
+    def dmd_section_body(self, section, lang, data):
+        blocks = self.dmd_blocks_for(section)
+        if section["id"] == "intro":
+            paras = [block for block in blocks if block["type"] == "p"]
+            rest = [block for block in blocks if block["type"] != "p"]
+            return (
+                '<div class="dmd-aside">'
+                '<div class="dmd-split-copy">'
+                + "".join(self.dmd_block(block, lang, data) for block in paras)
+                + "</div>"
+                + "".join(self.dmd_block(block, lang, data) for block in rest)
+                + "</div>"
+            )
+        if section["id"] == "adapt":
+            return '<div class="dmd-aside dmd-aside-form">' + self.dmd_render_sequence(blocks, lang, data) + "</div>"
+        if section["id"] != "plan":
+            return self.dmd_render_sequence(blocks, lang, data)
+        groups = []
+        current = []
+        for block in blocks:
+            if block["type"] == "h3" and current:
+                groups.append(current)
+                current = []
+            current.append(block)
+        if current:
+            groups.append(current)
+        parts = []
+        for index, group in enumerate(groups):
+            tone = "dmd-panel dmd-panel-dark" if index % 2 else "dmd-panel"
+            parts.append(f'<div class="{tone}">{self.dmd_render_sequence(group, lang, data)}</div>')
+        return "".join(parts)
+
+    def render_disciples(self):
+        data = json.loads((ROOT / "content/disciples-making-disciples.json").read_text(encoding="utf-8"))
+        route = "disciples-making-disciples"
+        for lang in LANGS:
+            sections = []
+            for section in data["sections"]:
+                inner = self.dmd_section_body(section, lang, data)
+                sid = section["id"]
+                sections.append(
+                    f'<section class="dmd-section" id="{esc(sid)}" aria-labelledby="{esc(sid)}-title">'
+                    f'<h2 id="{esc(sid)}-title">{esc(self.tx(section["heading"], lang))}</h2>'
+                    f"{inner}</section>"
+                )
+            toc = "".join(
+                f'<a href="#{esc(item["id"])}">{esc(self.tx(item["label"], lang))}</a>'
+                for item in data["toc"]
+            )
+            title = self.tx(data["title"], lang)
+            description = self.tx(data["description"], lang)
+            stats = next(
+                block for section in data["sections"] if section["id"] == "working"
+                for block in section["blocks"] if block["type"] == "stats"
+            )
+            cq = next(
+                block for section in data["sections"] if section["id"] == "look"
+                for block in section["blocks"] if block["type"] == "link"
+            )
+            coach = next(
+                block for section in data["sections"] if section["id"] == "coach"
+                for block in section["blocks"] if block["type"] == "cta"
+            )
+            coach_href = href_for(lang, "apply") + "?interest=disciples-making-disciples"
+            hero = (
+                '<section class="dmd-hero">'
+                '<div class="dmd-hero-grid">'
+                "<div>"
+                f'<p class="kicker">{esc(self.tx(data["kicker"], lang))}</p>'
+                f'<h1>{esc(self.tx(data["headline"], lang))}</h1>'
+                '<div class="dmd-actions">'
+                f'<a class="button" href="{esc(cq["href"])}">{esc(self.tx(cq["text"], lang))}</a>'
+                f'<a class="button dmd-button-outline" href="{esc(coach_href)}">{esc(self.tx(coach["button"], lang))}</a>'
+                "</div>"
+                f'<p class="dmd-hero-credit">{esc(self.tx(data["heroCredit"], lang))}</p>'
+                "</div>"
+                + self.dmd_block(stats, lang, data)
+                + "</div>"
+                f'<p class="lead dmd-frame">{esc(self.tx(data["lead"], lang))}</p>'
+                "</section>"
+            )
+            body = (
+                '<header class="masthead dmd-masthead">'
+                f"{hero}"
+                f'<nav class="dmd-toc" aria-label="{esc(self.ui["onThisPage"][lang])}">{toc}</nav>'
+                '<article class="prose dmd">'
+                f'{"".join(sections)}'
+                "</article></header>\n"
+            )
+            page = self.document(
+                lang,
+                route,
+                title,
+                description,
+                body,
+                self.jsonld("page", lang, route, title, description),
+                "prose-page",
+                og_image=f'{self.site["host"]}/assets/og/disciples-making-disciples-{lang}.jpg',
+                og_alt=self.tx(data["ogAlt"], lang),
+                extra_css="/assets/css/disciples.css",
+            )
+            self.emit(self.out_path(lang, route), page)
+
     def sitemap(self):
-        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "ecq"]
+        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "ecq"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
         english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq"}
         urls = []
@@ -1782,6 +2181,7 @@ class Site:
             self.patch_submit(lang)
         self.render_short_hand_gospel()
         self.render_gods_story()
+        self.render_disciples()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")
@@ -1792,7 +2192,7 @@ class Site:
             print(f"Built {len(self.courses)} courses × {len(LANGS)} languages, plus catalog, messenger, prose and home pages.")
 
 
-LASTMOD = "2026-12-08"  # bump when generated pages change
+LASTMOD = "2026-12-09"  # bump when generated pages change
 
 
 def main():
