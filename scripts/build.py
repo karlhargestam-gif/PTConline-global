@@ -1720,7 +1720,7 @@ class Site:
             elif step["n"] == "5":
                 action = (
                     f'<a class="button" href="{esc(data["reportHref"])}"{anchor_attrs(data["reportHref"])}>{esc(data["reportLabel"])}</a>'
-                    "<!-- TODO: Coach contact. No existing contact link for a coach was found on PTC or pcgmission.org. Do not invent a name, address, or email. -->"
+                    f'<p><a href="{esc(data["coachHref"])}">{esc(data["coachLabel"])}</a></p>'
                 )
             steps.append(
                 '<li class="path-step">'
