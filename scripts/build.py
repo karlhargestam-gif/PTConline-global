@@ -1704,9 +1704,6 @@ class Site:
             action = ""
             if step["n"] == "2":
                 action = (
-                    "<!-- TODO: Point this button at the live Operation 326 field report survey "
-                    "on pcgmission.org when that form is published. Do not invent a survey URL. "
-                    "The sister page (likely https://www.pcgmission.org/unreached/gods-story/) is not live yet, so it is not linked. -->"
                     f'<a class="button" href="{esc(data["surveyHref"])}"{anchor_attrs(data["surveyHref"])}>{esc(data["surveyLabel"])}</a>'
                     f'<p class="hint">{esc(data["surveyNote"])}</p>'
                 )
@@ -1732,6 +1729,10 @@ class Site:
             f'<a href="{esc(data["storiesHref"])}"{anchor_attrs(data["storiesHref"])}>Open the 29 Gospel Stories</a>'
             " on PCG Global Missions."
         )
+        outreach_links = " and ".join(
+            f'<a href="{esc(link["href"])}"{anchor_attrs(link["href"])}>{esc(link["label"])}</a>'
+            for link in data["outreachLinks"]
+        )
         body = f'''<header class="masthead">
 <p class="kicker">{esc(data["kicker"])}</p>
 <h1>{esc(data["title"])}</h1>
@@ -1754,6 +1755,8 @@ class Site:
 <ul class="story-notes">
 {notes}
 </ul>
+<h2>{esc(data["outreachTitle"])}</h2>
+<p>{esc(data["outreachLead"])} {outreach_links}.</p>
 </article>
 </header>
 '''
