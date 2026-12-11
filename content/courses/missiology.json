@@ -23,6 +23,11 @@
     "es": "Curso abierto",
     "pt": "Curso aberto"
   },
+  "semesterLink": {
+    "en": "Walk the semester",
+    "es": "Recorra el semestre",
+    "pt": "Percorra o semestre"
+  },
   "blocks": [
     {
       "title": {

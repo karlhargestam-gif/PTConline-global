@@ -17,7 +17,8 @@ window.MOE_COURSE = {
     author: "Karl Hargestam",
     publisher: "Messenger Publishing House",
     isbn: "9781882449316",
-    date: "September 2026"
+    date: "September 2026",
+    href: "https://www.pcg.org/product/one-chance"
   },
   orientationVideo: {
     title: { en: "Orientation Video", es: "Video de orientación", pt: "Vídeo de orientação" },

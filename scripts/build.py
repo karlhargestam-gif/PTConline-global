@@ -909,6 +909,10 @@ class Site:
         parts = [
             f'<a class="button" href="{esc(start_href)}">{esc(self.ui["startCourse"][lang])}</a>'
         ]
+        if course.get("semesterLink"):
+            parts.append(
+                f'<a class="button secondary" href="/courses/missiology/semester/">{esc(course["semesterLink"][lang])}</a>'
+            )
         if button:
             parts.append(
                 f'<a class="button secondary" href="{esc(button)}" target="_blank" rel="noopener noreferrer">{esc(self.ui["joinCohort"][lang])}</a>'
@@ -1076,6 +1080,10 @@ class Site:
         moe = [course for course in self.courses if course["provider"] == "moe"]
         messenger = [course for course in self.courses if course["provider"] == "messenger"]
         moe_cards = "\n".join(self.card(course, lang) for course in moe)
+        semester = next((course for course in moe if course.get("semesterLink")), None)
+        semester_line = ""
+        if semester:
+            semester_line = f'\n    <p><a href="/courses/missiology/semester/">{esc(semester["semesterLink"][lang])}</a></p>'
         messenger_cards = "\n".join(self.card(course, lang) for course in messenger)
         ptc = [course for course in self.courses if course["provider"] == "ptc"]
         ptc_block = ""
@@ -1101,7 +1109,7 @@ class Site:
     <p class="lead">{esc(self.ui["moeLead"][lang])}</p>
     <div class="catalog-grid">
       {moe_cards}
-    </div>
+    </div>{semester_line}
     {self.application_gate(lang)}
     <div class="actions">
       <a class="button secondary" href="{esc(self.site["moeEnrollUrl"])}" target="_blank" rel="noopener noreferrer">{esc(self.ui["applyMoe"][lang])}</a>
@@ -2060,9 +2068,9 @@ class Site:
             self.emit(self.out_path(lang, route), page)
 
     def sitemap(self):
-        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "ecq"]
+        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "ecq", "courses/missiology/semester"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
-        english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq"}
+        english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq", "courses/missiology/semester"}
         urls = []
         for route in routes:
             codes = ("en",) if route in english_only else LANGS
