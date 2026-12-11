@@ -120,18 +120,8 @@
   var role = document.getElementById("apply-role");
   var roleLabel = document.getElementById("apply-role-label");
   var status = document.getElementById("apply-status");
-  var outreachBox = document.getElementById("apply-outreach");
-  var missionBox = document.getElementById("apply-mission");
   var schoolBox = document.getElementById("apply-mission-school");
   var trainingInput = document.getElementById("apply-training");
-
-  function outreachTraining() {
-    return form.getAttribute("data-outreach-training") || "Disciples Making Disciples outreach coaching";
-  }
-
-  function missionTraining() {
-    return form.getAttribute("data-mission-training") || "Mission Disciples Making Mission Disciples coaching";
-  }
 
   function schoolTraining() {
     return form.getAttribute("data-school-training") || "Mission school / mission cell";
@@ -151,32 +141,16 @@
     } catch (err) {
       interest = "";
     }
-    if (interest === "disciples-making-disciples" && outreachBox) {
-      outreachBox.checked = true;
-      if (trainingInput && !trainingInput.value) trainingInput.value = outreachTraining();
-    }
-    if (interest === "mission-disciples" && missionBox) {
-      missionBox.checked = true;
-      if (trainingInput && !trainingInput.value) trainingInput.value = missionTraining();
-    }
-    if (interest === "mission-school" && schoolBox) {
+    if ((interest === "mission-school" || interest === "mission-disciples") && schoolBox) {
       schoolBox.checked = true;
       if (trainingInput && !trainingInput.value) trainingInput.value = schoolTraining();
     }
   }
 
   function withOutreach(data) {
-    var notes = [];
-    if (outreachBox && outreachBox.checked) notes.push("Disciples Making Disciples outreach coaching: yes");
-    if (missionBox && missionBox.checked) notes.push("Mission Disciples Making Mission Disciples coaching: yes");
-    if (schoolBox && schoolBox.checked) notes.push("Mission school / mission cell: yes");
-    for (var i = 0; i < notes.length; i++) appendCoachingNote(data, notes[i]);
-    if (!String(data.training || "").trim()) {
-      var chosen = [];
-      if (outreachBox && outreachBox.checked) chosen.push(outreachTraining());
-      if (missionBox && missionBox.checked) chosen.push(missionTraining());
-      if (schoolBox && schoolBox.checked) chosen.push(schoolTraining());
-      if (chosen.length) data.training = chosen.join("; ");
+    if (schoolBox && schoolBox.checked) {
+      appendCoachingNote(data, "Mission school / mission cell: yes");
+      if (!String(data.training || "").trim()) data.training = schoolTraining();
     }
     return data;
   }

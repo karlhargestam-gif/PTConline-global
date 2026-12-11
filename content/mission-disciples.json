@@ -50,9 +50,9 @@
     "pt": "Comece uma escola de missão"
   },
   "askCoach": {
-    "en": "Ask for mission coaching",
-    "es": "Pedir acompañamiento misionero",
-    "pt": "Pedir acompanhamento missionário"
+    "en": "Ask for a visit",
+    "es": "Pida una visita",
+    "pt": "Peça uma visita"
   },
   "stats": [
     {"num": {"en": "12", "es": "12", "pt": "12"}, "label": {"en": "A mission cell", "es": "Una célula misionera", "pt": "Uma célula missionária"}},
@@ -65,7 +65,7 @@
     {"id": "weeks", "label": {"en": "12 weeks", "es": "12 semanas", "pt": "12 semanas"}},
     {"id": "map", "label": {"en": "Build, Multiply, Scatter", "es": "Build, Multiply, Scatter", "pt": "Build, Multiply, Scatter"}},
     {"id": "home", "label": {"en": "Debrief and come home", "es": "Evaluar y volver a casa", "pt": "Avaliar e voltar para casa"}},
-    {"id": "coach", "label": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"}}
+    {"id": "coach", "label": {"en": "Ask for a visit", "es": "Pida una visita", "pt": "Peça uma visita"}}
   ],
   "cell": {
     "heading": {"en": "The mission cell", "es": "La célula misionera", "pt": "A célula missionária"},
@@ -107,7 +107,7 @@
     "intro": {"en": "Then debrief and come home.", "es": "Luego, evaluar y volver a casa.", "pt": "Depois, avaliar e voltar para casa."},
     "steps": [
       {"title": {"en": "File the report", "es": "Entregue el informe", "pt": "Entregue o relatório"}, "text": {"en": "File the O326 field report.", "es": "Entregue el informe de campo de O326.", "pt": "Entregue o relatório de campo da O326."}},
-      {"title": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"}, "text": {"en": "Ask through the PTC sign-up.", "es": "Pídalo por la inscripción de PTC.", "pt": "Peça pela inscrição do PTC."}},
+      {"title": {"en": "Ask for a visit", "es": "Pida una visita", "pt": "Peça uma visita"}, "visit": true, "text": {"en": "Start with the free training here. When your church is ready, gather your pastors and ask us about a visit. Visits depend on our team's availability.", "es": "Empiece con la formación gratuita aquí. Cuando su iglesia esté lista, reúna a sus pastores y pregúntenos por una visita. Las visitas dependen de la disponibilidad de nuestro equipo.", "pt": "Comece com a formação gratuita aqui. Quando a sua igreja estiver pronta, reúna os seus pastores e pergunte-nos sobre uma visita. As visitas dependem da disponibilidade da nossa equipe."}},
       {"title": {"en": "The 12 become 144", "es": "Los 12 llegan a ser 144", "pt": "Os 12 se tornam 144"}, "text": {"en": "Each member starts or joins the next mission cell, so the 12 become 144 sent out.", "es": "Cada miembro inicia o se une a la siguiente célula misionera, de modo que los 12 llegan a ser 144 enviados.", "pt": "Cada membro começa ou entra na próxima célula missionária, de modo que os 12 se tornam 144 enviados."}}
     ],
     "reportLink": {"en": "File the Operation 326 field report", "es": "Entregue el informe de campo de Operation 326", "pt": "Entregue o relatório de campo da Operation 326"}
@@ -123,8 +123,9 @@
     "pt": "O modelo de conquista é creditado a Noel E. Galvez (pastor Ian), Ekklesia Worldwide Publishing House. O ritmo escolar de 12 semanas é creditado à Mission One Eleven."
   },
   "coach": {
-    "heading": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"},
-    "text": {"en": "Ask through the PTC sign-up. It is already ticked for you. That note is kept with the sign-up PTC already uses.", "es": "Pídalo por la inscripción de PTC. Ya está marcado para usted. Esa nota queda con la inscripción que PTC ya usa.", "pt": "Peça pela inscrição do PTC. Já está marcado para você. Essa nota fica com a inscrição que o PTC já usa."}
+    "heading": {"en": "Ask for a visit", "es": "Pida una visita", "pt": "Peça uma visita"},
+    "link": {"en": "ask us about a visit", "es": "pregúntenos por una visita", "pt": "pergunte-nos sobre uma visita"},
+    "text": {"en": "Start with the free training here. When your church is ready, gather your pastors and ask us about a visit. Visits depend on our team's availability.", "es": "Empiece con la formación gratuita aquí. Cuando su iglesia esté lista, reúna a sus pastores y pregúntenos por una visita. Las visitas dependen de la disponibilidad de nuestro equipo.", "pt": "Comece com a formação gratuita aqui. Quando a sua igreja estiver pronta, reúna os seus pastores e pergunte-nos sobre uma visita. As visitas dependem da disponibilidade da nossa equipe."}
   },
   "dmdCard": {
     "heading": {"en": "The mission path: for cell churches that want to send", "es": "La vía misionera: para iglesias de células que quieren enviar", "pt": "A via missionária: para igrejas de células que querem enviar"},
@@ -147,7 +148,7 @@
     "heading": {"en": "When the cell adopts an Operation 326 group", "es": "Cuando la célula adopta un pueblo de Operation 326", "pt": "Quando a célula adota um povo da Operation 326"},
     "steps": [
       {"title": {"en": "Adopt the group", "es": "Adopten el pueblo", "pt": "Adotem o povo"}, "text": {"en": "The cell adopts one unreached people group from Operation 326.", "es": "La célula adopta un pueblo no alcanzado de Operation 326.", "pt": "A célula adota um povo não alcançado da Operation 326."}},
-      {"title": {"en": "Do the survey", "es": "Hagan la encuesta", "pt": "Façam a pesquisa"}, "text": {"en": "Do the Operation 326 survey for that group: find the group, pray for it, and fill in the field report. Survey opening soon.", "es": "Hagan la encuesta de Operation 326 para ese pueblo: encuentren el pueblo, oren por él y completen el informe de campo. La encuesta se abrirá pronto.", "pt": "Façam a pesquisa da Operation 326 para esse povo: encontrem o povo, orem por ele e preencham o relatório de campo. A pesquisa será aberta em breve."}},
+      {"title": {"en": "Do the survey", "es": "Hagan la encuesta", "pt": "Façam a pesquisa"}, "survey": true, "text": {"en": "Do the Operation 326 survey for that group: find the group, pray for it, and fill in the field report.", "es": "Hagan la encuesta de Operation 326 para ese pueblo: encuentren el pueblo, oren por él y completen el informe de campo.", "pt": "Façam a pesquisa da Operation 326 para esse povo: encontrem o povo, orem por ele e preencham o relatório de campo."}},
       {"title": {"en": "Tell God’s Story", "es": "Cuenten La Historia de Dios", "pt": "Contem A História de Deus"}, "stories": true, "text": {"en": "Tell the 29 Gospel Stories, one a week, then the four church-planting stories, 30–33: The First Church, The Church as a Seedling, The Church Grows, and The Church Bears Fruit. For oral learners, use audio. A coach, a missionary or a field representative, coaches the local leaders rather than leading the group, so groups multiply. This is a discipleship-making movement (DMM).", "es": "Cuenten las 29 Historias del Evangelio, una por semana, y luego las cuatro historias de plantación de iglesias, 30–33: The First Church, The Church as a Seedling, The Church Grows y The Church Bears Fruit. Para quienes aprenden de oído, usen audio. Un acompañante, un misionero o un representante de campo, acompaña a los líderes locales en lugar de dirigir el grupo, para que los grupos se multipliquen. Esto es un discipleship-making movement (DMM).", "pt": "Contem as 29 Histórias do Evangelho, uma por semana, e depois as quatro histórias de plantação de igrejas, 30–33: The First Church, The Church as a Seedling, The Church Grows e The Church Bears Fruit. Para quem aprende de ouvido, usem áudio. Um acompanhante, um missionário ou um representante de campo, acompanha os líderes locais em vez de dirigir o grupo, para que os grupos se multipliquem. Isto é um discipleship-making movement (DMM)."}},
       {"title": {"en": "Report back", "es": "Informen al volver", "pt": "Relatem ao voltar"}, "text": {"en": "Report back and file the Operation 326 field report.", "es": "Al volver, entreguen el informe de campo de Operation 326.", "pt": "Ao voltar, entreguem o relatório de campo da Operation 326."}}
     ]

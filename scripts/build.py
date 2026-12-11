@@ -288,6 +288,15 @@ def anchor_attrs(href):
     return ""
 
 
+def link_phrase(raw, phrase, href):
+    if not phrase or phrase not in raw:
+        raise SystemExit(f"link phrase not in text: {phrase!r}")
+    before, after = raw.split(phrase, 1)
+    return (
+        f'{esc(before)}<a href="{esc(href)}"{anchor_attrs(href)}>{esc(phrase)}</a>{esc(after)}'
+    )
+
+
 class Site:
     def __init__(self, check):
         self.check = check
@@ -1393,11 +1402,7 @@ class Site:
                     ("other", "Other"),
                 ],
                 "training": "What training do you want?",
-                "outreach": "I am interested in Disciples Making Disciples outreach coaching",
-                "outreachTraining": "Disciples Making Disciples outreach coaching",
-                "mission": "I am interested in Mission Disciples Making Mission Disciples coaching",
-                "missionTraining": "Mission Disciples Making Mission Disciples coaching",
-                "school": "Mission school / mission cell",
+                "missionSchool": "Mission school / mission cell",
                 "schoolTraining": "Mission school / mission cell",
                 "message": "Message",
                 "consent": "I agree that PTC may email me about this application and keep this record for review.",
@@ -1444,11 +1449,7 @@ class Site:
                     ("other", "Otro"),
                 ],
                 "training": "¿Qué formación busca?",
-                "outreach": "Me interesa el acompañamiento de alcance de Discípulos que hacen discípulos",
-                "outreachTraining": "Acompañamiento de alcance: Discípulos que hacen discípulos",
-                "mission": "Me interesa el acompañamiento de Discípulos misioneros que hacen discípulos misioneros",
-                "missionTraining": "Acompañamiento: Discípulos misioneros que hacen discípulos misioneros",
-                "school": "Escuela de misión / célula misionera",
+                "missionSchool": "Escuela de misión / célula misionera",
                 "schoolTraining": "Escuela de misión / célula misionera",
                 "message": "Mensaje",
                 "consent": "Acepto que PTC me escriba sobre esta solicitud y conserve este registro para su revisión.",
@@ -1495,11 +1496,7 @@ class Site:
                     ("other", "Outro"),
                 ],
                 "training": "Que formação você busca?",
-                "outreach": "Tenho interesse no acompanhamento de alcance de Discípulos que fazem discípulos",
-                "outreachTraining": "Acompanhamento de alcance: Discípulos que fazem discípulos",
-                "mission": "Tenho interesse no acompanhamento de Discípulos missionários que fazem discípulos missionários",
-                "missionTraining": "Acompanhamento: Discípulos missionários que fazem discípulos missionários",
-                "school": "Escola de missão / célula missionária",
+                "missionSchool": "Escola de missão / célula missionária",
                 "schoolTraining": "Escola de missão / célula missionária",
                 "message": "Mensagem",
                 "consent": "Concordo que o PTC me escreva sobre esta candidatura e guarde este registro para revisão.",
@@ -1524,7 +1521,7 @@ class Site:
         req = '<span class="req" aria-hidden="true">*</span>'
         body = f'''<header class="masthead"><p class="kicker">PTC</p><h1>{esc(copy["title"])}</h1><p class="lead">{esc(copy["lead"])}</p></header>
 <article class="prose catalog">
-<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-outreach-training="{esc(copy["outreachTraining"])}" data-mission-training="{esc(copy["missionTraining"])}" data-school-training="{esc(copy["schoolTraining"])}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
+<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-school-training="{esc(copy["schoolTraining"])}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
 <p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
 <input type="hidden" name="lang" value="{lang}">
 <fieldset>
@@ -1562,7 +1559,7 @@ class Site:
 <input id="apply-training" name="training" type="text" required maxlength="300">
 <label for="apply-message">{esc(copy["message"])}</label>
 <textarea id="apply-message" name="message" maxlength="1000"></textarea>
-<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> {esc(copy["outreach"])}</label></li><li><label><input type="checkbox" id="apply-mission" name="mission" value="yes"> {esc(copy["mission"])}</label></li><li><label><input type="checkbox" id="apply-mission-school" name="missionSchool" value="yes"> {esc(copy["school"])}</label></li><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
+<ul class="checks"><li><label><input type="checkbox" id="apply-mission-school" name="missionSchool" value="yes"> {esc(copy["missionSchool"])}</label></li><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
 <button type="submit">{esc(copy["submit"])}</button>
 <p id="apply-status" role="status"></p>
 </form>
@@ -1651,7 +1648,12 @@ class Site:
     def dmd_block(self, block, lang, data):
         kind = block["type"]
         if kind == "p":
-            return f'<p>{esc(self.tx(block["text"], lang))}</p>'
+            raw = self.tx(block["text"], lang)
+            if block.get("linkPhrase"):
+                phrase = self.tx(block["linkPhrase"], lang)
+                href = block.get("href") or href_for(lang, "apply")
+                return f'<p>{link_phrase(raw, phrase, href)}</p>'
+            return f'<p>{esc(raw)}</p>'
         if kind == "callout":
             return f'<aside class="dmd-callout"><p>{esc(self.tx(block["text"], lang))}</p></aside>'
         if kind == "h3":
@@ -1801,9 +1803,8 @@ class Site:
                 "</aside>"
             )
         if kind == "cta":
-            href = href_for(lang, "apply") + "?interest=disciples-making-disciples"
             return (
-                f'<p class="dmd-cta"><a class="button" href="{esc(href)}">'
+                '<p class="dmd-cta"><a class="button" href="#coach">'
                 f'{esc(self.tx(block["button"], lang))}</a></p>'
             )
         raise SystemExit(f"unknown disciples block {kind}")
@@ -1929,11 +1930,9 @@ class Site:
                 block for section in data["sections"] if section["id"] == "look"
                 for block in section["blocks"] if block["type"] == "link"
             )
-            coach = next(
-                block for section in data["sections"] if section["id"] == "coach"
-                for block in section["blocks"] if block["type"] == "cta"
+            visit_heading = next(
+                section["heading"] for section in data["sections"] if section["id"] == "coach"
             )
-            coach_href = href_for(lang, "apply") + "?interest=disciples-making-disciples"
             hero = (
                 '<section class="dmd-hero">'
                 '<div class="dmd-hero-grid">'
@@ -1942,7 +1941,7 @@ class Site:
                 f'<h1>{esc(self.tx(data["headline"], lang))}</h1>'
                 '<div class="dmd-actions">'
                 f'<a class="button" href="{esc(cq["href"])}">{esc(self.tx(cq["text"], lang))}</a>'
-                f'<a class="button dmd-button-outline" href="{esc(coach_href)}">{esc(self.tx(coach["button"], lang))}</a>'
+                f'<a class="button dmd-button-outline" href="#coach">{esc(self.tx(visit_heading, lang))}</a>'
                 "</div>"
                 f'<p class="dmd-hero-credit">{esc(self.tx(data["heroCredit"], lang))}</p>'
                 "</div>"
@@ -1973,14 +1972,31 @@ class Site:
                 f'<p><a href="{story_href}">{esc(self.tx(mission["weeks"]["storyLink"], lang))}</a></p>'
                 f"{story_note_html}"
             )
-            drive_steps = "".join(
-                "<li>"
-                f'<span class="dmd-step-name">{esc(self.tx(item["title"], lang))}</span>'
-                f'<p>{esc(self.tx(item["text"], lang))}</p>'
-                + (story_link if item.get("stories") else "")
-                + "</li>"
-                for item in drive["steps"]
-            )
+            survey_href = "https://pcgmission.org/o326/survey/"
+            pcg_path = "https://pcgmission.org/disciples-making-disciples/"
+            pcg_path_label = {
+                "en": "See the mission path on PCG Global Missions",
+                "es": "Vea la vía misionera en PCG Global Missions",
+                "pt": "Veja a via missionária no PCG Global Missions",
+            }[lang]
+
+            def drive_item(item):
+                body = esc(self.tx(item["text"], lang))
+                if item.get("survey"):
+                    body += (
+                        f' <a href="{esc(survey_href)}"{anchor_attrs(survey_href)}>'
+                        f'{esc(self.tx(mission["home"]["reportLink"], lang))}</a>'
+                    )
+                story = story_link if item.get("stories") else ""
+                return (
+                    "<li>"
+                    f'<span class="dmd-step-name">{esc(self.tx(item["title"], lang))}</span>'
+                    f'<p>{body}</p>'
+                    f"{story}"
+                    "</li>"
+                )
+
+            drive_steps = "".join(drive_item(item) for item in drive["steps"])
             pathways = (
                 '<section class="dmd-section" id="pathways" aria-labelledby="pathways-title">'
                 f'<p class="kicker">{esc(self.tx(ways["acts"], lang))}</p>'
@@ -1994,6 +2010,7 @@ class Site:
                 f'<p>{esc(self.tx(ways["samaria"], lang))}</p>'
                 f'<h2>{esc(self.tx(drive["heading"], lang))}</h2>'
                 f'<ol class="dmd-steps">{drive_steps}</ol>'
+                f'<p><a href="{esc(pcg_path)}"{anchor_attrs(pcg_path)}>{esc(pcg_path_label)}</a></p>'
                 "</section>"
             )
             body = (
@@ -2030,14 +2047,24 @@ class Site:
                 return esc(self.tx(node, lang))
 
             def steps(items):
-                lis = "".join(
-                    "<li>"
-                    f'<span class="dmd-step-name">{text(item["title"])}</span>'
-                    f'<p>{text(item["text"])}</p>'
-                    "</li>"
-                    for item in items
-                )
-                return f'<ol class="dmd-steps">{lis}</ol>'
+                lis = []
+                apply_href = href_for(lang, "apply")
+                for item in items:
+                    if item.get("visit"):
+                        body = link_phrase(
+                            self.tx(item["text"], lang),
+                            self.tx(data["coach"]["link"], lang),
+                            apply_href,
+                        )
+                    else:
+                        body = text(item["text"])
+                    lis.append(
+                        "<li>"
+                        f'<span class="dmd-step-name">{text(item["title"])}</span>'
+                        f'<p>{body}</p>'
+                        "</li>"
+                    )
+                return f'<ol class="dmd-steps">{"".join(lis)}</ol>'
 
             def linked(href, label, with_note=False):
                 note = str(self.tx(data["englishNote"], lang) or "").strip()
@@ -2052,7 +2079,7 @@ class Site:
                 f'<li class="mdmd-go">{n}</li>' if n > 6 else f"<li>{n}</li>"
                 for n in range(1, 13)
             )
-            coach_href = href_for(lang, "apply") + "?interest=mission-disciples"
+            visit_href = href_for(lang, "apply")
             dmd_href = href_for(lang, "disciples-making-disciples")
             courses_href = href_for(lang, "courses")
             missiology_href = href_for(lang, "courses/missiology")
@@ -2071,7 +2098,7 @@ class Site:
                 '<div class="dmd-actions">'
                 f'<a class="button" href="{esc(href_for(lang, "start-a-mission-school"))}">{text(data["startSchool"])}</a>'
                 f'<a class="button" href="{esc(search)}"{anchor_attrs(search)}>{text(data["findGroup"])}</a>'
-                f'<a class="button dmd-button-outline" href="{esc(coach_href)}">{text(data["askCoach"])}</a>'
+                f'<a class="button dmd-button-outline" href="#coach">{text(data["askCoach"])}</a>'
                 "</div>"
                 f'<p class="dmd-hero-credit">{text(data["heroCredit"])}</p>'
                 "</div>"
@@ -2134,8 +2161,7 @@ class Site:
                 "</section>"
                 '<section class="dmd-section" id="coach" aria-labelledby="coach-title">'
                 f'<h2 id="coach-title">{text(data["coach"]["heading"])}</h2>'
-                f'<p>{text(data["coach"]["text"])}</p>'
-                f'<p class="dmd-cta"><a class="button" href="{esc(coach_href)}">{text(data["askCoach"])}</a></p>'
+                f'<p>{link_phrase(self.tx(data["coach"]["text"], lang), self.tx(data["coach"]["link"], lang), visit_href)}</p>'
                 "</section>"
             )
             title = self.tx(data["title"], lang)

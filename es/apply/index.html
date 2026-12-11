@@ -100,7 +100,7 @@
 <main id="main" class="prose-page">
 <div class="page-split"><figure class="page-figure"><img src="/assets/hero/01-conference-arena-1280.webp" alt=""></figure><div class="page-copy"><header class="masthead"><p class="kicker">PTC</p><h1>Postular a PTC</h1><p class="lead">PTC es un portal mundial de formación para pastores, países y escuelas. Postule como universidad, país, escuela o estudiante.</p></header>
 <article class="prose catalog">
-<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="es" data-outreach-training="Acompañamiento de alcance: Discípulos que hacen discípulos" data-mission-training="Acompañamiento: Discípulos misioneros que hacen discípulos misioneros" data-school-training="Escuela de misión / célula misionera" data-invalid="Revise los campos marcados con * y la casilla de consentimiento." data-busy="Demasiadas solicitudes desde esta conexión. Espere unos minutos e inténtelo de nuevo." data-failed="No se pudo entregar la solicitud. Inténtelo más tarde.">
+<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="es" data-school-training="Escuela de misión / célula misionera" data-invalid="Revise los campos marcados con * y la casilla de consentimiento." data-busy="Demasiadas solicitudes desde esta conexión. Espere unos minutos e inténtelo de nuevo." data-failed="No se pudo entregar la solicitud. Inténtelo más tarde.">
 <p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
 <input type="hidden" name="lang" value="es">
 <fieldset>
@@ -109,7 +109,7 @@
 <label><input type="radio" name="applicantType" value="college" required> Universidad</label>
 <label><input type="radio" name="applicantType" value="church"> Iglesia</label>
 <label><input type="radio" name="applicantType" value="country"> País</label>
-<label><input type="radio" name="applicantType" value="school"> Escuela de misión / célula misionera</label>
+<label><input type="radio" name="applicantType" value="school"> Escuela</label>
 <label><input type="radio" name="applicantType" value="student"> Estudiante</label>
 </div>
 </fieldset>
@@ -138,7 +138,7 @@
 <input id="apply-training" name="training" type="text" required maxlength="300">
 <label for="apply-message">Mensaje</label>
 <textarea id="apply-message" name="message" maxlength="1000"></textarea>
-<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> Me interesa el acompañamiento de alcance de Discípulos que hacen discípulos</label></li><li><label><input type="checkbox" id="apply-mission" name="mission" value="yes"> Me interesa el acompañamiento de Discípulos misioneros que hacen discípulos misioneros</label></li><li><label><input type="checkbox" id="apply-mission-school" name="missionSchool" value="yes"> Escuela de misión / célula misionera</label></li><li><label><input type="checkbox" name="consent" value="yes" required> Acepto que PTC me escriba sobre esta solicitud y conserve este registro para su revisión.</label></li></ul>
+<ul class="checks"><li><label><input type="checkbox" id="apply-mission-school" name="missionSchool" value="yes"> Escuela de misión / célula misionera</label></li><li><label><input type="checkbox" name="consent" value="yes" required> Acepto que PTC me escriba sobre esta solicitud y conserve este registro para su revisión.</label></li></ul>
 <button type="submit">Postular a PTC</button>
 <p id="apply-status" role="status"></p>
 </form>
