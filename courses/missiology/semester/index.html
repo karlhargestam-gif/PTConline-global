@@ -25,6 +25,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
 <link rel="stylesheet" href="/assets/sandbox/sandbox.css">
 <link rel="alternate" hreflang="en" href="https://ptconline.global/courses/missiology/semester">
@@ -62,7 +63,7 @@
           </div>
         </details>
       </nav>
-      <span class="lang-switch" aria-label="Language"><a href="/courses/missiology/semester/?lang=en" hreflang="en" data-header-lang="en" aria-current="true">EN</a><a href="/courses/missiology/semester/?lang=es" hreflang="es" data-header-lang="es">ES</a><a href="/courses/missiology/semester/?lang=pt" hreflang="pt" data-header-lang="pt">PT</a></span>
+      <div class="lang-picker"><button type="button" class="lang-picker-button" aria-expanded="false" aria-controls="lang-menu"><svg class="lang-globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4.2" ry="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M4.6 8.1h14.8M4.6 15.9h14.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="lang-picker-sr">Language: </span><span class="lang-current">English</span></button><div class="lang-menu" id="lang-menu" hidden><p class="lang-menu-help" id="lang-menu-help">Choose your language</p><ul aria-labelledby="lang-menu-help"><li><a href="/courses/missiology/semester/" hreflang="en" lang="en" data-header-lang="en" aria-current="true">English</a></li><li><a href="/courses/missiology/semester/?lang=es" hreflang="es" lang="es" data-header-lang="es">Español</a></li><li><a href="/courses/missiology/semester/?lang=pt" hreflang="pt" lang="pt" data-header-lang="pt">Português</a></li><li><a href="/courses/missiology/semester/?lang=fil" hreflang="fil" lang="fil" data-header-lang="fil">Filipino</a></li><li><a href="/courses/missiology/semester/?lang=ceb" hreflang="ceb" lang="ceb" data-header-lang="ceb">Cebuano (Bisaya)</a></li></ul></div></div>
       <a class="give-button" href="https://www.pcgmission.org/give/" target="_blank" rel="noopener noreferrer">GIVE</a>
       <script>
         (function () {
@@ -89,6 +90,7 @@
           if (mobileResources.addEventListener) mobileResources.addEventListener("change", syncResources);
         })();
       </script>
+      <script src="/assets/js/lang-picker.js" defer></script>
     </header>
 <main id="main">
 <header class="masthead">
@@ -113,6 +115,7 @@
 <noscript><p>This page needs JavaScript to walk the weeks. The published course list is on the Missiology course page.</p></noscript>
 <script src="/assets/sandbox/i18n.js"></script>
 <script src="/assets/sandbox/course.js"></script>
+<script src="/assets/sandbox/fil-ceb.js"></script>
 <script src="/assets/sandbox/app.js"></script>
 </body>
 </html>

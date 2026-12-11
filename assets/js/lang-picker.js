@@ -1,0 +1,68 @@
+(function () {
+  function start() {
+    var picker = document.querySelector(".lang-picker");
+    if (!picker || picker.dataset.ready === "true") return;
+    picker.dataset.ready = "true";
+    var button = picker.querySelector(".lang-picker-button");
+    var menu = picker.querySelector(".lang-menu");
+    if (!button || !menu) return;
+    var links = Array.prototype.slice.call(menu.querySelectorAll("a"));
+
+    function setOpen(open) {
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) menu.removeAttribute("hidden");
+      else menu.setAttribute("hidden", "");
+    }
+
+    button.addEventListener("click", function () {
+      var open = button.getAttribute("aria-expanded") === "true";
+      setOpen(!open);
+    });
+
+    button.addEventListener("keydown", function (event) {
+      if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+      event.preventDefault();
+      setOpen(true);
+      var target = event.key === "ArrowUp" ? links[links.length - 1] : links[0];
+      if (target) target.focus();
+    });
+
+    links.forEach(function (link, index) {
+      link.addEventListener("keydown", function (event) {
+        var next = null;
+        if (event.key === "ArrowDown") next = links[(index + 1) % links.length];
+        else if (event.key === "ArrowUp") next = links[(index - 1 + links.length) % links.length];
+        else if (event.key === "Home") next = links[0];
+        else if (event.key === "End") next = links[links.length - 1];
+        else if (event.key === "Escape") {
+          event.preventDefault();
+          setOpen(false);
+          button.focus();
+          return;
+        }
+        if (next) {
+          event.preventDefault();
+          next.focus();
+        }
+      });
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && button.getAttribute("aria-expanded") === "true") {
+        setOpen(false);
+        button.focus();
+      }
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!picker.contains(event.target)) setOpen(false);
+    });
+
+    picker.addEventListener("focusout", function (event) {
+      if (!picker.contains(event.relatedTarget)) setOpen(false);
+    });
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();

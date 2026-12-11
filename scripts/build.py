@@ -337,14 +337,45 @@ class Site:
         return self.ui[key][lang]
 
     def lang_links(self, lang, route, english_only=False):
-        parts = []
+        names = {
+            "en": "English",
+            "es": "Español",
+            "pt": "Português",
+            "fil": "Filipino",
+            "ceb": "Cebuano (Bisaya)",
+        }
+        help_line = {
+            "en": "Choose your language",
+            "es": "Elige tu idioma",
+            "pt": "Escolha o seu idioma",
+        }
+        word = {"en": "Language", "es": "Idioma", "pt": "Idioma"}
+        globe = (
+            '<svg class="lang-globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">'
+            '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>'
+            '<ellipse cx="12" cy="12" rx="4.2" ry="9" fill="none" stroke="currentColor" stroke-width="1.8"/>'
+            '<path d="M3 12h18M4.6 8.1h14.8M4.6 15.9h14.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>'
+            "</svg>"
+        )
+        items = []
         for code in LANGS:
             current = ' aria-current="true"' if code == lang else ""
             target = "en" if english_only else code
-            parts.append(
-                f'<a href="{href_for(target, route)}" hreflang="{code}"{current}>{code.upper()}</a>'
+            items.append(
+                f'<li><a href="{href_for(target, route)}" hreflang="{code}" lang="{code}"{current}>{names[code]}</a></li>'
             )
-        return "".join(parts)
+        return (
+            '<div class="lang-picker">'
+            '<button type="button" class="lang-picker-button" aria-expanded="false" aria-controls="lang-menu">'
+            f"{globe}"
+            f'<span class="lang-picker-sr">{esc(word[lang])}: </span>'
+            f'<span class="lang-current">{esc(names[lang])}</span>'
+            "</button>"
+            '<div class="lang-menu" id="lang-menu" hidden>'
+            f'<p class="lang-menu-help" id="lang-menu-help">{esc(help_line[lang])}</p>'
+            f'<ul aria-labelledby="lang-menu-help">{"".join(items)}</ul>'
+            "</div></div>"
+        )
 
     def flame_src(self, lang, home):
         if home and lang == "en":
@@ -433,7 +464,9 @@ class Site:
             count=1,
             flags=re.S,
         )
-        match = re.search(r"([ \t]*)<div class=\"hero-actions\">.*?</div>", text, flags=re.S)
+        match = re.search(r"([ \t]*)<div class=\"hero-end\"></div>", text)
+        if not match:
+            match = re.search(r"([ \t]*)<div class=\"hero-actions\">.*?</div>", text, flags=re.S)
         if not match:
             raise SystemExit(f"{where}: hero actions missing")
         line = match.group(1) + self.hero_affiliation(lang)
@@ -921,6 +954,7 @@ class Site:
                 f'<a class="button" href="{href_for(lang, "courses/missiology/group")}">{esc(self.tx(course["groupLink"], lang))}</a>'
             )
             own = (
+                '<div id="ways">'
                 f'<p class="kicker">{esc(self.tx(course["pathsTitle"], lang))}</p>'
                 f'<p><strong>{esc(self.tx(course["pathOwnTitle"], lang))}</strong></p>'
                 f'<p>{esc(self.tx(course["pathOwn"], lang))}</p>'
@@ -930,6 +964,7 @@ class Site:
                 f'<div class="actions">\n    {group_btn}\n  </div>'
                 f'<p class="hint"><a href="{esc(self.site["moeEnrollUrl"])}" target="_blank" rel="noopener noreferrer">{esc(self.tx(course["canvasSchool"], lang))}</a></p>'
                 f'<p class="hint"><a href="{href_for(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a></p>'
+                "</div>"
             )
             return own + "\n  " + self.application_gate(lang)
         if button:
@@ -2203,6 +2238,29 @@ class Site:
         text = self.install_hero_affiliation(text, lang, rel)
         self.emit(rel, text)
 
+    def install_banner(self, text, lang, route, home=False, english_only=False):
+        if "lang-picker.css" not in text and "/assets/css/base.css" in text:
+            text = text.replace(
+                '<link rel="stylesheet" href="/assets/css/base.css">',
+                '<link rel="stylesheet" href="/assets/css/base.css">\n<link rel="stylesheet" href="/assets/css/lang-picker.css">',
+                1,
+            )
+        banner = self.banner(lang, route, home=home, english_only=english_only)
+        if not re.search(r'<header class="site-banner">', text):
+            raise SystemExit(f"{route}: site banner missing")
+        return re.sub(
+            r"[ \t]*<header class=\"site-banner\">.*?</header>",
+            banner,
+            text,
+            count=1,
+            flags=re.S,
+        )
+
+    def patch_ecq(self):
+        rel = "ecq/index.html"
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        self.emit(rel, self.install_banner(text, "en", "ecq", english_only=True))
+
     def patch_submit(self, lang):
         """Submit pages are kept by hand, outside head.tpl. Refresh the shared chrome only."""
         rel = "submit/index.html" if lang == "en" else f"{lang}/submit/index.html"
@@ -2216,6 +2274,7 @@ class Site:
                 1,
             )
             text = text.replace("</main>", "</div></div>\n</main>", 1)
+        text = self.install_banner(text, lang, "submit")
         text = self.install_official_bar(text, lang, r'^([ \t]*)<header class="site-banner">', rel)
         if not re.search(r'<footer class="site-footer">', text):
             raise SystemExit(f"{rel}: site footer missing")
@@ -2455,6 +2514,7 @@ class Site:
             self.render_apply(lang)
             self.patch_home(lang)
             self.patch_submit(lang)
+        self.patch_ecq()
         self.render_short_hand_gospel()
         self.render_gods_story()
         self.render_disciples()

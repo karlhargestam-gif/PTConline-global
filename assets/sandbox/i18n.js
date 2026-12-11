@@ -444,7 +444,14 @@
     weekLabel: "Linggo {n}",
     realList: "Mula sa nailathalang kurso",
     placeholderList: "Mga placeholder",
-    captionNote: "Ang mga video ay nasa Ingles."
+    captionNote: "Ang mga video ay nasa Ingles.",
+    sandboxFlag: "Preview ng sandbox. Walang ipinapadala mula sa pahinang ito.",
+    godsStory: "Reaching the Unreached: Bumisita, magsurvey, bumalik, at ibahagi ang God's Story.",
+    quizPromptTitle: "Aling pamagat ang inilalathala ng kurso para sa linggong ito?",
+    quizPromptDiscussion: "Aling talakayan ang inilalathala ng kurso para sa linggong ito?",
+    placeholderTime: "Placeholder. Hindi inilalathala ng pahina ng kurso ang haba ng recording na ito.",
+    realItems: "Mga pamagat ng linggo, mga recording ng klase, mga caption file na nasa pahina na ng kurso, ang anim na PDF at ang laki, at ang mga pangalan ng talakayan.",
+    placeholderItems: "Haba ng mga recording, isang avatar video sa hinaharap, mga file na pinangalanan ng kurso pero hindi nailathala (GSEC presentation, 2016; Telling My Story; mga saklaw ng pahina), at ang mga petsa ng plano na 6/9/12."
   };
 
   var ceb = {
@@ -551,7 +558,14 @@
     weekLabel: "Semana {n}",
     realList: "Gikan sa gipatik nga kurso",
     placeholderList: "Mga placeholder",
-    captionNote: "Ang mga video anaa sa English."
+    captionNote: "Ang mga video anaa sa English.",
+    sandboxFlag: "Preview sa sandbox. Walay gipadala gikan niini nga panid.",
+    godsStory: "Reaching the Unreached: Bisitaha, pag-survey, balik, ug ipaambit ang God's Story.",
+    quizPromptTitle: "Unsa nga titulo ang gipatik sa kurso alang niining semana?",
+    quizPromptDiscussion: "Unsa nga diskusyon ang gipatik sa kurso alang niining semana?",
+    placeholderTime: "Placeholder. Wala gipatik sa panid sa kurso ang gidugayon niini nga recording.",
+    realItems: "Mga titulo sa semana, mga recording sa klase, mga caption file nga anaa na sa panid sa kurso, ang unom ka PDF ug ang gidak-on, ug ang mga ngalan sa diskusyon.",
+    placeholderItems: "Gidugayon sa mga recording, usa ka avatar video sa umaabot, mga file nga ginganlan sa kurso apan wala gipatik (GSEC presentation, 2016; Telling My Story; mga sakop sa panid), ug ang mga petsa sa plano nga 6/9/12."
   };
 
   function mix(base, extra) {

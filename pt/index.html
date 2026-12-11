@@ -25,9 +25,11 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="preload" as="image" type="image/avif" href="/assets/hero/02-nations-800.avif" imagesrcset="/assets/hero/02-nations-800.avif 800w, /assets/hero/02-nations-1280.avif 1280w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/hero/hero-baptism-poster-720.jpg" media="(max-width: 600px)" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/hero/hero-baptism-poster.jpg" media="(min-width: 601px)" fetchpriority="high">
     <link rel="stylesheet" href="/assets/css/fonts.css">
     <link rel="stylesheet" href="/assets/css/home.css">
+    <link rel="stylesheet" href="/assets/css/lang-picker.css">
   <link rel="alternate" hreflang="en" href="https://ptconline.global/"><link rel="alternate" hreflang="es" href="https://ptconline.global/es"><link rel="alternate" hreflang="pt" href="https://ptconline.global/pt"><link rel="alternate" hreflang="x-default" href="https://ptconline.global/">  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "EducationalOrganization", "@id": "https://ptconline.global/#organization", "name": "Pentecostal Theological Consortium", "alternateName": "PTC", "url": "https://ptconline.global/", "logo": "https://ptconline.global/assets/pcg-flame.png",  "parentOrganization": {"@type": "Organization", "@id": "https://www.pcgmission.org/#organization", "name": "Pentecostal Church of God Global Missions", "url": "https://www.pcgmission.org/"}}, {"@type": "WebPage", "@id": "https://ptconline.global/pt/#webpage", "url": "https://ptconline.global/pt", "name": "Consórcio Teológico Pentecostal | Trabalhadores da colheita", "inLanguage": "pt", "publisher": {"@id": "https://ptconline.global/#organization"}}]}</script>
 </head>
   <body>
@@ -64,7 +66,7 @@
               </div>
             </details>
           </nav>
-          <span class="lang-switch" aria-label="Language"><a href="/" hreflang="en">EN</a><a href="/es/" hreflang="es">ES</a><a href="/pt/" hreflang="pt" aria-current="true">PT</a></span>
+          <div class="lang-picker"><button type="button" class="lang-picker-button" aria-expanded="false" aria-controls="lang-menu"><svg class="lang-globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4.2" ry="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M4.6 8.1h14.8M4.6 15.9h14.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="lang-picker-sr">Idioma: </span><span class="lang-current">Português</span></button><div class="lang-menu" id="lang-menu" hidden><p class="lang-menu-help" id="lang-menu-help">Escolha o seu idioma</p><ul aria-labelledby="lang-menu-help"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt" aria-current="true">Português</a></li></ul></div></div>
           <a class="give-button" href="https://www.pcgmission.org/give/" target="_blank" rel="noopener noreferrer">GIVE</a>
           <script>
             (function () {
@@ -91,32 +93,132 @@
               if (mobileResources.addEventListener) mobileResources.addEventListener("change", syncResources);
             })();
           </script>
+          <script src="/assets/js/lang-picker.js" defer></script>
         </header>
 
                 <section class="hero" aria-label="Formando trabalhadores da colheita para as nações">
-          <picture class="hero-still">
-            <source type="image/avif" srcset="/assets/hero/02-nations-800.avif 800w, /assets/hero/02-nations-1280.avif 1280w" sizes="100vw">
-            <source type="image/webp" srcset="/assets/hero/02-nations-800.webp 800w, /assets/hero/02-nations-1280.webp 1280w" sizes="100vw">
-            <img src="/assets/hero/02-nations-1280.webp" width="1280" height="720" alt="Um salão de convenções cheio de crentes com bandeiras nacionais, muitas nações numa só reunião" fetchpriority="high" decoding="async">
-          </picture>
+          <div class="hero-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="/assets/hero/hero-baptism-poster-720.jpg">
+              <img class="hero-poster" src="/assets/hero/hero-baptism-poster.jpg" alt="" width="1920" height="1080" decoding="async" fetchpriority="high">
+            </picture>
+            <picture class="hero-still">
+              <img width="1280" height="720" alt="" decoding="async" data-src="/assets/hero/02-nations-1280.webp" data-avif="/assets/hero/02-nations-800.avif 800w, /assets/hero/02-nations-1280.avif 1280w" data-webp="/assets/hero/02-nations-800.webp 800w, /assets/hero/02-nations-1280.webp 1280w">
+            </picture>
+            <video class="hero-reel" muted loop playsinline preload="none" poster="/assets/hero/hero-baptism-poster-720.jpg" width="1920" height="1080" aria-hidden="true"></video>
+            <script>
+              (function () {
+                var video = document.currentScript.previousElementSibling;
+                if (!video || video.tagName !== "VIDEO") return;
+                var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+                var phone = window.matchMedia("(max-width: 600px)");
+                var quiet = false;
+                var showPhoto = function () {
+                  if (quiet) return;
+                  video.hidden = true;
+                  var poster = video.parentElement.querySelector(".hero-poster");
+                  if (poster) poster.hidden = true;
+                  var img = video.parentElement.querySelector(".hero-still img");
+                  if (!img || img.getAttribute("src")) return;
+                  var picture = img.parentElement;
+                  var avif = document.createElement("source");
+                  avif.type = "image/avif";
+                  avif.sizes = "100vw";
+                  avif.srcset = img.dataset.avif;
+                  var webp = document.createElement("source");
+                  webp.type = "image/webp";
+                  webp.sizes = "100vw";
+                  webp.srcset = img.dataset.webp;
+                  picture.insertBefore(avif, img);
+                  picture.insertBefore(webp, img);
+                  img.src = img.dataset.src;
+                };
+                var slowLink = function () {
+                  var conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+                  if (!conn) return false;
+                  if (conn.saveData) return true;
+                  var kind = String(conn.effectiveType || "");
+                  return kind === "slow-2g" || kind === "2g" || kind === "3g";
+                };
+                var begin = function () {
+                  if (reduce.matches || quiet) return;
+                  if (phone.matches && slowLink()) {
+                    quiet = true;
+                    video.preload = "none";
+                    video.removeAttribute("autoplay");
+                    return;
+                  }
+                  var files = phone.matches
+                    ? [["/assets/hero/hero-baptism-mobile-vertical-720x1280.mp4", "video/mp4"]]
+                    : [["/assets/hero/hero-baptism.webm", "video/webm"], ["/assets/hero/hero-baptism.mp4", "video/mp4"]];
+                  files.forEach(function (file) {
+                    var source = document.createElement("source");
+                    source.src = file[0];
+                    source.type = file[1];
+                    video.appendChild(source);
+                  });
+                  video.preload = "metadata";
+                  video.autoplay = true;
+                  video.setAttribute("autoplay", "");
+                  video.load();
+                  var playing = video.play();
+                  if (playing && playing.catch) playing.catch(showPhoto);
+                };
+                var afterPaint = function () {
+                  if (window.requestIdleCallback) requestIdleCallback(begin, { timeout: 2000 });
+                  else window.setTimeout(begin, 2000);
+                };
+                if (reduce.matches) {
+                  quiet = true;
+                  video.preload = "none";
+                } else if (phone.matches) {
+                  if (document.readyState === "complete") afterPaint();
+                  else window.addEventListener("load", afterPaint);
+                } else {
+                  var poster = video.parentElement.querySelector(".hero-poster");
+                  if (poster && !poster.complete) poster.addEventListener("load", begin);
+                  else begin();
+                }
+                video.addEventListener("playing", function () { video.classList.add("is-playing"); });
+                video.addEventListener("error", showPhoto);
+              })();
+            </script>
+          </div>
           <div class="hero-shade" aria-hidden="true"></div>
           <div class="content" id="content" aria-labelledby="consortium-name">
             <p class="wordmark" aria-hidden="true">PTC</p>
             <div class="message">
               <p class="status">PCG Global Missions</p>
               <h1 id="consortium-name">Formando trabalhadores da colheita para as nações</h1>
-              <p class="vision">Cursos abertos e no seu próprio ritmo, percorridos com um mentor local. As páginas estão em inglês, espanhol e português. Uma turma ao vivo é a aula com um professor.</p>
+              <p class="vision">Cursos abertos e no seu próprio ritmo, percorridos com um mentor local. As páginas estão em inglês, espanhol e português.</p>
               <p class="global-vision">De onde você serve em direção às nações que ainda esperam. <span class="scripture">Atos 1:8</span></p>
-              <p class="apply-note">Candidate-se ao PTC como faculdade, país, escola ou estudante.</p>
-              <div class="hero-actions">
-                <a class="hero-primary" href="/pt/apply/">Candidatar-se ao PTC</a>
-                <a class="hero-secondary" href="/pt/courses/">Começar um curso</a>
-                <a class="hero-secondary" href="/pt/enroll/">Entrar numa turma ao vivo</a>
-              </div>
-              <p class="hero-affiliation">Uma escola da <a href="https://www.pcg.org/">Pentecostal Church of God</a></p>
             </div>
+            <div class="hero-paths">
+              <a class="hero-path" href="/pt/disciples-making-disciples/">
+                <span class="hero-path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="8" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 18.2c.5-2.3 2.2-3.5 4.2-3.5s3.7 1.2 4.2 3.5M11.8 18.2c.5-2.3 2.2-3.5 4.2-3.5s3.7 1.2 4.2 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+                <span class="hero-path-title">Comece um discipleship-making movement (DMM)</span>
+                <span class="hero-path-text">Discípulos que fazem discípulos na sua cidade. A conquista de Atos 1:8.</span>
+                <span class="hero-path-go">Discípulos que fazem discípulos</span>
+              </a>
+              <article class="hero-path">
+                <span class="hero-path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 6.5h6.8A1.7 1.7 0 0 1 12.5 8.2V19a1.7 1.7 0 0 0-1.7-1.4H4V6.5zM20 6.5h-6.8A1.7 1.7 0 0 0 11.5 8.2V19a1.7 1.7 0 0 1 1.7-1.4H20V6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+                <p class="hero-path-title">Comece uma escola de missão na sua igreja</p>
+                <p class="hero-path-text">Conduza o curso com o seu próprio professor ou líder, ou faça-o online, no seu ritmo, grátis e sem login.</p>
+                <p class="hero-path-pioneer">Adote um povo não alcançado, depois 6 semanas de preparação, uma viagem de 6 semanas e uma avaliação.</p>
+                <p class="hero-path-links"><a href="/pt/courses/missiology/#ways">Curso de missiologia</a><a href="/pt/courses/missiology/group/">Guia do grupo</a></p>
+              </article>
+              <article class="hero-path">
+                <span class="hero-path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 4.2l7 3.1-7 3.1-7-3.1 7-3.1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M5 11.2l7 3.1 7-3.1M5 15.2l7 3.1 7-3.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <p class="hero-path-title">Recursos grátis</p>
+                <p class="hero-path-text">Short-hand Gospel, CQ journey e A História de Deus.</p>
+                <p class="hero-path-links"><a href="/resources/short-hand-gospel/">Short-hand Gospel</a><a href="/ecq/">CQ journey</a><a href="/resources/gods-story/">A História de Deus</a></p>
+              </article>
+            </div>
+            <div class="hero-end"></div>
+            <p class="hero-affiliation">Uma escola da <a href="https://www.pcg.org/">Pentecostal Church of God</a></p>
           </div>
         </section>
+        <p class="apply-aside"><a href="/pt/apply/">Candidate-se ao PTC</a> como faculdade, país, escola ou estudante.</p>
 
         <section class="gospel-band" aria-labelledby="gospel-band-title">
           <div class="gospel-band-inner">

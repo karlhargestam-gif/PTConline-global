@@ -61,6 +61,7 @@
         background: #140c0e;
       }
 
+      .hero-media,
       .hero-still {
         position: absolute;
         inset: 0;
@@ -68,12 +69,24 @@
         margin: 0;
       }
 
-      .hero-still img {
+      .hero-media { background: #140c0e; }
+
+      .hero-poster,
+      .hero-still img,
+      .hero-reel {
+        position: absolute;
+        inset: 0;
         width: 100%;
         height: 100%;
         object-fit: cover;
-        object-position: center 42%;
+        object-position: center center;
       }
+
+      .hero-poster { z-index: 0; }
+      .hero-reel { z-index: 1; background: transparent; opacity: 0; }
+      .hero-reel.is-playing { opacity: 1; }
+      .hero-reel[hidden],
+      .hero-poster[hidden] { display: none !important; }
 
       .hero-shade {
         position: absolute;
@@ -623,6 +636,153 @@
       .hero-affiliation a:focus-visible {
         outline: 2px solid #ffffff;
         outline-offset: 3px;
+      }
+
+      .hero .content { max-width: 1120px; }
+
+      .hero-paths {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+        margin: 18px 0 4px;
+      }
+
+      .hero-path {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        min-width: 0;
+        margin: 0;
+        padding: 16px 16px 14px;
+        border-radius: 18px;
+        background: #ffffff;
+        color: #332D26;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+        text-decoration: none;
+      }
+
+      a.hero-path:hover { transform: translateY(-2px); text-decoration: none; }
+      a.hero-path:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+
+      .hero-path-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        background: #f8e8e6;
+        color: #9e1b10;
+      }
+
+      .hero-path-title {
+        margin: 0;
+        color: #332D26;
+        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-size: 1.55rem;
+        font-weight: 400;
+        line-height: 1.15;
+      }
+
+      .hero-path-title a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .hero-path-title a:hover { color: #9e1b10; }
+
+      .hero-path-text,
+      .hero-path-pioneer,
+      .hero-path-go {
+        margin: 0;
+        font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.45;
+        color: #332D26;
+      }
+
+      .hero-path-pioneer {
+        padding-left: 10px;
+        border-left: 3px solid #d42a1b;
+        color: #4a433c;
+      }
+
+      .hero-path-go {
+        margin-top: auto;
+        color: #9e1b10;
+        font-weight: 700;
+      }
+
+      .hero-path-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: auto 0 0;
+      }
+
+      .hero-path-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 8px 12px;
+        border: 1.5px solid #e4dbd0;
+        border-radius: 999px;
+        background: #fff;
+        color: #332D26;
+        font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 0.95rem;
+        font-weight: 700;
+        line-height: 1.2;
+        text-decoration: none;
+      }
+
+      .hero-path-links a:hover,
+      .hero-path-links a:focus-visible {
+        background: #332D26;
+        border-color: #332D26;
+        color: #fff;
+        text-decoration: none;
+      }
+
+      .hero-path-links a:focus-visible,
+      .hero-path-title a:focus-visible {
+        outline: 3px solid #111827;
+        outline-offset: 2px;
+      }
+
+      .apply-aside {
+        margin: 0;
+        padding: 18px var(--gutter) 6px;
+        background: var(--surface);
+        color: #332D26;
+        font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.5;
+        text-align: center;
+      }
+
+      .apply-aside a {
+        color: #9e1b10;
+        font-weight: 700;
+        text-underline-offset: 3px;
+      }
+
+      .apply-aside a:focus-visible {
+        outline: 3px solid #111827;
+        outline-offset: 2px;
+      }
+
+      @media (max-width: 900px) {
+        .hero-paths { grid-template-columns: 1fr; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        a.hero-path:hover { transform: none; }
       }
 
       .vision-section {

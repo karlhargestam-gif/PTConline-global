@@ -26,6 +26,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
 <link rel="alternate" hreflang="en" href="https://ptconline.global/courses/level2">
 <link rel="alternate" hreflang="es" href="https://ptconline.global/es/courses/level2">
@@ -67,7 +68,7 @@
           </div>
         </details>
       </nav>
-      <span class="lang-switch" aria-label="Language"><a href="/courses/level2/" hreflang="en">EN</a><a href="/es/courses/level2/" hreflang="es" aria-current="true">ES</a><a href="/pt/courses/level2/" hreflang="pt">PT</a></span>
+      <div class="lang-picker"><button type="button" class="lang-picker-button" aria-expanded="false" aria-controls="lang-menu"><svg class="lang-globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4.2" ry="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M4.6 8.1h14.8M4.6 15.9h14.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="lang-picker-sr">Idioma: </span><span class="lang-current">Español</span></button><div class="lang-menu" id="lang-menu" hidden><p class="lang-menu-help" id="lang-menu-help">Elige tu idioma</p><ul aria-labelledby="lang-menu-help"><li><a href="/courses/level2/" hreflang="en" lang="en">English</a></li><li><a href="/es/courses/level2/" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/pt/courses/level2/" hreflang="pt" lang="pt">Português</a></li></ul></div></div>
       <a class="give-button" href="https://www.pcgmission.org/give/" target="_blank" rel="noopener noreferrer">GIVE</a>
       <script>
         (function () {
@@ -94,6 +95,7 @@
           if (mobileResources.addEventListener) mobileResources.addEventListener("change", syncResources);
         })();
       </script>
+      <script src="/assets/js/lang-picker.js" defer></script>
     </header>
 <main id="main" class="course-page">
 <div class="page-split"><figure class="page-figure"><img src="/assets/mission-one-eleven-pioneer.jpg" alt=""></figure><div class="page-copy"><div class="banner">

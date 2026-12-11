@@ -17,7 +17,7 @@
               </div>
             </details>
           </nav>
-          <span class="lang-switch" aria-label="Language">{{lang_switch}}</span>
+          {{lang_switch}}
           <a class="give-button" href="https://www.pcgmission.org/give/" target="_blank" rel="noopener noreferrer">GIVE</a>
           <script>
             (function () {
@@ -44,4 +44,5 @@
               if (mobileResources.addEventListener) mobileResources.addEventListener("change", syncResources);
             })();
           </script>
+          <script src="/assets/js/lang-picker.js" defer></script>
         </header>
