@@ -23,6 +23,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
 {{hreflang}}
 {{jsonld}}

@@ -30,7 +30,8 @@
   function t() { return pack().t; }
 
   function contentLang() {
-    return state.lang === "es" || state.lang === "pt" ? state.lang : "en";
+    if (state.lang === "es" || state.lang === "pt" || state.lang === "fil" || state.lang === "ceb") return state.lang;
+    return "en";
   }
 
   function tx(node) {
@@ -482,6 +483,15 @@
       if (link.dataset.headerLang === state.lang) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });
+    var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino", ceb: "Cebuano (Bisaya)" };
+    var langWords = { en: "Language", es: "Idioma", pt: "Idioma", fil: "Wika", ceb: "Pinulongan" };
+    var langHelp = { en: "Choose your language", es: "Elige tu idioma", pt: "Escolha o seu idioma", fil: "Piliin ang iyong wika", ceb: "Pilia ang imong pinulongan" };
+    var langCurrent = document.querySelector(".lang-current");
+    if (langCurrent) langCurrent.textContent = langNames[state.lang] || langNames.en;
+    var langSr = document.querySelector(".lang-picker-sr");
+    if (langSr) langSr.textContent = (langWords[state.lang] || langWords.en) + ": ";
+    var langHelpEl = document.getElementById("lang-menu-help");
+    if (langHelpEl) langHelpEl.textContent = langHelp[state.lang] || langHelp.en;
     var lead = document.getElementById("sandbox-lead");
     if (lead) lead.textContent = t().pageLead;
     var html = state.view === "map" ? renderMap() : state.view === "week" ? renderWeek() : state.view === "certificate" ? renderCertificate() : renderOrient();
