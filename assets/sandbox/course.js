@@ -18,7 +18,8 @@ window.MOE_COURSE = {
     publisher: "Messenger Publishing House",
     isbn: "9781882449316",
     date: "September 2026",
-    href: "https://www.amazon.com/One-Chance-Assignment-Blessible-Manifesto/dp/B0HHMVRT21"
+    href: "https://onechance.global/manifesto",
+    paperback: "https://www.amazon.com/One-Chance-Assignment-Blessible-Manifesto/dp/B0HHMVRT21"
   },
   orientationVideo: {
     title: { en: "Orientation Video", es: "Video de orientación", pt: "Vídeo de orientação" },

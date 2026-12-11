@@ -190,7 +190,12 @@
   function bookLink() {
     var book = window.MOE_COURSE.preread;
     if (!book.href) return '<span class="link-pending">' + esc(t().preLink) + "</span>";
-    return '<a href="' + esc(book.href) + '" target="_blank" rel="noopener noreferrer">' + esc(t().preLink) + "</a>";
+    var primary = '<a class="book-primary" href="' + esc(book.href) + '" target="_blank" rel="noopener noreferrer">' + esc(t().preLink) + "</a>";
+    var secondary = "";
+    if (book.paperback) {
+      secondary = '<a class="book-secondary" href="' + esc(book.paperback) + '" target="_blank" rel="noopener noreferrer">' + esc(t().prePaperback) + "</a>";
+    }
+    return '<span class="book-links">' + primary + secondary + "</span>";
   }
 
   function bookCard() {

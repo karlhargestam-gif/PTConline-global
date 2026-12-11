@@ -108,6 +108,9 @@ main:has(#sandbox-app) {
 }
 #sandbox-app .book-card h2 { margin: 0 0 4px; }
 #sandbox-app .book-author { margin: 0 0 6px; font-weight: 700; }
+.book-links { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin: 0 0 10px; }
+#sandbox-app .book-primary { font-weight: 700; font-size: 1.05rem; }
+#sandbox-app .book-secondary { font-size: 0.85rem; font-weight: 600; }
 .link-pending {
   display: inline-block;
   margin: 0;
