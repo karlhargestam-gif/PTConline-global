@@ -30,7 +30,7 @@
   function t() { return pack().t; }
 
   function contentLang() {
-    if (state.lang === "es" || state.lang === "pt" || state.lang === "fil" || state.lang === "ceb") return state.lang;
+    if (state.lang === "es" || state.lang === "pt" || state.lang === "fil" || state.lang === "ceb" || state.lang === "vi" || state.lang === "id") return state.lang;
     return "en";
   }
 
@@ -233,7 +233,7 @@
   }
 
   function tools() {
-    var langs = ["en", "es", "pt", "fil", "ceb"].map(function (code) {
+    var langs = ["en", "es", "pt", "fil", "ceb", "vi", "id"].map(function (code) {
       var item = window.SANDBOX_I18N[code];
       var current = code === state.lang ? ' aria-current="true"' : "";
       return '<button type="button" class="lang-pill" data-lang="' + code + '"' + current + ">" + esc(item.label) + "</button>";
@@ -291,7 +291,7 @@
       '<div class="player-frame"><video controls preload="metadata" src="' + esc(orient.src) + '">' + tracks + "</video>" +
       '<span class="duration-chip">' + esc(orient.duration) + "</span></div>" +
       "<p>" + esc(t().captionNote) + " " + esc(fill(t().durationLine, { time: orient.duration })) + "</p></figure>" +
-      '<p><a href="/courses/missiology/">' + esc(t().openCourse) + "</a></p>" +
+      '<p><a href="' + (state.lang === "en" ? "/courses/missiology/" : "/" + state.lang + "/courses/missiology/") + '">' + esc(t().openCourse) + "</a></p>" +
       '<p><button type="button" class="button secondary" data-go="map">' + esc(t().navMap) + "</button></p>" +
       "</section>"
     );
@@ -474,7 +474,7 @@
   function render() {
     var root = document.getElementById("sandbox-app");
     if (!root) return;
-    document.documentElement.lang = state.lang === "fil" ? "fil" : state.lang === "ceb" ? "ceb" : state.lang;
+    document.documentElement.lang = state.lang || "en";
     if (courseDone() && !state.completedOn) {
       state.completedOn = new Date().toLocaleDateString(state.lang === "en" ? "en" : state.lang, { year: "numeric", month: "long", day: "numeric" });
       save();
@@ -483,9 +483,9 @@
       if (link.dataset.headerLang === state.lang) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });
-    var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino", ceb: "Cebuano (Bisaya)" };
-    var langWords = { en: "Language", es: "Idioma", pt: "Idioma", fil: "Wika", ceb: "Pinulongan" };
-    var langHelp = { en: "Choose your language", es: "Elige tu idioma", pt: "Escolha o seu idioma", fil: "Piliin ang iyong wika", ceb: "Pilia ang imong pinulongan" };
+    var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino (Tagalog)", ceb: "Cebuano", vi: "Tiếng Việt (Vietnamese)", id: "Bahasa Indonesia" };
+    var langWords = { en: "Language", es: "Idioma", pt: "Idioma", fil: "Wika", ceb: "Pinulongan", vi: "Ngôn ngữ", id: "Bahasa" };
+    var langHelp = { en: "Choose your language", es: "Elige tu idioma", pt: "Escolha o seu idioma", fil: "Piliin ang wika", ceb: "Pilia ang pinulongan", vi: "Chọn ngôn ngữ", id: "Pilih bahasa" };
     var langCurrent = document.querySelector(".lang-current");
     if (langCurrent) langCurrent.textContent = langNames[state.lang] || langNames.en;
     var langSr = document.querySelector(".lang-picker-sr");
