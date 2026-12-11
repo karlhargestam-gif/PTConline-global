@@ -740,6 +740,12 @@
         text-decoration: none;
       }
 
+      .hero-path-links a.hero-path-primary {
+        background: var(--brand);
+        border-color: var(--brand);
+        color: #ffffff;
+      }
+
       .hero-path-links a:hover,
       .hero-path-links a:focus-visible {
         background: #332D26;

@@ -122,6 +122,7 @@
   var status = document.getElementById("apply-status");
   var outreachBox = document.getElementById("apply-outreach");
   var missionBox = document.getElementById("apply-mission");
+  var schoolBox = document.getElementById("apply-mission-school");
   var trainingInput = document.getElementById("apply-training");
 
   function outreachTraining() {
@@ -130,6 +131,10 @@
 
   function missionTraining() {
     return form.getAttribute("data-mission-training") || "Mission Disciples Making Mission Disciples coaching";
+  }
+
+  function schoolTraining() {
+    return form.getAttribute("data-school-training") || "Mission school / mission cell";
   }
 
   function appendCoachingNote(data, note) {
@@ -154,18 +159,24 @@
       missionBox.checked = true;
       if (trainingInput && !trainingInput.value) trainingInput.value = missionTraining();
     }
+    if (interest === "mission-school" && schoolBox) {
+      schoolBox.checked = true;
+      if (trainingInput && !trainingInput.value) trainingInput.value = schoolTraining();
+    }
   }
 
   function withOutreach(data) {
     var notes = [];
     if (outreachBox && outreachBox.checked) notes.push("Disciples Making Disciples outreach coaching: yes");
     if (missionBox && missionBox.checked) notes.push("Mission Disciples Making Mission Disciples coaching: yes");
+    if (schoolBox && schoolBox.checked) notes.push("Mission school / mission cell: yes");
     for (var i = 0; i < notes.length; i++) appendCoachingNote(data, notes[i]);
     if (!String(data.training || "").trim()) {
-      if (outreachBox && outreachBox.checked && missionBox && missionBox.checked) {
-        data.training = outreachTraining() + "; " + missionTraining();
-      } else if (missionBox && missionBox.checked) data.training = missionTraining();
-      else if (outreachBox && outreachBox.checked) data.training = outreachTraining();
+      var chosen = [];
+      if (outreachBox && outreachBox.checked) chosen.push(outreachTraining());
+      if (missionBox && missionBox.checked) chosen.push(missionTraining());
+      if (schoolBox && schoolBox.checked) chosen.push(schoolTraining());
+      if (chosen.length) data.training = chosen.join("; ");
     }
     return data;
   }

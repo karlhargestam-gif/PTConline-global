@@ -961,7 +961,7 @@ class Site:
                 f'<div class="actions">\n    {parts[0]}\n  </div>'
                 f'<p><strong>{esc(self.tx(course["groupLink"], lang))}</strong></p>'
                 f'<p>{esc(self.tx(course["pathGroup"], lang))}</p>'
-                f'<div class="actions">\n    {group_btn}\n  </div>'
+                f'<div class="actions">\n    <a class="button" href="{href_for(lang, "start-a-mission-school")}">{esc(self.ui["startSchool"][lang])}</a>\n    {group_btn}\n  </div>'
                 f'<p class="hint"><a href="{esc(self.site["moeEnrollUrl"])}" target="_blank" rel="noopener noreferrer">{esc(self.tx(course["canvasSchool"], lang))}</a></p>'
                 f'<p class="hint"><a href="{href_for(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a></p>'
                 "</div>"
@@ -1397,6 +1397,8 @@ class Site:
                 "outreachTraining": "Disciples Making Disciples outreach coaching",
                 "mission": "I am interested in Mission Disciples Making Mission Disciples coaching",
                 "missionTraining": "Mission Disciples Making Mission Disciples coaching",
+                "school": "Mission school / mission cell",
+                "schoolTraining": "Mission school / mission cell",
                 "message": "Message",
                 "consent": "I agree that PTC may email me about this application and keep this record for review.",
                 "submit": "Apply to PTC",
@@ -1446,6 +1448,8 @@ class Site:
                 "outreachTraining": "Acompañamiento de alcance: Discípulos que hacen discípulos",
                 "mission": "Me interesa el acompañamiento de Discípulos misioneros que hacen discípulos misioneros",
                 "missionTraining": "Acompañamiento: Discípulos misioneros que hacen discípulos misioneros",
+                "school": "Escuela de misión / célula misionera",
+                "schoolTraining": "Escuela de misión / célula misionera",
                 "message": "Mensaje",
                 "consent": "Acepto que PTC me escriba sobre esta solicitud y conserve este registro para su revisión.",
                 "submit": "Postular a PTC",
@@ -1495,6 +1499,8 @@ class Site:
                 "outreachTraining": "Acompanhamento de alcance: Discípulos que fazem discípulos",
                 "mission": "Tenho interesse no acompanhamento de Discípulos missionários que fazem discípulos missionários",
                 "missionTraining": "Acompanhamento: Discípulos missionários que fazem discípulos missionários",
+                "school": "Escola de missão / célula missionária",
+                "schoolTraining": "Escola de missão / célula missionária",
                 "message": "Mensagem",
                 "consent": "Concordo que o PTC me escreva sobre esta candidatura e guarde este registro para revisão.",
                 "submit": "Candidatar-se ao PTC",
@@ -1518,7 +1524,7 @@ class Site:
         req = '<span class="req" aria-hidden="true">*</span>'
         body = f'''<header class="masthead"><p class="kicker">PTC</p><h1>{esc(copy["title"])}</h1><p class="lead">{esc(copy["lead"])}</p></header>
 <article class="prose catalog">
-<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-outreach-training="{esc(copy["outreachTraining"])}" data-mission-training="{esc(copy["missionTraining"])}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
+<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="{lang}" data-outreach-training="{esc(copy["outreachTraining"])}" data-mission-training="{esc(copy["missionTraining"])}" data-school-training="{esc(copy["schoolTraining"])}" data-invalid="{esc(copy["invalid"])}" data-busy="{esc(copy["busy"])}" data-failed="{esc(copy["failed"])}">
 <p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
 <input type="hidden" name="lang" value="{lang}">
 <fieldset>
@@ -1556,7 +1562,7 @@ class Site:
 <input id="apply-training" name="training" type="text" required maxlength="300">
 <label for="apply-message">{esc(copy["message"])}</label>
 <textarea id="apply-message" name="message" maxlength="1000"></textarea>
-<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> {esc(copy["outreach"])}</label></li><li><label><input type="checkbox" id="apply-mission" name="mission" value="yes"> {esc(copy["mission"])}</label></li><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
+<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> {esc(copy["outreach"])}</label></li><li><label><input type="checkbox" id="apply-mission" name="mission" value="yes"> {esc(copy["mission"])}</label></li><li><label><input type="checkbox" id="apply-mission-school" name="missionSchool" value="yes"> {esc(copy["school"])}</label></li><li><label><input type="checkbox" name="consent" value="yes" required> {esc(copy["consent"])}</label></li></ul>
 <button type="submit">{esc(copy["submit"])}</button>
 <p id="apply-status" role="status"></p>
 </form>
@@ -2063,6 +2069,7 @@ class Site:
                 f'<h1>{text(data["headline"])}</h1>'
                 f'<p class="dmd-hero-sub">{text(data["subline"])}</p>'
                 '<div class="dmd-actions">'
+                f'<a class="button" href="{esc(href_for(lang, "start-a-mission-school"))}">{text(data["startSchool"])}</a>'
                 f'<a class="button" href="{esc(search)}"{anchor_attrs(search)}>{text(data["findGroup"])}</a>'
                 f'<a class="button dmd-button-outline" href="{esc(coach_href)}">{text(data["askCoach"])}</a>'
                 "</div>"
@@ -2155,8 +2162,105 @@ class Site:
             )
             self.emit(self.out_path(lang, route), page)
 
+    def render_start_school(self):
+        route = "start-a-mission-school"
+        copy = {
+            "en": {
+                "title": "Start a Mission School",
+                "lead": "Adopt an Operation 326 group, then 6 weeks of preparation, a 6-week trip, and a debrief.",
+                "partnership": "Offered through the PCG Global Missions partnership with Mission One Eleven.",
+                "step1": "Form your cell of 12",
+                "step1body": "People in your church who feel called to mission form a mission cell and adopt one Operation 326 unreached people group.",
+                "o326": "Operation 326",
+                "step2": "Register your cohort",
+                "step2body": "Register the cohort on the PTC sign-up. One click opens the form with Mission school / mission cell already selected.",
+                "register": "Register your cohort",
+                "step3": "Begin the 6-week Mission One Eleven training",
+                "step3body": "The training is the published Missiology course. A church, a cell, or a class can run it with its own leader or teacher, or each person can take it self-paced.",
+                "course": "Missiology of Unreached People Groups",
+                "guide": "Group guide",
+            },
+            "es": {
+                "title": "Empiece una escuela de misión",
+                "lead": "Adopte un pueblo de Operation 326, luego 6 semanas de preparación, un viaje de 6 semanas y una evaluación.",
+                "partnership": "Se ofrece mediante la colaboración de PCG Global Missions con Mission One Eleven.",
+                "step1": "Forme su célula de 12",
+                "step1body": "Las personas de su iglesia que se sienten llamadas a la misión forman una célula misionera y adoptan un pueblo no alcanzado de Operation 326.",
+                "o326": "Operation 326",
+                "step2": "Registre su grupo",
+                "step2body": "Registre el grupo en la inscripción de PTC. Un clic abre el formulario con Escuela de misión / célula misionera ya marcada.",
+                "register": "Registre su grupo",
+                "step3": "Empiece la formación de 6 semanas de Mission One Eleven",
+                "step3body": "La formación es el curso publicado de Misiología. Una iglesia, una célula o una clase puede hacerlo con su propio líder o maestro, o cada persona puede hacerlo a su ritmo.",
+                "course": "Misiología de los grupos étnicos no alcanzados",
+                "guide": "Guía para el grupo",
+            },
+            "pt": {
+                "title": "Comece uma escola de missão",
+                "lead": "Adote um povo da Operation 326, depois 6 semanas de preparação, uma viagem de 6 semanas e uma avaliação.",
+                "partnership": "Oferecida pela parceria do PCG Global Missions com a Mission One Eleven.",
+                "step1": "Forme a sua célula de 12",
+                "step1body": "As pessoas da sua igreja que se sentem chamadas à missão formam uma célula missionária e adotam um povo não alcançado da Operation 326.",
+                "o326": "Operation 326",
+                "step2": "Registre a sua turma",
+                "step2body": "Registre a turma na inscrição do PTC. Um clique abre o formulário com Escola de missão / célula missionária já marcada.",
+                "register": "Registre a sua turma",
+                "step3": "Comece a formação de 6 semanas da Mission One Eleven",
+                "step3body": "A formação é o curso publicado de Missiologia. Uma igreja, uma célula ou uma turma pode fazê-lo com o próprio líder ou professor, ou cada pessoa pode fazê-lo no seu ritmo.",
+                "course": "Missiologia dos povos não alcançados",
+                "guide": "Guia do grupo",
+            },
+        }
+        o326 = "https://www.pcgmission.org/o326/"
+        for lang in LANGS:
+            text = copy[lang]
+            apply_href = href_for(lang, "apply") + "?interest=mission-school"
+            course_href = href_for(lang, "courses/missiology")
+            guide_href = href_for(lang, "courses/missiology/group")
+            body = (
+                '<header class="masthead">'
+                '<p class="kicker">PCG Global Missions</p>'
+                f'<h1>{esc(text["title"])}</h1>'
+                f'<p class="lead">{esc(text["lead"])}</p>'
+                f'<p>{esc(text["partnership"])}</p>'
+                "</header>"
+                '<article class="prose">'
+                "<ol>"
+                "<li>"
+                f'<h2>{esc(text["step1"])}</h2>'
+                f'<p>{esc(text["step1body"])} <a href="{esc(o326)}" target="_blank" rel="noopener noreferrer">{esc(text["o326"])}</a></p>'
+                "</li>"
+                "<li>"
+                f'<h2>{esc(text["step2"])}</h2>'
+                f'<p>{esc(text["step2body"])}</p>'
+                f'<p><a class="button" href="{esc(apply_href)}">{esc(text["register"])}</a></p>'
+                "</li>"
+                "<li>"
+                f'<h2>{esc(text["step3"])}</h2>'
+                f'<p>{esc(text["step3body"])}</p>'
+                "<ul>"
+                f'<li><a href="{esc(course_href)}">{esc(text["course"])}</a></li>'
+                f'<li><a href="{esc(guide_href)}">{esc(text["guide"])}</a></li>'
+                "</ul>"
+                "</li>"
+                "</ol>"
+                "</article>"
+            )
+            self.emit(
+                self.out_path(lang, route),
+                self.document(
+                    lang,
+                    route,
+                    text["title"],
+                    text["lead"],
+                    self.with_figure("courses/missiology", body, provider="moe"),
+                    self.jsonld("page", lang, route, text["title"], text["lead"]),
+                    "course-page",
+                ),
+            )
+
     def sitemap(self):
-        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "ecq", "courses/missiology/semester", "courses/missiology/group"]
+        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "start-a-mission-school", "ecq", "courses/missiology/semester", "courses/missiology/group"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
         english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq", "courses/missiology/semester"}
         urls = []
@@ -2520,6 +2624,7 @@ class Site:
         self.render_disciples()
         self.render_mission()
         self.render_missiology_group()
+        self.render_start_school()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")
@@ -2530,7 +2635,7 @@ class Site:
             print(f"Built {len(self.courses)} courses × {len(LANGS)} languages, plus catalog, messenger, prose and home pages.")
 
 
-LASTMOD = "2026-12-09"  # bump when generated pages change
+LASTMOD = "2026-12-11"  # bump when generated pages change
 
 
 def main():

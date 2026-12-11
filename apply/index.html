@@ -100,7 +100,7 @@
 <main id="main" class="prose-page">
 <div class="page-split"><figure class="page-figure"><img src="/assets/hero/01-conference-arena-1280.webp" alt=""></figure><div class="page-copy"><header class="masthead"><p class="kicker">PTC</p><h1>Apply to PTC</h1><p class="lead">PTC is a global training portal for pastors, countries, and schools. Apply as a college, a country, a school, or a student.</p></header>
 <article class="prose catalog">
-<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="en" data-outreach-training="Disciples Making Disciples outreach coaching" data-mission-training="Mission Disciples Making Mission Disciples coaching" data-invalid="Check the fields marked * and the consent box." data-busy="Too many applications from this connection. Please wait a few minutes and try again." data-failed="The application could not be delivered. Please try again later.">
+<form id="ptc-apply" class="submit-form" action="/api/apply" method="post" data-lang="en" data-outreach-training="Disciples Making Disciples outreach coaching" data-mission-training="Mission Disciples Making Mission Disciples coaching" data-school-training="Mission school / mission cell" data-invalid="Check the fields marked * and the consent box." data-busy="Too many applications from this connection. Please wait a few minutes and try again." data-failed="The application could not be delivered. Please try again later.">
 <p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
 <input type="hidden" name="lang" value="en">
 <fieldset>
@@ -109,7 +109,7 @@
 <label><input type="radio" name="applicantType" value="college" required> College</label>
 <label><input type="radio" name="applicantType" value="church"> Church</label>
 <label><input type="radio" name="applicantType" value="country"> Country</label>
-<label><input type="radio" name="applicantType" value="school"> School</label>
+<label><input type="radio" name="applicantType" value="school"> Mission school / mission cell</label>
 <label><input type="radio" name="applicantType" value="student"> Student</label>
 </div>
 </fieldset>
@@ -138,7 +138,7 @@
 <input id="apply-training" name="training" type="text" required maxlength="300">
 <label for="apply-message">Message</label>
 <textarea id="apply-message" name="message" maxlength="1000"></textarea>
-<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> I am interested in Disciples Making Disciples outreach coaching</label></li><li><label><input type="checkbox" id="apply-mission" name="mission" value="yes"> I am interested in Mission Disciples Making Mission Disciples coaching</label></li><li><label><input type="checkbox" name="consent" value="yes" required> I agree that PTC may email me about this application and keep this record for review.</label></li></ul>
+<ul class="checks"><li><label><input type="checkbox" id="apply-outreach" name="outreach" value="yes"> I am interested in Disciples Making Disciples outreach coaching</label></li><li><label><input type="checkbox" id="apply-mission" name="mission" value="yes"> I am interested in Mission Disciples Making Mission Disciples coaching</label></li><li><label><input type="checkbox" id="apply-mission-school" name="missionSchool" value="yes"> Mission school / mission cell</label></li><li><label><input type="checkbox" name="consent" value="yes" required> I agree that PTC may email me about this application and keep this record for review.</label></li></ul>
 <button type="submit">Apply to PTC</button>
 <p id="apply-status" role="status"></p>
 </form>

@@ -44,6 +44,11 @@
     "es": "Busque un pueblo",
     "pt": "Encontre um povo"
   },
+  "startSchool": {
+    "en": "Start a Mission School",
+    "es": "Empiece una escuela de misión",
+    "pt": "Comece uma escola de missão"
+  },
   "askCoach": {
     "en": "Ask for mission coaching",
     "es": "Pedir acompañamiento misionero",

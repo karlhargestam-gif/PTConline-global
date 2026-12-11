@@ -111,6 +111,11 @@
       "es": "Postule a PTC como universidad, país, escuela o estudiante.",
       "pt": "Candidate-se ao PTC como faculdade, país, escola ou estudante."
     },
+    "startSchool": {
+      "en": "Start a Mission School",
+      "es": "Empiece una escuela de misión",
+      "pt": "Comece uma escola de missão"
+    },
     "startCourse": {
       "en": "Start the course, self-paced, free, no login",
       "es": "Empiece el curso, a su ritmo, gratis, sin iniciar sesión",
