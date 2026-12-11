@@ -83,7 +83,8 @@
       }
 
       .hero-poster { z-index: 0; }
-      .hero-reel { z-index: 1; background: transparent; }
+      .hero-reel { z-index: 1; background: transparent; opacity: 0; }
+      .hero-reel.is-playing { opacity: 1; }
       .hero-reel[hidden],
       .hero-poster[hidden] { display: none !important; }
 
