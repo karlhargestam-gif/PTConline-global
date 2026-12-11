@@ -142,6 +142,8 @@ def _rows():
         ("Attachment", "Kalakip", "Gilakip", "Tệp đính kèm", "Lampiran"),
         ("Note", "Tala", "Tala", "Ghi chú", "Catatan"),
         ("Start a Mission School", "Magsimula ng Mission School", "Sugdi ang Mission School", "Bắt đầu một Mission School", "Mulai Mission School"),
+        ("Sign up as school leader", "Mag-sign up bilang lider ng paaralan", "Mag-sign up isip lider sa eskwelahan", "Ghi danh với tư cách người dẫn trường", "Daftar sebagai pemimpin sekolah"),
+        ("The school leader signs up and then shares the join link with students.", "Ang lider ng paaralan ang mag-sign up, at ibabahagi ang join link sa mga estudyante.", "Ang lider sa eskwelahan mag-sign up, unya ipaambit ang join link sa mga estudyante.", "Người dẫn trường ghi danh, rồi chia sẻ liên kết tham gia với học viên.", "Pemimpin sekolah mendaftar, lalu membagikan tautan bergabung kepada siswa."),
         ("Ask for a visit", "Humingi ng pagbisita", "Pangayo ug pagbisita", "Xin một chuyến thăm", "Minta kunjungan"),
         ("ask us about a visit", "humingi sa amin ng pagbisita", "pangutana kami bahin sa pagbisita", "hỏi chúng tôi về một chuyến thăm", "tanyakan kepada kami tentang kunjungan"),
         ("cultural intelligence journey", "CQ journey", "CQ journey", "hành trình CQ", "perjalanan CQ"),

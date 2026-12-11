@@ -116,6 +116,21 @@
       "es": "Empiece una escuela de misión",
       "pt": "Comece uma escola de missão"
     },
+    "signUpLeader": {
+      "en": "Sign up as school leader",
+      "es": "Regístrese como líder de la escuela",
+      "pt": "Inscreva-se como líder da escola"
+    },
+    "leaderShares": {
+      "en": "The school leader signs up and then shares the join link with students.",
+      "es": "El líder de la escuela se inscribe y luego comparte el enlace con los estudiantes.",
+      "pt": "O líder da escola se inscreve e depois compartilha o link com os alunos."
+    },
+    "groupGuide": {
+      "en": "Group guide",
+      "es": "Guía para el grupo",
+      "pt": "Guia do grupo"
+    },
     "startCourse": {
       "en": "Start the course, self-paced, free, no login",
       "es": "Empiece el curso, a su ritmo, gratis, sin iniciar sesión",

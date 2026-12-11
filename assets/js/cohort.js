@@ -1,5 +1,9 @@
 (function () {
-  var TEST_LINK = "/start-a-mission-school/join/?mode=test";
+  function testLink(form) {
+    var lang = (form && form.getAttribute("data-lang")) || "en";
+    var prefix = lang === "en" ? "" : "/" + lang;
+    return prefix + "/start-a-mission-school/join/?mode=test";
+  }
 
   function show(form, panel) {
     form.hidden = true;
@@ -28,8 +32,9 @@
       var code = document.getElementById("cohort-code");
       var note = document.getElementById("cohort-test-note");
       if (link) {
-        link.href = TEST_LINK;
-        link.textContent = TEST_LINK;
+        var href = testLink(register);
+        link.href = href;
+        link.textContent = href;
       }
       if (code) code.textContent = "TEST";
       if (note) note.hidden = false;

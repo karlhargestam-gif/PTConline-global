@@ -115,9 +115,14 @@ function rateLimited(hash) {
 }
 
 function prefix(lang) {
-  if (lang === "es") return "/es";
-  if (lang === "pt") return "/pt";
+  if (lang === "es" || lang === "pt" || lang === "fil" || lang === "ceb" || lang === "vi" || lang === "id") {
+    return "/" + lang;
+  }
   return "";
+}
+
+function safeLang(lang) {
+  return prefix(lang) ? lang : "en";
 }
 
 function joinPath(lang, token) {
@@ -183,18 +188,16 @@ function createCohort(data) {
   const city = clean(data.city, 80);
   const country = clean(data.country, 80);
   const course = clean(data.course, 40);
-  const name = clean(data.name, 120);
+  const name = clean(data.name, 120) || church;
   const start = clean(data.start, 20);
-  const size = Number(clean(String(data.size == null ? "" : data.size), 4));
   const lang = clean(data.lang, 5);
   const consent = data.consent === true || data.consent === "yes";
   if (!leader || !validEmail(email) || !church || !city || !country || !COURSES.has(course) || !name) {
     return { error: "invalid" };
   }
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !Number.isInteger(size) || size < 1 || size > 500 || !consent) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !consent) {
     return { error: "invalid" };
   }
-  const safeLang = lang === "es" || lang === "pt" ? lang : "en";
   const payload = {
     v: 1,
     id: crypto.randomBytes(6).toString("hex"),
@@ -205,11 +208,10 @@ function createCohort(data) {
     city,
     country,
     start,
-    size,
   };
   const token = sign(payload);
   if (!token) return { error: "unconfigured" };
-  return { value: { ...payload, email, phone, lang: safeLang, token } };
+  return { value: { ...payload, email, phone, lang: safeLang(lang), token } };
 }
 
 function lines(record, kind, member) {
@@ -222,7 +224,6 @@ function lines(record, kind, member) {
     `City: ${record.city}`,
     `Country: ${record.country}`,
     `Start: ${record.start}`,
-    `Expected size: ${record.size}`,
     `Leader email: ${record.email || ""}`,
     `Leader phone: ${record.phone || ""}`,
   ];
@@ -307,9 +308,8 @@ module.exports = async function handler(req, res) {
       res.end(JSON.stringify({ ok: false, mode: "invalid" }));
       return;
     }
-    const lang = clean(data.lang, 5);
-    const safeLang = lang === "es" || lang === "pt" ? lang : "en";
-    const text = lines({ ...payload, token, lang: safeLang, email: "", phone: "" }, "Member join", { name: memberName, email: memberEmail });
+    const lang = safeLang(clean(data.lang, 5));
+    const text = lines({ ...payload, token, lang, email: "", phone: "" }, "Member join", { name: memberName, email: memberEmail });
     if (!mailReady()) {
       console.log(JSON.stringify({ fn: "cohort", mode: "dry-run", action: "join", id: payload.id }));
       res.setHeader("content-type", "application/json");
@@ -319,7 +319,7 @@ module.exports = async function handler(req, res) {
         cohortId: payload.id,
         cohortName: payload.name,
         course: payload.course,
-        courseStart: courseStart(safeLang, payload.course),
+        courseStart: courseStart(lang, payload.course),
       }));
       return;
     }
@@ -337,7 +337,7 @@ module.exports = async function handler(req, res) {
       cohortId: payload.id,
       cohortName: payload.name,
       course: payload.course,
-      courseStart: courseStart(safeLang, payload.course),
+      courseStart: courseStart(lang, payload.course),
     }));
     return;
   }
