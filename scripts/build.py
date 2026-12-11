@@ -2368,7 +2368,7 @@ class Site:
                 "step1body": "People in your church who feel called to mission form a mission cell and adopt one Operation 326 unreached people group.",
                 "o326": "Operation 326",
                 "step2": "Register your cohort",
-                "step2body": "Register the cohort on the PTC sign-up. One click opens the form with Mission school / mission cell already selected.",
+                "step2body": "The leader registers the cohort, then shares the join link with the group.",
                 "register": "Register your cohort",
                 "step3": "Begin the 6-week Mission One Eleven training",
                 "step3body": "The training is the published Missiology course. A church, a cell, or a class can run it with its own leader or teacher, or each person can take it self-paced.",
@@ -2383,7 +2383,7 @@ class Site:
                 "step1body": "Las personas de su iglesia que se sienten llamadas a la misión forman una célula misionera y adoptan un pueblo no alcanzado de Operation 326.",
                 "o326": "Operation 326",
                 "step2": "Registre su grupo",
-                "step2body": "Registre el grupo en la inscripción de PTC. Un clic abre el formulario con Escuela de misión / célula misionera ya marcada.",
+                "step2body": "El líder registra el grupo y luego comparte el enlace para unirse.",
                 "register": "Registre su grupo",
                 "step3": "Empiece la formación de 6 semanas de Mission One Eleven",
                 "step3body": "La formación es el curso publicado de Misiología. Una iglesia, una célula o una clase puede hacerlo con su propio líder o maestro, o cada persona puede hacerlo a su ritmo.",
@@ -2398,7 +2398,7 @@ class Site:
                 "step1body": "As pessoas da sua igreja que se sentem chamadas à missão formam uma célula missionária e adotam um povo não alcançado da Operation 326.",
                 "o326": "Operation 326",
                 "step2": "Registre a sua turma",
-                "step2body": "Registre a turma na inscrição do PTC. Um clique abre o formulário com Escola de missão / célula missionária já marcada.",
+                "step2body": "O líder registra a turma e depois compartilha o link para entrar.",
                 "register": "Registre a sua turma",
                 "step3": "Comece a formação de 6 semanas da Mission One Eleven",
                 "step3body": "A formação é o curso publicado de Missiologia. Uma igreja, uma célula ou uma turma pode fazê-lo com o próprio líder ou professor, ou cada pessoa pode fazê-lo no seu ritmo.",
@@ -2413,7 +2413,7 @@ class Site:
                 "step1body": "Ang mga tao sa inyong iglesya na nakakaramdam ng tawag sa misyon ay bumubuo ng mission cell at nag-aampon ng isang grupong hindi pa naaabot ng Operation 326.",
                 "o326": "Operation 326",
                 "step2": "Irehistro ang inyong cohort",
-                "step2body": "Irehistro ang cohort sa pag-sign up ng PTC. Isang click ang nagbubukas ng form na may Mission school / mission cell nang napili na.",
+                "step2body": "Ang lider ang magrerehistro ng cohort, at ibabahagi ang join link sa grupo.",
                 "register": "Irehistro ang inyong cohort",
                 "step3": "Simulan ang 6 na linggong pagsasanay ng Mission One Eleven",
                 "step3body": "Ang pagsasanay ay ang nailathalang kursong Missiology. Ang iglesya, cell, o klase ay maaaring gawin ito kasama ang sariling lider o guro, o bawat tao ay maaaring gawin ito sa sariling bilis.",
@@ -2428,7 +2428,7 @@ class Site:
                 "step1body": "Ang mga tawo sa inyong iglesya nga mibati sa tawag sa misyon magporma ug mission cell ug mag-amuma ug usa ka grupo nga wala pa maabot sa Operation 326.",
                 "o326": "Operation 326",
                 "step2": "Irehistro ang inyong cohort",
-                "step2body": "Irehistro ang cohort sa pag-sign up sa PTC. Usa ka click ang moabli sa porma nga ang Mission school / mission cell napili na.",
+                "step2body": "Ang lider ang morehistro sa cohort, unya ipaambit ang join link sa grupo.",
                 "register": "Irehistro ang inyong cohort",
                 "step3": "Sugdi ang 6 ka semana nga pagbansay sa Mission One Eleven",
                 "step3body": "Ang pagbansay mao ang gipatik nga kurso sa Missiology. Ang iglesya, cell, o klase mahimong mobuhat niini uban sa kaugalingong lider o magtutudlo, o ang matag tawo mahimong mobuhat niini sa kaugalingong lakang.",
@@ -2443,7 +2443,7 @@ class Site:
                 "step1body": "Những người trong hội thánh thấy mình được gọi vào sứ mạng lập một tế bào sứ mạng và nhận một nhóm người chưa được tiếp cận của Operation 326.",
                 "o326": "Operation 326",
                 "step2": "Đăng ký nhóm của bạn",
-                "step2body": "Đăng ký nhóm trên phiếu ghi danh PTC. Một lần nhấn mở mẫu với Mission school / mission cell đã được chọn.",
+                "step2body": "Người dẫn đăng ký nhóm, rồi chia sẻ liên kết tham gia với nhóm.",
                 "register": "Đăng ký nhóm của bạn",
                 "step3": "Bắt đầu khóa đào tạo 6 tuần của Mission One Eleven",
                 "step3body": "Việc đào tạo là khóa Missiology đã đăng. Một hội thánh, một tế bào, hoặc một lớp có thể làm với người dẫn hoặc giáo viên của mình, hoặc mỗi người có thể học theo nhịp riêng.",
@@ -2458,7 +2458,7 @@ class Site:
                 "step1body": "Orang di gereja Anda yang merasa terpanggil untuk misi membentuk sel misi dan mengadopsi satu kelompok orang yang belum terjangkau dari Operation 326.",
                 "o326": "Operation 326",
                 "step2": "Daftarkan kelompok Anda",
-                "step2body": "Daftarkan kelompok pada pendaftaran PTC. Satu klik membuka formulir dengan Mission school / mission cell sudah dipilih.",
+                "step2body": "Pemimpin mendaftarkan kelompok, lalu membagikan tautan bergabung kepada kelompok.",
                 "register": "Daftarkan kelompok Anda",
                 "step3": "Mulai pelatihan 6 minggu Mission One Eleven",
                 "step3body": "Pelatihan itu adalah kursus Misiologi yang sudah terbit. Gereja, sel, atau kelas dapat menjalankannya dengan pemimpin atau pengajar sendiri, atau setiap orang dapat mengikutinya sesuai ritme sendiri.",
@@ -2469,7 +2469,7 @@ class Site:
         o326 = "https://www.pcgmission.org/o326/"
         for lang in self.langs_for(route):
             text = copy[lang]
-            apply_href = self.published_href(lang, "apply") + "?interest=mission-school"
+            apply_href = self.published_href(lang, "start-a-mission-school/register")
             course_href = href_for(lang, "courses/missiology")
             guide_href = href_for(lang, "courses/missiology/group")
             body = (
@@ -2514,8 +2514,200 @@ class Site:
                 ),
             )
 
+    def render_cohort_pages(self):
+        courses = [
+            ("missiology", {
+                "en": "Missiology of Unreached People Groups (6 weeks, Mission One Eleven)",
+                "es": "Misiología de los grupos étnicos no alcanzados (6 semanas, Mission One Eleven)",
+                "pt": "Missiologia dos povos não alcançados (6 semanas, Mission One Eleven)",
+            }),
+            ("acts", {"en": "Book of Acts", "es": "Libro de los Hechos", "pt": "Livro de Atos"}),
+            ("ethics", {"en": "Church and Contemporary Moral Issues", "es": "La iglesia y los dilemas morales contemporáneos", "pt": "A igreja e as questões morais contemporâneas"}),
+            ("formation", {"en": "Spiritual Formation in a Missional Context", "es": "Formación espiritual en un contexto misional", "pt": "Formação espiritual em um contexto missional"}),
+            ("orality", {"en": "Methods of Orality", "es": "Métodos de oralidad", "pt": "Métodos de oralidade"}),
+            ("mentoring", {"en": "Mentoring", "es": "Mentoreo", "pt": "Mentoria"}),
+            ("practicum", {"en": "Mission One Eleven Practicum", "es": "Práctica de Mission One Eleven", "pt": "Estágio do Mission One Eleven"}),
+            ("level2", {"en": "Level 2 Track", "es": "Nivel 2", "pt": "Nível 2"}),
+        ]
+        copy = {
+            "en": {
+                "title": "Register your cohort",
+                "lead": "A leader registers one cohort for a course. The group then joins with the link.",
+                "partnership": "Offered through the PCG Global Missions partnership with Mission One Eleven.",
+                "leader": "Leader name",
+                "email": "Email",
+                "phone": "Phone or WhatsApp (optional)",
+                "church": "Church or ministry",
+                "city": "City",
+                "country": "Country",
+                "course": "Course",
+                "name": "Cohort name",
+                "start": "Planned start date",
+                "size": "Expected group size",
+                "consent": "I agree that PTC may email me about this cohort and keep this record for review.",
+                "submit": "Register the cohort",
+                "failed": "The cohort could not be registered. Please try again later.",
+                "created": "Your cohort is registered. Share this join link with the group.",
+                "codeLabel": "Cohort code",
+                "test": "Test mode. No email was sent.",
+                "joinTitle": "Join the cohort",
+                "joinLead": "Enter your name and email to start the course with this cohort.",
+                "member": "Your name",
+                "joinSubmit": "Join and start the course",
+                "joined": "You are in the cohort. The course is opening.",
+                "invalid": "This join link is not valid.",
+                "testName": "Test cohort",
+                "device": "Course progress stays on this device and is marked with this cohort.",
+            },
+            "es": {
+                "title": "Registre su grupo",
+                "lead": "Un líder registra un grupo para un curso. El grupo luego entra con el enlace.",
+                "partnership": "Se ofrece mediante la colaboración de PCG Global Missions con Mission One Eleven.",
+                "leader": "Nombre del líder",
+                "email": "Correo",
+                "phone": "Teléfono o WhatsApp (opcional)",
+                "church": "Iglesia o ministerio",
+                "city": "Ciudad",
+                "country": "País",
+                "course": "Curso",
+                "name": "Nombre del grupo",
+                "start": "Fecha prevista de inicio",
+                "size": "Tamaño previsto del grupo",
+                "consent": "Acepto que PTC me escriba sobre este grupo y conserve este registro para su revisión.",
+                "submit": "Registrar el grupo",
+                "failed": "No se pudo registrar el grupo. Intente más tarde.",
+                "created": "Su grupo está registrado. Comparta este enlace para unirse.",
+                "codeLabel": "Código del grupo",
+                "test": "Modo de prueba. No se envió ningún correo.",
+                "joinTitle": "Únase al grupo",
+                "joinLead": "Escriba su nombre y correo para empezar el curso con este grupo.",
+                "member": "Su nombre",
+                "joinSubmit": "Unirse y empezar el curso",
+                "joined": "Usted está en el grupo. El curso se está abriendo.",
+                "invalid": "Este enlace para unirse no es válido.",
+                "testName": "Grupo de prueba",
+                "device": "El avance del curso queda en este dispositivo y se marca con este grupo.",
+            },
+            "pt": {
+                "title": "Registre a sua turma",
+                "lead": "Um líder registra uma turma para um curso. A turma depois entra pelo link.",
+                "partnership": "Oferecida pela parceria do PCG Global Missions com a Mission One Eleven.",
+                "leader": "Nome do líder",
+                "email": "E-mail",
+                "phone": "Telefone ou WhatsApp (opcional)",
+                "church": "Igreja ou ministério",
+                "city": "Cidade",
+                "country": "País",
+                "course": "Curso",
+                "name": "Nome da turma",
+                "start": "Data prevista de início",
+                "size": "Tamanho previsto da turma",
+                "consent": "Concordo que o PTC me escreva sobre esta turma e guarde este registro para revisão.",
+                "submit": "Registrar a turma",
+                "failed": "Não foi possível registrar a turma. Tente mais tarde.",
+                "created": "A sua turma está registrada. Compartilhe este link para entrar.",
+                "codeLabel": "Código da turma",
+                "test": "Modo de teste. Nenhum e-mail foi enviado.",
+                "joinTitle": "Entre na turma",
+                "joinLead": "Escreva o seu nome e e-mail para começar o curso com esta turma.",
+                "member": "O seu nome",
+                "joinSubmit": "Entrar e começar o curso",
+                "joined": "Você está na turma. O curso está abrindo.",
+                "invalid": "Este link para entrar não é válido.",
+                "testName": "Turma de teste",
+                "device": "O progresso do curso fica neste dispositivo e é marcado com esta turma.",
+            },
+        }
+        req = '<span class="req" aria-hidden="true">*</span>'
+        for lang in LANGS:
+            text = copy[lang]
+            options = "".join(
+                f'<option value="{esc(key)}"{" selected" if key == "missiology" else ""}>{esc(label[lang])}</option>'
+                for key, label in courses
+            )
+            register = f'''<header class="masthead"><p class="kicker">PCG Global Missions</p><h1>{esc(text["title"])}</h1><p class="lead">{esc(text["lead"])}</p><p>{esc(text["partnership"])}</p></header>
+<article class="prose catalog">
+<form id="cohort-register" class="submit-form" action="/api/cohort" method="post" data-lang="{lang}" data-failed="{esc(text["failed"])}">
+<p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
+<label for="cohort-leader">{esc(text["leader"])} {req}</label>
+<input id="cohort-leader" name="leader" type="text" required maxlength="120" autocomplete="name">
+<label for="cohort-email">{esc(text["email"])} {req}</label>
+<input id="cohort-email" name="email" type="email" required maxlength="200" autocomplete="email" inputmode="email">
+<label for="cohort-phone">{esc(text["phone"])}</label>
+<input id="cohort-phone" name="phone" type="tel" maxlength="40" autocomplete="tel" inputmode="tel">
+<label for="cohort-church">{esc(text["church"])} {req}</label>
+<input id="cohort-church" name="church" type="text" required maxlength="200" autocomplete="organization">
+<label for="cohort-city">{esc(text["city"])} {req}</label>
+<input id="cohort-city" name="city" type="text" required maxlength="80" autocomplete="address-level2">
+<label for="cohort-country">{esc(text["country"])} {req}</label>
+<input id="cohort-country" name="country" type="text" required maxlength="80" autocomplete="country-name">
+<label for="cohort-course">{esc(text["course"])} {req}</label>
+<select id="cohort-course" name="course" required>{options}</select>
+<label for="cohort-name">{esc(text["name"])} {req}</label>
+<input id="cohort-name" name="name" type="text" required maxlength="120">
+<label for="cohort-start">{esc(text["start"])} {req}</label>
+<input id="cohort-start" name="start" type="date" required>
+<label for="cohort-size">{esc(text["size"])} {req}</label>
+<input id="cohort-size" name="size" type="number" required min="1" max="500" inputmode="numeric">
+<ul class="checks"><li><label><input type="checkbox" name="consent" value="yes" required> {esc(text["consent"])}</label></li></ul>
+<button type="submit">{esc(text["submit"])}</button>
+<p id="cohort-status" role="status"></p>
+</form>
+<div id="cohort-created" class="apply-thanks" hidden>
+<h2>{esc(text["created"])}</h2>
+<p><a id="cohort-join-link" href="{href_for(lang, "start-a-mission-school/join")}"></a></p>
+<p>{esc(text["codeLabel"])}: <strong id="cohort-code"></strong></p>
+<p>{esc(text["device"])}</p>
+<p id="cohort-test-note" hidden>{esc(text["test"])}</p>
+</div>
+</article>
+<script src="/assets/js/cohort.js"></script>'''
+            self.emit(
+                self.out_path(lang, "start-a-mission-school/register"),
+                self.document(
+                    lang,
+                    "start-a-mission-school/register",
+                    text["title"],
+                    text["lead"],
+                    register,
+                    self.jsonld("page", lang, "start-a-mission-school/register", text["title"], text["lead"]),
+                    "course-page",
+                ),
+            )
+            join = f'''<header class="masthead"><p class="kicker">PCG Global Missions</p><h1>{esc(text["joinTitle"])}</h1><p class="lead">{esc(text["joinLead"])}</p><p>{esc(text["partnership"])}</p></header>
+<article class="prose catalog">
+<p id="cohort-invalid" hidden>{esc(text["invalid"])}</p>
+<form id="cohort-join" class="submit-form" action="/api/cohort" method="post" data-lang="{lang}" data-failed="{esc(text["failed"])}" data-test-name="{esc(text["testName"])}">
+<p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
+<h2 id="cohort-join-name"></h2>
+<label for="member-name">{esc(text["member"])} {req}</label>
+<input id="member-name" name="memberName" type="text" required maxlength="120" autocomplete="name">
+<label for="member-email">{esc(text["email"])} {req}</label>
+<input id="member-email" name="memberEmail" type="email" required maxlength="200" autocomplete="email" inputmode="email">
+<button type="submit">{esc(text["joinSubmit"])}</button>
+<p id="cohort-join-status" role="status"></p>
+</form>
+<div id="cohort-joined" class="apply-thanks" hidden>
+<h2>{esc(text["joined"])}</h2>
+<p>{esc(text["device"])}</p>
+</div>
+</article>
+<script src="/assets/js/cohort.js"></script>'''
+            self.emit(
+                self.out_path(lang, "start-a-mission-school/join"),
+                self.document(
+                    lang,
+                    "start-a-mission-school/join",
+                    text["joinTitle"],
+                    text["joinLead"],
+                    join,
+                    self.jsonld("page", lang, "start-a-mission-school/join", text["joinTitle"], text["joinLead"]),
+                    "course-page",
+                ),
+            )
+
     def sitemap(self):
-        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "start-a-mission-school", "ecq", "courses/missiology/semester", "courses/missiology/group"]
+        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "start-a-mission-school", "start-a-mission-school/register", "start-a-mission-school/join", "ecq", "courses/missiology/semester", "courses/missiology/group"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
         urls = []
         for route in routes:
@@ -2973,6 +3165,7 @@ class Site:
         self.render_mission()
         self.render_missiology_group()
         self.render_start_school()
+        self.render_cohort_pages()
         missiology = next(course for course in self.courses if course["id"] == "missiology")
         for lang in EDITION_LANGS:
             self.render_course(missiology, lang)
