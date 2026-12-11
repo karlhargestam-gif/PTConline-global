@@ -1,0 +1,12 @@
+# Exceptions for .github/scripts/ai_reference_check.py
+# One exception per line: repo-relative path, a tab, then the exact substring to ignore.
+# The substring is removed before matching, so the rest of the file is still checked.
+# Use * as the path to allow that substring in every scanned file.
+#
+# Example:
+# assets/subtitles/orality_w2_pt.vtt	ai meu Deus
+#
+# Policy line. It names the banned topic so contributors see the rule.
+README.md	No references to AI on this site (owner's rule).
+# ISO 3166 code for Anguilla, inside the country-code list. Not a published claim.
+assets/submit-course.js	AO AI AQ

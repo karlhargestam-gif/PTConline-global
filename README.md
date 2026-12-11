@@ -2,6 +2,8 @@
 
 Multilingual catalog for the Pentecostal Theological Consortium. The public site is static HTML in English, Spanish and Portuguese. Vercel serves the files at the repository root. There is no application server.
 
+No references to AI on this site (owner's rule).
+
 Mission One Eleven courses are open courseware. Messenger College courses are overviews only. Enrollment, progress and certificates belong in a learning system, described in `ARCHITECTURE.md`.
 
 ## Edit content, then build
