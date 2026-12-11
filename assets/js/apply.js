@@ -120,20 +120,6 @@
   var role = document.getElementById("apply-role");
   var roleLabel = document.getElementById("apply-role-label");
   var status = document.getElementById("apply-status");
-  var schoolBox = document.getElementById("apply-mission-school");
-  var trainingInput = document.getElementById("apply-training");
-
-  function schoolTraining() {
-    return form.getAttribute("data-school-training") || "Mission school / mission cell";
-  }
-
-  function appendCoachingNote(data, note) {
-    var message = data.message || "";
-    if (message.indexOf(note) === -1) {
-      data.message = message ? message.replace(/\s+$/, "") + "\n" + note : note;
-    }
-  }
-
   function applyOutreachFromQuery() {
     var interest = "";
     try {
@@ -141,18 +127,11 @@
     } catch (err) {
       interest = "";
     }
-    if ((interest === "mission-school" || interest === "mission-disciples") && schoolBox) {
-      schoolBox.checked = true;
-      if (trainingInput && !trainingInput.value) trainingInput.value = schoolTraining();
+    if (interest === "mission-school" || interest === "mission-disciples") {
+      var lang = form.getAttribute("data-lang") || "en";
+      var prefix = lang === "en" ? "" : "/" + lang;
+      window.location.replace(prefix + "/start-a-mission-school/register/");
     }
-  }
-
-  function withOutreach(data) {
-    if (schoolBox && schoolBox.checked) {
-      appendCoachingNote(data, "Mission school / mission cell: yes");
-      if (!String(data.training || "").trim()) data.training = schoolTraining();
-    }
-    return data;
   }
 
   applyOutreachFromQuery();
@@ -194,7 +173,6 @@
       if (field.type === "checkbox") data[field.name] = field.checked ? "yes" : "";
       else data[field.name] = field.value;
     }
-    withOutreach(data);
     var button = form.querySelector("button");
     button.disabled = true;
     fetch("/api/apply", {

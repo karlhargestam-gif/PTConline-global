@@ -12,9 +12,17 @@
   function load() {
     try {
       var raw = localStorage.getItem(KEY);
-      if (raw) return JSON.parse(raw);
+      if (raw) return attachCohort(JSON.parse(raw));
     } catch (err) { /* keep defaults */ }
-    return { lang: "en", view: "orient", week: 1, step: "watch", pace: 6, done: {}, journal: {}, mentorNotes: {}, quiz: {}, name: "", last: null, completedOn: "" };
+    return attachCohort({ lang: "en", view: "orient", week: 1, step: "watch", pace: 6, done: {}, journal: {}, mentorNotes: {}, quiz: {}, name: "", last: null, completedOn: "" });
+  }
+
+  function attachCohort(saved) {
+    try {
+      var cohort = JSON.parse(localStorage.getItem("ptc-cohort") || "null");
+      if (cohort && cohort.id && cohort.course === "missiology") saved.cohortId = cohort.id;
+    } catch (err) { /* keep the saved place */ }
+    return saved;
   }
 
   function save() {
