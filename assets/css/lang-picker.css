@@ -99,6 +99,7 @@
   letter-spacing: 0;
   line-height: 1.2;
   text-decoration: none;
+  white-space: nowrap;
   opacity: 1;
 }
 
@@ -145,5 +146,18 @@
   .lang-picker-button {
     gap: 6px;
     padding: 4px 10px;
+  }
+  .lang-current {
+    display: inline-block;
+    max-width: 7.4rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: bottom;
+  }
+  .lang-menu {
+    max-width: calc(100vw - 16px);
+    max-height: 70vh;
+    overflow: auto;
   }
 }

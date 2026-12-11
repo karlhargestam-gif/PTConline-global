@@ -20,10 +20,57 @@ ROOT = Path(__file__).resolve().parents[1]
 PARTIALS = ROOT / "src" / "partials"
 CONTENT = ROOT / "content"
 LANGS = ("en", "es", "pt")
+EDITION_LANGS = ("fil", "ceb", "vi", "id")
+MENU_LANGS = LANGS + EDITION_LANGS
+# Pages that exist as /fil/, /ceb/, /vi/ and /id/ editions. Other routes stay en/es/pt.
+EDITION_ROUTES = {
+    "",
+    "disciples-making-disciples",
+    "courses/missiology",
+    "courses/missiology/group",
+    "start-a-mission-school",
+}
+ENGLISH_ONLY_ROUTES = {
+    "resources/short-hand-gospel",
+    "resources/gods-story",
+    "ecq",
+    "courses/missiology/semester",
+}
+MENU_NAMES = {
+    "en": "English",
+    "es": "Español",
+    "pt": "Português",
+    "fil": "Filipino (Tagalog)",
+    "ceb": "Cebuano",
+    "vi": "Tiếng Việt (Vietnamese)",
+    "id": "Bahasa Indonesia",
+}
+MENU_HELP = {
+    "en": "Choose your language",
+    "es": "Elige tu idioma",
+    "pt": "Escolha o seu idioma",
+    "fil": "Piliin ang wika",
+    "ceb": "Pilia ang pinulongan",
+    "vi": "Chọn ngôn ngữ",
+    "id": "Pilih bahasa",
+}
+MENU_WORD = {
+    "en": "Language",
+    "es": "Idioma",
+    "pt": "Idioma",
+    "fil": "Wika",
+    "ceb": "Pinulongan",
+    "vi": "Ngôn ngữ",
+    "id": "Bahasa",
+}
 SITE_SUFFIX = {
     "en": "Pentecostal Theological Consortium",
     "es": "Consorcio Teológico Pentecostal",
     "pt": "Consórcio Teológico Pentecostal",
+    "fil": "Konsorsiyong Teolohiko Pentecostal",
+    "ceb": "Konsorsiyum Teolohikanhong Pentecostal",
+    "vi": "Liên hiệp Thần học Ngũ Tuần",
+    "id": "Konsorsium Teologi Pentakosta",
 }
 ORIENTATION = "ocbeb795lqkazli"
 ORIENTATION_TRACK = {
@@ -44,6 +91,48 @@ LENGTH_OVERRIDE = {
 
 def load_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_edition_tables():
+    import importlib.util
+    path = ROOT / "scripts" / "edition_tables.py"
+    spec = importlib.util.spec_from_file_location("edition_tables", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.TABLES
+
+
+def _is_copy(node):
+    return (
+        isinstance(node, dict)
+        and isinstance(node.get("en"), str)
+        and set(node) <= {"en", "es", "pt", "fil", "ceb", "vi", "id"}
+    )
+
+
+def stamp_edition(node, lang, table, gaps):
+    """Fill one language on every {en, es, pt} string. Empty English uses from_es."""
+    strings = table["strings"]
+    from_es = table.get("from_es") or {}
+    if _is_copy(node):
+        if lang in node and node[lang] != "" and str(node[lang]).strip():
+            return
+        src = node["en"]
+        if src in strings:
+            node[lang] = strings[src]
+        elif src == "" and node.get("es") in from_es:
+            node[lang] = from_es[node["es"]]
+        elif src == "":
+            node[lang] = ""
+        else:
+            gaps.append(src)
+        return
+    if isinstance(node, dict):
+        for value in node.values():
+            stamp_edition(value, lang, table, gaps)
+    elif isinstance(node, list):
+        for value in node:
+            stamp_edition(value, lang, table, gaps)
 
 
 def esc(value):
@@ -318,6 +407,51 @@ class Site:
         self.hero_affiliation_t = (PARTIALS / "hero-affiliation.tpl").read_text(encoding="utf-8")
         self.week_t = (PARTIALS / "week.tpl").read_text(encoding="utf-8")
         self.ui = self.site["ui"]
+        self.edition_tables = load_edition_tables()
+        self.site["locale"].update({
+            "fil": "fil_PH",
+            "ceb": "ceb_PH",
+            "vi": "vi_VN",
+            "id": "id_ID",
+        })
+        gaps = []
+        for lang in EDITION_LANGS:
+            stamp_edition(self.site, lang, self.edition_tables[lang], gaps)
+            for course in self.courses:
+                if course["id"] == "missiology":
+                    stamp_edition(course, lang, self.edition_tables[lang], gaps)
+        if gaps:
+            unique = list(dict.fromkeys(gaps))
+            raise SystemExit("edition copy missing:\n" + "\n".join(unique))
+
+    def visit_note(self, lang):
+        """Edition pages ask for a visit. They do not offer coaching."""
+        visit = self.edition_tables[lang]["visit"]
+        training = self.published_href(lang, "courses/missiology")
+        return (
+            f'<p>{esc(visit["before"])}'
+            f'<a href="{esc(training)}">{esc(visit["here"])}</a>'
+            f'{esc(visit["after"])}</p>'
+        )
+
+    def langs_for(self, route):
+        if route in EDITION_ROUTES:
+            return MENU_LANGS
+        if route in ENGLISH_ONLY_ROUTES:
+            return ("en",)
+        return LANGS
+
+    def published_href(self, lang, route):
+        """Link to the translation when it exists. Otherwise the English page, which does exist."""
+        if lang in self.langs_for(route):
+            return href_for(lang, route)
+        return href_for("en", route)
+
+    def semester_href(self, lang, query=False):
+        """Edition languages, and the semester menu, open the shared page in that language."""
+        if query or lang in EDITION_LANGS:
+            return f"/courses/missiology/semester/?lang={lang}"
+        return "/courses/missiology/semester/"
 
     def emit(self, rel, text):
         if not text.endswith("\n"):
@@ -346,19 +480,8 @@ class Site:
         return self.ui[key][lang]
 
     def lang_links(self, lang, route, english_only=False):
-        names = {
-            "en": "English",
-            "es": "Español",
-            "pt": "Português",
-            "fil": "Filipino",
-            "ceb": "Cebuano (Bisaya)",
-        }
-        help_line = {
-            "en": "Choose your language",
-            "es": "Elige tu idioma",
-            "pt": "Escolha o seu idioma",
-        }
-        word = {"en": "Language", "es": "Idioma", "pt": "Idioma"}
+        """Seven language names. A page without that language goes to its homepage, never a 404."""
+        del english_only  # the menu follows langs_for, including the semester query pages
         globe = (
             '<svg class="lang-globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">'
             '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>'
@@ -367,21 +490,30 @@ class Site:
             "</svg>"
         )
         items = []
-        for code in LANGS:
+        semester = route == "courses/missiology/semester"
+        for code in MENU_LANGS:
             current = ' aria-current="true"' if code == lang else ""
-            target = "en" if english_only else code
+            if semester:
+                href = self.semester_href(code, query=True)
+                extra = f' data-header-lang="{code}"'
+            elif code in self.langs_for(route):
+                href = href_for(code, route)
+                extra = ""
+            else:
+                href = href_for(code, "")
+                extra = ""
             items.append(
-                f'<li><a href="{href_for(target, route)}" hreflang="{code}" lang="{code}"{current}>{names[code]}</a></li>'
+                f'<li><a href="{href}" hreflang="{code}" lang="{code}"{extra}{current}>{esc(MENU_NAMES[code])}</a></li>'
             )
         return (
             '<div class="lang-picker">'
             '<button type="button" class="lang-picker-button" aria-expanded="false" aria-controls="lang-menu">'
             f"{globe}"
-            f'<span class="lang-picker-sr">{esc(word[lang])}: </span>'
-            f'<span class="lang-current">{esc(names[lang])}</span>'
+            f'<span class="lang-picker-sr">{esc(MENU_WORD[lang])}: </span>'
+            f'<span class="lang-current">{esc(MENU_NAMES[lang])}</span>'
             "</button>"
             '<div class="lang-menu" id="lang-menu" hidden>'
-            f'<p class="lang-menu-help" id="lang-menu-help">{esc(help_line[lang])}</p>'
+            f'<p class="lang-menu-help" id="lang-menu-help">{esc(MENU_HELP[lang])}</p>'
             f'<ul aria-labelledby="lang-menu-help">{"".join(items)}</ul>'
             "</div></div>"
         )
@@ -393,14 +525,14 @@ class Site:
 
     def banner(self, lang, route, home=False, english_only=False):
         mapping = {
-            "home_href": href_for(lang, ""),
+            "home_href": self.published_href(lang, ""),
             "name": esc(self.ui["bannerName"][lang]),
             "flame_src": self.flame_src(lang, home),
             "flame_alt": esc(self.ui["flameAlt"][lang]),
             "nav_label": esc(self.ui["navLabel"][lang]),
-            "courses_href": href_for(lang, "courses"),
+            "courses_href": self.published_href(lang, "courses"),
             "courses_label": esc(self.ui["courses"][lang]),
-            "submit_href": href_for(lang, "submit"),
+            "submit_href": self.published_href(lang, "submit"),
             "submit_label": esc(self.ui["submit"][lang]),
             "home_label": esc(self.ui["home"][lang]),
             "pcg_url": esc(self.site["pcgUrl"]),
@@ -413,7 +545,7 @@ class Site:
             "story_label": esc(self.ui["storyMenu"][lang]),
             "story_href": "/resources/gods-story/",
             "dmd_label": esc(self.ui["dmdMenu"][lang]),
-            "dmd_href": href_for(lang, "disciples-making-disciples"),
+            "dmd_href": self.published_href(lang, "disciples-making-disciples"),
             "lang_switch": self.lang_links(lang, route, english_only=english_only),
         }
         template = self.banner_home_t if home else self.banner_t
@@ -493,7 +625,7 @@ class Site:
                 "world_missions_url": esc(self.site["worldMissionsUrl"]),
                 "pcg_url": esc(self.site["pcgUrl"]),
                 "pcg": esc(self.ui["pcg"][lang]),
-                "submit_href": href_for(lang, "submit"),
+                "submit_href": self.published_href(lang, "submit"),
                 "submit_label": esc(self.ui["submit"][lang]),
                 "official_sites": esc(self.ui["officialSites"][lang]),
                 "us_home_url": esc(self.site["usHomeUrl"]),
@@ -507,19 +639,21 @@ class Site:
         """PTC's own application. Not a missionary application."""
         return (
             f'<div class="actions">\n'
-            f'  <a class="button" href="{href_for(lang, "apply")}">{esc(self.ui["applyToPtc"][lang])}</a>\n'
+            f'  <a class="button" href="{self.published_href(lang, "apply")}">{esc(self.ui["applyToPtc"][lang])}</a>\n'
             f'</div>'
         )
 
     def hreflang(self, route, english_only=False):
-        if english_only:
+        if english_only or route in ENGLISH_ONLY_ROUTES:
             url = canonical_for(self.site, "en", route)
+            if route == "courses/missiology/semester":
+                return self.semester_hreflang()
             return (
                 f'<link rel="alternate" hreflang="en" href="{url}">\n'
                 f'<link rel="alternate" hreflang="x-default" href="{url}">'
             )
         lines = []
-        for lang in LANGS:
+        for lang in self.langs_for(route):
             lines.append(
                 f'<link rel="alternate" hreflang="{lang}" href="{canonical_for(self.site, lang, route)}">'
             )
@@ -527,6 +661,28 @@ class Site:
             f'<link rel="alternate" hreflang="x-default" href="{canonical_for(self.site, "en", route)}">'
         )
         return "\n".join(lines)
+
+    def semester_hreflang(self):
+        base = canonical_for(self.site, "en", "courses/missiology/semester")
+        lines = [f'<link rel="alternate" hreflang="en" href="{base}">']
+        for lang in MENU_LANGS:
+            if lang == "en":
+                continue
+            lines.append(
+                f'<link rel="alternate" hreflang="{lang}" href="{base}?lang={lang}">'
+            )
+        lines.append(f'<link rel="alternate" hreflang="x-default" href="{base}">')
+        return "\n".join(lines)
+
+    def home_hreflang_tags(self):
+        lines = [
+            f'<link rel="alternate" hreflang="{lang}" href="{canonical_for(self.site, lang, "")}">'
+            for lang in MENU_LANGS
+        ]
+        lines.append(
+            f'<link rel="alternate" hreflang="x-default" href="{canonical_for(self.site, "en", "")}">'
+        )
+        return "".join(lines)
 
     def jsonld(self, kind, lang, route, title, description, extra=None):
         url = canonical_for(self.site, lang, route)
@@ -567,12 +723,13 @@ class Site:
                     for i, (name, url) in enumerate(trail, 1)
                 ],
             }
-        trail = [(self.ui["home"][lang], canonical_for(self.site, lang, ""))]
+        trail = [(self.ui["home"][lang], canonical_for(self.site, lang if lang in self.langs_for("") else "en", ""))]
         parts = route.split("/")
         for i in range(1, len(parts)):
             parent = "/".join(parts[:i])
             label = self.ui["courses"][lang] if parent == "courses" else self.ui["about"][lang] if parent == "about" else parent
-            trail.append((label, canonical_for(self.site, lang, parent)))
+            parent_lang = lang if lang in self.langs_for(parent) else "en"
+            trail.append((label, canonical_for(self.site, parent_lang, parent)))
         trail.append((title, canonical_for(self.site, lang, route)))
         return {
             "@context": "https://schema.org",
@@ -950,7 +1107,7 @@ class Site:
         start = self.start_anchor(course)
         start_href = f"#{start}" if start else href_for(lang, "enroll")
         if course.get("id") == "missiology":
-            start_href = "/courses/missiology/semester/"
+            start_href = self.semester_href(lang)
         parts = [
             f'<a class="button" href="{esc(start_href)}">{esc(self.ui["startCourse"][lang])}</a>'
         ]
@@ -972,7 +1129,7 @@ class Site:
                 f'<p>{esc(self.tx(course["pathGroup"], lang))}</p>'
                 f'<div class="actions">\n    <a class="button" href="{href_for(lang, "start-a-mission-school")}">{esc(self.ui["startSchool"][lang])}</a>\n    {group_btn}\n  </div>'
                 f'<p class="hint"><a href="{esc(self.site["moeEnrollUrl"])}" target="_blank" rel="noopener noreferrer">{esc(self.tx(course["canvasSchool"], lang))}</a></p>'
-                f'<p class="hint"><a href="{href_for(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a></p>'
+                f'<p class="hint"><a href="{self.published_href(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a></p>'
                 "</div>"
             )
             return own + "\n  " + self.application_gate(lang)
@@ -981,11 +1138,11 @@ class Site:
                 f'<a class="button secondary" href="{esc(button)}" target="_blank" rel="noopener noreferrer">{esc(self.ui["joinCohort"][lang])}</a>'
             )
         parts.append(
-            f'<a class="button secondary" href="{href_for(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a>'
+            f'<a class="button secondary" href="{self.published_href(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a>'
         )
         how = (
             f'{esc(self.ui["cohortHowBefore"][lang])}'
-            f'<a href="{href_for(lang, "enroll")}">{esc(self.ui["moeName"][lang])}</a>'
+            f'<a href="{self.published_href(lang, "enroll")}">{esc(self.ui["moeName"][lang])}</a>'
             f'{esc(self.ui["cohortHowAfter"][lang])}'
         )
         if code:
@@ -996,7 +1153,7 @@ class Site:
             )
         minimum = (
             f'{esc(self.ui["cohortMinimumBefore"][lang])}'
-            f'<a href="{href_for(lang, "enroll")}">{esc(self.ui["interestList"][lang])}</a>'
+            f'<a href="{self.published_href(lang, "enroll")}">{esc(self.ui["interestList"][lang])}</a>'
             f'{esc(self.ui["cohortMinimumAfter"][lang])}'
         )
         return (
@@ -1584,10 +1741,9 @@ class Site:
     def tx(self, node, lang):
         if isinstance(node, str):
             return node
-        if not isinstance(node, dict) or not str(node.get(lang) or "").strip() and node.get(lang) != "":
-            raise SystemExit(f"disciples copy missing {lang}")
-        if lang not in node:
-            raise SystemExit(f"disciples copy missing {lang}")
+        if not isinstance(node, dict) or lang not in node or (not str(node.get(lang) or "").strip() and node.get(lang) != ""):
+            shown = node.get("en") if isinstance(node, dict) else node
+            raise SystemExit(f"copy missing {lang}: {shown!r}"[:500])
         return node[lang]
 
     def dmd_picture(self, name, alt, width, height, lazy=True):
@@ -1651,7 +1807,7 @@ class Site:
             raw = self.tx(block["text"], lang)
             if block.get("linkPhrase"):
                 phrase = self.tx(block["linkPhrase"], lang)
-                href = block.get("href") or href_for(lang, "apply")
+                href = block.get("href") or self.published_href(lang, "apply")
                 return f'<p>{link_phrase(raw, phrase, href)}</p>'
             return f'<p>{esc(raw)}</p>'
         if kind == "callout":
@@ -1780,6 +1936,10 @@ class Site:
                         "en": "Cover of Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, by Noel E. Galvez.",
                         "es": "Portada de Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, de Noel E. Galvez.",
                         "pt": "Capa de Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, de Noel E. Galvez.",
+                        "fil": "Pabalat ng Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, ni Noel E. Galvez.",
+                        "ceb": "Hapin sa Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, ni Noel E. Galvez.",
+                        "vi": "Bìa của Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, của Noel E. Galvez.",
+                        "id": "Sampul Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, oleh Noel E. Galvez.",
                     }[lang]
                 items.append(
                     "<li class=\"dmd-file\">"
@@ -1905,12 +2065,18 @@ class Site:
     def render_disciples(self):
         data = json.loads((ROOT / "content/disciples-making-disciples.json").read_text(encoding="utf-8"))
         mission = json.loads((ROOT / "content/mission-disciples.json").read_text(encoding="utf-8"))
+        gaps = []
+        for lang in EDITION_LANGS:
+            stamp_edition(data, lang, self.edition_tables[lang], gaps)
+            stamp_edition(mission, lang, self.edition_tables[lang], gaps)
+        if gaps:
+            raise SystemExit("edition copy missing:\n" + "\n".join(dict.fromkeys(gaps)))
         route = "disciples-making-disciples"
-        for lang in LANGS:
+        for lang in self.langs_for(route):
             sections = []
             for section in data["sections"]:
-                inner = self.dmd_section_body(section, lang, data)
                 sid = section["id"]
+                inner = self.dmd_section_body(section, lang, data)
                 sections.append(
                     f'<section class="dmd-section" id="{esc(sid)}" aria-labelledby="{esc(sid)}-title">'
                     f'<h2 id="{esc(sid)}-title">{esc(self.tx(section["heading"], lang))}</h2>'
@@ -1951,7 +2117,7 @@ class Site:
                 "</section>"
             )
             card = mission["dmdCard"]
-            mission_href = href_for(lang, "mission-disciples-making-mission-disciples")
+            mission_href = self.published_href(lang, "mission-disciples-making-mission-disciples")
             story_note = str(self.tx(card["storyNote"], lang) or "").strip()
             story_note_html = f'<p class="dmd-lang-note">{esc(story_note)}</p>' if story_note else ""
             path_card = (
@@ -1978,6 +2144,10 @@ class Site:
                 "en": "See the mission path on PCG Global Missions",
                 "es": "Vea la vía misionera en PCG Global Missions",
                 "pt": "Veja a via missionária no PCG Global Missions",
+                "fil": "Tingnan ang landas ng misyon sa PCG Global Missions",
+                "ceb": "Tan-awa ang dalan sa misyon sa PCG Global Missions",
+                "vi": "Xem lối sứ mạng trên PCG Global Missions",
+                "id": "Lihat jalur misi di PCG Global Missions",
             }[lang]
 
             def drive_item(item):
@@ -2031,7 +2201,7 @@ class Site:
                 body,
                 self.jsonld("page", lang, route, title, description),
                 "prose-page",
-                og_image=f'{self.site["host"]}/assets/og/disciples-making-disciples-{lang}.jpg',
+                og_image=f'{self.site["host"]}/assets/og/disciples-making-disciples-{"en" if lang in EDITION_LANGS else lang}.jpg',
                 og_alt=self.tx(data["ogAlt"], lang),
                 extra_css="/assets/css/disciples.css",
             )
@@ -2236,11 +2406,71 @@ class Site:
                 "course": "Missiologia dos povos não alcançados",
                 "guide": "Guia do grupo",
             },
+            "fil": {
+                "title": "Magsimula ng Mission School",
+                "lead": "Mag-ampon ng grupo ng Operation 326, at pagkatapos ay 6 na linggo ng paghahanda, isang 6 na linggong biyahe, at isang pagbabalik-tanaw.",
+                "partnership": "Iniaalok sa pamamagitan ng pakikipagtulungan ng PCG Global Missions at Mission One Eleven.",
+                "step1": "Buuin ang inyong cell na may 12",
+                "step1body": "Ang mga tao sa inyong iglesya na nakakaramdam ng tawag sa misyon ay bumubuo ng mission cell at nag-aampon ng isang grupong hindi pa naaabot ng Operation 326.",
+                "o326": "Operation 326",
+                "step2": "Irehistro ang inyong cohort",
+                "step2body": "Irehistro ang cohort sa pag-sign up ng PTC. Isang click ang nagbubukas ng form na may Mission school / mission cell nang napili na.",
+                "register": "Irehistro ang inyong cohort",
+                "step3": "Simulan ang 6 na linggong pagsasanay ng Mission One Eleven",
+                "step3body": "Ang pagsasanay ay ang nailathalang kursong Missiology. Ang iglesya, cell, o klase ay maaaring gawin ito kasama ang sariling lider o guro, o bawat tao ay maaaring gawin ito sa sariling bilis.",
+                "course": "Missiology of Unreached People Groups",
+                "guide": "Gabay ng grupo",
+            },
+            "ceb": {
+                "title": "Sugdi ang Mission School",
+                "lead": "Pag-amuma ug grupo sa Operation 326, unya 6 ka semana nga pagpangandam, usa ka 6 ka semana nga biyahe, ug usa ka pagrepaso.",
+                "partnership": "Gitanyag pinaagi sa pakigtambayayong sa PCG Global Missions ug Mission One Eleven.",
+                "step1": "Pormaha ang inyong cell nga adunay 12",
+                "step1body": "Ang mga tawo sa inyong iglesya nga mibati sa tawag sa misyon magporma ug mission cell ug mag-amuma ug usa ka grupo nga wala pa maabot sa Operation 326.",
+                "o326": "Operation 326",
+                "step2": "Irehistro ang inyong cohort",
+                "step2body": "Irehistro ang cohort sa pag-sign up sa PTC. Usa ka click ang moabli sa porma nga ang Mission school / mission cell napili na.",
+                "register": "Irehistro ang inyong cohort",
+                "step3": "Sugdi ang 6 ka semana nga pagbansay sa Mission One Eleven",
+                "step3body": "Ang pagbansay mao ang gipatik nga kurso sa Missiology. Ang iglesya, cell, o klase mahimong mobuhat niini uban sa kaugalingong lider o magtutudlo, o ang matag tawo mahimong mobuhat niini sa kaugalingong lakang.",
+                "course": "Missiology of Unreached People Groups",
+                "guide": "Giya sa grupo",
+            },
+            "vi": {
+                "title": "Bắt đầu một Mission School",
+                "lead": "Nhận một nhóm Operation 326, rồi 6 tuần chuẩn bị, một chuyến đi 6 tuần, và một buổi nhìn lại.",
+                "partnership": "Được dâng qua sự hợp tác của PCG Global Missions với Mission One Eleven.",
+                "step1": "Lập tế bào 12 người của bạn",
+                "step1body": "Những người trong hội thánh thấy mình được gọi vào sứ mạng lập một tế bào sứ mạng và nhận một nhóm người chưa được tiếp cận của Operation 326.",
+                "o326": "Operation 326",
+                "step2": "Đăng ký nhóm của bạn",
+                "step2body": "Đăng ký nhóm trên phiếu ghi danh PTC. Một lần nhấn mở mẫu với Mission school / mission cell đã được chọn.",
+                "register": "Đăng ký nhóm của bạn",
+                "step3": "Bắt đầu khóa đào tạo 6 tuần của Mission One Eleven",
+                "step3body": "Việc đào tạo là khóa Missiology đã đăng. Một hội thánh, một tế bào, hoặc một lớp có thể làm với người dẫn hoặc giáo viên của mình, hoặc mỗi người có thể học theo nhịp riêng.",
+                "course": "Missiology of Unreached People Groups",
+                "guide": "Hướng dẫn nhóm",
+            },
+            "id": {
+                "title": "Mulai Mission School",
+                "lead": "Adopsi satu kelompok Operation 326, lalu 6 minggu persiapan, perjalanan 6 minggu, dan evaluasi.",
+                "partnership": "Ditawarkan melalui kerja sama PCG Global Missions dengan Mission One Eleven.",
+                "step1": "Bentuk sel 12 orang Anda",
+                "step1body": "Orang di gereja Anda yang merasa terpanggil untuk misi membentuk sel misi dan mengadopsi satu kelompok orang yang belum terjangkau dari Operation 326.",
+                "o326": "Operation 326",
+                "step2": "Daftarkan kelompok Anda",
+                "step2body": "Daftarkan kelompok pada pendaftaran PTC. Satu klik membuka formulir dengan Mission school / mission cell sudah dipilih.",
+                "register": "Daftarkan kelompok Anda",
+                "step3": "Mulai pelatihan 6 minggu Mission One Eleven",
+                "step3body": "Pelatihan itu adalah kursus Misiologi yang sudah terbit. Gereja, sel, atau kelas dapat menjalankannya dengan pemimpin atau pengajar sendiri, atau setiap orang dapat mengikutinya sesuai ritme sendiri.",
+                "course": "Missiology of Unreached People Groups",
+                "guide": "Panduan kelompok",
+            },
         }
         o326 = "https://www.pcgmission.org/o326/"
-        for lang in LANGS:
+        for lang in self.langs_for(route):
             text = copy[lang]
-            apply_href = href_for(lang, "apply") + "?interest=mission-school"
+            apply_href = self.published_href(lang, "apply") + "?interest=mission-school"
             course_href = href_for(lang, "courses/missiology")
             guide_href = href_for(lang, "courses/missiology/group")
             body = (
@@ -2288,16 +2518,27 @@ class Site:
     def sitemap(self):
         routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "start-a-mission-school", "ecq", "courses/missiology/semester", "courses/missiology/group"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
-        english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq", "courses/missiology/semester"}
         urls = []
         for route in routes:
-            codes = ("en",) if route in english_only else LANGS
+            if route == "courses/missiology/semester":
+                codes = ("en",)
+            else:
+                codes = self.langs_for(route)
             for lang in codes:
                 loc = canonical_for(self.site, lang, route)
-                alternates = "".join(
-                    f'<xhtml:link rel="alternate" hreflang="{code}" href="{canonical_for(self.site, code, route)}"/>'
-                    for code in codes
-                )
+                if route == "courses/missiology/semester":
+                    base = loc
+                    alternates = f'<xhtml:link rel="alternate" hreflang="en" href="{base}"/>'
+                    alternates += "".join(
+                        f'<xhtml:link rel="alternate" hreflang="{code}" href="{base}?lang={code}"/>'
+                        for code in MENU_LANGS
+                        if code != "en"
+                    )
+                else:
+                    alternates = "".join(
+                        f'<xhtml:link rel="alternate" hreflang="{code}" href="{canonical_for(self.site, code, route)}"/>'
+                        for code in codes
+                    )
                 alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{canonical_for(self.site, "en", route)}"/>'
                 urls.append(
                     f"  <url><loc>{loc}</loc><lastmod>{LASTMOD}</lastmod>{alternates}</url>"
@@ -2310,9 +2551,69 @@ class Site:
         )
         self.emit("sitemap.xml", xml)
 
+    def translate_fragment(self, fragment, table):
+        def text_node(match):
+            raw = match.group(1)
+            key = re.sub(r"\s+", " ", raw).strip()
+            if key not in table:
+                return match.group(0)
+            lead = raw[: len(raw) - len(raw.lstrip())]
+            trail = raw[len(raw.rstrip()) :]
+            return ">" + lead + esc(table[key]) + trail + "<"
+
+        fragment = re.sub(r">([^<]*)<", text_node, fragment)
+
+        def attr(match):
+            name, value = match.group(1), match.group(2)
+            key = re.sub(r"\s+", " ", html.unescape(value)).strip()
+            if key not in table:
+                return match.group(0)
+            return f'{name}="{esc(table[key])}"'
+
+        return re.sub(r'\b(aria-label|alt|content)="([^"]*)"', attr, fragment)
+
+    def translate_markup(self, text, table):
+        parts = re.split(r"(<script\b[^>]*>.*?</script>)", text, flags=re.S | re.I)
+        return "".join(
+            part if part.lower().startswith("<script") else self.translate_fragment(part, table)
+            for part in parts
+        )
+
+    def edition_home(self, lang):
+        """Filipino, Cebuano, Vietnamese and Indonesian homepages, from the English page."""
+        text = (ROOT / "index.html").read_text(encoding="utf-8")
+        text = text.replace('src="assets/', 'src="/assets/')
+        text = text.replace('<html lang="en">', f'<html lang="{lang}">', 1)
+        text = text.replace('content="en_US"', f'content="{self.site["locale"][lang]}"', 1)
+        home = canonical_for(self.site, lang, "")
+        text = text.replace('rel="canonical" href="https://ptconline.global"', f'rel="canonical" href="{home}"', 1)
+        text = text.replace('property="og:url" content="https://ptconline.global"', f'property="og:url" content="{home}"', 1)
+        text = text.replace('"inLanguage": "en"', f'"inLanguage": "{lang}"', 1)
+        text = text.replace('"url": "https://ptconline.global/"', f'"url": "https://ptconline.global/{lang}/"', 1)
+        text = text.replace('"url": "https://ptconline.global"', f'"url": "https://ptconline.global/{lang}"', 1)
+        text = text.replace('https://ptconline.global/#webpage', f'https://ptconline.global/{lang}#webpage')
+        text = text.replace('https://ptconline.global/#organization', f'https://ptconline.global/{lang}#organization')
+        swaps = (
+            ('href="/start-a-mission-school/"', f'href="/{lang}/start-a-mission-school/"'),
+            ('href="/disciples-making-disciples/"', f'href="/{lang}/disciples-making-disciples/"'),
+            ('href="/courses/missiology/#ways"', f'href="/{lang}/courses/missiology/#ways"'),
+            ('href="/courses/missiology/group/"', f'href="/{lang}/courses/missiology/group/"'),
+            ('href="/courses/missiology/semester/"', f'href="{self.semester_href(lang)}"'),
+            ('href="/courses/missiology/"', f'href="/{lang}/courses/missiology/"'),
+        )
+        for old, new in swaps:
+            text = text.replace(old, new)
+        return self.translate_markup(text, self.edition_tables[lang]["strings"])
+
     def patch_home(self, lang):
         rel = "index.html" if lang == "en" else f"{lang}/index.html"
-        text = (ROOT / rel).read_text(encoding="utf-8")
+        text = self.edition_home(lang) if lang in EDITION_LANGS else (ROOT / rel).read_text(encoding="utf-8")
+        text = re.sub(
+            r'(?:[ \t]*<link rel="alternate" hreflang="[^"]+" href="[^"]+">\s*)+',
+            self.home_hreflang_tags() + "\n",
+            text,
+            count=1,
+        )
         text = re.sub(
             r'\s*<link rel="preconnect" href="https://fonts\.googleapis\.com">\s*'
             r'<link rel="preconnect" href="https://fonts\.gstatic\.com" crossorigin>\s*'
@@ -2416,6 +2717,23 @@ class Site:
             flags=re.S,
         )
         self.emit(rel, text)
+
+    def patch_semester(self):
+        rel = "courses/missiology/semester/index.html"
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        text = re.sub(
+            r'(?:[ \t]*<link rel="alternate" hreflang="[^"]+" href="[^"]+">\s*)+',
+            self.semester_hreflang() + "\n",
+            text,
+            count=1,
+        )
+        if "vi-id.js" not in text:
+            text = text.replace(
+                '<script src="/assets/sandbox/fil-ceb.js"></script>',
+                '<script src="/assets/sandbox/fil-ceb.js"></script>\n<script src="/assets/sandbox/vi-id.js"></script>',
+                1,
+            )
+        self.emit(rel, self.install_banner(text, "en", "courses/missiology/semester"))
 
     def gospel_cards(self, data, steps, group, pause_after=(), closing=()):
         pause_after = set(pause_after or ())
@@ -2584,8 +2902,13 @@ class Site:
 
     def render_missiology_group(self):
         data = json.loads((ROOT / "content/missiology-group.json").read_text(encoding="utf-8"))
+        gaps = []
+        for lang in EDITION_LANGS:
+            stamp_edition(data, lang, self.edition_tables[lang], gaps)
+        if gaps:
+            raise SystemExit("edition copy missing:\n" + "\n".join(dict.fromkeys(gaps)))
         route = "courses/missiology/group"
-        for lang in LANGS:
+        for lang in self.langs_for(route):
             def text(node, lang=lang):
                 return esc(self.tx(node, lang))
 
@@ -2616,7 +2939,7 @@ class Site:
                 f"<ol>{order}</ol>"
                 f'<h2>{text(data["weeksTitle"])}</h2>'
                 + "".join(weeks)
-                + f'<p>{text(data["member"])} <a href="/courses/missiology/semester/">{text(data["memberLink"])}</a></p>'
+                + f'<p>{text(data["member"])} <a href="{self.semester_href(lang)}">{text(data["memberLink"])}</a></p>'
                 "</article>"
             )
             self.emit(
@@ -2651,6 +2974,11 @@ class Site:
         self.render_mission()
         self.render_missiology_group()
         self.render_start_school()
+        missiology = next(course for course in self.courses if course["id"] == "missiology")
+        for lang in EDITION_LANGS:
+            self.render_course(missiology, lang)
+            self.patch_home(lang)
+        self.patch_semester()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")
