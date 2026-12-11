@@ -1923,12 +1923,45 @@ class Site:
                 f"{story_note_html}"
                 "</aside>"
             )
+            ways = mission["pathways"]
+            drive = mission["unengaged"]
+            story_href = "/resources/gods-story/"
+            story_note = str(self.tx(mission["englishNote"], lang) or "").strip()
+            story_note_html = f'<p class="dmd-lang-note">{esc(story_note)}</p>' if story_note else ""
+            story_link = (
+                f'<p><a href="{story_href}">{esc(self.tx(mission["weeks"]["storyLink"], lang))}</a></p>'
+                f"{story_note_html}"
+            )
+            drive_steps = "".join(
+                "<li>"
+                f'<span class="dmd-step-name">{esc(self.tx(item["title"], lang))}</span>'
+                f'<p>{esc(self.tx(item["text"], lang))}</p>'
+                + (story_link if item.get("stories") else "")
+                + "</li>"
+                for item in drive["steps"]
+            )
+            pathways = (
+                '<section class="dmd-section" id="pathways" aria-labelledby="pathways-title">'
+                f'<p class="kicker">{esc(self.tx(ways["acts"], lang))}</p>'
+                f'<h2 id="pathways-title">{esc(self.tx(ways["heading"], lang))}</h2>'
+                f'<p>{esc(self.tx(ways["distinction"], lang))}</p>'
+                f'<h3 class="dmd-h3">{esc(self.tx(ways["localTitle"], lang))}</h3>'
+                f'<p>{esc(self.tx(ways["local"], lang))}</p>'
+                f'<h3 class="dmd-h3">{esc(self.tx(ways["earthTitle"], lang))}</h3>'
+                f'<p>{esc(self.tx(ways["earth"], lang))}</p>'
+                f"{story_link}"
+                f'<p>{esc(self.tx(ways["samaria"], lang))}</p>'
+                f'<h2>{esc(self.tx(drive["heading"], lang))}</h2>'
+                f'<ol class="dmd-steps">{drive_steps}</ol>'
+                "</section>"
+            )
             body = (
                 '<header class="masthead dmd-masthead">'
                 f"{hero}"
                 f"{path_card}"
                 f'<nav class="dmd-toc" aria-label="{esc(self.ui["onThisPage"][lang])}">{toc}</nav>'
                 '<article class="prose dmd">'
+                f"{pathways}"
                 f'{"".join(sections)}'
                 "</article></header>\n"
             )
@@ -2041,6 +2074,7 @@ class Site:
                 '<div class="mdmd-band mdmd-go">'
                 f'<h3>{text(weeks["tripTitle"])}</h3>'
                 f'<p>{text(weeks["trip"])}</p>'
+                f'{linked("/resources/gods-story/", weeks["storyLink"], with_note=True)}'
                 "</div></div>"
                 f'<aside class="dmd-note mdmd-stretch" role="note"><p>{text(weeks["stretch"])}</p></aside>'
                 "</section>"
