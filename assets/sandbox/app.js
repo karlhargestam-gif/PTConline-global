@@ -3,6 +3,10 @@
   var STEPS = ["watch", "read", "reflect", "check", "mentor", "next"];
   var STEP_KEYS = { watch: "stepsWatch", read: "stepsRead", reflect: "stepsReflect", check: "stepsCheck", mentor: "stepsMentor", next: "stepsNext" };
   var state = load();
+  try {
+    var queryLang = new URLSearchParams(window.location.search).get("lang");
+    if (queryLang && window.SANDBOX_I18N[queryLang]) state.lang = queryLang;
+  } catch (err) { /* keep saved language */ }
   var tourTimer = null;
   var tourIndex = 0;
   var tourPaused = false;
@@ -12,7 +16,7 @@
       var raw = localStorage.getItem(KEY);
       if (raw) return JSON.parse(raw);
     } catch (err) { /* keep defaults */ }
-    return { lang: "en", view: "orient", week: 1, step: "watch", pace: 6, done: {}, journal: {}, mentorNotes: {}, quiz: {}, name: "", last: null };
+    return { lang: "en", view: "orient", week: 1, step: "watch", pace: 6, done: {}, journal: {}, mentorNotes: {}, quiz: {}, name: "", last: null, completedOn: "" };
   }
 
   function save() {
@@ -111,6 +115,49 @@
     );
   }
 
+  function overallPct() {
+    var total = window.MOE_COURSE.weeksCount * 5;
+    var got = 0;
+    window.MOE_COURSE.weeks.forEach(function (week) {
+      got += ["watch", "read", "reflect", "check", "mentor"].filter(function (step) { return isStepDone(week.n, step); }).length;
+    });
+    return total ? Math.round((got / total) * 100) : 0;
+  }
+
+  function weekPct(n) {
+    var count = ["watch", "read", "reflect", "check", "mentor"].filter(function (step) { return isStepDone(n, step); }).length;
+    return Math.round((count / 5) * 100);
+  }
+
+  function streakCount() {
+    var n = 0;
+    window.MOE_COURSE.weeks.forEach(function (week) {
+      if (n === week.n - 1 && weekStatus(week.n) === "done") n = week.n;
+    });
+    return n;
+  }
+
+  function nextUp() {
+    var week = window.MOE_COURSE.weeks.filter(function (item) { return weekStatus(item.n) !== "done"; })[0];
+    if (!week) return { week: 6, step: "next", title: t().certificateTitle };
+    var step = ["watch", "read", "reflect", "check", "mentor"].filter(function (name) { return !isStepDone(week.n, name); })[0] || "next";
+    return { week: week.n, step: step, title: tx(week.title) };
+  }
+
+  function progressHead() {
+    var pct = overallPct();
+    var c = 2 * Math.PI * 28;
+    var dash = (pct / 100) * c;
+    var bits = window.MOE_COURSE.weeks.map(function (week) {
+      return '<span class="week-bit" style="--p:' + weekPct(week.n) + '" title="' + esc(fill(t().weekLabel, { n: week.n })) + '"></span>';
+    }).join("");
+    return (
+      '<div class="progress-head" aria-label="' + pct + '%">' +
+      '<svg class="ring" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="28"/><circle class="ring-value" cx="36" cy="36" r="28" style="stroke-dasharray:' + dash.toFixed(1) + ' ' + c.toFixed(1) + '"/></svg>' +
+      '<div><strong>' + pct + '%</strong><div class="week-bits">' + bits + "</div></div></div>"
+    );
+  }
+
   function shell(inner) {
     var langs = ["en", "es", "pt", "fil", "ceb"].map(function (code) {
       var item = window.SANDBOX_I18N[code];
@@ -124,7 +171,6 @@
     }
     return (
       '<div class="sandbox-tools">' +
-      '<p class="sandbox-flag">' + esc(t().sandboxFlag) + "</p>" +
       '<div class="lang-pills" role="group" aria-label="' + esc(t().langLabel) + '">' + langs + "</div>" +
       draft +
       '<p class="video-note">' + esc(t().videosInEnglish) + "</p>" +
@@ -133,6 +179,7 @@
       '<button type="button" data-go="orient"' + (state.view === "orient" ? ' aria-current="page"' : "") + ">" + esc(t().navOrient) + "</button>" +
       '<button type="button" data-go="map"' + (state.view === "map" ? ' aria-current="page"' : "") + ">" + esc(t().navMap) + "</button>" +
       "</nav>" +
+      progressHead() +
       resume +
       inner
     );
@@ -152,9 +199,10 @@
       lockup() +
       '<section class="orient" aria-labelledby="orient-title">' +
       '<p class="kicker">' + esc(t().orientKicker) + "</p>" +
+      '<details class="about-preview"><summary>' + esc(t().aboutTitle) + "</summary><p>" + esc(t().aboutBody) + "</p></details>" +
       '<div class="orient-grid">' +
-      avatar() +
-      '<div>' +
+      '<div class="guide guide-hero">' + avatar().replace('class="guide"', 'class="guide-still"') + "</div>" +
+      '<div class="' + (tourPaused ? "" : "is-talking") + '">' +
       '<h2 id="orient-title">' + esc(t().guideLabel) + "</h2>" +
       '<p class="speech" aria-live="polite">' + esc(bubble) + "</p>" +
       '<div class="tour-actions">' +
@@ -169,10 +217,8 @@
       (state.lang === "en" ? "" : ' <span class="file-size">' + esc(t().englishPage) + "</span>") + "</p>" +
       '<figure class="orient-video"><figcaption>' + esc(tx(orient.title)) + "</figcaption>" +
       '<video controls preload="metadata" src="' + esc(orient.src) + '">' + tracks + "</video>" +
-      "<p>" + esc(t().captionNote) + "</p></figure>" +
-      "<h3>" + esc(t().realList) + "</h3><p>" + esc(t().realItems) + "</p>" +
-      "<h3>" + esc(t().placeholderList) + "</h3><p>" + esc(t().placeholderItems) + "</p>" +
-      "<p>" + esc(t().helpLine) + ' <a href="/courses/missiology/">' + esc(t().openCourse) + "</a> · <a href=\"/contact/\">" + esc(t().openContact) + "</a></p>" +
+      "<p>" + esc(t().captionNote) + " " + esc(fill(t().durationLine, { time: orient.duration })) + "</p></figure>" +
+      '<p><a href="/courses/missiology/">' + esc(t().openCourse) + "</a></p>" +
       '<p><button type="button" class="button" data-go="map">' + esc(t().navMap) + "</button></p>" +
       "</section>"
     );
@@ -200,8 +246,9 @@
         '<li class="map-card' + (week.n === here ? " is-here" : "") + '">' +
         '<p class="map-num">' + esc(fill(t().weekLabel, { n: week.n })) + "</p>" +
         "<h3>" + esc(tx(week.title)) + "</h3>" +
-        "<p>" + esc(label) + "</p>" +
-        "<p>" + esc(t().placeholderTime) + "</p>" +
+        "<p>" + esc(label) + " · " + weekPct(week.n) + "%</p>" +
+        "<p>" + esc(fill(t().durationLine, { time: week.duration })) + "</p>" +
+        "<p>" + esc(fill(t().estimateLine, { time: week.estimate })) + "</p>" +
         hereMark +
         '<button type="button" class="button" data-week="' + week.n + '">' + esc(t().openWeek) + "</button></li>"
       );
@@ -210,9 +257,11 @@
       if (!courseWeek) return "<li>" + esc(fill(t().planLine, { plan: index + 1, course: "—" })) + "</li>";
       return "<li>" + esc(fill(t().planLine, { plan: index + 1, course: courseWeek + " " + tx(weekBy(courseWeek).title) })) + "</li>";
     }).join("");
+    var up = nextUp();
     return shell(
       lockup() +
       '<section class="map-section" aria-labelledby="map-title">' +
+      '<aside class="next-card"><p class="kicker">' + esc(t().nextUp) + "</p><h3>" + esc(up.title) + "</h3><p>" + esc(t().streakLabel) + ": " + streakCount() + '</p><p><button type="button" class="button" data-week="' + up.week + '" data-open-step="' + esc(up.step) + '">' + esc(t().resumeAction) + "</button></p></aside>" +
       '<h2 id="map-title">' + esc(t().mapTitle) + "</h2>" +
       '<ol class="map-path">' + cards + "</ol>" +
       "<h3>" + esc(t().paceTitle) + "</h3>" +
@@ -246,26 +295,26 @@
     if (step === "watch") {
       body = '<figure><figcaption>' + esc(tx(week.video.title)) + "</figcaption>" +
         '<video controls preload="metadata" src="' + esc(week.video.src) + '">' + tracksHtml(week.video.tracks) + "</video>" +
-        "<p>" + esc(t().captionNote) + "</p><p>" + esc(t().placeholderTime) + "</p></figure>";
+        "<p>" + esc(t().captionNote) + "</p><p>" + esc(fill(t().durationLine, { time: week.duration })) + "</p><p>" + esc(fill(t().estimateLine, { time: week.estimate })) + "</p></figure>";
     } else if (step === "read") {
+      var reads = week.readings.map(function (item) {
+        var file = window.MOE_COURSE.materials.filter(function (row) { return row.id === item.file; })[0];
+        var link = file ? ' <a href="' + esc(file.href) + '">' + esc(tx(file.title)) + "</a> <span class=\"file-size\">(" + esc(file.size) + ")</span>" : " <span class=\"file-size\">" + esc(t().notPosted) + "</span>";
+        return "<li>" + esc(tx(item)) + link + "</li>";
+      }).join("");
       var extras = week.extras.map(function (item) {
         if (item.href) return "<li><a href=\"" + esc(item.href) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + esc(tx(item)) + "</a></li>";
         return "<li>" + esc(tx(item)) + " — " + esc(t().notPosted) + "</li>";
       }).join("");
-      body = "<p>" + esc(tx(week.readingsTitle)) + ". " + esc(tx(week.workbookTitle)) + ".</p><p>" + esc(t().noRange) + "</p><ul class=\"file-list\">" +
-        window.MOE_COURSE.materials.map(function (item) {
-          return "<li><a href=\"" + esc(item.href) + "\">" + esc(tx(item.title)) + "</a> <span class=\"file-size\">(" + esc(item.size) + ")</span></li>";
-        }).join("") + extras + "</ul>";
+      body = "<ul class=\"file-list\">" + reads + extras + "</ul>";
     } else if (step === "reflect") {
       body = '<label for="journal">' + esc(t().journalLabel) + "</label>" +
         '<textarea id="journal" data-journal="' + week.n + '" placeholder="' + esc(t().journalPlaceholder) + '">' + esc(state.journal[String(week.n)] || "") + "</textarea>" +
         '<p><button type="button" data-export="' + week.n + '">' + esc(t().exportJournal) + "</button> " +
         '<button type="button" data-print="journal">' + esc(t().printJournal) + "</button></p>";
     } else if (step === "check") {
-      var titles = window.MOE_COURSE.weeks.map(function (item) { return tx(item.title); });
-      var discussions = window.MOE_COURSE.weeks.map(function (item) { return tx(item.discussion); });
-      body = quizBlock(week, "title", t().quizPromptTitle, titles, tx(week.title)) +
-        quizBlock(week, "discussion", t().quizPromptDiscussion, discussions, tx(week.discussion));
+      var questions = (window.MOE_QUIZ[week.n] || []);
+      body = questions.map(function (question, index) { return quizBlock(week, index, question); }).join("");
     } else if (step === "mentor") {
       var questions = t().mentorQs.map(function (line) {
         return "<li>" + esc(fill(line, { recording: tx(week.video.title), discussion: tx(week.discussion) })) + "</li>";
@@ -291,20 +340,23 @@
       '<h2 id="week-title">' + esc(tx(week.title)) + "</h2>" +
       '<div class="step-tabs" role="tablist">' + tabs + "</div>" +
       '<div class="step-panel">' +
-      '<div class="hint">' + avatar() + '<p><strong>' + esc(t().guideLabel) + ".</strong> " + esc(t().hints[step]) + "</p></div>" +
+      '<div class="hint"><div class="guide guide-step">' + avatar().replace('class="guide"', 'class="guide-still"') + '</div><p><strong>' + esc(t().guideLabel) + ".</strong> " + esc(t().hints[step]) + "</p></div>" +
       body + action +
       "</div></section>"
     );
   }
 
-  function quizBlock(week, id, prompt, options, correct) {
-    var chosen = (state.quiz[week.n + ":" + id]);
-    var buttons = options.map(function (option) {
-      return '<button type="button" data-quiz="' + esc(id) + '" data-value="' + esc(option) + '">' + esc(option) + "</button>";
+  function quizBlock(week, index, question) {
+    var chosen = state.quiz[week.n + ":" + index];
+    var buttons = question.options.map(function (option, optionIndex) {
+      return '<button type="button" data-quiz="' + index + '" data-value="' + optionIndex + '">' + esc(tx(option)) + "</button>";
     }).join("");
     var feedback = "";
-    if (chosen) feedback = '<p role="status">' + esc(chosen === correct ? t().quizRight : t().quizWrong) + "</p>";
-    return '<fieldset class="quiz"><legend>' + esc(prompt) + "</legend>" + buttons + feedback + "</fieldset>";
+    if (chosen != null && chosen !== "") {
+      var ok = Number(chosen) === question.answer;
+      feedback = '<p class="quiz-feedback" role="status"><strong>' + esc(ok ? t().quizRight : t().quizWrong) + "</strong> " + esc(tx(question.explain)) + "</p>";
+    }
+    return '<fieldset class="quiz"><legend>' + esc(tx(question.prompt)) + "</legend>" + buttons + feedback + "</fieldset>";
   }
 
   function renderCertificate() {
@@ -316,7 +368,9 @@
       lockup() +
       '<p class="kicker">' + esc(t().certificateKicker) + "</p>" +
       "<h2>" + esc(t().certificateTitle) + "</h2>" +
+      "<p class=\"cert-name\">" + esc(state.name || t().certificateNamePh) + "</p>" +
       "<p>Missiology of Unreached People Groups</p>" +
+      "<p class=\"cert-date\">" + esc(state.completedOn || "") + "</p>" +
       '<label for="cert-name">' + esc(t().certificateName) + "</label>" +
       '<input id="cert-name" data-name="1" type="text" maxlength="120" value="' + esc(state.name) + '" placeholder="' + esc(t().certificateNamePh) + '">' +
       "<p>" + esc(t().certificateBody) + "</p>" +
@@ -329,6 +383,14 @@
     var root = document.getElementById("sandbox-app");
     if (!root) return;
     document.documentElement.lang = state.lang === "fil" ? "fil" : state.lang === "ceb" ? "ceb" : state.lang;
+    if (courseDone() && !state.completedOn) {
+      state.completedOn = new Date().toLocaleDateString(state.lang === "en" ? "en" : state.lang, { year: "numeric", month: "long", day: "numeric" });
+      save();
+    }
+    document.querySelectorAll("[data-header-lang]").forEach(function (link) {
+      if (link.dataset.headerLang === state.lang) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
     var lead = document.getElementById("sandbox-lead");
     if (lead) lead.textContent = t().pageLead;
     var html = state.view === "map" ? renderMap() : state.view === "week" ? renderWeek() : state.view === "certificate" ? renderCertificate() : renderOrient();
@@ -354,6 +416,15 @@
   }
 
   function onClick(event) {
+    var langLink = event.target.closest("[data-header-lang]");
+    if (langLink) {
+      event.preventDefault();
+      state.lang = langLink.dataset.headerLang;
+      if (window.history && history.replaceState) history.replaceState(null, "", "?lang=" + state.lang);
+      save();
+      render();
+      return;
+    }
     var target = event.target.closest("button");
     if (!target) return;
     if (target.dataset.lang) {
@@ -386,7 +457,7 @@
     if (target.dataset.week) {
       state.view = "week";
       state.week = Number(target.dataset.week);
-      state.step = "watch";
+      state.step = target.dataset.openStep || "watch";
       state.last = { view: "week", week: state.week, step: "watch" };
       save();
       render();

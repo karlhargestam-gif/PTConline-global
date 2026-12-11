@@ -93,8 +93,39 @@
   gap: 16px;
   align-items: center;
 }
-.guide-svg { width: 120px; height: auto; display: block; }
-.guide { animation: guide-bob 3.2s ease-in-out infinite; }
+.guide-svg { width: 100%; height: auto; display: block; }
+.guide-hero { width: min(320px, 78vw); margin: 0 auto; }
+.guide-step { width: 148px; }
+.guide-hero .guide-still,
+.guide-step .guide-still { animation: guide-bob 3.4s ease-in-out infinite; }
+.is-talking .speech { animation: talk-glow 1.6s ease-in-out infinite; }
+.about-preview { margin: 0 0 16px; }
+.about-preview summary { cursor: pointer; font-weight: 700; min-height: 44px; }
+.progress-head { display: flex; gap: 12px; align-items: center; margin: 8px 0 16px; }
+.ring { width: 72px; height: 72px; transform: rotate(-90deg); }
+.ring circle { fill: none; stroke: #e6e0d6; stroke-width: 8; }
+.ring circle.ring-value { stroke: #d42a1b; stroke-linecap: round; }
+.week-bits { display: flex; gap: 4px; margin-top: 6px; }
+.week-bit { width: 28px; height: 8px; border-radius: 99px; background: linear-gradient(90deg, #d42a1b var(--p), #e6e0d6 var(--p)); }
+.next-card { margin: 0 0 16px; padding: 16px; background: #102033; color: #F6F3EE; border-radius: 10px; }
+.next-card .kicker, .next-card h3, .next-card p { color: #F6F3EE; }
+.certificate {
+  width: min(100% - 8px, 920px);
+  margin: 12px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.certificate .partner-lockup { width: 100%; box-sizing: border-box; }
+.certificate .partner-lockup,
+.certificate p,
+.certificate h2,
+.certificate label,
+.certificate input { text-align: center; margin-left: auto; margin-right: auto; }
+.cert-name { font-family: "Crimson Text", Georgia, serif; font-size: 2.4rem; margin: 8px 0; }
+.quiz-feedback { padding: 10px 12px; background: #F6F3EE; border-left: 4px solid #102033; border-radius: 6px; }
 .speech {
   margin: 8px 0 12px;
   padding: 14px 16px;
@@ -140,12 +171,11 @@
 }
 .hint {
   display: grid;
-  grid-template-columns: 72px 1fr;
-  gap: 10px;
+  grid-template-columns: 160px 1fr;
+  gap: 14px;
   align-items: center;
   margin-bottom: 12px;
 }
-.hint .guide-svg { width: 72px; }
 .hint p { margin: 0; }
 .week-section textarea,
 .certificate input {
@@ -164,25 +194,32 @@
 .quiz button { margin: 0 8px 8px 0; }
 .marked { font-weight: 700; }
 .certificate {
-  max-width: 40rem;
-  margin-top: 8px;
-  padding: 22px 18px;
+  padding: 28px 32px;
   background: #fff;
   border: 1px solid #332D26;
   border-radius: 8px;
 }
 @media (min-width: 800px) {
-  .orient-grid { grid-template-columns: 140px 1fr; }
+  .orient-grid { grid-template-columns: minmax(240px, 320px) 1fr; }
   .map-path { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .hint { grid-template-columns: 1fr; }
+  .guide-step { width: min(220px, 70vw); }
 }
 @media (prefers-reduced-motion: reduce) {
   .guide { animation: none; }
 }
 @keyframes guide-bob {
-  50% { transform: translateY(-6px); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes talk-glow {
+  50% { box-shadow: 0 0 0 4px rgba(212, 42, 27, 0.35); }
 }
 @media print {
-  .site-banner, .official-bar, .sandbox-tools, .sandbox-nav, .resume-bar, .tour-actions, .video-slot, .button { display: none !important; }
-  .orient, .partner-lockup { background: #fff; color: #000; }
-  .speech { background: #fff; }
+  @page { size: landscape; margin: 12mm; }
+  .site-banner, .official-bar, .sandbox-tools, .sandbox-nav, .resume-bar, .tour-actions, .video-slot, .button, .progress-head, .site-footer, .masthead .kicker, .masthead h1, .masthead .lead { display: none !important; }
+  .certificate { width: 100%; min-height: auto; box-shadow: none; border: 0; }
+  .partner-lockup, .orient { background: #fff; color: #000; }
+  .partner-title, .partner-sub { color: #000; }
 }
