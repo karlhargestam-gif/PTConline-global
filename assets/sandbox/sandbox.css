@@ -1,0 +1,188 @@
+.sandbox-flag,
+.video-note,
+.draft-banner {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+.draft-banner {
+  padding: 8px 12px;
+  background: #fff3cd;
+  color: #332D26;
+  border-radius: 6px;
+}
+.sandbox-tools { display: block; }
+.sandbox-nav,
+.pace-pills,
+.tour-actions,
+.lang-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.orient .speech { color: #332D26; }
+.sandbox-nav { margin: 12px 0 18px; }
+.lang-pill,
+.sandbox-nav button,
+.pace-pills button,
+.step-tab,
+.quiz button,
+.tour-actions button {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #d8d0c4;
+  border-radius: 999px;
+  background: #fff;
+  color: #332D26;
+  font: inherit;
+}
+.lang-pill[aria-current="true"],
+.sandbox-nav button[aria-current="page"],
+.pace-pills button[aria-pressed="true"],
+.step-tab[aria-current="step"] {
+  background: #102033;
+  color: #fff;
+  border-color: #102033;
+}
+.lang-pill:focus-visible,
+.sandbox-nav button:focus-visible,
+.pace-pills button:focus-visible,
+.step-tab:focus-visible,
+.quiz button:focus-visible,
+.tour-actions button:focus-visible,
+.video-slot:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 3px;
+}
+.resume-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  background: #fff;
+  border-left: 4px solid var(--brand);
+  border-radius: 6px;
+}
+.partner-lockup {
+  margin: 0 0 18px;
+  padding: 16px 18px;
+  background: #332D26;
+  color: #F6F3EE;
+  border-radius: 8px;
+}
+.partner-title { margin: 0 0 6px; font-weight: 700; }
+.partner-sub { margin: 0; max-width: 62ch; }
+.orient {
+  margin-top: 8px;
+  padding: 22px 18px;
+  background: #102033;
+  color: #F6F3EE;
+  border-radius: 12px;
+}
+.orient .kicker,
+.orient h2,
+.orient h3,
+.orient p,
+.orient li,
+.orient a { color: #F6F3EE; }
+.orient a { text-decoration: underline; }
+.orient-grid {
+  display: grid;
+  gap: 16px;
+  align-items: center;
+}
+.guide-svg { width: 120px; height: auto; display: block; }
+.guide { animation: guide-bob 3.2s ease-in-out infinite; }
+.speech {
+  margin: 8px 0 12px;
+  padding: 14px 16px;
+  background: #F6F3EE;
+  color: #332D26;
+  border-radius: 12px;
+  min-height: 6.5rem;
+}
+.video-slot {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px dashed rgba(246, 243, 238, 0.7);
+  border-radius: 8px;
+}
+.file-list { padding-left: 1.1rem; }
+.file-size { font-size: 0.95rem; }
+.orient-video video,
+.week-section video {
+  width: 100%;
+  max-width: 720px;
+  background: #000;
+  border-radius: 8px;
+}
+.map-path,
+.plan-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.map-card {
+  margin: 0;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #e6e0d6;
+  border-top: 4px solid var(--brand);
+  border-radius: 8px;
+}
+.map-card.is-here { box-shadow: 0 0 0 3px #102033; }
+.map-num, .here { font-weight: 700; }
+.step-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.step-tab.is-done { border-color: #1f7a3a; }
+.step-panel {
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #e6e0d6;
+  border-radius: 8px;
+}
+.hint {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.hint .guide-svg { width: 72px; }
+.hint p { margin: 0; }
+.week-section textarea,
+.certificate input {
+  display: block;
+  width: 100%;
+  max-width: 42rem;
+  min-height: 8rem;
+  margin: 8px 0 12px;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #d8d0c4;
+  border-radius: 6px;
+}
+.certificate input { min-height: 44px; }
+.quiz { border: 0; margin: 0 0 14px; padding: 0; }
+.quiz button { margin: 0 8px 8px 0; }
+.marked { font-weight: 700; }
+.certificate {
+  max-width: 40rem;
+  margin-top: 8px;
+  padding: 22px 18px;
+  background: #fff;
+  border: 1px solid #332D26;
+  border-radius: 8px;
+}
+@media (min-width: 800px) {
+  .orient-grid { grid-template-columns: 140px 1fr; }
+  .map-path { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .guide { animation: none; }
+}
+@keyframes guide-bob {
+  50% { transform: translateY(-6px); }
+}
+@media print {
+  .site-banner, .official-bar, .sandbox-tools, .sandbox-nav, .resume-bar, .tour-actions, .video-slot, .button { display: none !important; }
+  .orient, .partner-lockup { background: #fff; color: #000; }
+  .speech { background: #fff; }
+}
