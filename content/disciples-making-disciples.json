@@ -43,7 +43,7 @@
     {"id": "plan", "label": {"en": "The 40-day plan", "es": "El plan de 40 días", "pt": "O plano de 40 dias"}},
     {"id": "adapt", "label": {"en": "Adapt it", "es": "Adáptelo", "pt": "Adapte"}},
     {"id": "run", "label": {"en": "Run your first conquest", "es": "Haga su primera conquista", "pt": "Faça a sua primeira conquista"}},
-    {"id": "coach", "label": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"}},
+    {"id": "coach", "label": {"en": "Ask for a visit", "es": "Pida una visita", "pt": "Peça uma visita"}},
     {"id": "again", "label": {"en": "Multiply", "es": "Multiplique", "pt": "Multiplique"}}
   ],
   "sections": [
@@ -212,10 +212,9 @@
     },
     {
       "id": "coach",
-      "heading": {"en": "Get a coach", "es": "Pida acompañamiento", "pt": "Peça acompanhamento"},
+      "heading": {"en": "Ask for a visit", "es": "Pida una visita", "pt": "Peça uma visita"},
       "blocks": [
-        {"type": "p", "text": {"en": "Ekklesia is offering to coach churches that are interested in this outreach. Ask through the PTC sign-up. Tick Disciples Making Disciples outreach coaching. That note is kept with the sign-up PTC already uses.", "es": "Ekklesia ofrece acompañar a las iglesias interesadas en este alcance. Pídalo por la inscripción de PTC. Marque el acompañamiento de alcance de Discípulos que hacen discípulos. Esa nota queda con la inscripción que PTC ya usa.", "pt": "A Ekklesia oferece acompanhar igrejas interessadas neste alcance. Peça pela inscrição do PTC. Marque o acompanhamento de alcance de Discípulos que fazem discípulos. Essa nota fica com a inscrição que o PTC já usa."}},
-        {"type": "cta", "button": {"en": "Ask for outreach coaching", "es": "Pedir acompañamiento de alcance", "pt": "Pedir acompanhamento de alcance"}}
+        {"type": "p", "linkPhrase": {"en": "ask us about a visit", "es": "pregúntenos por una visita", "pt": "pergunte-nos sobre uma visita"}, "text": {"en": "Start with the free training here. When your church is ready, gather your pastors and ask us about a visit. Visits depend on our team's availability.", "es": "Empiece con la formación gratuita aquí. Cuando su iglesia esté lista, reúna a sus pastores y pregúntenos por una visita. Las visitas dependen de la disponibilidad de nuestro equipo.", "pt": "Comece com a formação gratuita aqui. Quando a sua igreja estiver pronta, reúna os seus pastores e pergunte-nos sobre uma visita. As visitas dependem da disponibilidade da nossa equipe."}}
       ]
     },
     {

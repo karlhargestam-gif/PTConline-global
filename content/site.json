@@ -92,9 +92,9 @@
       "pt": "Sites oficiais da Pentecostal Church of God"
     },
     "schoolOf": {
-      "en": "A school of the Pentecostal Church of God",
-      "es": "Una escuela de la Pentecostal Church of God",
-      "pt": "Uma escola da Pentecostal Church of God"
+      "en": "Hosted by the Pentecostal Church of God",
+      "es": "Hospedado por la Pentecostal Church of God",
+      "pt": "Hospedado pela Pentecostal Church of God"
     },
     "openCanvas": {
       "en": "Open this course in Canvas",
@@ -110,6 +110,11 @@
       "en": "Apply to PTC as a college, a country, a school, or a student.",
       "es": "Postule a PTC como universidad, país, escuela o estudiante.",
       "pt": "Candidate-se ao PTC como faculdade, país, escola ou estudante."
+    },
+    "startSchool": {
+      "en": "Start a Mission School",
+      "es": "Empiece una escuela de misión",
+      "pt": "Comece uma escola de missão"
     },
     "startCourse": {
       "en": "Start the course, self-paced, free, no login",
