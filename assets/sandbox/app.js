@@ -82,11 +82,32 @@
   function mark(n, step) {
     var key = String(n);
     var list = doneSteps(n).slice();
-    if (list.indexOf(step) === -1) list.push(step);
+    var fresh = list.indexOf(step) === -1;
+    if (fresh) list.push(step);
     state.done[key] = list;
     state.last = { view: "week", week: n, step: step };
+    var finished = fresh && weekStatus(n) === "done";
     save();
     render();
+    if (finished) celebrate();
+  }
+
+  function celebrate() {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var layer = document.createElement("div");
+    var colors = ["#d42a1b", "#f0b429", "#1f7a3a", "#332D26", "#fff"];
+    var i;
+    layer.className = "confetti";
+    layer.setAttribute("aria-hidden", "true");
+    for (i = 0; i < 26; i++) {
+      var bit = document.createElement("i");
+      bit.style.left = (6 + Math.random() * 88) + "%";
+      bit.style.background = colors[i % colors.length];
+      bit.style.animationDelay = (Math.random() * 0.12) + "s";
+      layer.appendChild(bit);
+    }
+    document.body.appendChild(layer);
+    window.setTimeout(function () { if (layer.parentNode) layer.parentNode.removeChild(layer); }, 1300);
   }
 
   function lockup() {
@@ -98,19 +119,34 @@
     );
   }
 
-  function avatar() {
+  function avatar(extra) {
     return (
-      '<div class="guide" aria-hidden="true">' +
-      '<svg class="guide-svg" viewBox="0 0 160 180">' +
-      '<ellipse cx="80" cy="168" rx="36" ry="8" fill="#1a2740"/>' +
-      '<path d="M48 92h64l-8 62H56z" fill="#F6F3EE"/>' +
-      '<path d="M58 96h44v28H58z" fill="#d42a1b"/>' +
-      '<circle cx="80" cy="58" r="28" fill="#f3d2b3"/>' +
-      '<path d="M52 52c4-22 52-22 56 0-8-8-48-8-56 0z" fill="#332D26"/>' +
-      '<circle cx="70" cy="60" r="3" fill="#332D26"/><circle cx="90" cy="60" r="3" fill="#332D26"/>' +
-      '<path d="M72 72c6 6 12 6 18 0" fill="none" stroke="#332D26" stroke-width="2" stroke-linecap="round"/>' +
-      '<rect x="46" y="118" width="28" height="20" rx="2" fill="#102033"/>' +
-      '<path d="M48 120h24M48 126h24M48 132h16" stroke="#F6F3EE" stroke-width="1"/>' +
+      '<div class="guide ' + extra + '" aria-hidden="true">' +
+      '<svg class="guide-svg" viewBox="0 0 280 340">' +
+      '<circle cx="140" cy="168" r="124" fill="#fff"/>' +
+      '<ellipse cx="140" cy="322" rx="86" ry="12" fill="#e7dfd4"/>' +
+      '<path d="M78 196c-18 18-22 58-16 92h36l8-64 14 64h40l-16-70 18 70h36c8-36 2-76-18-96-16 22-40 34-62 34s-28-8-40-30z" fill="#fff"/>' +
+      '<path d="M118 168h46c10 22 8 44-2 62h-44c-8-18-10-40 0-62z" fill="#d42a1b"/>' +
+      '<path d="M186 188c28 6 42 34 46 62" fill="none" stroke="#c4896a" stroke-width="18" stroke-linecap="round"/>' +
+      '<g transform="translate(196,214)">' +
+      '<rect width="58" height="44" rx="5" fill="#243044"/>' +
+      '<rect x="5" y="5" width="48" height="34" rx="3" fill="#fbf8f4"/>' +
+      '<path d="M12 16h34M12 24h34M12 32h22" stroke="#c9bfb2" stroke-width="2" stroke-linecap="round"/>' +
+      "</g>" +
+      '<rect x="122" y="150" width="36" height="22" rx="10" fill="#c4896a"/>' +
+      '<circle cx="140" cy="118" r="58" fill="#c4896a"/>' +
+      '<ellipse cx="86" cy="122" rx="9" ry="13" fill="#b87b5e"/>' +
+      '<ellipse cx="194" cy="122" rx="9" ry="13" fill="#b87b5e"/>' +
+      '<path d="M90 112c6-46 94-50 108 2-12-28-36-40-54-40s-46 12-54 38z" fill="#3a2a22"/>' +
+      '<g class="guide-eyes">' +
+      '<ellipse class="guide-eye" cx="120" cy="122" rx="7" ry="8" fill="#332D26"/>' +
+      '<ellipse class="guide-eye" cx="162" cy="122" rx="7" ry="8" fill="#332D26"/>' +
+      '<circle cx="122" cy="120" r="2.2" fill="#fff"/>' +
+      '<circle cx="164" cy="120" r="2.2" fill="#fff"/>' +
+      "</g>" +
+      '<path d="M122 146c10 12 28 12 38 0" fill="none" stroke="#6b3d32" stroke-width="3.5" stroke-linecap="round"/>' +
+      '<ellipse cx="104" cy="138" rx="9" ry="5" fill="#e8a598" opacity=".7"/>' +
+      '<ellipse cx="176" cy="138" rx="9" ry="5" fill="#e8a598" opacity=".7"/>' +
       "</svg></div>"
     );
   }
@@ -137,11 +173,37 @@
     return n;
   }
 
+  function anyStarted() {
+    return window.MOE_COURSE.weeks.some(function (week) { return weekStatus(week.n) !== "todo"; });
+  }
+
   function nextUp() {
+    if (!state.preread && !anyStarted()) {
+      return { preread: true, week: 1, step: "watch", title: t().preKicker };
+    }
     var week = window.MOE_COURSE.weeks.filter(function (item) { return weekStatus(item.n) !== "done"; })[0];
     if (!week) return { week: 6, step: "next", title: t().certificateTitle };
     var step = ["watch", "read", "reflect", "check", "mentor"].filter(function (name) { return !isStepDone(week.n, name); })[0] || "next";
     return { week: week.n, step: step, title: tx(week.title) };
+  }
+
+  function bookCard() {
+    var book = window.MOE_COURSE.preread;
+    var done = !!state.preread;
+    var action = done
+      ? '<p class="marked">' + esc(t().preMarked) + "</p>"
+      : '<p><button type="button" class="button secondary" data-preread="1">' + esc(t().preMark) + "</button></p>";
+    return (
+      '<article class="book-card">' +
+      '<p class="kicker">' + esc(t().preKicker) + "</p>" +
+      "<h2>" + esc(book.title) + "</h2>" +
+      '<p class="book-author">' + esc(book.author) + "</p>" +
+      "<p>" + esc(book.publisher) + " · ISBN " + esc(book.isbn) + " · " + esc(book.date) + "</p>" +
+      "<p>" + esc(t().preNote) + "</p>" +
+      '<p class="link-pending">' + esc(t().preLink) + "</p>" +
+      action +
+      "</article>"
+    );
   }
 
   function progressHead() {
@@ -158,30 +220,22 @@
     );
   }
 
-  function shell(inner) {
+  function tools() {
     var langs = ["en", "es", "pt", "fil", "ceb"].map(function (code) {
       var item = window.SANDBOX_I18N[code];
       var current = code === state.lang ? ' aria-current="true"' : "";
       return '<button type="button" class="lang-pill" data-lang="' + code + '"' + current + ">" + esc(item.label) + "</button>";
     }).join("");
     var draft = pack().draft ? '<p class="draft-banner" role="status">' + esc(t().draftNote) + "</p>" : "";
-    var resume = "";
-    if (state.last && state.view === "orient") {
-      resume = '<p class="resume-bar"><span>' + esc(t().resumeTitle) + '</span> <button type="button" class="button" data-resume="1">' + esc(t().resumeAction) + "</button></p>";
-    }
     return (
       '<div class="sandbox-tools">' +
       '<div class="lang-pills" role="group" aria-label="' + esc(t().langLabel) + '">' + langs + "</div>" +
       draft +
       '<p class="video-note">' + esc(t().videosInEnglish) + "</p>" +
-      "</div>" +
       '<nav class="sandbox-nav" aria-label="' + esc(t().navMap) + '">' +
       '<button type="button" data-go="orient"' + (state.view === "orient" ? ' aria-current="page"' : "") + ">" + esc(t().navOrient) + "</button>" +
       '<button type="button" data-go="map"' + (state.view === "map" ? ' aria-current="page"' : "") + ">" + esc(t().navMap) + "</button>" +
-      "</nav>" +
-      progressHead() +
-      resume +
-      inner
+      "</nav></div>"
     );
   }
 
@@ -195,31 +249,38 @@
     var tracks = orient.tracks.map(function (track) {
       return '<track kind="subtitles" src="' + esc(track.src) + '" srclang="' + esc(track.srclang) + '" label="' + esc(track.label) + '"' + (track.srclang === "pt" ? " default" : "") + ">";
     }).join("");
-    return shell(
+    var primary = state.last
+      ? '<button type="button" class="button" data-resume="1">' + esc(t().navResume) + "</button>"
+      : '<button type="button" class="button" data-start="1">' + esc(t().startWeek) + "</button>";
+    return (
+      '<section class="hero" aria-label="' + esc(t().guideLabel) + '">' +
+      '<div class="guide-hero">' + avatar("guide-still") + "</div>" +
+      '<div class="hero-copy' + (tourPaused ? "" : " is-talking") + '">' +
+      '<p class="speech" aria-live="polite">' + esc(bubble) + "</p>" +
+      primary +
+      "</div></section>" +
+      bookCard() +
+      tools() +
+      progressHead() +
       lockup() +
-      '<section class="orient" aria-labelledby="orient-title">' +
+      '<section class="rest">' +
       '<p class="kicker">' + esc(t().orientKicker) + "</p>" +
       '<details class="about-preview"><summary>' + esc(t().aboutTitle) + "</summary><p>" + esc(t().aboutBody) + "</p></details>" +
-      '<div class="orient-grid">' +
-      '<div class="guide guide-hero">' + avatar().replace('class="guide"', 'class="guide-still"') + "</div>" +
-      '<div class="' + (tourPaused ? "" : "is-talking") + '">' +
-      '<h2 id="orient-title">' + esc(t().guideLabel) + "</h2>" +
-      '<p class="speech" aria-live="polite">' + esc(bubble) + "</p>" +
       '<div class="tour-actions">' +
-      '<button type="button" class="button" data-tour="toggle">' + esc(tourPaused ? t().tourPlay : t().tourPause) + "</button>" +
-      '<button type="button" data-tour="replay">' + esc(t().tourReplay) + "</button>" +
+      '<button type="button" class="button secondary" data-tour="toggle">' + esc(tourPaused ? t().tourPlay : t().tourPause) + "</button>" +
+      '<button type="button" class="button secondary" data-tour="replay">' + esc(t().tourReplay) + "</button>" +
       "</div>" +
-      '<div class="video-slot" data-slot="avatar-video"><p>' + esc(t().videoSlot) + "</p></div>" +
-      "</div></div>" +
-      "<h3>" + esc(t().materialsTitle) + "</h3>" +
+      '<p class="video-slot" data-slot="avatar-video">' + esc(t().videoSlot) + "</p>" +
+      "<h2>" + esc(t().materialsTitle) + "</h2>" +
       '<ul class="file-list">' + files + "</ul>" +
       '<p><a href="' + esc(window.MOE_COURSE.godsStory.href) + '">' + esc(t().godsStory) + "</a>" +
       (state.lang === "en" ? "" : ' <span class="file-size">' + esc(t().englishPage) + "</span>") + "</p>" +
-      '<figure class="orient-video"><figcaption>' + esc(tx(orient.title)) + "</figcaption>" +
-      '<video controls preload="metadata" src="' + esc(orient.src) + '">' + tracks + "</video>" +
+      '<figure class="player orient-video"><figcaption>' + esc(tx(orient.title)) + "</figcaption>" +
+      '<div class="player-frame"><video controls preload="metadata" src="' + esc(orient.src) + '">' + tracks + "</video>" +
+      '<span class="duration-chip">' + esc(orient.duration) + "</span></div>" +
       "<p>" + esc(t().captionNote) + " " + esc(fill(t().durationLine, { time: orient.duration })) + "</p></figure>" +
       '<p><a href="/courses/missiology/">' + esc(t().openCourse) + "</a></p>" +
-      '<p><button type="button" class="button" data-go="map">' + esc(t().navMap) + "</button></p>" +
+      '<p><button type="button" class="button secondary" data-go="map">' + esc(t().navMap) + "</button></p>" +
       "</section>"
     );
   }
@@ -242,15 +303,18 @@
       var status = weekStatus(week.n);
       var label = status === "done" ? t().statusDone : status === "doing" ? t().statusDoing : t().statusTodo;
       var hereMark = week.n === here ? '<p class="here">' + esc(t().youAreHere) + "</p>" : "";
+      var reading = week.readings.map(function (item) { return esc(tx(item)); }).join("<br>");
+      var node = status === "done" ? "✓" : String(week.n);
       return (
-        '<li class="map-card' + (week.n === here ? " is-here" : "") + '">' +
-        '<p class="map-num">' + esc(fill(t().weekLabel, { n: week.n })) + "</p>" +
+        '<li class="map-card ' + status + (week.n === here ? " is-here" : "") + '">' +
+        '<span class="node" aria-hidden="true">' + node + "</span>" +
+        '<p class="map-num">' + esc(fill(t().weekLabel, { n: week.n })) + ' <span class="status-pill">' + esc(label) + "</span></p>" +
         "<h3>" + esc(tx(week.title)) + "</h3>" +
-        "<p>" + esc(label) + " · " + weekPct(week.n) + "%</p>" +
         "<p>" + esc(fill(t().durationLine, { time: week.duration })) + "</p>" +
+        '<p class="map-read">' + reading + "</p>" +
         "<p>" + esc(fill(t().estimateLine, { time: week.estimate })) + "</p>" +
         hereMark +
-        '<button type="button" class="button" data-week="' + week.n + '">' + esc(t().openWeek) + "</button></li>"
+        '<button type="button" class="button secondary" data-week="' + week.n + '">' + esc(t().openWeek) + "</button></li>"
       );
     }).join("");
     var plan = planSlots().map(function (courseWeek, index) {
@@ -258,12 +322,17 @@
       return "<li>" + esc(fill(t().planLine, { plan: index + 1, course: courseWeek + " " + tx(weekBy(courseWeek).title) })) + "</li>";
     }).join("");
     var up = nextUp();
-    return shell(
-      lockup() +
+    var upButton = up.preread
+      ? '<button type="button" class="button" data-preread="1">' + esc(t().preMark) + "</button>"
+      : '<button type="button" class="button" data-week="' + up.week + '" data-open-step="' + esc(up.step) + '">' + esc(state.last ? t().navResume : t().startWeek) + "</button>";
+    var preNode = state.preread ? "✓" : "•";
+    return (
       '<section class="map-section" aria-labelledby="map-title">' +
-      '<aside class="next-card"><p class="kicker">' + esc(t().nextUp) + "</p><h3>" + esc(up.title) + "</h3><p>" + esc(t().streakLabel) + ": " + streakCount() + '</p><p><button type="button" class="button" data-week="' + up.week + '" data-open-step="' + esc(up.step) + '">' + esc(t().resumeAction) + "</button></p></aside>" +
-      '<h2 id="map-title">' + esc(t().mapTitle) + "</h2>" +
-      '<ol class="map-path">' + cards + "</ol>" +
+      '<aside class="next-card"><div class="next-copy"><p class="kicker">' + esc(t().nextUp) + "</p><h2 id=\"map-title\">" + esc(up.title) + "</h2><p>" + esc(t().streakLabel) + ": " + streakCount() + "</p><p>" + upButton + "</p></div>" + progressHead() + "</aside>" +
+      '<h2 class="path-title">' + esc(t().mapTitle) + "</h2>" +
+      '<ol class="timeline"><li class="map-card preread' + (state.preread ? " done" : "") + '"><span class="node" aria-hidden="true">' + preNode + "</span>" + bookCard() + "</li>" + cards + "</ol>" +
+      tools() +
+      lockup() +
       "<h3>" + esc(t().paceTitle) + "</h3>" +
       '<p>' + esc(t().paceNote) + "</p>" +
       '<div class="pace-pills" role="group" aria-label="' + esc(t().paceTitle) + '">' +
@@ -283,18 +352,24 @@
     }).join("");
   }
 
+  function stepper(week) {
+    return '<ol class="stepper">' + STEPS.map(function (name, index) {
+      var done = isStepDone(week.n, name);
+      var current = name === state.step;
+      var cls = (done ? " is-done" : "") + (current ? " is-current" : "");
+      var markIcon = done ? "✓" : String(index + 1);
+      return '<li class="' + cls.trim() + '"><button type="button" class="step-tab' + cls + '" data-step="' + name + '"' + (current ? ' aria-current="step"' : "") + '><span class="step-mark" aria-hidden="true">' + markIcon + '</span><span class="step-label">' + esc(t()[STEP_KEYS[name]]) + "</span></button></li>";
+    }).join("") + "</ol>";
+  }
+
   function renderWeek() {
     var week = weekBy(state.week) || weekBy(1);
     var step = state.step;
-    var tabs = STEPS.map(function (name) {
-      var done = isStepDone(week.n, name) ? " is-done" : "";
-      var current = name === step ? ' aria-current="step"' : "";
-      return '<button type="button" class="step-tab' + done + '" data-step="' + name + '"' + current + ">" + esc(t()[STEP_KEYS[name]]) + "</button>";
-    }).join("");
     var body = "";
     if (step === "watch") {
-      body = '<figure><figcaption>' + esc(tx(week.video.title)) + "</figcaption>" +
-        '<video controls preload="metadata" src="' + esc(week.video.src) + '">' + tracksHtml(week.video.tracks) + "</video>" +
+      body = '<figure class="player"><figcaption>' + esc(tx(week.video.title)) + "</figcaption>" +
+        '<div class="player-frame"><video controls preload="metadata" src="' + esc(week.video.src) + '">' + tracksHtml(week.video.tracks) + "</video>" +
+        '<span class="duration-chip">' + esc(week.duration) + "</span></div>" +
         "<p>" + esc(t().captionNote) + "</p><p>" + esc(fill(t().durationLine, { time: week.duration })) + "</p><p>" + esc(fill(t().estimateLine, { time: week.estimate })) + "</p></figure>";
     } else if (step === "read") {
       var reads = week.readings.map(function (item) {
@@ -306,12 +381,13 @@
         if (item.href) return "<li><a href=\"" + esc(item.href) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + esc(tx(item)) + "</a></li>";
         return "<li>" + esc(tx(item)) + " — " + esc(t().notPosted) + "</li>";
       }).join("");
-      body = "<ul class=\"file-list\">" + reads + extras + "</ul>";
+      body = (week.n === 1 ? '<p class="pre-reminder">' + esc(t().preIfYet) + " <strong>" + esc(window.MOE_COURSE.preread.title) + "</strong>, " + esc(window.MOE_COURSE.preread.author) + '. <span class="link-pending">' + esc(t().preLink) + "</span></p>" : "") +
+        "<ul class=\"file-list\">" + reads + extras + "</ul>";
     } else if (step === "reflect") {
       body = '<label for="journal">' + esc(t().journalLabel) + "</label>" +
         '<textarea id="journal" data-journal="' + week.n + '" placeholder="' + esc(t().journalPlaceholder) + '">' + esc(state.journal[String(week.n)] || "") + "</textarea>" +
-        '<p><button type="button" data-export="' + week.n + '">' + esc(t().exportJournal) + "</button> " +
-        '<button type="button" data-print="journal">' + esc(t().printJournal) + "</button></p>";
+        '<p class="action-row"><button type="button" class="button secondary" data-export="' + week.n + '">' + esc(t().exportJournal) + "</button> " +
+        '<button type="button" class="button secondary" data-print="journal">' + esc(t().printJournal) + "</button></p>";
     } else if (step === "check") {
       var questions = (window.MOE_QUIZ[week.n] || []);
       body = questions.map(function (question, index) { return quizBlock(week, index, question); }).join("");
@@ -333,37 +409,42 @@
       done ? '<p class="marked">' + esc(t().marked) + "</p>" :
       '<p><button type="button" class="button" data-mark="' + step + '">' + esc(t().markDone) + "</button></p>"
     );
-    return shell(
+    return (
       '<section class="week-section" aria-labelledby="week-title">' +
-      '<p><button type="button" data-go="map">' + esc(t().backMap) + "</button></p>" +
-      '<p class="kicker">' + esc(fill(t().weekLabel, { n: week.n })) + "</p>" +
-      '<h2 id="week-title">' + esc(tx(week.title)) + "</h2>" +
-      '<div class="step-tabs" role="tablist">' + tabs + "</div>" +
-      '<div class="step-panel">' +
-      '<div class="hint"><div class="guide guide-step">' + avatar().replace('class="guide"', 'class="guide-still"') + '</div><p><strong>' + esc(t().guideLabel) + ".</strong> " + esc(t().hints[step]) + "</p></div>" +
-      body + action +
-      "</div></section>"
+      '<div class="course-bar">' +
+      '<button type="button" class="button secondary" data-go="map">' + esc(t().backMap) + "</button>" +
+      '<div class="course-bar-title"><p class="kicker">' + esc(fill(t().weekLabel, { n: week.n })) + '</p><h2 id="week-title">' + esc(tx(week.title)) + "</h2></div>" +
+      progressHead() +
+      "</div>" +
+      stepper(week) +
+      '<div class="week-layout step-panel">' +
+      '<aside class="guide-card"><div class="guide-step">' + avatar("guide-still") + '</div><p><strong>' + esc(t().guideLabel) + ".</strong> " + esc(t().hints[step]) + "</p></aside>" +
+      '<div class="week-main">' + body + action + "</div>" +
+      "</div>" +
+      tools() +
+      "</section>"
     );
   }
 
   function quizBlock(week, index, question) {
     var chosen = state.quiz[week.n + ":" + index];
     var buttons = question.options.map(function (option, optionIndex) {
-      return '<button type="button" data-quiz="' + index + '" data-value="' + optionIndex + '">' + esc(tx(option)) + "</button>";
+      var pressed = chosen != null && chosen !== "" && Number(chosen) === optionIndex;
+      return '<button type="button" class="choice" data-quiz="' + index + '" data-value="' + optionIndex + '" aria-pressed="' + (pressed ? "true" : "false") + '">' + esc(tx(option)) + "</button>";
     }).join("");
     var feedback = "";
     if (chosen != null && chosen !== "") {
       var ok = Number(chosen) === question.answer;
-      feedback = '<p class="quiz-feedback" role="status"><strong>' + esc(ok ? t().quizRight : t().quizWrong) + "</strong> " + esc(tx(question.explain)) + "</p>";
+      feedback = '<p class="quiz-feedback ' + (ok ? "is-right" : "is-wrong") + '" role="status"><strong>' + esc(ok ? t().quizRight : t().quizWrong) + "</strong> " + esc(tx(question.explain)) + "</p>";
     }
     return '<fieldset class="quiz"><legend>' + esc(tx(question.prompt)) + "</legend>" + buttons + feedback + "</fieldset>";
   }
 
   function renderCertificate() {
     if (!courseDone()) {
-      return shell(lockup() + '<section><h2>' + esc(t().certificateTitle) + "</h2><p>" + esc(t().certificateLocked) + '</p><p><button type="button" class="button" data-go="map">' + esc(t().navMap) + "</button></p></section>");
+      return tools() + lockup() + '<section><h2>' + esc(t().certificateTitle) + "</h2><p>" + esc(t().certificateLocked) + '</p><p><button type="button" class="button" data-go="map">' + esc(t().navMap) + "</button></p></section>";
     }
-    return shell(
+    return tools() +
       '<article class="certificate" id="certificate">' +
       lockup() +
       '<p class="kicker">' + esc(t().certificateKicker) + "</p>" +
@@ -375,8 +456,7 @@
       '<input id="cert-name" data-name="1" type="text" maxlength="120" value="' + esc(state.name) + '" placeholder="' + esc(t().certificateNamePh) + '">' +
       "<p>" + esc(t().certificateBody) + "</p>" +
       '<p><button type="button" class="button" data-print="certificate">' + esc(t().certificatePrint) + "</button></p>" +
-      "</article>"
-    );
+      "</article>";
   }
 
   function render() {
@@ -436,6 +516,21 @@
     if (target.dataset.go) {
       state.view = target.dataset.go;
       state.last = { view: state.view, week: state.week, step: state.step };
+      save();
+      render();
+      return;
+    }
+    if (target.dataset.preread) {
+      state.preread = true;
+      save();
+      render();
+      return;
+    }
+    if (target.dataset.start) {
+      state.view = "week";
+      state.week = 1;
+      state.step = "watch";
+      state.last = { view: "week", week: 1, step: "watch" };
       save();
       render();
       return;

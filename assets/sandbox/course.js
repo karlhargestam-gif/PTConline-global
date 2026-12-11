@@ -12,6 +12,13 @@ window.MOE_COURSE = {
     { id: "shorthand", title: { en: "Shorthand Gospel Story", es: "Historia abreviada del evangelio", pt: "História resumida do evangelho" }, href: "/assets/resources/shorthand-gospel.pdf", size: "8 KB", recommended: true }
   ],
   godsStory: { href: "/resources/gods-story/" },
+  preread: {
+    title: "The Blessible Manifesto",
+    author: "Karl Hargestam",
+    publisher: "Messenger Publishing House",
+    isbn: "9781882449316",
+    date: "September 2026"
+  },
   orientationVideo: {
     title: { en: "Orientation Video", es: "Video de orientación", pt: "Vídeo de orientação" },
     src: "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1",
