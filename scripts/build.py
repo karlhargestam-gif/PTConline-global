@@ -1885,11 +1885,15 @@ class Site:
             )
             card = mission["dmdCard"]
             mission_href = href_for(lang, "mission-disciples-making-mission-disciples")
+            story_note = str(self.tx(card["storyNote"], lang) or "").strip()
+            story_note_html = f'<p class="dmd-lang-note">{esc(story_note)}</p>' if story_note else ""
             path_card = (
                 '<aside class="dmd-path-card">'
                 f'<h2>{esc(self.tx(card["heading"], lang))}</h2>'
                 f'<p>{esc(self.tx(card["text"], lang))}</p>'
                 f'<a class="button" href="{esc(mission_href)}">{esc(self.tx(card["link"], lang))}</a>'
+                f'<p><a href="/resources/gods-story/">{esc(self.tx(card["storyLink"], lang))}</a></p>'
+                f"{story_note_html}"
                 "</aside>"
             )
             ways = mission["pathways"]

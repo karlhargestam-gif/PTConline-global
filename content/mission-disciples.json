@@ -124,7 +124,9 @@
   "dmdCard": {
     "heading": {"en": "The mission path: for cell churches that want to send", "es": "La vía misionera: para iglesias de células que quieren enviar", "pt": "A via missionária: para igrejas de células que querem enviar"},
     "text": {"en": "Cell-driven churches, like Ekklesia and many churches in the Philippines, that will not send people away to a school. They already make disciples. Now they make mission disciples. It is a pathway into conquest.", "es": "Iglesias de células, como Ekklesia y muchas iglesias en Filipinas, que no enviarán a las personas a una escuela. Ya hacen discípulos. Ahora hacen discípulos misioneros. Es una vía hacia la conquista.", "pt": "Igrejas de células, como a Ekklesia e muitas igrejas nas Filipinas, que não enviarão as pessoas para uma escola. Elas já fazem discípulos. Agora fazem discípulos missionários. É uma via para a conquista."},
-    "link": {"en": "Mission disciples making mission disciples", "es": "Discípulos misioneros que hacen discípulos misioneros", "pt": "Discípulos missionários que fazem discípulos missionários"}
+    "link": {"en": "Mission disciples making mission disciples", "es": "Discípulos misioneros que hacen discípulos misioneros", "pt": "Discípulos missionários que fazem discípulos missionários"},
+    "storyLink": {"en": "See how the 29 Gospel Stories and the four church-planting stories (30–33) are used → God's Story", "es": "Vea cómo se usan las 29 Historias del Evangelio y las cuatro historias de plantación de iglesias (30–33) → La Historia de Dios", "pt": "Veja como as 29 Histórias do Evangelho e as quatro histórias de plantação de igrejas (30–33) são usadas → A História de Deus"},
+    "storyNote": {"en": "", "es": "Esa página está en inglés.", "pt": "Essa página está em inglês."}
   },
   "pathways": {
     "heading": {"en": "Two distinct pathways", "es": "Dos vías distintas", "pt": "Duas vias distintas"},
