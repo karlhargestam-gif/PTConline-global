@@ -20,7 +20,7 @@ const MAIL_TO = PRIMARY.join(",");
 const BACKUP = "khargestam@pcg.org";
 const APPLICANT = "applicant@example.com";
 const OFFICE_SENTENCE = "Your application is in. The PTC team will review it.";
-const DRY_RUN_SENTENCE = "Thank you. This preview checked your application. Email is not turned on yet, so nothing was sent to PCG. Use Email my application to send the same copy from your email app.";
+const DRY_RUN_SENTENCE = "Thank you. Email is not turned on yet, so nothing was sent to PCG. Use Email my application to send the same copy from your email app.";
 const TEST_SENTENCE = "Thank you. This was a test copy only. It did not go to the office. Use Email my application to send the same copy from your email app.";
 const FAILED_SENTENCE = "We could not send it automatically. Use Email my application to send the same copy from your email app.";
 const LIVE = {
@@ -430,7 +430,7 @@ function checkPage() {
     },
     "es/apply/index.html": {
       office: "Recibimos su solicitud. El equipo de PTC la revisará.",
-      dry: "Gracias. Esta vista previa revisó su solicitud. El correo aún no está activado, así que no se envió nada a PCG. Use Enviar mi solicitud para enviar la misma copia desde su aplicación de correo.",
+      dry: "Gracias. El correo aún no está activado, así que no se envió nada a PCG. Use Enviar mi solicitud para enviar la misma copia desde su aplicación de correo.",
       test: "Gracias. Esta fue solo una copia de prueba. No llegó a la oficina. Use Enviar mi solicitud para enviar la misma copia desde su aplicación de correo.",
       failed: "No pudimos enviarla de forma automática. Use Enviar mi solicitud para enviar la misma copia desde su aplicación de correo.",
       button: "Enviar mi solicitud",
@@ -438,7 +438,7 @@ function checkPage() {
     },
     "pt/apply/index.html": {
       office: "Recebemos sua candidatura. A equipe do PTC vai analisá-la.",
-      dry: "Obrigado. Esta prévia conferiu sua candidatura. O e-mail ainda não está ativado, então nada foi enviado à PCG. Use Enviar minha candidatura para enviar a mesma cópia pelo seu aplicativo de e-mail.",
+      dry: "Obrigado. O e-mail ainda não está ativado, então nada foi enviado à PCG. Use Enviar minha candidatura para enviar a mesma cópia pelo seu aplicativo de e-mail.",
       test: "Obrigado. Esta foi apenas uma cópia de teste. Ela não foi para o escritório. Use Enviar minha candidatura para enviar a mesma cópia pelo seu aplicativo de e-mail.",
       failed: "Não conseguimos enviá-la automaticamente. Use Enviar minha candidatura para enviar a mesma cópia pelo seu aplicativo de e-mail.",
       button: "Enviar minha candidatura",

@@ -1,7 +1,6 @@
 /* UI strings for the Missiology sandbox. Course titles stay in course.js. */
 (function () {
   var en = {
-    sandboxFlag: "Sandbox preview. Nothing on this page is sent.",
     draftNote: "draft translation — needs native review",
     videosInEnglish: "Videos are in English.",
     partnership: "PCG Global Missions in partnership with Mission One Eleven",
@@ -25,19 +24,13 @@
       "Mentoring is a conversation, not a paper you turn in here. Bring the three questions to your mentor or pastor.",
       "When the six weeks are done, print a self-paced completion note. It records the path you finished. It is not academic credit."
     ],
-    aboutTitle: "About this preview",
-    aboutBody: "Sandbox preview. Nothing on this page is sent. Your place, journal, and name stay on this device. A short avatar video can replace this tour later; none is published in that slot yet. Files the course names but does not post, and the 6/9/12 planner, are labeled where they appear. The planner is not a set of dates from the course.",
-    videoSlot: "A short avatar video can replace this guide later.",
     durationLine: "Recording {time}",
     estimateLine: "Estimated week time about {time}, counting the syllabus reading time of about 60 minutes.",
     streakLabel: "Weeks finished in a row",
     nextUp: "Next up",
     openCourse: "Open the published Missiology course",
     openContact: "Contact page",
-    helpLine: "This sandbox does not send a message. The contact page is where PTC tells you how to write. A live help desk is not published here.",
     materialsTitle: "Published files",
-    coreNote: "The Core is the file already on this site. A smaller copy is not published.",
-    notPosted: "The course names this item and does not post the file on this site.",
     englishPage: "That page is in English.",
     godsStory: "Reaching the Unreached: Visit, survey, return, and share God's Story.",
     mapTitle: "Semester map",
@@ -107,16 +100,12 @@
     preIfYet: "If you haven't yet, read",
     backMap: "Back to the semester map",
     weekLabel: "Week {n}",
-    placeholderTime: "Placeholder. The course page does not publish a length for this recording.",
     realList: "From the published course",
-    placeholderList: "Placeholders",
     realItems: "Week titles, class recordings, caption files the course page already has, the six PDFs and their sizes, and the discussion names.",
-    placeholderItems: "Recording lengths, a future avatar video, files the course names but does not post (GSEC presentation, 2016; Telling My Story; weekly page ranges), and the 6/9/12 planner dates.",
     captionNote: "Videos are in English. Caption tracks are the ones published on the course page."
   };
 
   var es = {
-    sandboxFlag: "Vista previa del sandbox. Nada de esta página se envía.",
     videosInEnglish: "Los videos están en inglés.",
     partnership: "PCG Global Missions en colaboración con Mission One Eleven",
     partnershipSub: "Los cursos a su propio ritmo se ofrecen mediante la colaboración de PCG Global Missions y Mission One Eleven.",
@@ -139,19 +128,13 @@
       "El acompañamiento es una conversación, no un trabajo que entrega aquí. Lleve las tres preguntas a su mentor o pastor.",
       "Cuando termine las seis semanas, imprima una nota de finalización a su ritmo. Registra el camino que completó. No es crédito académico."
     ],
-    aboutTitle: "Sobre esta vista previa",
-    aboutBody: "Vista previa del sandbox. Nada de esta página se envía. Su lugar, su diario y su nombre quedan en este dispositivo. Un video breve del avatar puede reemplazar esta guía más adelante; todavía no hay uno en ese lugar. Los archivos que el curso nombra y no publica, y el plan de 6, 9 o 12 semanas, están marcados donde aparecen. El plan no son fechas del curso.",
-    videoSlot: "Un video breve del avatar puede reemplazar esta guía más adelante.",
     durationLine: "Grabación {time}",
     estimateLine: "Tiempo estimado de la semana: unos {time}, contando los 60 minutos de lectura que pide el programa.",
     streakLabel: "Semanas seguidas terminadas",
     nextUp: "Lo que sigue",
     openCourse: "Abrir el curso publicado de Misiología",
     openContact: "Página de contacto",
-    helpLine: "Este sandbox no envía un mensaje. La página de contacto dice cómo escribir al PTC. Aquí no hay un escritorio de ayuda publicado.",
     materialsTitle: "Archivos publicados",
-    coreNote: "The Core es el archivo que ya está en este sitio. No hay una copia más pequeña publicada.",
-    notPosted: "El curso nombra este elemento y no publica el archivo en este sitio.",
     englishPage: "Esa página está en inglés.",
     godsStory: "Reaching the Unreached: Visite, haga la encuesta, regrese y comparta La Historia de Dios.",
     mapTitle: "Mapa del semestre",
@@ -221,16 +204,12 @@
     preIfYet: "Si aún no lo ha leído, lea",
     backMap: "Volver al mapa del semestre",
     weekLabel: "Semana {n}",
-    placeholderTime: "Marcador. La página del curso no publica la duración de esta grabación.",
     realList: "Del curso publicado",
-    placeholderList: "Marcadores",
     realItems: "Títulos de las semanas, grabaciones de clase, archivos de subtítulos que ya tiene la página del curso, los seis PDF y su tamaño, y los nombres de las discusiones.",
-    placeholderItems: "Duración de las grabaciones, un video futuro del avatar, archivos que el curso nombra y no publica (GSEC presentation, 2016; Telling My Story; rangos de páginas) y las fechas del plan de 6, 9 o 12 semanas.",
     captionNote: "Los videos están en inglés. Las pistas de subtítulos son las que publica la página del curso."
   };
 
   var pt = {
-    sandboxFlag: "Prévia do sandbox. Nada desta página é enviado.",
     videosInEnglish: "Os vídeos estão em inglês.",
     partnership: "PCG Global Missions em parceria com a Mission One Eleven",
     partnershipSub: "Os cursos no seu próprio ritmo são oferecidos pela parceria entre o PCG Global Missions e a Mission One Eleven.",
@@ -253,19 +232,13 @@
       "A mentoria é uma conversa, não um trabalho que você entrega aqui. Leve as três perguntas ao seu mentor ou pastor.",
       "Quando terminar as seis semanas, imprima uma nota de conclusão no seu ritmo. Ela registra o caminho que você completou. Não é crédito acadêmico."
     ],
-    aboutTitle: "Sobre esta prévia",
-    aboutBody: "Prévia do sandbox. Nada desta página é enviado. O seu lugar, o diário e o nome ficam neste dispositivo. Um vídeo curto do avatar pode substituir este guia depois; ainda não há um nesse lugar. Os arquivos que o curso nomeia e não publica, e o plano de 6, 9 ou 12 semanas, estão marcados onde aparecem. O plano não são datas do curso.",
-    videoSlot: "Um vídeo curto do avatar pode substituir este guia depois.",
     durationLine: "Gravação {time}",
     estimateLine: "Tempo estimado da semana: cerca de {time}, contando os 60 minutos de leitura que o programa pede.",
     streakLabel: "Semanas seguidas concluídas",
     nextUp: "A seguir",
     openCourse: "Abrir o curso publicado de Missiologia",
     openContact: "Página de contato",
-    helpLine: "Este sandbox não envia uma mensagem. A página de contato diz como escrever ao PTC. Não há um balcão de ajuda publicado aqui.",
     materialsTitle: "Arquivos publicados",
-    coreNote: "The Core é o arquivo que já está neste site. Não há uma cópia menor publicada.",
-    notPosted: "O curso nomeia este item e não publica o arquivo neste site.",
     englishPage: "Essa página está em inglês.",
     godsStory: "Reaching the Unreached: Visite, faça a pesquisa, volte e compartilhe A História de Deus.",
     mapTitle: "Mapa do semestre",
@@ -335,11 +308,8 @@
     preIfYet: "Se ainda não leu, leia",
     backMap: "Voltar ao mapa do semestre",
     weekLabel: "Semana {n}",
-    placeholderTime: "Marcador. A página do curso não publica a duração desta gravação.",
     realList: "Do curso publicado",
-    placeholderList: "Marcadores",
     realItems: "Títulos das semanas, gravações de aula, arquivos de legenda que a página do curso já tem, os seis PDF e o tamanho, e os nomes das discussões.",
-    placeholderItems: "Duração das gravações, um vídeo futuro do avatar, arquivos que o curso nomeia e não publica (GSEC presentation, 2016; Telling My Story; intervalos de páginas) e as datas do plano de 6, 9 ou 12 semanas.",
     captionNote: "Os vídeos estão em inglês. As faixas de legenda são as que a página do curso publica."
   };
 
@@ -367,19 +337,13 @@
       "Usapan ang mentoring, hindi papel na ipinapasa rito. Dalhin ang tatlong tanong sa iyong mentor o pastor.",
       "Kapag natapos ang anim na linggo, i-print ang tala ng self-paced completion. Itinatala nito ang landas na tinapos mo. Hindi ito academic credit."
     ],
-    aboutTitle: "Tungkol sa preview na ito",
-    aboutBody: "Sandbox preview. Walang ipinapadala mula sa pahinang ito. Ang iyong lugar, talaarawan, at pangalan ay nananatili sa aparatong ito.",
-    videoSlot: "Maaaring palitan ng maikling video ng avatar ang gabay na ito mamaya.",
     durationLine: "Recording {time}",
     estimateLine: "Tinatayang oras ng linggo: mga {time}, kasama ang humigit-kumulang 60 minutong pagbabasa na hinihiling ng syllabus.",
     streakLabel: "Magkakasunod na linggong natapos",
     nextUp: "Susunod",
     openCourse: "Buksan ang nailathalang kursong Missiology",
     openContact: "Pahina ng contact",
-    helpLine: "Hindi nagpapadala ng mensahe ang sandbox na ito.",
     materialsTitle: "Mga nailathalang file",
-    coreNote: "Ang The Core ay ang file na nasa site na. Walang mas maliit na kopyang nailathala.",
-    notPosted: "Pinangalanan ito ng kurso at hindi nailathala ang file sa site na ito.",
     englishPage: "Nasa Ingles ang pahinang iyon.",
     mapTitle: "Mapa ng semestre",
     youAreHere: "Nandito ka",
@@ -447,15 +411,11 @@
     backMap: "Bumalik sa mapa ng semestre",
     weekLabel: "Linggo {n}",
     realList: "Mula sa nailathalang kurso",
-    placeholderList: "Mga placeholder",
     captionNote: "Ang mga video ay nasa Ingles.",
-    sandboxFlag: "Preview ng sandbox. Walang ipinapadala mula sa pahinang ito.",
     godsStory: "Reaching the Unreached: Bumisita, magsurvey, bumalik, at ibahagi ang God's Story.",
     quizPromptTitle: "Aling pamagat ang inilalathala ng kurso para sa linggong ito?",
     quizPromptDiscussion: "Aling talakayan ang inilalathala ng kurso para sa linggong ito?",
-    placeholderTime: "Placeholder. Hindi inilalathala ng pahina ng kurso ang haba ng recording na ito.",
     realItems: "Mga pamagat ng linggo, mga recording ng klase, mga caption file na nasa pahina na ng kurso, ang anim na PDF at ang laki, at ang mga pangalan ng talakayan.",
-    placeholderItems: "Haba ng mga recording, isang avatar video sa hinaharap, mga file na pinangalanan ng kurso pero hindi nailathala (GSEC presentation, 2016; Telling My Story; mga saklaw ng pahina), at ang mga petsa ng plano na 6/9/12."
   };
 
   var ceb = {
@@ -482,19 +442,13 @@
       "Ang mentoring usa ka panaghisgot, dili papel nga ipasa dinhi. Dad-a ang tulo ka pangutana sa imong mentor o pastor.",
       "Kung mahuman ang unom ka semana, i-print ang tala sa self-paced completion. Kini nagtimaan sa dalan nga imong nahuman. Dili kini academic credit."
     ],
-    aboutTitle: "Mahitungod niining preview",
-    aboutBody: "Sandbox preview. Walay gipadala gikan niining panid. Ang imong dapit, journal, ug ngalan magpabilin niining device.",
-    videoSlot: "Ang mubo nga video sa avatar mahimong mopuli niining giya unya.",
     durationLine: "Recording {time}",
     estimateLine: "Gibanabana nga oras sa semana: mga {time}, uban ang mga 60 ka minuto nga pagbasa nga gipangayo sa syllabus.",
     streakLabel: "Sunod-sunod nga semana nga nahuman",
     nextUp: "Sunod",
     openCourse: "Ablihi ang gipatik nga kurso sa Missiology",
     openContact: "Panid sa contact",
-    helpLine: "Kini nga sandbox dili magpadala ug mensahe.",
     materialsTitle: "Mga gipatik nga file",
-    coreNote: "Ang The Core mao ang file nga anaa na sa site. Walay mas gamay nga kopya nga gipatik.",
-    notPosted: "Ginganlan kini sa kurso ug wala ipatik ang file niining site.",
     englishPage: "Kana nga panid anaa sa English.",
     mapTitle: "Mapa sa semestre",
     youAreHere: "Ania ka",
@@ -562,15 +516,11 @@
     backMap: "Balik sa mapa sa semestre",
     weekLabel: "Semana {n}",
     realList: "Gikan sa gipatik nga kurso",
-    placeholderList: "Mga placeholder",
     captionNote: "Ang mga video anaa sa English.",
-    sandboxFlag: "Preview sa sandbox. Walay gipadala gikan niini nga panid.",
     godsStory: "Reaching the Unreached: Bisitaha, pag-survey, balik, ug ipaambit ang God's Story.",
     quizPromptTitle: "Unsa nga titulo ang gipatik sa kurso alang niining semana?",
     quizPromptDiscussion: "Unsa nga diskusyon ang gipatik sa kurso alang niining semana?",
-    placeholderTime: "Placeholder. Wala gipatik sa panid sa kurso ang gidugayon niini nga recording.",
     realItems: "Mga titulo sa semana, mga recording sa klase, mga caption file nga anaa na sa panid sa kurso, ang unom ka PDF ug ang gidak-on, ug ang mga ngalan sa diskusyon.",
-    placeholderItems: "Gidugayon sa mga recording, usa ka avatar video sa umaabot, mga file nga ginganlan sa kurso apan wala gipatik (GSEC presentation, 2016; Telling My Story; mga sakop sa panid), ug ang mga petsa sa plano nga 6/9/12."
   };
 
   function mix(base, extra) {
