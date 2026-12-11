@@ -83,6 +83,7 @@
       }
 
       .hero-poster { z-index: 0; }
+      .hero-still img:not([src]) { visibility: hidden; }
       .hero-reel { z-index: 1; background: transparent; opacity: 0; }
       .hero-reel.is-playing { opacity: 1; }
       .hero-reel[hidden],
@@ -1821,6 +1822,99 @@
   .official-bar a.official-bar-sign-in::before {
     content: "·";
     margin: 0 4px;
+  }
+}
+
+/* The copy wrapper is invisible on desktop so the hero column stays as it is. */
+.hero-copy { display: contents; }
+
+/* Phones: the reel stays visible. The text block is shorter and the cards sit just under it. */
+@media (max-width: 720px) {
+  .hero {
+    --reel: clamp(500px, 68vh, 620px);
+    display: block;
+    background: #ffffff;
+  }
+
+  .hero-media {
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    width: 100%;
+    height: var(--reel);
+  }
+
+  .hero-shade {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: auto;
+    z-index: 1;
+    width: auto;
+    height: var(--reel);
+    background: linear-gradient(180deg, rgba(12, 6, 8, 0.12) 0%, rgba(12, 6, 8, 0.2) 30%, rgba(12, 6, 8, 0.58) 58%, rgba(12, 6, 8, 0.9) 100%);
+  }
+
+  .hero .content {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: none;
+    margin-top: calc(var(--reel) * -1);
+    padding: 0 var(--gutter) 8px;
+    background: transparent;
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    height: var(--reel);
+    padding: 12px 0 4.6rem;
+    overflow: hidden;
+  }
+
+  .hero .wordmark {
+    margin: 0 0 2px;
+    font-size: 1.75rem;
+  }
+
+  .hero .status { margin-bottom: 4px; }
+
+  .hero h1 {
+    font-size: 1.65rem;
+    line-height: 1.12;
+  }
+
+  .hero .vision,
+  .hero .global-vision {
+    margin-top: 6px;
+    font-size: 0.98rem;
+    line-height: 1.35;
+  }
+
+  .hero .hero-affiliation {
+    position: absolute;
+    left: var(--gutter);
+    right: var(--gutter);
+    top: calc(var(--reel) - 4.15rem);
+    z-index: 3;
+    max-width: none;
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+
+  .hero .hero-end { display: none; }
+
+  .hero-paths {
+    position: relative;
+    z-index: 2;
+    margin: 14px 0 4px;
   }
 }
 
