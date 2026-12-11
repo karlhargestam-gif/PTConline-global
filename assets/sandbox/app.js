@@ -7,9 +7,7 @@
     var queryLang = new URLSearchParams(window.location.search).get("lang");
     if (queryLang && window.SANDBOX_I18N[queryLang]) state.lang = queryLang;
   } catch (err) { /* keep saved language */ }
-  var tourTimer = null;
-  var tourIndex = 0;
-  var tourPaused = false;
+  var tourOpen = false;
 
   function load() {
     try {
@@ -252,10 +250,10 @@
   }
 
   function renderOrient() {
-    var bubble = t().tour[tourIndex] || t().tour[0];
+    var bubble = t().tour[0];
+    var tourList = t().tour.map(function (line) { return "<li>" + esc(line) + "</li>"; }).join("");
     var files = window.MOE_COURSE.materials.map(function (item) {
-      var note = item.href.indexOf("the-core.pdf") !== -1 ? "<p>" + esc(t().coreNote) + "</p>" : "";
-      return "<li><a href=\"" + esc(item.href) + "\">" + esc(tx(item.title)) + "</a> <span class=\"file-size\">(" + esc(item.size) + ")</span>" + note + "</li>";
+      return "<li><a href=\"" + esc(item.href) + "\">" + esc(tx(item.title)) + "</a> <span class=\"file-size\">(" + esc(item.size) + ")</span></li>";
     }).join("");
     var orient = window.MOE_COURSE.orientationVideo;
     var tracks = orient.tracks.map(function (track) {
@@ -267,7 +265,7 @@
     return (
       '<section class="hero" aria-label="' + esc(t().guideLabel) + '">' +
       '<div class="guide-hero">' + avatar("guide-still") + "</div>" +
-      '<div class="hero-copy' + (tourPaused ? "" : " is-talking") + '">' +
+      '<div class="hero-copy">' +
       '<p class="speech" aria-live="polite">' + esc(bubble) + "</p>" +
       primary +
       "</div></section>" +
@@ -277,12 +275,8 @@
       lockup() +
       '<section class="rest">' +
       '<p class="kicker">' + esc(t().orientKicker) + "</p>" +
-      '<details class="about-preview"><summary>' + esc(t().aboutTitle) + "</summary><p>" + esc(t().aboutBody) + "</p></details>" +
-      '<div class="tour-actions">' +
-      '<button type="button" class="button secondary" data-tour="toggle">' + esc(tourPaused ? t().tourPlay : t().tourPause) + "</button>" +
-      '<button type="button" class="button secondary" data-tour="replay">' + esc(t().tourReplay) + "</button>" +
-      "</div>" +
-      '<p class="video-slot" data-slot="avatar-video">' + esc(t().videoSlot) + "</p>" +
+      '<p><button type="button" class="button secondary" data-tour="open" aria-expanded="' + (tourOpen ? "true" : "false") + '">' + esc(t().takeTour) + "</button></p>" +
+      '<ol class="tour-list"' + (tourOpen ? "" : " hidden") + ">" + tourList + "</ol>" +
       "<h2>" + esc(t().materialsTitle) + "</h2>" +
       '<ul class="file-list">' + files + "</ul>" +
       '<p><a href="' + esc(window.MOE_COURSE.godsStory.href) + '">' + esc(t().godsStory) + "</a>" +
@@ -386,12 +380,12 @@
     } else if (step === "read") {
       var reads = week.readings.map(function (item) {
         var file = window.MOE_COURSE.materials.filter(function (row) { return row.id === item.file; })[0];
-        var link = file ? ' <a href="' + esc(file.href) + '">' + esc(tx(file.title)) + "</a> <span class=\"file-size\">(" + esc(file.size) + ")</span>" : " <span class=\"file-size\">" + esc(t().notPosted) + "</span>";
+        var link = file ? ' <a href="' + esc(file.href) + '">' + esc(tx(file.title)) + "</a> <span class=\"file-size\">(" + esc(file.size) + ")</span>" : "";
         return "<li>" + esc(tx(item)) + link + "</li>";
       }).join("");
       var extras = week.extras.map(function (item) {
         if (item.href) return "<li><a href=\"" + esc(item.href) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + esc(tx(item)) + "</a></li>";
-        return "<li>" + esc(tx(item)) + " — " + esc(t().notPosted) + "</li>";
+        return "<li>" + esc(tx(item)) + "</li>";
       }).join("");
       body = (week.n === 1 ? '<p class="pre-reminder">' + esc(t().preIfYet) + " <strong>" + esc(window.MOE_COURSE.preread.title) + "</strong>, " + esc(window.MOE_COURSE.preread.author) + ". " + bookLink() + "</p>" : "") +
         "<ul class=\"file-list\">" + reads + extras + "</ul>";
@@ -496,24 +490,6 @@
     if (lead) lead.textContent = t().pageLead;
     var html = state.view === "map" ? renderMap() : state.view === "week" ? renderWeek() : state.view === "certificate" ? renderCertificate() : renderOrient();
     root.innerHTML = html;
-    if (state.view === "orient") startTour();
-    else stopTour();
-  }
-
-  function startTour() {
-    stopTour();
-    if (tourPaused) return;
-    tourTimer = window.setInterval(function () {
-      tourIndex = (tourIndex + 1) % t().tour.length;
-      var bubble = document.querySelector(".speech");
-      if (bubble) bubble.textContent = t().tour[tourIndex];
-      else render();
-    }, 10000);
-  }
-
-  function stopTour() {
-    if (tourTimer) window.clearInterval(tourTimer);
-    tourTimer = null;
   }
 
   function onClick(event) {
@@ -602,16 +578,8 @@
       render();
       return;
     }
-    if (target.dataset.tour === "toggle") {
-      tourPaused = !tourPaused;
-      if (tourPaused) stopTour();
-      else startTour();
-      render();
-      return;
-    }
-    if (target.dataset.tour === "replay") {
-      tourIndex = 0;
-      tourPaused = false;
+    if (target.dataset.tour === "open") {
+      tourOpen = !tourOpen;
       render();
       return;
     }
