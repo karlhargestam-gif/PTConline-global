@@ -82,6 +82,7 @@ def _rows():
         ("Portal sign-in", "Pag-sign in sa portal", "Pag-sign in sa portal", "Đăng nhập cổng", "Masuk portal"),
         ("Official sites of the Pentecostal Church of God", "Mga opisyal na site ng Pentecostal Church of God", "Opisyal nga mga site sa Pentecostal Church of God", "Các trang chính thức của Pentecostal Church of God", "Situs resmi Pentecostal Church of God"),
         ("A school of the Pentecostal Church of God", "Isang paaralan ng Pentecostal Church of God", "Usa ka eskwelahan sa Pentecostal Church of God", "Một trường của Pentecostal Church of God", "Sekolah dari Pentecostal Church of God"),
+        ("Hosted by the Pentecostal Church of God", "Pinangangasiwaan ng Pentecostal Church of God", "Gi-host sa Pentecostal Church of God", "Được Pentecostal Church of God tiếp đón", "Diselenggarakan oleh Pentecostal Church of God"),
         ("Open this course in Canvas", "Buksan ang kursong ito sa Canvas", "Ablihi kini nga kurso sa Canvas", "Mở khóa học này trong Canvas", "Buka kursus ini di Canvas"),
         ("Apply to PTC", "Mag-apply sa PTC", "Pag-aplay sa PTC", "Nộp đơn cho PTC", "Daftar ke PTC"),
         ("Apply to PTC as a college, a country, a school, or a student.", "Mag-apply sa PTC bilang kolehiyo, bansa, paaralan, o estudyante.", "Pag-aplay sa PTC isip kolehiyo, nasud, eskwelahan, o estudyante.", "Nộp đơn cho PTC với tư cách trường, quốc gia, lớp học, hoặc học viên.", "Daftar ke PTC sebagai kampus, negara, sekolah, atau siswa."),
@@ -140,6 +141,14 @@ def _rows():
         ("Syllabus", "Syllabus", "Syllabus", "Đề cương", "Silabus"),
         ("Attachment", "Kalakip", "Gilakip", "Tệp đính kèm", "Lampiran"),
         ("Note", "Tala", "Tala", "Ghi chú", "Catatan"),
+        ("Start a Mission School", "Magsimula ng Mission School", "Sugdi ang Mission School", "Bắt đầu một Mission School", "Mulai Mission School"),
+        ("Ask for a visit", "Humingi ng pagbisita", "Pangayo ug pagbisita", "Xin một chuyến thăm", "Minta kunjungan"),
+        ("ask us about a visit", "humingi sa amin ng pagbisita", "pangutana kami bahin sa pagbisita", "hỏi chúng tôi về một chuyến thăm", "tanyakan kepada kami tentang kunjungan"),
+        ("Start with the free training here. When your church is ready, gather your pastors and ask us about a visit. Visits depend on our team's availability.",
+         "Magsimula sa libreng pagsasanay dito. Kapag handa na ang inyong iglesya, tipunin ninyo ang inyong mga pastor at humingi sa amin ng pagbisita. Nakasalalay ang pagbisita sa panahon ng aming pangkat.",
+         "Sugdi ang libreng pagbansay dinhi. Kung andam na ang inyong iglesya, tiguma ang inyong mga pastor ug pangutana kami bahin sa pagbisita. Ang pagbisita nagdepende sa panahon sa among grupo.",
+         "Hãy bắt đầu với khóa học miễn phí tại đây. Khi hội thánh sẵn sàng, hãy tập hợp các mục sư và hỏi chúng tôi về một chuyến thăm. Chuyến thăm tùy thuộc vào thời gian của nhóm chúng tôi.",
+         "Mulailah dengan pelatihan gratis di sini. Ketika gereja Anda siap, kumpulkan para pendeta dan tanyakan kepada kami tentang kunjungan. Kunjungan bergantung pada waktu tim kami."),
     ]
 
 

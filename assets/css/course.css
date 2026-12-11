@@ -7,11 +7,27 @@
   padding: 16px var(--gutter);
 }
 
+.banner .pcg-lockup,
 .banner .provider-logo {
   height: 36px;
+  align-self: center;
+}
+
+.banner .pcg-lockup .pcg-mark {
+  width: auto;
+  height: 36px;
+}
+
+.banner .pcg-lockup .pcg-wordmark {
+  width: auto;
+  height: 29px;
+}
+
+.banner .provider-logo {
   width: auto;
   display: block;
   flex: none;
+  margin: 0;
   border: 0;
   background: transparent;
 }
