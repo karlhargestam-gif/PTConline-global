@@ -83,6 +83,7 @@
       }
 
       .hero-poster { z-index: 0; }
+      .hero-still img:not([src]) { visibility: hidden; }
       .hero-reel { z-index: 1; background: transparent; opacity: 0; }
       .hero-reel.is-playing { opacity: 1; }
       .hero-reel[hidden],
@@ -1827,6 +1828,113 @@
   .official-bar a.official-bar-sign-in::before {
     content: "·";
     margin: 0 4px;
+  }
+}
+
+/* Desktop: this wrapper does not change the hero column. */
+.hero-copy { display: contents; }
+
+/* Phones: the baptism video and headline come first. The three cards sit under them. */
+@media (max-width: 600px) {
+  .hero {
+    --reel: clamp(480px, 64vh, 600px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    background: #ffffff;
+  }
+
+  .hero-media {
+    grid-row: 1;
+    grid-column: 1;
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    width: 100%;
+    min-height: var(--reel);
+    height: auto;
+    align-self: stretch;
+  }
+
+  .hero-shade {
+    grid-row: 1;
+    grid-column: 1;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: auto;
+    height: auto;
+    background: linear-gradient(180deg, rgba(12, 6, 8, 0.2) 0%, rgba(12, 6, 8, 0.28) 16%, rgba(12, 6, 8, 0.84) 34%, rgba(12, 6, 8, 0.92) 100%);
+  }
+
+  .hero .content {
+    display: grid;
+    grid-row: 1 / span 2;
+    grid-column: 1;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: subgrid;
+    align-self: stretch;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 var(--gutter) 8px;
+    background: transparent;
+  }
+
+  .hero-copy,
+  .hero .hero-affiliation,
+  .hero-paths {
+    grid-column: 1;
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    grid-row: 1;
+    box-sizing: border-box;
+    min-height: var(--reel);
+    padding: 132px 0 7.75rem;
+  }
+
+  .hero .wordmark {
+    margin: 0 0 4px;
+    font-size: 2rem;
+  }
+
+  .hero .status { margin-bottom: 6px; }
+
+  .hero h1 {
+    font-size: 1.85rem;
+    line-height: 1.12;
+  }
+
+  .hero .vision,
+  .hero .global-vision {
+    margin-top: 8px;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .hero .hero-affiliation {
+    grid-row: 1;
+    align-self: end;
+    z-index: 3;
+    max-width: none;
+    margin: 0 0 12px;
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+
+  .hero .hero-end { display: none; }
+
+  .hero-paths {
+    grid-row: 2;
+    position: relative;
+    z-index: 2;
+    margin: 14px 0 4px;
   }
 }
 
