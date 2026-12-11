@@ -25,7 +25,8 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="preload" as="image" type="image/avif" href="/assets/hero/02-nations-800.avif" imagesrcset="/assets/hero/02-nations-800.avif 800w, /assets/hero/02-nations-1280.avif 1280w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/hero/hero-baptism-poster-720.jpg" media="(max-width: 600px)" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/hero/hero-baptism-poster.jpg" media="(min-width: 601px)" fetchpriority="high">
     <link rel="stylesheet" href="/assets/css/fonts.css">
     <link rel="stylesheet" href="/assets/css/home.css">
     <link rel="stylesheet" href="/assets/css/lang-picker.css">
@@ -96,11 +97,81 @@
         </header>
 
                 <section class="hero" aria-label="Formando trabalhadores da colheita para as nações">
-          <picture class="hero-still">
-            <source type="image/avif" srcset="/assets/hero/02-nations-800.avif 800w, /assets/hero/02-nations-1280.avif 1280w" sizes="100vw">
-            <source type="image/webp" srcset="/assets/hero/02-nations-800.webp 800w, /assets/hero/02-nations-1280.webp 1280w" sizes="100vw">
-            <img src="/assets/hero/02-nations-1280.webp" width="1280" height="720" alt="Um salão de convenções cheio de crentes com bandeiras nacionais, muitas nações numa só reunião" fetchpriority="high" decoding="async">
-          </picture>
+          <div class="hero-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="/assets/hero/hero-baptism-poster-720.jpg">
+              <img class="hero-poster" src="/assets/hero/hero-baptism-poster.jpg" alt="" width="1920" height="1080" decoding="async" fetchpriority="high">
+            </picture>
+            <picture class="hero-still">
+              <img width="1280" height="720" alt="" decoding="async" data-src="/assets/hero/02-nations-1280.webp" data-avif="/assets/hero/02-nations-800.avif 800w, /assets/hero/02-nations-1280.avif 1280w" data-webp="/assets/hero/02-nations-800.webp 800w, /assets/hero/02-nations-1280.webp 1280w">
+            </picture>
+            <video class="hero-reel" autoplay muted loop playsinline preload="metadata" poster="/assets/hero/hero-baptism-poster.jpg" width="1920" height="1080" aria-hidden="true"></video>
+            <script>
+              (function () {
+                var video = document.currentScript.previousElementSibling;
+                if (!video || video.tagName !== "VIDEO") return;
+                var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+                var phone = window.matchMedia("(max-width: 600px)");
+                var quiet = false;
+                if (phone.matches) video.poster = "/assets/hero/hero-baptism-poster-720.jpg";
+                var showPhoto = function () {
+                  if (quiet) return;
+                  video.hidden = true;
+                  var poster = video.parentElement.querySelector(".hero-poster");
+                  if (poster) poster.hidden = true;
+                  var img = video.parentElement.querySelector(".hero-still img");
+                  if (!img || img.getAttribute("src")) return;
+                  var picture = img.parentElement;
+                  var avif = document.createElement("source");
+                  avif.type = "image/avif";
+                  avif.sizes = "100vw";
+                  avif.srcset = img.dataset.avif;
+                  var webp = document.createElement("source");
+                  webp.type = "image/webp";
+                  webp.sizes = "100vw";
+                  webp.srcset = img.dataset.webp;
+                  picture.insertBefore(avif, img);
+                  picture.insertBefore(webp, img);
+                  img.src = img.dataset.src;
+                };
+                var begin = function () {
+                  if (reduce.matches || quiet) return;
+                  var files = phone.matches
+                    ? [["/assets/hero/hero-baptism-mobile-vertical-720x1280.mp4", "video/mp4"]]
+                    : [["/assets/hero/hero-baptism.webm", "video/webm"], ["/assets/hero/hero-baptism.mp4", "video/mp4"]];
+                  files.forEach(function (file) {
+                    var source = document.createElement("source");
+                    source.src = file[0];
+                    source.type = file[1];
+                    video.appendChild(source);
+                  });
+                  video.autoplay = true;
+                  video.preload = "metadata";
+                  video.load();
+                  var playing = video.play();
+                  if (playing && playing.catch) playing.catch(showPhoto);
+                };
+                if (reduce.matches) {
+                  quiet = true;
+                  video.removeAttribute("autoplay");
+                  video.pause();
+                } else {
+                  var poster = video.parentElement.querySelector(".hero-poster");
+                  if (poster && !poster.complete) poster.addEventListener("load", begin);
+                  else begin();
+                }
+                video.addEventListener("error", showPhoto);
+                if (reduce.addEventListener) reduce.addEventListener("change", function () {
+                  if (!reduce.matches) return;
+                  quiet = true;
+                  video.removeAttribute("autoplay");
+                  video.pause();
+                  video.querySelectorAll("source").forEach(function (source) { source.remove(); });
+                  video.load();
+                });
+              })();
+            </script>
+          </div>
           <div class="hero-shade" aria-hidden="true"></div>
           <div class="content" id="content" aria-labelledby="consortium-name">
             <p class="wordmark" aria-hidden="true">PTC</p>
