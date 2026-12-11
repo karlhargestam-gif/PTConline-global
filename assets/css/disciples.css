@@ -637,6 +637,7 @@
 .dmd-path-card h2 { font-size: var(--size-h2); }
 .dmd-path-card h3 { font-size: var(--size-h3); }
 .dmd-path-card p { max-width: 62ch; margin: 0 0 14px; }
+.dmd-path-card a:not(.button) { color: var(--brand-text); font-weight: 700; }
 .dmd-aside .dmd-path-card { margin-top: 0; }
 
 .mdmd-legend {
