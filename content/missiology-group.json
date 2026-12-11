@@ -1,13 +1,13 @@
 {
   "title": {
-    "en": "Go through it as a group",
-    "es": "Háganlo en grupo",
-    "pt": "Façam em grupo"
+    "en": "Start your own school or group with a teacher",
+    "es": "Empiece su propia escuela o grupo con un maestro",
+    "pt": "Comece a sua própria escola ou grupo com um professor"
   },
   "description": {
-    "en": "A leader’s guide for a church cell or a class taking the self-paced Missiology course together. No live class and no login.",
-    "es": "Una guía para quien dirige una célula o una clase que hace junto el curso de Misiología a su ritmo. No hay clase en vivo ni inicio de sesión.",
-    "pt": "Um guia para quem conduz uma célula ou uma turma que faz junto o curso de Missiologia no seu ritmo. Não há aula ao vivo nem login."
+    "en": "A guide for a church, cell, or class whose own leader or teacher runs the self-paced Missiology course. No live class from PTC and no login.",
+    "es": "Una guía para una iglesia, célula o clase cuyo propio líder o maestro dirige el curso de Misiología a su ritmo. No hay clase en vivo del PTC ni inicio de sesión.",
+    "pt": "Um guia para uma igreja, célula ou turma cujo próprio líder ou professor conduz o curso de Missiologia no seu ritmo. Não há aula ao vivo do PTC nem login."
   },
   "kicker": {
     "en": "Leader’s guide",
@@ -15,14 +15,14 @@
     "pt": "Guia para quem conduz"
   },
   "intro": {
-    "en": "A church cell or a class can take the self-paced course together. A leader keeps the meeting. Each person walks the semester on their own device. This page does not keep a group list. There is no account and no dashboard.",
-    "es": "Una célula de la iglesia o una clase puede hacer el curso a su ritmo juntas. Quien dirige sostiene la reunión. Cada persona recorre el semestre en su propio dispositivo. Esta página no guarda una lista del grupo. No hay cuenta ni panel.",
-    "pt": "Uma célula da igreja ou uma turma pode fazer o curso no seu ritmo juntas. Quem conduz sustenta a reunião. Cada pessoa percorre o semestre no próprio dispositivo. Esta página não guarda uma lista do grupo. Não há conta nem painel."
+    "en": "A church, a cell, or a class can run the self-paced course together with its own leader or teacher. Each person walks the semester on their own device. This page does not keep a group list. There is no account and no dashboard.",
+    "es": "Una iglesia, una célula o una clase puede hacer el curso a su ritmo juntas, con su propio líder o maestro. Cada persona recorre el semestre en su propio dispositivo. Esta página no guarda una lista del grupo. No hay cuenta ni panel.",
+    "pt": "Uma igreja, uma célula ou uma turma pode fazer o curso no seu ritmo juntas, com o próprio líder ou professor. Cada pessoa percorre o semestre no próprio dispositivo. Esta página não guarda uma lista do grupo. Não há conta nem painel."
   },
   "honest": {
-    "en": "There is no live class and no teacher on this page.",
-    "es": "No hay una clase en vivo ni un profesor en esta página.",
-    "pt": "Não há uma aula ao vivo nem um professor nesta página."
+    "en": "The leader or teacher is someone in your church, cell, or class. This page does not offer a live class.",
+    "es": "El líder o el maestro es alguien de su iglesia, célula o clase. Esta página no ofrece una clase en vivo.",
+    "pt": "O líder ou o professor é alguém da sua igreja, célula ou turma. Esta página não oferece uma aula ao vivo."
   },
   "orderTitle": {
     "en": "Each meeting",

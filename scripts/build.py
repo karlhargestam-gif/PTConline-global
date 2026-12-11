@@ -763,7 +763,7 @@ class Site:
             return f'<p class="cohort-note">{esc(action)}</p>'
         return f'<p class="cohort-note">{esc(action)} {esc(self.ui["notOnThisPage"][lang])}</p>'
 
-    def render_item(self, item, lang, item_id, block_index, targets):
+    def render_item(self, item, lang, item_id, block_index, targets, skip_cohort_note=False):
         title = item["title"][lang]
         href = item.get("href") or ""
         src = item.get("src") or ""
@@ -798,7 +798,7 @@ class Site:
         else:
             bits.append(esc(title))
             note = ""
-            if item["kind"] in ("assignment", "discussion", "quiz"):
+            if item["kind"] in ("assignment", "discussion", "quiz") and not skip_cohort_note:
                 note = "\n" + self.cohort_item_note(
                     item, lang, self.links_for(item, block_index, targets)
                 )
@@ -863,6 +863,7 @@ class Site:
                     f"{anchor}-item-{n}",
                     index,
                     targets,
+                    course.get("id") == "missiology",
                 )
                 for n, item in enumerate(block["items"])
             )
@@ -916,15 +917,21 @@ class Site:
                 f'<a class="button secondary" href="{href_for(lang, "courses/missiology/group")}">{esc(course["groupLink"][lang])}</a>'
             )
         if course.get("id") == "missiology":
-            parts.append(
-                f'<a class="button secondary" href="{href_for(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a>'
+            group_btn = (
+                f'<a class="button" href="{href_for(lang, "courses/missiology/group")}">{esc(self.tx(course["groupLink"], lang))}</a>'
             )
-            return (
-                self.application_gate(lang)
-                + '\n  <div class="actions">\n    '
-                + "\n    ".join(parts)
-                + "\n  </div>"
+            own = (
+                f'<p class="kicker">{esc(self.tx(course["pathsTitle"], lang))}</p>'
+                f'<p><strong>{esc(self.tx(course["pathOwnTitle"], lang))}</strong></p>'
+                f'<p>{esc(self.tx(course["pathOwn"], lang))}</p>'
+                f'<div class="actions">\n    {parts[0]}\n  </div>'
+                f'<p><strong>{esc(self.tx(course["groupLink"], lang))}</strong></p>'
+                f'<p>{esc(self.tx(course["pathGroup"], lang))}</p>'
+                f'<div class="actions">\n    {group_btn}\n  </div>'
+                f'<p class="hint"><a href="{esc(self.site["moeEnrollUrl"])}" target="_blank" rel="noopener noreferrer">{esc(self.tx(course["canvasSchool"], lang))}</a></p>'
+                f'<p class="hint"><a href="{href_for(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a></p>'
             )
+            return own + "\n  " + self.application_gate(lang)
         if button:
             parts.append(
                 f'<a class="button secondary" href="{esc(button)}" target="_blank" rel="noopener noreferrer">{esc(self.ui["joinCohort"][lang])}</a>'

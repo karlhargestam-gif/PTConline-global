@@ -34,9 +34,34 @@
     "pt": "O curso no seu ritmo dura seis semanas. Cada semana tem a gravação da aula, a leitura que o programa nomeia, uma verificação curta e uma reflexão. O seu avanço fica neste dispositivo. No fim pode imprimir uma nota de conclusão. Não é crédito acadêmico. É grátis e não há login. Não é uma aula ao vivo."
   },
   "groupLink": {
-    "en": "Go through it as a group",
-    "es": "Háganlo en grupo",
-    "pt": "Façam em grupo"
+    "en": "Start your own school or group with a teacher",
+    "es": "Empiece su propia escuela o grupo con un maestro",
+    "pt": "Comece a sua própria escola ou grupo com um professor"
+  },
+  "pathsTitle": {
+    "en": "Two ways to take this course",
+    "es": "Dos maneras de hacer este curso",
+    "pt": "Duas maneiras de fazer este curso"
+  },
+  "pathOwnTitle": {
+    "en": "On your own",
+    "es": "Por su cuenta",
+    "pt": "Por sua conta"
+  },
+  "pathOwn": {
+    "en": "Self-paced, free, no login. Your progress stays on this device.",
+    "es": "A su ritmo, gratis, sin iniciar sesión. Su avance queda en este dispositivo.",
+    "pt": "No seu ritmo, grátis, sem login. O seu avanço fica neste dispositivo."
+  },
+  "pathGroup": {
+    "en": "A church, a cell, or a class runs it together. Your own leader or teacher uses the guide. Each person tracks their own progress in the semester. There is no account yet, and this is not a live class.",
+    "es": "Una iglesia, una célula o una clase lo hace junta. Su propio líder o maestro usa la guía. Cada persona sigue su propio avance en el semestre. Todavía no hay cuenta, y esto no es una clase en vivo.",
+    "pt": "Uma igreja, uma célula ou uma turma faz junto. O seu próprio líder ou professor usa o guia. Cada pessoa acompanha o próprio avanço no semestre. Ainda não há conta, e isto não é uma aula ao vivo."
+  },
+  "canvasSchool": {
+    "en": "Enroll in a Mission One Eleven school (Canvas)",
+    "es": "Inscríbase en una escuela de Mission One Eleven (Canvas)",
+    "pt": "Inscreva-se numa escola da Mission One Eleven (Canvas)"
   },
   "blocks": [
     {
