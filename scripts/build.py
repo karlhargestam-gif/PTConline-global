@@ -1964,7 +1964,7 @@ class Site:
             )
         if kind == "cta":
             return (
-                '<p class="dmd-cta"><a class="button" href="#coach">'
+                '<p class="dmd-cta"><a class="button" href="/ecq/">'
                 f'{esc(self.tx(block["button"], lang))}</a></p>'
             )
         raise SystemExit(f"unknown disciples block {kind}")
@@ -2107,7 +2107,7 @@ class Site:
                 f'<h1>{esc(self.tx(data["headline"], lang))}</h1>'
                 '<div class="dmd-actions">'
                 f'<a class="button" href="{esc(cq["href"])}">{esc(self.tx(cq["text"], lang))}</a>'
-                f'<a class="button dmd-button-outline" href="#coach">{esc(self.tx(visit_heading, lang))}</a>'
+                f'<a class="button dmd-button-outline" href="/ecq/">{esc(self.tx(visit_heading, lang))}</a>'
                 "</div>"
                 f'<p class="dmd-hero-credit">{esc(self.tx(data["heroCredit"], lang))}</p>'
                 "</div>"
@@ -2218,13 +2218,12 @@ class Site:
 
             def steps(items):
                 lis = []
-                apply_href = href_for(lang, "apply")
                 for item in items:
                     if item.get("visit"):
                         body = link_phrase(
                             self.tx(item["text"], lang),
                             self.tx(data["coach"]["link"], lang),
-                            apply_href,
+                            "/ecq/",
                         )
                     else:
                         body = text(item["text"])
@@ -2249,7 +2248,7 @@ class Site:
                 f'<li class="mdmd-go">{n}</li>' if n > 6 else f"<li>{n}</li>"
                 for n in range(1, 13)
             )
-            visit_href = href_for(lang, "apply")
+            visit_href = "/ecq/"
             dmd_href = href_for(lang, "disciples-making-disciples")
             courses_href = href_for(lang, "courses")
             missiology_href = href_for(lang, "courses/missiology")
@@ -2268,7 +2267,7 @@ class Site:
                 '<div class="dmd-actions">'
                 f'<a class="button" href="{esc(href_for(lang, "start-a-mission-school"))}">{text(data["startSchool"])}</a>'
                 f'<a class="button" href="{esc(search)}"{anchor_attrs(search)}>{text(data["findGroup"])}</a>'
-                f'<a class="button dmd-button-outline" href="#coach">{text(data["askCoach"])}</a>'
+                f'<a class="button dmd-button-outline" href="/ecq/">{text(data["askCoach"])}</a>'
                 "</div>"
                 f'<p class="dmd-hero-credit">{text(data["heroCredit"])}</p>'
                 "</div>"
