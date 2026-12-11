@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/sandbox/missiology",
+      "destination": "/courses/missiology/semester",
+      "permanent": true
+    },
+    {
+      "source": "/sandbox/missiology/",
+      "destination": "/courses/missiology/semester",
+      "permanent": true
+    },
+    {
       "source": "/:path(.*)",
       "has": [{ "type": "host", "value": "www.ptconline.global" }],
       "destination": "https://ptconline.global/:path",

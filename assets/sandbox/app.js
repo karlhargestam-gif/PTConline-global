@@ -187,6 +187,17 @@
     return { week: week.n, step: step, title: tx(week.title) };
   }
 
+  function bookLink() {
+    var book = window.MOE_COURSE.preread;
+    if (!book.href) return '<span class="link-pending">' + esc(t().preLink) + "</span>";
+    var primary = '<a class="book-primary" href="' + esc(book.href) + '" target="_blank" rel="noopener noreferrer">' + esc(t().preLink) + "</a>";
+    var secondary = "";
+    if (book.paperback) {
+      secondary = '<a class="book-secondary" href="' + esc(book.paperback) + '" target="_blank" rel="noopener noreferrer">' + esc(t().prePaperback) + "</a>";
+    }
+    return '<span class="book-links">' + primary + secondary + "</span>";
+  }
+
   function bookCard() {
     var book = window.MOE_COURSE.preread;
     var done = !!state.preread;
@@ -200,7 +211,7 @@
       '<p class="book-author">' + esc(book.author) + "</p>" +
       "<p>" + esc(book.publisher) + " · ISBN " + esc(book.isbn) + " · " + esc(book.date) + "</p>" +
       "<p>" + esc(t().preNote) + "</p>" +
-      '<p class="link-pending">' + esc(t().preLink) + "</p>" +
+      bookLink() +
       action +
       "</article>"
     );
@@ -381,7 +392,7 @@
         if (item.href) return "<li><a href=\"" + esc(item.href) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + esc(tx(item)) + "</a></li>";
         return "<li>" + esc(tx(item)) + " — " + esc(t().notPosted) + "</li>";
       }).join("");
-      body = (week.n === 1 ? '<p class="pre-reminder">' + esc(t().preIfYet) + " <strong>" + esc(window.MOE_COURSE.preread.title) + "</strong>, " + esc(window.MOE_COURSE.preread.author) + '. <span class="link-pending">' + esc(t().preLink) + "</span></p>" : "") +
+      body = (week.n === 1 ? '<p class="pre-reminder">' + esc(t().preIfYet) + " <strong>" + esc(window.MOE_COURSE.preread.title) + "</strong>, " + esc(window.MOE_COURSE.preread.author) + ". " + bookLink() + "</p>" : "") +
         "<ul class=\"file-list\">" + reads + extras + "</ul>";
     } else if (step === "reflect") {
       body = '<label for="journal">' + esc(t().journalLabel) + "</label>" +
