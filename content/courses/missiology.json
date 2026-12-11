@@ -28,6 +28,16 @@
     "es": "Recorra el semestre",
     "pt": "Percorra o semestre"
   },
+  "selfPacedExplain": {
+    "en": "The self-paced course is six weeks. Each week has the class recording, the reading the syllabus names, a short check, and a reflection. Your progress stays on this device. At the end you can print a completion note. It is not academic credit. It is free, and there is no login. This is not a live class.",
+    "es": "El curso a su ritmo dura seis semanas. Cada semana tiene la grabación de la clase, la lectura que nombra el programa, una comprobación breve y una reflexión. Su avance queda en este dispositivo. Al final puede imprimir una nota de finalización. No es crédito académico. Es gratis y no hay que iniciar sesión. No es una clase en vivo.",
+    "pt": "O curso no seu ritmo dura seis semanas. Cada semana tem a gravação da aula, a leitura que o programa nomeia, uma verificação curta e uma reflexão. O seu avanço fica neste dispositivo. No fim pode imprimir uma nota de conclusão. Não é crédito acadêmico. É grátis e não há login. Não é uma aula ao vivo."
+  },
+  "groupLink": {
+    "en": "Go through it as a group",
+    "es": "Háganlo en grupo",
+    "pt": "Façam em grupo"
+  },
   "blocks": [
     {
       "title": {

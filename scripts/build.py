@@ -906,12 +906,24 @@ class Site:
         button, code, course_href = self.canvas_target(course)
         start = self.start_anchor(course)
         start_href = f"#{start}" if start else href_for(lang, "enroll")
+        if course.get("id") == "missiology":
+            start_href = "/courses/missiology/semester/"
         parts = [
             f'<a class="button" href="{esc(start_href)}">{esc(self.ui["startCourse"][lang])}</a>'
         ]
-        if course.get("semesterLink"):
+        if course.get("groupLink"):
             parts.append(
-                f'<a class="button secondary" href="/courses/missiology/semester/">{esc(course["semesterLink"][lang])}</a>'
+                f'<a class="button secondary" href="{href_for(lang, "courses/missiology/group")}">{esc(course["groupLink"][lang])}</a>'
+            )
+        if course.get("id") == "missiology":
+            parts.append(
+                f'<a class="button secondary" href="{href_for(lang, "enroll")}">{esc(self.ui["howEnroll"][lang])}</a>'
+            )
+            return (
+                self.application_gate(lang)
+                + '\n  <div class="actions">\n    '
+                + "\n    ".join(parts)
+                + "\n  </div>"
             )
         if button:
             parts.append(
@@ -1024,7 +1036,7 @@ class Site:
     <div><dt>{esc(self.ui["language"][lang])}</dt><dd>{esc(course["teachingLanguage"][lang])}</dd></div>
     <div><dt>{esc(self.ui["level"][lang])}</dt><dd>{esc(course["level"][lang])}</dd></div>{self.credit_meta(course, lang)}
   </dl>
-  <p class="open-course-lead">{esc(self.ui["openCourseLead"][lang])}</p>
+  <p class="open-course-lead">{esc(self.tx(course["selfPacedExplain"], lang) if course.get("selfPacedExplain") else self.ui["openCourseLead"][lang])}</p>
   {self.course_actions(course, lang)}
 </header>
 <div class="course">
@@ -2068,7 +2080,7 @@ class Site:
             self.emit(self.out_path(lang, route), page)
 
     def sitemap(self):
-        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "ecq", "courses/missiology/semester"]
+        routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "ecq", "courses/missiology/semester", "courses/missiology/group"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
         english_only = {"resources/short-hand-gospel", "resources/gods-story", "ecq", "courses/missiology/semester"}
         urls = []
@@ -2340,6 +2352,56 @@ class Site:
         )
         self.emit(self.out_path("en", route), html_page)
 
+    def render_missiology_group(self):
+        data = json.loads((ROOT / "content/missiology-group.json").read_text(encoding="utf-8"))
+        route = "courses/missiology/group"
+        for lang in LANGS:
+            def text(node, lang=lang):
+                return esc(self.tx(node, lang))
+
+            order = "".join(f"<li>{text(item)}</li>" for item in data["order"])
+            weeks = []
+            for week in data["weeks"]:
+                readings = self.tx(week["readings"], lang)
+                topic = self.tx(week["topic"], lang)
+                q1 = esc(self.tx(data["q1"], lang).replace("{topic}", topic))
+                q2 = esc(self.tx(data["q2"], lang).replace("{readings}", readings))
+                q3 = text(data["q3"])
+                weeks.append(
+                    "<section>"
+                    f'<h3>{esc(self.ui["week"][lang])} {week["n"]}: {text(week["title"])}</h3>'
+                    "<ol>"
+                    f"<li>{q1}</li><li>{q2}</li><li>{q3}</li>"
+                    "</ol></section>"
+                )
+            body = (
+                '<header class="masthead">'
+                f'<p class="kicker">{text(data["kicker"])}</p>'
+                f'<h1>{text(data["title"])}</h1>'
+                f'<p class="lead">{text(data["intro"])}</p>'
+                f'<p>{text(data["honest"])}</p>'
+                "</header>"
+                '<article class="prose">'
+                f'<h2>{text(data["orderTitle"])}</h2>'
+                f"<ol>{order}</ol>"
+                f'<h2>{text(data["weeksTitle"])}</h2>'
+                + "".join(weeks)
+                + f'<p>{text(data["member"])} <a href="/courses/missiology/semester/">{text(data["memberLink"])}</a></p>'
+                "</article>"
+            )
+            self.emit(
+                self.out_path(lang, route),
+                self.document(
+                    lang,
+                    route,
+                    self.tx(data["title"], lang),
+                    self.tx(data["description"], lang),
+                    body,
+                    self.jsonld("page", lang, route, self.tx(data["title"], lang), self.tx(data["description"], lang)),
+                    "course-page",
+                ),
+            )
+
     def build(self):
         for course in self.courses:
             for lang in LANGS:
@@ -2356,6 +2418,7 @@ class Site:
         self.render_gods_story()
         self.render_disciples()
         self.render_mission()
+        self.render_missiology_group()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")
