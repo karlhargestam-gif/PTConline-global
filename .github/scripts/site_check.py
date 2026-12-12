@@ -14,6 +14,8 @@ Fails the build when a change would ship:
   - body text, headings, or section spacing off the shared type scale
   - visible text that does not match the baseline, aside from whitespace
   - an application page that claims the office received mail for a dry-run or test
+  - a translated page missing a language alternate or x-default
+  - a language suggestion that navigates on its own
 
 Usage: python3 site_check.py --host www.example.com [--root .] [--max-page-kb 1024]
 External links are not fetched (keeps CI fast and deterministic).
@@ -964,6 +966,137 @@ def polish_problems(root):
     return problems
 
 
+def norm_url(url):
+    parts = urlsplit(url)
+    path = parts.path or "/"
+    if path != "/" and path.endswith("/"):
+        path = path[:-1]
+    return (parts.scheme.lower(), (parts.hostname or "").lower(), path, parts.query)
+
+
+def hreflang_problems(root, host):
+    """Every translated page lists each existing language, itself, and x-default as English."""
+    menu = ("en", "es", "pt", "fil", "ceb", "vi", "id")
+    prefixes = set(menu) - {"en"}
+    pages = {}
+
+    class AltParser(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.lang = ""
+            self.canon = ""
+            self.alts = []
+
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "html":
+                self.lang = (a.get("lang") or "").lower()
+            elif tag == "link":
+                rel = (a.get("rel") or "").lower().split()
+                if "canonical" in rel and a.get("href") and not self.canon:
+                    self.canon = a["href"]
+                if "alternate" in rel and a.get("hreflang") and a.get("href"):
+                    self.alts.append((a["hreflang"].lower(), a["href"]))
+
+    def route_of(rel):
+        path = rel[:-len("index.html")] if rel.endswith("index.html") else rel
+        parts = [part for part in path.split("/") if part]
+        lang = "en"
+        if parts and parts[0] in prefixes:
+            lang = parts[0]
+            parts = parts[1:]
+        return lang, "/".join(parts)
+
+    groups = {}
+    for page in html_files(root):
+        rel = os.path.relpath(page, root)
+        parser = AltParser()
+        with open(page, encoding="utf-8", errors="replace") as fh:
+            parser.feed(fh.read())
+        pages[rel] = parser
+        lang, route = route_of(rel.replace(os.sep, "/"))
+        groups.setdefault(route, {})[lang] = rel
+
+    by_canon = {}
+    for rel, parser in pages.items():
+        if parser.canon:
+            by_canon[norm_url(parser.canon)] = rel
+
+    problems = []
+    for rel, parser in pages.items():
+        hrefs = {}
+        for lang, href in parser.alts:
+            hrefs[lang] = href
+        rel_key = rel.replace(os.sep, "/")
+        lang, route = route_of(rel_key)
+        if "x-default" not in hrefs:
+            problems.append(f"{rel_key}: missing hreflang x-default")
+        elif "en" not in hrefs or norm_url(hrefs["x-default"]) != norm_url(hrefs["en"]):
+            problems.append(f"{rel_key}: hreflang x-default must match the English alternate")
+        expected = set(groups.get(route, {}))
+        if rel_key == "courses/missiology/semester/index.html":
+            expected = set(menu)
+        missing = expected - set(hrefs)
+        if missing:
+            problems.append(f"{rel_key}: hreflang missing {', '.join(sorted(missing))}")
+        self_lang = parser.lang or lang
+        self_href = hrefs.get(self_lang)
+        if parser.canon and self_href and norm_url(self_href) != norm_url(parser.canon):
+            problems.append(f"{rel_key}: hreflang {self_lang} does not match its canonical")
+        for code, href in hrefs.items():
+            if code == "x-default":
+                continue
+            parts = urlsplit(href)
+            if parts.hostname and parts.hostname not in (host, "www." + host):
+                problems.append(f"{rel_key}: hreflang {code} is off-host ({href})")
+            target = by_canon.get(norm_url(href)) or by_canon.get(norm_url(href.split("?", 1)[0]))
+            if not target:
+                problems.append(f"{rel_key}: hreflang {code} has no page ({href})")
+                continue
+            back = dict(pages[target].alts).get(self_lang)
+            if not back:
+                problems.append(f"{rel_key}: {target} does not link back with hreflang {self_lang}")
+            elif norm_url(back) != norm_url(parser.canon) and norm_url(back.split("?", 1)[0]) != norm_url(parser.canon):
+                problems.append(f"{rel_key}: hreflang return for {self_lang} is {back}")
+    return problems
+
+
+def suggest_problems(root):
+    """The suggestion is optional and client-side. It must not send anyone to another URL by itself."""
+    problems = []
+    proxy = os.path.join(root, "proxy.js")
+    script = os.path.join(root, "assets", "js", "lang-suggest.js")
+    style = os.path.join(root, "assets", "css", "lang-suggest.css")
+    if not os.path.isfile(proxy):
+        problems.append("proxy.js is missing")
+    else:
+        with open(proxy, encoding="utf-8") as fh:
+            text = fh.read()
+        if re.search(r"Response\.redirect|x-middleware-redirect|status:\s*30[0-9]", text):
+            problems.append("proxy.js must not redirect")
+        if "geolocation" not in text or "next(" not in text:
+            problems.append("proxy.js must read the country and continue")
+    if not os.path.isfile(script) or not os.path.isfile(style):
+        problems.append("language suggestion assets are missing")
+    else:
+        with open(script, encoding="utf-8") as fh:
+            text = fh.read()
+        if re.search(r"location\.(replace|assign)|location\.href\s*=", text):
+            problems.append("lang-suggest.js must not navigate on its own")
+        for code in ("tl", "fil", "ceb"):
+            if code not in text:
+                problems.append(f"lang-suggest.js must map {code}")
+    for page in html_files(root):
+        rel = os.path.relpath(page, root)
+        with open(page, encoding="utf-8", errors="replace") as fh:
+            html = fh.read()
+        if 'src="/assets/js/lang-suggest.js"' not in html:
+            problems.append(f"{rel}: missing language suggestion script")
+        if 'href="/assets/css/lang-suggest.css"' not in html:
+            problems.append(f"{rel}: missing language suggestion style")
+    return problems
+
+
 def check(root, host, max_page_kb):
     errors, warnings = [], []
     root = os.path.abspath(root)
@@ -1062,6 +1195,8 @@ def check(root, host, max_page_kb):
     errors.extend(text_problems(root, pages))
     errors.extend(figure_problems(root, pages))
     errors.extend(polish_problems(root))
+    errors.extend(hreflang_problems(root, host))
+    errors.extend(suggest_problems(root))
     return pages, errors, warnings
 
 

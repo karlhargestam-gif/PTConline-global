@@ -877,6 +877,22 @@ class Site:
             "          </nav>"
         )
 
+    def install_lang_suggest(self, text):
+        """Suggestion bar assets. The bar itself is added in the browser, never as page text."""
+        if 'href="/assets/css/lang-suggest.css"' not in text:
+            text = text.replace(
+                "</head>",
+                '<link rel="stylesheet" href="/assets/css/lang-suggest.css">\n</head>',
+                1,
+            )
+        if 'src="/assets/js/lang-suggest.js"' not in text:
+            text = text.replace(
+                "</body>",
+                '<script src="/assets/js/lang-suggest.js"></script>\n</body>',
+                1,
+            )
+        return text
+
     def document(self, lang, route, title, description, body, jsonld, main_class, english_only=False, og_image=None, og_alt=None, extra_css=""):
         full_title = self.head_title(lang, route, title)
         description = self.meta_description(lang, route, description)
@@ -895,7 +911,7 @@ class Site:
         )
         if extra_css:
             head += f'\n<link rel="stylesheet" href="{esc(extra_css)}">'
-        return (
+        return self.install_lang_suggest(
             f'<!doctype html>\n<html lang="{lang}">\n<head>\n{head}\n</head>\n<body>\n'
             f'<a class="skip-link" href="#main">{esc(self.ui["skip"][lang])}</a>\n'
             f"{self.official_bar(lang, '    ')}\n"
@@ -3146,7 +3162,7 @@ class Site:
         text = self.install_official_bar(text, lang, r'^([ \t]*)<div class="page">', rel)
         text = self.install_hero_affiliation(text, lang, rel)
         text = self.apply_home_seo(text, lang)
-        self.emit(rel, text)
+        self.emit(rel, self.install_lang_suggest(text))
 
     def install_banner(self, text, lang, route, home=False, english_only=False):
         if "lang-picker.css" not in text and "/assets/css/base.css" in text:
@@ -3170,7 +3186,7 @@ class Site:
         rel = "ecq/index.html"
         text = (ROOT / rel).read_text(encoding="utf-8")
         text = self.install_banner(text, "en", "ecq", english_only=True)
-        self.emit(rel, self.ensure_identity(text))
+        self.emit(rel, self.install_lang_suggest(self.ensure_identity(text)))
 
     def patch_submit(self, lang):
         """Submit pages are kept by hand, outside head.tpl. Refresh the shared chrome only."""
@@ -3196,7 +3212,7 @@ class Site:
             count=1,
             flags=re.S,
         )
-        self.emit(rel, self.ensure_identity(text))
+        self.emit(rel, self.install_lang_suggest(self.ensure_identity(text)))
 
     def patch_semester(self):
         rel = "courses/missiology/semester/index.html"
@@ -3251,7 +3267,7 @@ class Site:
                 '<script type="application/ld+json">' + json.dumps(crumbs, ensure_ascii=False) + "</script>\n"
             )
             text = text.replace("</head>", extra + "</head>", 1)
-        self.emit(rel, text)
+        self.emit(rel, self.install_lang_suggest(text))
 
     def gospel_cards(self, data, steps, group, pause_after=(), closing=()):
         pause_after = set(pause_after or ())

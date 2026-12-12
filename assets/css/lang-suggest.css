@@ -1,0 +1,54 @@
+/* Fixed suggestion. It sits out of the document flow, so the page does not shift. */
+.lang-suggest {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: #332d26;
+  color: #f6f3ee;
+  border-top: 4px solid #d42a1b;
+  box-shadow: 0 -8px 24px rgba(51, 45, 38, 0.16);
+  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.lang-suggest a {
+  color: #f6f3ee;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.lang-suggest button {
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #f6f3ee;
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lang-suggest a:focus-visible,
+.lang-suggest button:focus-visible {
+  outline: 2px solid #f6f3ee;
+  outline-offset: 3px;
+}
+
+@media print {
+  .lang-suggest { display: none; }
+}
