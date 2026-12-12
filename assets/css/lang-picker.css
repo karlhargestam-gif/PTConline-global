@@ -122,7 +122,9 @@
 
 @media (max-width: 599px) {
   .site-banner {
+    flex-wrap: wrap;
     gap: 8px;
+    row-gap: 4px;
     width: 100%;
     max-width: 100%;
     min-width: 0;
@@ -131,17 +133,18 @@
   .nav-toggle,
   .give-button { flex-shrink: 0; }
   .banner-brand {
-    flex: 1 1 0;
+    flex: 1 1 100%;
     min-width: 0;
-    overflow: hidden;
+    overflow: visible;
   }
   .banner-name {
     display: block;
     min-width: 0;
     max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    overflow: visible;
+    text-overflow: unset;
+    white-space: normal;
+    line-height: 1.15;
   }
   .lang-picker-button {
     gap: 6px;
