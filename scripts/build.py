@@ -1932,6 +1932,20 @@ class Site:
             "</figure>"
         )
 
+    def dmd_timeline(self, data, lang):
+        items = data.get("timeline") or []
+        if not items:
+            return ""
+        rows = []
+        for item in items:
+            rows.append(
+                "<li>"
+                f'<span class="dmd-when">{esc(self.tx(item["when"], lang))}</span>'
+                f'<p>{esc(self.tx(item["text"], lang))}</p>'
+                "</li>"
+            )
+        return f'<ol class="dmd-timeline">{"".join(rows)}</ol>'
+
     def dmd_block(self, block, lang, data):
         kind = block["type"]
         if kind == "p":
@@ -2245,7 +2259,8 @@ class Site:
                 + self.dmd_block(stats, lang, data)
                 + "</div>"
                 f'<p class="lead dmd-frame">{esc(self.tx(data["lead"], lang))}</p>'
-                "</section>"
+                + self.dmd_timeline(data, lang)
+                + "</section>"
             )
             card = mission["dmdCard"]
             mission_href = self.published_href(lang, "mission-disciples-making-mission-disciples")
