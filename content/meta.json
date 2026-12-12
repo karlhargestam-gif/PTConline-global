@@ -17,9 +17,9 @@
       "pt": "O PTC é a via de formação e educação do PCG Global Missions. Diplomas: Messenger College. Este site não publica um endereço do PTC."
     },
     "apply": {
-      "en": "Apply to PTC as a college, a country, a school, or a student. PTC training is open worldwide.",
-      "es": "Postule a PTC como universidad, país, escuela o estudiante. La formación de PTC está abierta en todo el mundo.",
-      "pt": "Candidate-se ao PTC como faculdade, país, escola ou estudante. A formação do PTC está aberta no mundo todo."
+      "en": "Apply to PTC as a college, a country, a school, or a student. PTC is a global training portal for pastors, countries, and schools.",
+      "es": "Postule a PTC como universidad, país, escuela o estudiante. PTC es un portal mundial de formación para pastores, países y escuelas.",
+      "pt": "Candidate-se ao PTC como faculdade, país, escola ou estudante. O PTC é um portal mundial de formação para pastores, países e escolas."
     },
     "enroll": {
       "en": "How to study an open course, request a Mission One Eleven certificate, or apply to Messenger College. You do not create an account on ptconline.global.",
@@ -81,6 +81,99 @@
     },
     "courses/practicum": {
       "es": "Práctica en el extranjero: preparación previa al viaje (documentos, vacunas, primeros auxilios, capacitación cultural), evaluación posterior y trabajo final."
+    },
+    "resources/short-hand-gospel": {
+      "en": "The Short-hand Gospel tells God's story from creation to the cross and the resurrection, for people who have not heard of the Bible, sin or Jesus."
+    },
+    "start-a-mission-school": {
+      "en": "The school leader signs up, shares a join link, and students start the course on their own. Partnership of PCG Global Missions and Mission One Eleven.",
+      "es": "El líder de la escuela se inscribe, comparte un enlace y los estudiantes empiezan el curso por su cuenta. Con PCG Global Missions y Mission One Eleven.",
+      "pt": "O líder da escola se inscreve, compartilha um link e os alunos começam o curso por conta própria. Parceria do PCG Global Missions com a Mission One Eleven.",
+      "id": "Pemimpin sekolah mendaftar, membagikan tautan bergabung, dan siswa memulai kursus sendiri. Kerja sama PCG Global Missions dan Mission One Eleven."
+    }
+  },
+  "titles": {
+    "about": {
+      "en": "About the Pentecostal Theological Consortium (PTC)",
+      "es": "Acerca del Consorcio Teológico Pentecostal (PTC)",
+      "pt": "Sobre o Consórcio Teológico Pentecostal (PTC)"
+    },
+    "about/karl-hargestam": {
+      "en": "Karl Hargestam, PCG Global Missions Director",
+      "es": "Karl Hargestam, director de PCG Global Missions",
+      "pt": "Karl Hargestam, diretor do PCG Global Missions"
+    },
+    "contact": {
+      "en": "Contact the Pentecostal Theological Consortium",
+      "es": "Contacto del Consorcio Teológico Pentecostal",
+      "pt": "Contato do Consórcio Teológico Pentecostal"
+    },
+    "apply": {
+      "en": "Apply to the Pentecostal Theological Consortium",
+      "es": "Postule al Consorcio Teológico Pentecostal",
+      "pt": "Candidate-se ao Consórcio Teológico Pentecostal"
+    },
+    "enroll": {
+      "en": "How to enroll in PTC open courses",
+      "es": "Cómo inscribirse en los cursos abiertos de PTC",
+      "pt": "Como se inscrever nos cursos abertos do PTC"
+    },
+    "privacy": {
+      "en": "Privacy policy | Pentecostal Theological Consortium",
+      "es": "Política de privacidad | Consorcio Teológico Pentecostal",
+      "pt": "Política de privacidade | Consórcio Teológico Pentecostal"
+    },
+    "terms": {
+      "en": "Terms of use | Pentecostal Theological Consortium",
+      "es": "Términos de uso | Consorcio Teológico Pentecostal",
+      "pt": "Termos de uso | Consórcio Teológico Pentecostal"
+    },
+    "copyright": {
+      "en": "Copyright notice | Pentecostal Theological Consortium",
+      "es": "Aviso de derechos de autor | Consorcio Teológico Pentecostal",
+      "pt": "Aviso de direitos autorais | Consórcio Teológico Pentecostal"
+    },
+    "courses": {
+      "en": "PTC course catalog | Pentecostal Theological Consortium",
+      "es": "Catálogo de cursos de PTC | Consorcio Teológico Pentecostal",
+      "pt": "Catálogo de cursos do PTC | Consórcio Teológico Pentecostal"
+    },
+    "courses/messenger": {
+      "en": "Messenger College course overviews | Pentecostal Theological Consortium",
+      "es": "Resúmenes de cursos de Messenger College | Consorcio Teológico Pentecostal",
+      "pt": "Resumos dos cursos do Messenger College | Consórcio Teológico Pentecostal"
+    },
+    "courses/acts": {
+      "en": "Book of Acts course | Pentecostal Theological Consortium",
+      "es": "Curso del Libro de los Hechos | Consorcio Teológico Pentecostal",
+      "pt": "Curso do Livro de Atos | Consórcio Teológico Pentecostal"
+    },
+    "courses/level2": {
+      "en": "Level 2 leadership track | Pentecostal Theological Consortium",
+      "es": "Vía de liderazgo de nivel 2 | Consorcio Teológico Pentecostal",
+      "pt": "Trilha de liderança de nível 2 | Consórcio Teológico Pentecostal"
+    },
+    "courses/mentoring": {
+      "en": "Mentoring in Missions | Pentecostal Theological Consortium",
+      "es": "Mentoring in Missions | Consorcio Teológico Pentecostal",
+      "pt": "Mentoring in Missions | Consórcio Teológico Pentecostal"
+    },
+    "submit": {
+      "en": "Submit a course to the Pentecostal Theological Consortium",
+      "es": "Enviar un curso al Consorcio Teológico Pentecostal",
+      "pt": "Enviar um curso ao Consórcio Teológico Pentecostal"
+    },
+    "resources/short-hand-gospel": {
+      "en": "Short-hand Gospel, from creation to the cross"
+    },
+    "start-a-mission-school/join": {
+      "en": "Join your mission school | Pentecostal Theological Consortium",
+      "es": "Únase a su escuela de misión | Consorcio Teológico Pentecostal",
+      "pt": "Entre na sua escola de missão | Consórcio Teológico Pentecostal",
+      "fil": "Sumali sa mission school | Konsorsiyong Teolohiko Pentecostal",
+      "ceb": "Apil sa mission school | Konsorsiyum Teolohikanhong Pentecostal",
+      "vi": "Tham gia mission school | Liên hiệp Thần học Ngũ Tuần",
+      "id": "Bergabung dengan mission school | Konsorsium Teologi Pentakosta"
     }
   }
 }

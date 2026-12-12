@@ -38,6 +38,13 @@ ENGLISH_ONLY_ROUTES = {
     "ecq",
     "courses/missiology/semester",
 }
+# English pages that should link their locale editions in the body, not only in the hidden menu.
+EDITION_LINK_ROUTES = {
+    "courses/missiology",
+    "courses/missiology/group",
+    "start-a-mission-school/register",
+    "start-a-mission-school/join",
+}
 MENU_NAMES = {
     "en": "English",
     "es": "Español",
@@ -394,7 +401,10 @@ class Site:
         self.errors = []
         self.site = load_json(CONTENT / "site.json")
         self.pages = load_json(CONTENT / "pages.json")
-        self.meta = load_json(CONTENT / "meta.json")["routes"]
+        meta_file = load_json(CONTENT / "meta.json")
+        self.meta = meta_file["routes"]
+        self.meta_titles = meta_file.get("titles") or {}
+        self.lastmod = load_json(CONTENT / "lastmod.json")
         self.courses = []
         for path in sorted((CONTENT / "courses").glob("*.json")):
             self.courses.append(load_json(path))
@@ -619,7 +629,7 @@ class Site:
         note_key = "homeFooterNote" if home else "courseFooterNote"
         label_key = "homeFooterLabel" if home else "courseFooterLabel"
         template = self.footer_home_t if home else self.footer_t
-        return fill(
+        block = fill(
             template,
             {
                 "note": esc(self.ui[note_key][lang]),
@@ -636,6 +646,9 @@ class Site:
                 "global_missions": esc(self.ui["globalMissions"][lang]),
             },
         ).rstrip("\n")
+        if home and lang == "en":
+            block = block.replace("        </footer>", self.discovery_nav() + "\n        </footer>", 1)
+        return block
 
     def application_gate(self, lang):
         """PTC's own application. Not a missionary application."""
@@ -686,22 +699,90 @@ class Site:
         )
         return "".join(lines)
 
+    def org_and_website(self):
+        """One organization, named exactly as the site already states it."""
+        host = self.site["host"]
+        name = self.site["name"]["en"]
+        alternate = [
+            "PTC",
+            "PTC Online",
+            "ptconline",
+            self.site["name"]["es"],
+            self.site["name"]["pt"],
+            SITE_SUFFIX["fil"],
+            SITE_SUFFIX["ceb"],
+            SITE_SUFFIX["vi"],
+            SITE_SUFFIX["id"],
+        ]
+        org = {
+            "@type": ["Organization", "EducationalOrganization"],
+            "@id": host + "/#organization",
+            "name": name,
+            "alternateName": alternate,
+            "url": host + "/",
+            "logo": host + "/assets/pcg-flame.png",
+            "parentOrganization": {
+                "@type": "Organization",
+                "@id": "https://www.pcgmission.org/#organization",
+                "name": "Pentecostal Church of God Global Missions",
+                "url": "https://www.pcgmission.org/",
+            },
+        }
+        website = {
+            "@type": "WebSite",
+            "@id": host + "/#website",
+            "name": name,
+            "alternateName": ["PTC Online", "PTC", "ptconline"],
+            "url": host + "/",
+            "publisher": {"@id": host + "/#organization"},
+            "inLanguage": list(MENU_LANGS),
+        }
+        return org, website
+
+    def identity_script(self):
+        org, website = self.org_and_website()
+        data = {"@context": "https://schema.org", "@graph": [org, website]}
+        return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+
+    def ensure_identity(self, text):
+        if '"@type": "WebSite"' in text:
+            return text
+        return text.replace("</head>", self.identity_script() + "\n</head>", 1)
+
+    def head_title(self, lang, route, title):
+        custom = self.meta_titles.get(route, {}).get(lang)
+        if custom:
+            return custom
+        suffix = SITE_SUFFIX[lang]
+        if title.endswith(suffix):
+            return title
+        return f"{title} | {suffix}"
+
     def jsonld(self, kind, lang, route, title, description, extra=None):
         url = canonical_for(self.site, lang, route)
+        org, website = self.org_and_website()
+        seo_title = self.head_title(lang, route, title)
+        seo_desc = self.meta_description(lang, route, description)
         if kind == "course":
-            data = extra
+            page = dict(extra)
+            page.pop("@context", None)
+            graph = [org, website, page]
         else:
-            data = {
-                "@context": "https://schema.org",
-                "@type": "WebPage",
-                "@id": url + "#webpage",
-                "url": url,
-                "name": title,
-                "description": description,
-                "inLanguage": lang,
-                "isPartOf": {"@id": self.site["host"] + "/#website"},
-                "publisher": {"@id": self.site["host"] + "/#organization"},
-            }
+            graph = [
+                org,
+                website,
+                {
+                    "@type": "WebPage",
+                    "@id": url + "#webpage",
+                    "url": url,
+                    "name": seo_title,
+                    "description": seo_desc,
+                    "inLanguage": lang,
+                    "isPartOf": {"@id": self.site["host"] + "/#website"},
+                    "publisher": {"@id": self.site["host"] + "/#organization"},
+                },
+            ]
+        data = {"@context": "https://schema.org", "@graph": graph}
         out = '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
         crumbs = self.breadcrumbs(lang, route, title)
         if crumbs:
@@ -746,8 +827,46 @@ class Site:
         """Search snippet for the head tags. Visible text keeps the full description."""
         return self.meta.get(route, {}).get(lang) or description
 
+    def search_blurb(self, lead, extra):
+        """Join two existing sentences when they fit a search snippet."""
+        both = f"{lead} {extra}".strip()
+        if len(both) <= 160:
+            return both
+        return lead
+
+    def edition_nav(self, lang, route):
+        """Visible links to locale pages the language menu keeps hidden until clicked."""
+        if lang != "en" or route not in EDITION_LINK_ROUTES:
+            return ""
+        others = [code for code in self.langs_for(route) if code != "en"]
+        if not others:
+            return ""
+        parts = [
+            f'<a href="{href_for(code, route)}" hreflang="{code}" lang="{code}">{esc(MENU_NAMES[code])}</a>'
+            for code in others
+        ]
+        return f'<nav class="edition-links" aria-label="Other languages"><p>{" · ".join(parts)}</p></nav>'
+
+    def discovery_nav(self):
+        """Crawlable links to the locale pages Search Console has not seen."""
+        links = [
+            ('/vi/courses/missiology/', "vi", "Missiology về các nhóm người chưa được tiếp cận"),
+            ('/vi/courses/missiology/group/', "vi", "Bắt đầu trường hoặc nhóm riêng với một giáo viên"),
+            ('/es/start-a-mission-school/register/', "es", "Empiece su escuela de misión"),
+            ('/ceb/start-a-mission-school/join/', "ceb", "Apil sa inyong eskwelahan"),
+        ]
+        items = "\n".join(
+            f'            <a href="{href}" hreflang="{code}" lang="{code}">{esc(label)}</a>'
+            for href, code, label in links
+        )
+        return (
+            '          <nav class="footer-links" aria-label="Other languages">\n'
+            f"{items}\n"
+            "          </nav>"
+        )
+
     def document(self, lang, route, title, description, body, jsonld, main_class, english_only=False, og_image=None, og_alt=None, extra_css=""):
-        full_title = title if title.endswith(SITE_SUFFIX[lang]) else f"{title} | {SITE_SUFFIX[lang]}"
+        full_title = self.head_title(lang, route, title)
         description = self.meta_description(lang, route, description)
         head = fill(
             self.head,
@@ -1247,6 +1366,7 @@ class Site:
   <p class="open-course-lead">{esc(self.tx(course["selfPacedExplain"], lang) if course.get("selfPacedExplain") else self.ui["openCourseLead"][lang])}</p>
   {self.course_actions(course, lang)}
 </header>
+{self.edition_nav(lang, route)}
 <div class="course">
 {nav}
 {blocks}
@@ -1482,16 +1602,21 @@ class Site:
         if page.get("schema") == "person":
             url = canonical_for(self.site, lang, page_id)
             person = self.person_node(description)
+            org, website = self.org_and_website()
+            seo_title = self.head_title(lang, page_id, title)
+            seo_desc = self.meta_description(lang, page_id, description)
             data = {
                 "@context": "https://schema.org",
                 "@graph": [
+                    org,
+                    website,
                     person,
                     {
                         "@type": "ProfilePage",
                         "@id": url + "#webpage",
                         "url": url,
-                        "name": title,
-                        "description": description,
+                        "name": seo_title,
+                        "description": seo_desc,
                         "inLanguage": lang,
                         "isPartOf": {"@id": self.site["host"] + "/#website"},
                         "mainEntity": {"@id": person["@id"]},
@@ -2473,9 +2598,9 @@ class Site:
                     lang,
                     route,
                     text["title"],
-                    text["lead"],
+                    self.search_blurb(text["lead"], text["partnership"]),
                     self.with_figure("courses/missiology", body, provider="moe"),
-                    self.jsonld("page", lang, route, text["title"], text["lead"]),
+                    self.jsonld("page", lang, route, text["title"], self.search_blurb(text["lead"], text["partnership"])),
                     "course-page",
                 ),
             )
@@ -2694,6 +2819,7 @@ class Site:
                 for key, label in courses
             )
             register = f'''<header class="masthead"><p class="kicker">PCG Global Missions</p><h1>{esc(text["title"])}</h1><p class="lead">{esc(text["lead"])}</p><p>{esc(text["partnership"])}</p></header>
+{self.edition_nav(lang, "start-a-mission-school/register")}
 <article class="prose catalog">
 <form id="cohort-register" class="submit-form" action="/api/cohort" method="post" data-lang="{lang}" data-failed="{esc(text["failed"])}">
 <p class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
@@ -2739,6 +2865,7 @@ class Site:
                 ),
             )
             join = f'''<header class="masthead"><p class="kicker">PCG Global Missions</p><h1>{esc(text["joinTitle"])}</h1><p class="lead">{esc(text["joinLead"])}</p><p>{esc(text["partnership"])}</p></header>
+{self.edition_nav(lang, "start-a-mission-school/join")}
 <article class="prose catalog">
 <p id="cohort-invalid" hidden>{esc(text["invalid"])}</p>
 <form id="cohort-join" class="submit-form" action="/api/cohort" method="post" data-lang="{lang}" data-failed="{esc(text["failed"])}" data-test-name="{esc(text["testName"])}">
@@ -2763,9 +2890,9 @@ class Site:
                     lang,
                     "start-a-mission-school/join",
                     text["joinTitle"],
-                    text["joinLead"],
+                    self.search_blurb(text["joinLead"], text["partnership"]),
                     join,
-                    self.jsonld("page", lang, "start-a-mission-school/join", text["joinTitle"], text["joinLead"]),
+                    self.jsonld("page", lang, "start-a-mission-school/join", text["joinTitle"], self.search_blurb(text["joinLead"], text["partnership"])),
                     "course-page",
                 ),
             )
@@ -2796,8 +2923,77 @@ class Site:
                     )
                 alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{canonical_for(self.site, "en", route)}"/>'
                 urls.append(
-                    f"  <url><loc>{loc}</loc><lastmod>{LASTMOD}</lastmod>{alternates}</url>"
+                    f"  <url><loc>{loc}</loc><lastmod>{self.lastmod_for(route)}</lastmod>{alternates}</url>"
                 )
+        xml = (
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+            + "\n".join(urls)
+            + "\n</urlset>\n"
+        )
+        self.emit("sitemap.xml", xml)
+
+    def lastmod_for(self, route):
+        """Content-modified date for this route, not the deploy date."""
+        found = self.lastmod.get(route)
+        if not found:
+            raise SystemExit(f"sitemap lastmod missing for {route}")
+        return found
+
+    def home_jsonld(self, lang, title, description):
+        org, website = self.org_and_website()
+        url = canonical_for(self.site, lang, "")
+        page = {
+            "@type": "WebPage",
+            "@id": url + "#webpage",
+            "url": url,
+            "name": title,
+            "description": description,
+            "inLanguage": lang,
+            "isPartOf": {"@id": self.site["host"] + "/#website"},
+            "publisher": {"@id": self.site["host"] + "/#organization"},
+            "about": {"@id": self.site["host"] + "/#organization"},
+        }
+        data = {"@context": "https://schema.org", "@graph": [org, website, page]}
+        return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+
+    def apply_home_seo(self, text, lang):
+        seo = self.site["homeSeo"]
+        title = seo["title"][lang]
+        description = seo["description"][lang]
+        heading = seo["h1"][lang]
+        text = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", text, count=1, flags=re.S)
+        for attr in ('property="og:title"', 'name="twitter:title"'):
+            text = re.sub(rf'(<meta {attr} content=")[^"]*"', rf'\1{esc(title)}"', text, count=1)
+        for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+            text = re.sub(rf'(<meta {attr} content=")[^"]*"', rf'\1{esc(description)}"', text, count=1)
+        text = re.sub(
+            r'(<h1 id="consortium-name">).*?(</h1>)',
+            rf'\1{esc(heading)}\2',
+            text,
+            count=1,
+            flags=re.S,
+        )
+        canon = canonical_for(self.site, lang, "")
+        text = re.sub(r'(<link rel="canonical" href=")[^"]*"', rf'\1{canon}"', text, count=1)
+        text = re.sub(r'(<meta property="og:url" content=")[^"]*"', rf'\1{canon}"', text, count=1)
+        script = self.home_jsonld(lang, title, description)
+        text = re.sub(
+            r'<script type="application/ld\+json">.*?</script>',
+            script,
+            text,
+            count=1,
+            flags=re.S,
+        )
+
+        def add_keywords(match):
+            content = match.group(1)
+            if "PTC Online" in content:
+                return match.group(0)
+            return f'<meta name="keywords" content="PTC Online, ptconline, {content}"'
+
+        text = re.sub(r'<meta name="keywords" content="([^"]*)"', add_keywords, text, count=1)
+        return text
         xml = (
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -2922,6 +3118,7 @@ class Site:
         )
         text = self.install_official_bar(text, lang, r'^([ \t]*)<div class="page">', rel)
         text = self.install_hero_affiliation(text, lang, rel)
+        text = self.apply_home_seo(text, lang)
         self.emit(rel, text)
 
     def install_banner(self, text, lang, route, home=False, english_only=False):
@@ -2945,7 +3142,8 @@ class Site:
     def patch_ecq(self):
         rel = "ecq/index.html"
         text = (ROOT / rel).read_text(encoding="utf-8")
-        self.emit(rel, self.install_banner(text, "en", "ecq", english_only=True))
+        text = self.install_banner(text, "en", "ecq", english_only=True)
+        self.emit(rel, self.ensure_identity(text))
 
     def patch_submit(self, lang):
         """Submit pages are kept by hand, outside head.tpl. Refresh the shared chrome only."""
@@ -2971,7 +3169,7 @@ class Site:
             count=1,
             flags=re.S,
         )
-        self.emit(rel, text)
+        self.emit(rel, self.ensure_identity(text))
 
     def patch_semester(self):
         rel = "courses/missiology/semester/index.html"
@@ -2988,7 +3186,45 @@ class Site:
                 '<script src="/assets/sandbox/fil-ceb.js"></script>\n<script src="/assets/sandbox/vi-id.js"></script>',
                 1,
             )
-        self.emit(rel, self.install_banner(text, "en", "courses/missiology/semester"))
+        title = "Missiology semester, self-paced | Pentecostal Theological Consortium"
+        description = "Walk the six published weeks of Missiology on this site, self-paced. Your place stays on this device. It is not academic credit."
+        text = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", text, count=1, flags=re.S)
+        for attr in ('property="og:title"', 'name="twitter:title"'):
+            text = re.sub(rf'(<meta {attr} content=")[^"]*"', rf'\1{esc(title)}"', text, count=1)
+        for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+            text = re.sub(rf'(<meta {attr} content=")[^"]*"', rf'\1{esc(description)}"', text, count=1)
+        text = self.install_banner(text, "en", "courses/missiology/semester")
+        text = self.ensure_identity(text)
+        if "BreadcrumbList" not in text:
+            host = self.site["host"]
+            url = canonical_for(self.site, "en", "courses/missiology/semester")
+            page = {
+                "@context": "https://schema.org",
+                "@type": "WebPage",
+                "@id": url + "#webpage",
+                "url": url,
+                "name": title,
+                "description": description,
+                "inLanguage": "en",
+                "isPartOf": {"@id": host + "/#website"},
+                "publisher": {"@id": host + "/#organization"},
+            }
+            crumbs = {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": host + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Courses", "item": canonical_for(self.site, "en", "courses")},
+                    {"@type": "ListItem", "position": 3, "name": "Missiology of Unreached People Groups", "item": canonical_for(self.site, "en", "courses/missiology")},
+                    {"@type": "ListItem", "position": 4, "name": "Missiology semester, self-paced", "item": url},
+                ],
+            }
+            extra = (
+                '<script type="application/ld+json">' + json.dumps(page, ensure_ascii=False) + "</script>\n"
+                '<script type="application/ld+json">' + json.dumps(crumbs, ensure_ascii=False) + "</script>\n"
+            )
+            text = text.replace("</head>", extra + "</head>", 1)
+        self.emit(rel, text)
 
     def gospel_cards(self, data, steps, group, pause_after=(), closing=()):
         pause_after = set(pause_after or ())
@@ -3189,6 +3425,7 @@ class Site:
                 f'<p class="lead">{text(data["intro"])}</p>'
                 f'<p>{text(data["honest"])}</p>'
                 "</header>"
+                f"{self.edition_nav(lang, route)}"
                 '<article class="prose">'
                 f'<h2>{text(data["orderTitle"])}</h2>'
                 f"<ol>{order}</ol>"
@@ -3245,9 +3482,6 @@ class Site:
             raise SystemExit(1)
         if not self.check:
             print(f"Built {len(self.courses)} courses × {len(LANGS)} languages, plus catalog, messenger, prose and home pages.")
-
-
-LASTMOD = "2026-12-11"  # bump when generated pages change
 
 
 def main():
