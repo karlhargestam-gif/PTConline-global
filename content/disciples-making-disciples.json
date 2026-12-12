@@ -15,9 +15,9 @@
     "pt": "Discípulos que fazem discípulos"
   },
   "headline": {
-    "en": "From outreach to baptism: how one church grew from 60 to 8,000",
-    "es": "Del alcance al bautismo: cómo una iglesia creció de 60 a 8.000",
-    "pt": "Do alcance ao batismo: como uma igreja cresceu de 60 para 8.000"
+    "en": "Disciples Making Disciples: from outreach to baptism, how one church grew from 60 to more than 10,000",
+    "es": "Discípulos que hacen discípulos: del alcance al bautismo, cómo una iglesia creció de 60 a más de 10.000",
+    "pt": "Discípulos que fazem discípulos: do alcance ao batismo, como uma igreja cresceu de 60 para mais de 10.000"
   },
   "lead": {
     "en": "Disciples making disciples does not happen only by teaching each other or meeting in groups. It also means going out. The conquest is that outward focus: intentionally going out to reach people. It is one of the outreaches within disciples making disciples, and this is how that happens.",
@@ -30,10 +30,36 @@
     "pt": "Slide de título: Build – Multiply – Scatter, a estratégia de conquista Trio 12, um marco da Ekklesia CDO."
   },
   "heroCredit": {"en": "Ekklesia CDO", "es": "Ekklesia CDO", "pt": "Ekklesia CDO"},
+  "timeline": [
+    {
+      "when": {"en": "2004", "es": "2004", "pt": "2004"},
+      "text": {
+        "en": "Ekklesia began with five to eight people in a rented house in Bonbon, Cagayan de Oro.",
+        "es": "Ekklesia comenzó con cinco a ocho personas en una casa alquilada en Bonbon, Cagayan de Oro.",
+        "pt": "A Ekklesia começou com cinco a oito pessoas numa casa alugada em Bonbon, Cagayan de Oro."
+      }
+    },
+    {
+      "when": {"en": "About 60", "es": "Unos 60", "pt": "Cerca de 60"},
+      "text": {
+        "en": "The group launched the 40-day outreach it calls Trio 12 and grew from 60 to 300 in four months.",
+        "es": "El grupo lanzó el alcance de 40 días que llama Trio 12 y creció de 60 a 300 en cuatro meses.",
+        "pt": "O grupo lançou o alcance de 40 dias que chama de Trio 12 e cresceu de 60 para 300 em quatro meses."
+      }
+    },
+    {
+      "when": {"en": "Today", "es": "Hoy", "pt": "Hoje"},
+      "text": {
+        "en": "More than 10,000 people are in disciple cells or being welcomed and discipled, plus thousands in discipleship and consolidation.",
+        "es": "Más de 10.000 personas están en células de discípulos o están siendo recibidas y discipuladas, además de miles en discipulado y consolidación.",
+        "pt": "Mais de 10.000 pessoas estão em células de discípulos ou estão sendo acolhidas e discipuladas, além de milhares em discipulado e consolidação."
+      }
+    }
+  ],
   "ogAlt": {
-    "en": "Disciples Making Disciples. From outreach to baptism: how one church grew from 60 to 8,000",
-    "es": "Discípulos que hacen discípulos. Del alcance al bautismo: cómo una iglesia creció de 60 a 8.000",
-    "pt": "Discípulos que fazem discípulos. Do alcance ao batismo: como uma igreja cresceu de 60 para 8.000"
+    "en": "Disciples Making Disciples. From outreach to baptism: how one church grew from 60 to more than 10,000",
+    "es": "Discípulos que hacen discípulos. Del alcance al bautismo: cómo una iglesia creció de 60 a más de 10.000",
+    "pt": "Discípulos que fazem discípulos. Do alcance ao batismo: como uma igreja cresceu de 60 para mais de 10.000"
   },
   "toc": [
     {"id": "intro", "label": {"en": "From everywhere to everywhere", "es": "De todas partes a todas partes", "pt": "De todos os lugares para todos os lugares"}},
@@ -77,11 +103,11 @@
         {"type": "stats", "items": [
           {"num": {"en": "2013", "es": "2013", "pt": "2013"}, "label": {"en": "The outreach launched", "es": "Se lanzó el alcance", "pt": "O alcance foi lançado"}},
           {"num": {"en": "60 to 300", "es": "De 60 a 300", "pt": "De 60 a 300"}, "label": {"en": "In four months", "es": "En cuatro meses", "pt": "Em quatro meses"}},
-          {"num": {"en": "2 to 3", "es": "2 a 3", "pt": "2 a 3"}, "label": {"en": "Conquests a year", "es": "Conquistas al año", "pt": "Conquistas por ano"}},
-          {"num": {"en": "8,000", "es": "8.000", "pt": "8.000"}, "label": {"en": "Main church, with 1,000 cell leaders", "es": "Iglesia principal, con 1.000 líderes de célula", "pt": "Igreja principal, com 1.000 líderes de célula"}},
-          {"num": {"en": "3,000", "es": "3.000", "pt": "3.000"}, "label": {"en": "Disciples in the satellite churches", "es": "Discípulos en las iglesias satélite", "pt": "Discípulos nas igrejas satélite"}}
+          {"num": {"en": "2", "es": "2", "pt": "2"}, "label": {"en": "Conquests a year", "es": "Conquistas al año", "pt": "Conquistas por ano"}},
+          {"num": {"en": "10,000+", "es": "10.000+", "pt": "10.000+"}, "label": {"en": "In disciple cells or being welcomed and discipled", "es": "En células de discípulos o siendo recibidos y discipulados", "pt": "Em células de discípulos ou sendo acolhidos e discipulados"}},
+          {"num": {"en": "Thousands", "es": "Miles", "pt": "Milhares"}, "label": {"en": "In discipleship and consolidation", "es": "En discipulado y consolidación", "pt": "Em discipulado e consolidação"}}
         ]},
-        {"type": "p", "text": {"en": "When the group was about 60, Joshua 1:2–6 became the word for a specific work: a clear goal, a defined plan, and a solid strategy. They launched the outreach in 2013. In four months the group grew from 60 to 300. They run a conquest two to three times a year. The main church in Cagayan de Oro is about 8,000 people, with 1,000 cell leaders. Satellite churches serve 3,000 disciples. The booklet also says the work is moving into the United Kingdom and North America.", "es": "Cuando el grupo era de unos 60, Josué 1:2–6 fue la palabra para un trabajo concreto: una meta clara, un plan definido y una estrategia sólida. Lanzaron el alcance en 2013. En cuatro meses el grupo creció de 60 a 300. Hacen una conquista dos o tres veces al año. La iglesia principal en Cagayan de Oro es de unas 8.000 personas, con 1.000 líderes de célula. Las iglesias satélite sirven a 3.000 discípulos. El cuaderno también dice que el trabajo se está extendiendo al Reino Unido y a América del Norte.", "pt": "Quando o grupo era de cerca de 60, Josué 1:2–6 foi a palavra para um trabalho concreto: uma meta clara, um plano definido e uma estratégia sólida. Lançaram o alcance em 2013. Em quatro meses o grupo cresceu de 60 para 300. Fazem uma conquista duas ou três vezes por ano. A igreja principal em Cagayan de Oro tem cerca de 8.000 pessoas, com 1.000 líderes de célula. As igrejas satélite servem 3.000 discípulos. O livreto também diz que o trabalho está indo para o Reino Unido e a América do Norte."}},
+        {"type": "p", "text": {"en": "When the group was about 60, Joshua 1:2–6 became the word for a specific work: a clear goal, a defined plan, and a solid strategy. They launched the outreach in 2013. In four months the group grew from 60 to 300. They run two conquests a year. More than 10,000 people are in disciple cells or being welcomed and discipled, plus thousands in discipleship and consolidation. The booklet also says the work is moving into the United Kingdom and North America.", "es": "Cuando el grupo era de unos 60, Josué 1:2–6 fue la palabra para un trabajo concreto: una meta clara, un plan definido y una estrategia sólida. Lanzaron el alcance en 2013. En cuatro meses el grupo creció de 60 a 300. Hacen dos conquistas al año. Más de 10.000 personas están en células de discípulos o están siendo recibidas y discipuladas, además de miles en discipulado y consolidación. El cuaderno también dice que el trabajo se está extendiendo al Reino Unido y a América del Norte.", "pt": "Quando o grupo era de cerca de 60, Josué 1:2–6 foi a palavra para um trabalho concreto: uma meta clara, um plano definido e uma estratégia sólida. Lançaram o alcance em 2013. Em quatro meses o grupo cresceu de 60 para 300. Fazem duas conquistas por ano. Mais de 10.000 pessoas estão em células de discípulos ou estão sendo acolhidas e discipuladas, além de milhares em discipulado e consolidação. O livreto também diz que o trabalho está indo para o Reino Unido e a América do Norte."}},
         {"type": "link", "href": "/ecq/", "text": {"en": "Read the Ekklesia story on the CQ journey", "es": "Lea la historia de Ekklesia en el recorrido CQ", "pt": "Leia a história da Ekklesia na jornada CQ"}, "note": {"en": "That page is in English.", "es": "Esa página está en inglés.", "pt": "Essa página está em inglês."}}
       ]
     },
