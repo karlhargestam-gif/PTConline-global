@@ -42,17 +42,17 @@
     {
       "when": {"en": "About 60", "es": "Unos 60", "pt": "Cerca de 60"},
       "text": {
-        "en": "the group launched the 40-day outreach it calls Trio 12 and grew from 60 to 300 in four months.",
-        "es": "el grupo lanzó el alcance de 40 días que llama Trio 12 y creció de 60 a 300 en cuatro meses.",
-        "pt": "o grupo lançou o alcance de 40 dias que chama de Trio 12 e cresceu de 60 para 300 em quatro meses."
+        "en": "The group launched the 40-day outreach it calls Trio 12 and grew from 60 to 300 in four months.",
+        "es": "El grupo lanzó el alcance de 40 días que llama Trio 12 y creció de 60 a 300 en cuatro meses.",
+        "pt": "O grupo lançou o alcance de 40 dias que chama de Trio 12 e cresceu de 60 para 300 em quatro meses."
       }
     },
     {
       "when": {"en": "Today", "es": "Hoy", "pt": "Hoje"},
       "text": {
-        "en": "more than 10,000 people are in disciple cells or being welcomed and discipled, plus thousands in discipleship and consolidation.",
-        "es": "más de 10.000 personas están en células de discípulos o están siendo recibidas y discipuladas, además de miles en discipulado y consolidación.",
-        "pt": "mais de 10.000 pessoas estão em células de discípulos ou estão sendo acolhidas e discipuladas, além de milhares em discipulado e consolidação."
+        "en": "More than 10,000 people are in disciple cells or being welcomed and discipled, plus thousands in discipleship and consolidation.",
+        "es": "Más de 10.000 personas están en células de discípulos o están siendo recibidas y discipuladas, además de miles en discipulado y consolidación.",
+        "pt": "Mais de 10.000 pessoas estão em células de discípulos ou estão sendo acolhidas e discipuladas, além de milhares em discipulado e consolidação."
       }
     }
   ],
