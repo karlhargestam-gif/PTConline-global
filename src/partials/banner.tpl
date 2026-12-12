@@ -6,6 +6,7 @@
       <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}">
         <a href="{{home_href}}">{{home_label}}</a>
         <a href="{{courses_href}}">{{courses_label}}</a>
+        <a href="{{school_href}}">{{school_label}}</a>
         <a href="{{submit_href}}">{{submit_label}}</a>
         <details class="resources-menu">
           <summary>{{resources_label}}</summary>

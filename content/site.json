@@ -12,6 +12,35 @@
     "pt": "Reunião pentecostal de adoração"
   },
   "locale": { "en": "en_US", "es": "es_ES", "pt": "pt_BR" },
+  "homeSeo": {
+    "title": {
+      "en": "PTC Online | Pentecostal Theological Consortium",
+      "es": "PTC Online | Consorcio Teológico Pentecostal",
+      "pt": "PTC Online | Consórcio Teológico Pentecostal",
+      "fil": "PTC Online | Konsorsiyong Teolohiko Pentecostal",
+      "ceb": "PTC Online | Konsorsiyum Teolohikanhong Pentecostal",
+      "vi": "PTC Online | Liên hiệp Thần học Ngũ Tuần",
+      "id": "PTC Online | Konsorsium Teologi Pentakosta"
+    },
+    "description": {
+      "en": "Pentecostal Theological Consortium (PTC) on ptconline.global trains harvest workers with open, self-paced courses from Mission One Eleven and Messenger College.",
+      "es": "El Consorcio Teológico Pentecostal (PTC) en ptconline.global forma obreros de la cosecha con cursos abiertos, a su ritmo.",
+      "pt": "O Consórcio Teológico Pentecostal (PTC) em ptconline.global forma trabalhadores da colheita com cursos abertos, no seu ritmo.",
+      "fil": "Ang Konsorsiyong Teolohiko Pentecostal (PTC) sa ptconline.global ay nagsasanay ng mga manggagawa sa ani sa mga bukas na kurso, sa sariling bilis.",
+      "ceb": "Ang Konsorsiyum Teolohikanhong Pentecostal (PTC) sa ptconline.global nagbansay sa mga mamumuo sa ani pinaagi sa mga abli nga kurso, sa kaugalingong lakang.",
+      "vi": "Liên hiệp Thần học Ngũ Tuần (PTC) trên ptconline.global đào tạo những người làm việc mùa gặt bằng các khóa học mở, theo nhịp riêng.",
+      "id": "Konsorsium Teologi Pentakosta (PTC) di ptconline.global melatih pekerja tuaian dengan kursus terbuka, sesuai ritme sendiri."
+    },
+    "h1": {
+      "en": "Pentecostal Theological Consortium (PTC)",
+      "es": "Consorcio Teológico Pentecostal (PTC)",
+      "pt": "Consórcio Teológico Pentecostal (PTC)",
+      "fil": "Konsorsiyong Teolohiko Pentecostal (PTC)",
+      "ceb": "Konsorsiyum Teolohikanhong Pentecostal (PTC)",
+      "vi": "Liên hiệp Thần học Ngũ Tuần (PTC)",
+      "id": "Konsorsium Teologi Pentakosta (PTC)"
+    }
+  },
   "lockNotice": {
     "en": "Locked regionally pending articulation or partnership agreement",
     "es": "Bloqueado regionalmente hasta un acuerdo de articulación o de colaboración.",
