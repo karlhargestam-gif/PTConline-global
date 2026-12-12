@@ -1,4 +1,8 @@
 {
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": ["/((?!assets/|api/|favicon.ico|apple-touch-icon.png|icon-|robots.txt|sitemap.xml).*)"]
+  },
   "redirects": [
     {
       "source": "/sandbox/missiology",
