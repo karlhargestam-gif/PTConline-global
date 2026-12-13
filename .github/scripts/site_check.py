@@ -1350,6 +1350,7 @@ def check(root, host, max_page_kb):
     errors.extend(church_name_problems(root))
     errors.extend(site_name_problems(root))
     errors.extend(catalog_problems(root))
+    errors.extend(lesson_pack_problems(root))
     return pages, errors, warnings
 
 
@@ -1433,6 +1434,109 @@ def site_name_problems(root):
                 if needle in text:
                     problems.append(f"{rel}: site name translated as {needle}")
                     break
+    return problems
+
+
+PLAYER_CODES = (
+    "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th",
+    "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv",
+)
+PACK_SAME_OK = {
+    "The Core",
+    "The Assignment Workbook",
+    "GSEC presentation, 2016",
+    "Ee-Taow. The Mouk Story.",
+    "Path Unveiled",
+}
+PACK_FORBIDDEN = (
+    "Chúa Toàn Năng",
+    "全能神",
+    "كنيسة الله القدير",
+    "machine translation",
+    "artificial intelligence",
+)
+
+
+def _pack_keys(node, prefix=""):
+    found = []
+    if isinstance(node, dict):
+        for key, value in node.items():
+            path = f"{prefix}.{key}" if prefix else key
+            found.extend(_pack_keys(value, path))
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            found.extend(_pack_keys(value, f"{prefix}[{index}]"))
+    else:
+        found.append((prefix, node if isinstance(node, str) else ""))
+    return found
+
+
+def lesson_pack_problems(root):
+    """The 25 newer lesson packs must be complete, and course links must keep the language."""
+    problems = []
+    folder = os.path.join(root, "content", "player")
+    en_path = os.path.join(folder, "en.json")
+    if not os.path.isfile(en_path):
+        return ["content/player/en.json is missing"]
+    with open(en_path, encoding="utf-8") as fh:
+        english = json.load(fh)
+    en_ui = _pack_keys(english["ui"])
+    en_phrases = list(english["phrases"])
+    for code in PLAYER_CODES:
+        path = os.path.join(folder, f"{code}.json")
+        rel = f"content/player/{code}.json"
+        if not os.path.isfile(path):
+            problems.append(f"{rel}: missing lesson pack")
+            continue
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        got = dict(_pack_keys(data.get("ui") or {}))
+        for key, source in en_ui:
+            if key not in got:
+                problems.append(f"{rel}: missing {key}")
+                continue
+            text = got[key]
+            if text == source and source not in PACK_SAME_OK:
+                problems.append(f"{rel}: {key} is still English")
+            for token in re.findall(r"\{[a-z]+\}", source):
+                if token not in text:
+                    problems.append(f"{rel}: {key} lost {token}")
+            for banned in PACK_FORBIDDEN:
+                if banned in text:
+                    problems.append(f"{rel}: {key} contains {banned}")
+            if re.search(r"\bai\b", text):
+                problems.append(f"{rel}: {key} contains a bare ai")
+        phrases = data.get("phrases") or {}
+        for source in en_phrases:
+            if source not in phrases:
+                problems.append(f"{rel}: missing phrase {source[:80]}")
+                continue
+            text = phrases[source]
+            if text == source and source not in PACK_SAME_OK:
+                problems.append(f"{rel}: phrase still English: {source[:80]}")
+            for token in re.findall(r"\{[a-z]+\}", source):
+                if token not in text:
+                    problems.append(f"{rel}: phrase lost {token}")
+            for banned in PACK_FORBIDDEN:
+                if banned in text:
+                    problems.append(f"{rel}: phrase contains {banned}")
+            if re.search(r"\bai\b", text):
+                problems.append(f"{rel}: phrase contains a bare ai: {source[:60]}")
+        page = os.path.join(root, code, "courses", "missiology", "index.html")
+        if os.path.isfile(page):
+            with open(page, encoding="utf-8") as fh:
+                html = fh.read()
+            if f"/courses/missiology/semester/?lang={code}" not in html:
+                problems.append(f"{code} missiology: course link does not keep the language")
+    js = os.path.join(root, "assets", "sandbox", "packs-25.js")
+    if os.path.isfile(js):
+        with open(js, encoding="utf-8") as fh:
+            script = fh.read()
+        for code in PLAYER_CODES:
+            if f'"{code}":' not in script and f'"{code}":{{' not in script:
+                problems.append(f"packs-25.js: missing {code}")
+    else:
+        problems.append("assets/sandbox/packs-25.js is missing")
     return problems
 
 

@@ -3435,6 +3435,12 @@ class Site:
                 '<script src="/assets/js/course-chrome.js"></script>\n<script src="/assets/sandbox/app.js"></script>',
                 1,
             )
+        if "packs-25.js" not in text:
+            text = text.replace(
+                '<script src="/assets/sandbox/vi-id.js"></script>',
+                '<script src="/assets/sandbox/vi-id.js"></script>\n<script src="/assets/sandbox/packs-25.js"></script>',
+                1,
+            )
         if "vi-id.js" not in text:
             text = text.replace(
                 '<script src="/assets/sandbox/fil-ceb.js"></script>',
@@ -3813,7 +3819,41 @@ class Site:
         body = "window.PTC_CATALOG = " + json.dumps(packs, ensure_ascii=False, separators=(",", ":")) + ";\n"
         self.emit("assets/js/catalog-phrases.js", body)
 
+    def write_player_packs(self):
+        """Lesson packs for the 25 newer languages. The player reads packs-25.js."""
+        folder = ROOT / "content" / "player"
+        codes = [code for code in NEW_CODES if (folder / f"{code}.json").is_file()]
+        if len(codes) != len(NEW_CODES):
+            return
+        packs = {}
+        phrases = {}
+        for code in NEW_CODES:
+            data = json.loads((folder / f"{code}.json").read_text(encoding="utf-8"))
+            packs[code] = data["ui"]
+            phrases[code] = data["phrases"]
+        body = (
+            "(function () {\n"
+            "  function mix(base, extra) {\n"
+            "    var out = {};\n"
+            "    var key;\n"
+            "    for (key in base) out[key] = base[key];\n"
+            "    for (key in extra) out[key] = extra[key];\n"
+            "    return out;\n"
+            "  }\n"
+            f"  var packs = {json.dumps(packs, ensure_ascii=False, separators=(',', ':'))};\n"
+            f"  var phrases = {json.dumps(phrases, ensure_ascii=False, separators=(',', ':'))};\n"
+            "  var en = window.SANDBOX_I18N.en.t;\n"
+            "  var code;\n"
+            "  for (code in packs) {\n"
+            "    window.SANDBOX_I18N[code] = { draft: false, code: code, label: code, t: mix(en, packs[code]) };\n"
+            "  }\n"
+            "  window.MOE_PHRASES = phrases;\n"
+            "})();\n"
+        )
+        self.emit("assets/sandbox/packs-25.js", body)
+
     def build(self):
+        self.write_player_packs()
         self.write_course_chrome()
         for course in self.courses:
             for lang in LANGS:

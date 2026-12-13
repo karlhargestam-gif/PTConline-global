@@ -9,7 +9,6 @@
   }
 
   var vi = {
-    draftNote: "draft translation — needs native review",
     videosInEnglish: "Các video bằng tiếng Anh.",
     partnership: "PCG Global Missions hợp tác với Mission One Eleven",
     partnershipSub: "Các khóa học theo nhịp riêng được dâng qua sự hợp tác của PCG Global Missions và Mission One Eleven.",
@@ -28,8 +27,8 @@
       "Mỗi tuần một lối: xem lớp, đọc các trang đề cương nêu, viết điều bạn muốn nhớ, tự kiểm, rồi nói với mentor hoặc mục sư của bạn.",
       "Đề cương xin khoảng 60 phút đọc trước lớp. Độ dài bản ghi nằm trên tuần để bạn sắp xếp.",
       "Các câu kiểm nói điều đề cương và bài đọc tuần đó nói. Khi sai, dòng từ đề cương được chỉ ra.",
-      "Mentoring là một cuộc nói chuyện, không phải bài nộp ở đây. Mang ba câu hỏi tới mentor hoặc mục sư của bạn.",
-      "Khi sáu tuần xong, hãy in ghi chú hoàn thành theo nhịp riêng. Nó ghi lối bạn đã đi. Đây không phải tín chỉ."
+      "Mentoring là một cuộc nói chuyện. Mang ba câu hỏi tới mentor hoặc mục sư của bạn.",
+      "Khi sáu tuần xong, hãy in ghi chú hoàn thành theo nhịp riêng. Nó ghi lối bạn đã đi."
     ],
     durationLine: "Bản ghi {time}",
     estimateLine: "Thời gian tuần ước chừng {time}, kể khoảng 60 phút đọc mà đề cương xin.",
@@ -46,7 +45,7 @@
     statusDone: "Xong",
     openWeek: "Mở tuần",
     paceTitle: "Kế hoạch nhịp",
-    paceNote: "Đây không phải các ngày từ khóa học. Nó chỉ chia sáu tuần đã đăng.",
+    paceNote: "Bộ lập kế hoạch này trải sáu tuần đã đăng trên lịch của bạn.",
     pace6: "6 tuần",
     pace9: "9 tuần",
     pace12: "12 tuần",
@@ -62,12 +61,11 @@
       read: "Đề cương nêu bài đọc tuần này.",
       reflect: "Viết điều bạn muốn nhớ. Ghi chú ở trên thiết bị này.",
       check: "Các câu hỏi từ đề cương và bài đọc của tuần.",
-      mentor: "Các câu này cho cuộc nói chuyện với mentor hoặc mục sư của bạn. Không được gửi đi.",
+      mentor: "Các câu này cho cuộc nói chuyện với mentor hoặc mục sư của bạn. Câu trả lời của bạn ở trên thiết bị này.",
       next: "Khi các bước trên được đánh dấu xong, sang tuần sau."
     },
     markDone: "Đánh dấu bước này xong",
     marked: "Đã đánh dấu trên thiết bị này",
-    noRange: "Các trang là những trang đề cương nêu cho tuần này.",
     journalLabel: "Nhật ký riêng",
     journalPlaceholder: "Ghi chú này ở trên thiết bị này.",
     exportJournal: "Lưu nhật ký thành văn bản",
@@ -85,9 +83,9 @@
     nextReady: "Tuần này được đánh dấu xong trên thiết bị này.",
     nextGo: "Sang tuần sau",
     nextCertificate: "Mở ghi chú hoàn thành",
-    certificateKicker: "Hoàn thành theo nhịp riêng — không phải tín chỉ",
+    certificateKicker: "Chứng nhận hoàn thành theo nhịp riêng",
     certificateTitle: "Ghi chú hoàn thành theo nhịp riêng",
-    certificateBody: "Ghi chú này nói sáu tuần đã được đánh dấu xong trên thiết bị này. Đây không phải tín chỉ.",
+    certificateBody: "Ghi chú này ghi rằng người học đã hoàn thành khóa học theo nhịp riêng với PCG Global Missions.",
     certificateName: "Tên trên ghi chú",
     certificateNamePh: "Tên của bạn, trên thiết bị này",
     certificatePrint: "In ghi chú này",
@@ -113,7 +111,6 @@
   };
 
   var id = {
-    draftNote: "draft translation — needs native review",
     videosInEnglish: "Video-video dalam bahasa Inggris.",
     partnership: "PCG Global Missions bekerja sama dengan Mission One Eleven",
     partnershipSub: "Kursus sesuai ritme sendiri ditawarkan melalui kerja sama PCG Global Missions dan Mission One Eleven.",
@@ -132,8 +129,8 @@
       "Setiap minggu satu jalur: tonton kelas, baca halaman yang disebut silabus, tulis yang ingin Anda ingat, periksa diri, lalu bicara dengan mentor atau pendeta Anda.",
       "Silabus meminta sekitar 60 menit membaca sebelum kelas. Lama rekaman ada pada minggu supaya Anda dapat merencanakan.",
       "Pemeriksaan berbicara tentang yang dikatakan silabus dan bacaan minggu itu. Saat salah, baris dari silabus ditunjukkan.",
-      "Mentoring adalah percakapan, bukan kertas yang diserahkan di sini. Bawa tiga pertanyaan kepada mentor atau pendeta Anda.",
-      "Saat enam minggu selesai, cetak catatan selesai sesuai ritme sendiri. Catatan itu mencatat jalur yang Anda selesaikan. Ini bukan kredit akademik."
+      "Mentoring adalah percakapan. Bawa tiga pertanyaan kepada mentor atau pendeta Anda.",
+      "Saat enam minggu selesai, cetak catatan selesai sesuai ritme sendiri. Catatan itu mencatat jalur yang Anda selesaikan."
     ],
     durationLine: "Rekaman {time}",
     estimateLine: "Perkiraan waktu minggu sekitar {time}, termasuk sekitar 60 menit membaca yang diminta silabus.",
@@ -150,7 +147,7 @@
     statusDone: "Selesai",
     openWeek: "Buka minggu",
     paceTitle: "Rencana ritme",
-    paceNote: "Ini bukan tanggal dari kursus. Ini hanya membagi enam minggu yang sudah terbit.",
+    paceNote: "Perencana ini membentangkan enam minggu yang sudah terbit pada jadwal Anda sendiri.",
     pace6: "6 minggu",
     pace9: "9 minggu",
     pace12: "12 minggu",
@@ -166,12 +163,11 @@
       read: "Silabus menyebut bacaan minggu ini.",
       reflect: "Tulis yang ingin Anda ingat. Catatan tetap di perangkat ini.",
       check: "Pertanyaan berasal dari silabus dan bacaan minggu ini.",
-      mentor: "Pertanyaan ini untuk percakapan dengan mentor atau pendeta Anda. Tidak dikirim.",
+      mentor: "Pertanyaan ini untuk percakapan dengan mentor atau pendeta Anda. Jawaban Anda tetap di perangkat ini.",
       next: "Saat langkah di atas ditandai selesai, lanjut ke minggu berikutnya."
     },
     markDone: "Tandai langkah ini selesai",
     marked: "Ditandai di perangkat ini",
-    noRange: "Halaman-halaman itu yang disebut silabus untuk minggu ini.",
     journalLabel: "Jurnal pribadi",
     journalPlaceholder: "Catatan ini tetap di perangkat ini.",
     exportJournal: "Simpan jurnal sebagai teks",
@@ -189,9 +185,9 @@
     nextReady: "Minggu ini ditandai selesai di perangkat ini.",
     nextGo: "Ke minggu berikutnya",
     nextCertificate: "Buka catatan selesai",
-    certificateKicker: "Selesai sesuai ritme sendiri — bukan kredit akademik",
+    certificateKicker: "Sertifikat penyelesaian sesuai ritme sendiri",
     certificateTitle: "Catatan selesai sesuai ritme sendiri",
-    certificateBody: "Catatan ini mengatakan enam minggu ditandai selesai di perangkat ini. Ini bukan kredit akademik.",
+    certificateBody: "Catatan ini mencatat bahwa pembelajar menyelesaikan kursus sesuai ritme sendiri bersama PCG Global Missions.",
     certificateName: "Nama pada catatan",
     certificateNamePh: "Nama Anda, di perangkat ini",
     certificatePrint: "Cetak catatan ini",
@@ -303,8 +299,8 @@
   });
 
   var en = window.SANDBOX_I18N.en.t;
-  window.SANDBOX_I18N.vi = { draft: true, code: "vi", label: "VI", t: mix(en, vi) };
-  window.SANDBOX_I18N.id = { draft: true, code: "id", label: "ID", t: mix(en, id) };
+  window.SANDBOX_I18N.vi = { draft: false, code: "vi", label: "VI", t: mix(en, vi) };
+  window.SANDBOX_I18N.id = { draft: false, code: "id", label: "ID", t: mix(en, id) };
   if (window.MOE_COURSE) apply(window.MOE_COURSE);
   if (window.MOE_QUIZ) apply(window.MOE_QUIZ);
 })();

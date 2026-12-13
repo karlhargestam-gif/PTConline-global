@@ -72,10 +72,18 @@
     return "en";
   }
 
+  function phrase(text) {
+    if (text == null) return "";
+    var map = window.MOE_PHRASES && window.MOE_PHRASES[state.lang];
+    if (map && Object.prototype.hasOwnProperty.call(map, text)) return map[text];
+    return String(text);
+  }
+
   function tx(node) {
     if (!node) return "";
-    if (typeof node === "string") return node;
-    return node[contentLang()] || node.en || "";
+    if (typeof node === "string") return phrase(node);
+    if (node[state.lang]) return node[state.lang];
+    return phrase(node.en || "");
   }
 
   function esc(value) {
@@ -319,7 +327,7 @@
       '<ol class="tour-list"' + (tourOpen ? "" : " hidden") + ">" + tourList + "</ol>" +
       "<h2>" + esc(t().materialsTitle) + "</h2>" +
       '<ul class="file-list">' + files + "</ul>" +
-      '<p><a href="' + esc(window.MOE_COURSE.godsStory.href) + '">' + esc(t().godsStory) + "</a>" +
+      '<p><a href="' + esc(storyHref()) + '">' + esc(t().godsStory) + "</a>" +
       (state.lang === "en" ? "" : ' <span class="file-size">' + esc(t().englishPage) + "</span>") + "</p>" +
       '<figure class="player orient-video"><figcaption>' + esc(tx(orient.title)) + "</figcaption>" +
       '<div class="player-frame"><video controls preload="metadata" src="' + esc(orient.src) + '">' + tracks + "</video>" +
@@ -416,7 +424,7 @@
       body = '<figure class="player"><figcaption>' + esc(tx(week.video.title)) + "</figcaption>" +
         '<div class="player-frame"><video controls preload="metadata" src="' + esc(week.video.src) + '">' + tracksHtml(week.video.tracks) + "</video>" +
         '<span class="duration-chip">' + esc(week.duration) + "</span></div>" +
-        "<p>" + esc(t().captionNote) + "</p><p>" + esc(fill(t().durationLine, { time: week.duration })) + "</p><p>" + esc(fill(t().estimateLine, { time: week.estimate })) + "</p></figure>";
+        "<p>" + esc(t().captionNote) + "</p><p>" + esc(fill(t().durationLine, { time: week.duration })) + "</p><p>" + esc(fill(t().estimateLine, { time: phrase(week.estimate) })) + "</p></figure>";
     } else if (step === "read") {
       var reads = week.readings.map(function (item) {
         var file = window.MOE_COURSE.materials.filter(function (row) { return row.id === item.file; })[0];
@@ -546,7 +554,14 @@
     }
   }
 
+  function storyHref() {
+    var href = window.MOE_COURSE.godsStory.href;
+    if (!state.lang || state.lang === "en") return href;
+    return href + (href.indexOf("?") === -1 ? "?" : "&") + "lang=" + encodeURIComponent(state.lang);
+  }
+
   function lessonNote(chrome) {
+    if (window.SANDBOX_I18N[state.lang]) return "";
     if (!chrome || !chrome.lessonNote) return "";
     var href = "/" + state.lang + "/courses/missiology/";
     return '<p class="lesson-lang-note">' + esc(chrome.lessonNote) + ' <a href="' + href + '">' + esc(chrome.lessonBack || "") + "</a></p>";
@@ -579,6 +594,10 @@
     if (search && chrome && chrome.search) search.setAttribute("aria-label", chrome.search);
     var lead = document.getElementById("sandbox-lead");
     if (lead) lead.textContent = t().pageLead;
+    var courseTitle = document.getElementById("course-title");
+    if (courseTitle && t().courseTitle) courseTitle.textContent = t().courseTitle;
+    var courseKicker = document.getElementById("course-kicker");
+    if (courseKicker && t().paceKicker) courseKicker.textContent = t().paceKicker;
     var html = state.view === "map" ? renderMap() : state.view === "week" ? renderWeek() : state.view === "certificate" ? renderCertificate() : renderOrient();
     root.innerHTML = lessonNote(chrome) + html;
   }

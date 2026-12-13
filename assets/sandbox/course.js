@@ -127,7 +127,7 @@ window.MOE_QUIZ = {
         { en: "Ee-Taow. The Mouk Story.", es: "Ee-Taow. The Mouk Story.", pt: "Ee-Taow. The Mouk Story." }
       ],
       answer: 0,
-      explain: { en: "Week Two says to watch Gospel Map Talk before coming to class. Ee-Taow is listed under recommended reading, not as that week’s class video.", es: "La semana 2 dice que vea Gospel Map Talk antes de la clase. Ee-Taow está en la lectura recomendada, no como el video de esa clase.", pt: "A semana 2 diz para ver Gospel Map Talk antes da aula. Ee-Taow está na leitura recomendada, não como o vídeo dessa aula." }
+      explain: { en: "Week Two says to watch Gospel Map Talk before coming to class. Ee-Taow is recommended reading.", es: "La semana 2 dice que vea Gospel Map Talk antes de la clase. Ee-Taow es lectura recomendada.", pt: "A semana 2 diz para ver Gospel Map Talk antes da aula. Ee-Taow é leitura recomendada." }
     }
   ],
   3: [
@@ -139,7 +139,7 @@ window.MOE_QUIZ = {
         { en: "Gospel Stories", es: "Gospel Stories", pt: "Gospel Stories" }
       ],
       answer: 0,
-      explain: { en: "Week Three adds that reading to Core pages 41–50, The Assignment chapters 7–9, and workbook chapters 5–6. Path Unveiled and Gospel Stories are recommended reading, not that week’s required list. The added file is not posted on this site.", es: "La semana 3 añade esa lectura a The Core, páginas 41–50, The Assignment, capítulos 7–9, y el cuaderno, capítulos 5–6. Path Unveiled y Gospel Stories son lectura recomendada. Ese archivo no está publicado en este sitio.", pt: "A semana 3 acrescenta essa leitura a The Core, páginas 41–50, The Assignment, capítulos 7–9, e o caderno, capítulos 5–6. Path Unveiled e Gospel Stories são leitura recomendada. Esse arquivo não está publicado neste site." }
+      explain: { en: "Week Three adds that reading to Core pages 41–50, The Assignment chapters 7–9, and workbook chapters 5–6. Path Unveiled and Gospel Stories are recommended reading.", es: "La semana 3 añade esa lectura a The Core, páginas 41–50, The Assignment, capítulos 7–9, y el cuaderno, capítulos 5–6. Path Unveiled y Gospel Stories son lectura recomendada.", pt: "A semana 3 acrescenta essa leitura a The Core, páginas 41–50, The Assignment, capítulos 7–9, e o caderno, capítulos 5–6. Path Unveiled e Gospel Stories são leitura recomendada." }
     }
   ],
   4: [

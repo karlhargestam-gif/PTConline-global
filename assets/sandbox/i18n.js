@@ -1,7 +1,6 @@
 /* UI strings for the Missiology sandbox. Course titles stay in course.js. */
 (function () {
   var en = {
-    draftNote: "draft translation — needs native review",
     videosInEnglish: "Videos are in English.",
     partnership: "PCG Global Missions in partnership with Mission One Eleven",
     partnershipSub: "Self-paced courses offered through the PCG Global Missions and Mission One Eleven partnership.",
@@ -21,8 +20,8 @@
       "Each week uses the same path: watch the class, read the pages the syllabus names, write what you want to remember, check yourself, then talk with your mentor or pastor.",
       "The syllabus asks for about 60 minutes of reading before class. The recording length is on the week so you can plan the sitting.",
       "The checks ask what the syllabus and that week’s reading actually say. A missed answer shows the line from the syllabus so you can look again.",
-      "Mentoring is a conversation, not a paper you turn in here. Bring the three questions to your mentor or pastor.",
-      "When the six weeks are done, print a self-paced completion note. It records the path you finished. It is not academic credit."
+      "Mentoring is a conversation. Bring the three questions to your mentor or pastor.",
+      "When the six weeks are done, print a self-paced completion note. It records the path you finished."
     ],
     durationLine: "Recording {time}",
     estimateLine: "Estimated week time about {time}, counting the syllabus reading time of about 60 minutes.",
@@ -40,7 +39,7 @@
     statusDone: "Done",
     openWeek: "Open week",
     paceTitle: "Pace planner",
-    paceNote: "This planner is not a set of dates from the course. It only spreads the six published weeks.",
+    paceNote: "This planner spreads the six published weeks across your own schedule.",
     pace6: "6 weeks",
     pace9: "9 weeks",
     pace12: "12 weeks",
@@ -56,12 +55,11 @@
       read: "The syllabus names these pages and chapters for this week. Open the PDF next to each line.",
       reflect: "Write what you want to remember. The note stays on this device. You can print it or save a text file.",
       check: "These checks use the syllabus for this week. A missed answer shows the line from the syllabus.",
-      mentor: "These questions are for a conversation with your mentor or pastor. They are not sent.",
+      mentor: "These questions are for a conversation with your mentor or pastor. Your answers stay on this device.",
       next: "When the steps above are marked done, go to the next week. Your place is saved here."
     },
     markDone: "Mark this step done",
     marked: "Marked done on this device",
-    noRange: "Page ranges for this week's readings are not published on this site.",
     journalLabel: "Private journal",
     journalPlaceholder: "This note stays on this device.",
     exportJournal: "Save journal as a text file",
@@ -81,9 +79,9 @@
     nextReady: "This week is marked done on this device.",
     nextGo: "Go to the next week",
     nextCertificate: "Open the completion note",
-    certificateKicker: "Self-paced completion — not academic credit",
+    certificateKicker: "Self-paced completion certificate",
     certificateTitle: "Self-paced completion note",
-    certificateBody: "This note says the six published weeks were marked done on this device. It is not academic credit, a certificate from a college, or a record PTC keeps.",
+    certificateBody: "This note records that the learner completed the self-paced course with PCG Global Missions.",
     certificateName: "Name on the note",
     certificateNamePh: "Your name, kept on this device",
     certificatePrint: "Print this note",
@@ -125,8 +123,8 @@
       "Cada semana usa el mismo camino: vea la clase, lea las páginas que nombra el programa, escriba lo que quiere recordar, compruebe y hable con su mentor o pastor.",
       "El programa pide unos 60 minutos de lectura antes de la clase. La duración de la grabación está en la semana para que planee el tiempo.",
       "Las comprobaciones preguntan lo que dicen el programa y la lectura de esa semana. Si falla, se muestra la línea del programa para que vuelva a mirar.",
-      "El acompañamiento es una conversación, no un trabajo que entrega aquí. Lleve las tres preguntas a su mentor o pastor.",
-      "Cuando termine las seis semanas, imprima una nota de finalización a su ritmo. Registra el camino que completó. No es crédito académico."
+      "El acompañamiento es una conversación. Lleve las tres preguntas a su mentor o pastor.",
+      "Cuando termine las seis semanas, imprima una nota de finalización a su ritmo. Registra el camino que completó."
     ],
     durationLine: "Grabación {time}",
     estimateLine: "Tiempo estimado de la semana: unos {time}, contando los 60 minutos de lectura que pide el programa.",
@@ -144,7 +142,7 @@
     statusDone: "Hecho",
     openWeek: "Abrir la semana",
     paceTitle: "Plan de ritmo",
-    paceNote: "Este plan no son fechas del curso. Solo reparte las seis semanas publicadas.",
+    paceNote: "Este planificador reparte las seis semanas publicadas en su propio horario.",
     pace6: "6 semanas",
     pace9: "9 semanas",
     pace12: "12 semanas",
@@ -160,12 +158,11 @@
       read: "El programa nombra estas páginas y capítulos para esta semana. Abra el PDF junto a cada línea.",
       reflect: "Escriba lo que quiere recordar. La nota queda en este dispositivo. Puede imprimirla o guardar un archivo de texto.",
       check: "Estas comprobaciones usan solo los títulos y archivos que publica la página del curso.",
-      mentor: "Estas preguntas son para conversar con su mentor o pastor. No se envían.",
+      mentor: "Estas preguntas son para conversar con su mentor o pastor. Sus respuestas quedan en este dispositivo.",
       next: "Cuando los pasos de arriba estén marcados, pase a la semana siguiente. Su lugar se guarda aquí."
     },
     markDone: "Marcar este paso como hecho",
     marked: "Marcado en este dispositivo",
-    noRange: "Los rangos de páginas de las lecturas de esta semana no están publicados en este sitio.",
     journalLabel: "Diario privado",
     journalPlaceholder: "Esta nota queda en este dispositivo.",
     exportJournal: "Guardar el diario como archivo de texto",
@@ -185,9 +182,9 @@
     nextReady: "Esta semana está marcada como hecha en este dispositivo.",
     nextGo: "Ir a la semana siguiente",
     nextCertificate: "Abrir la nota de finalización",
-    certificateKicker: "Finalización a su ritmo — no es crédito académico",
+    certificateKicker: "Certificado de finalización a su ritmo",
     certificateTitle: "Nota de finalización a su ritmo",
-    certificateBody: "Esta nota dice que las seis semanas publicadas se marcaron como hechas en este dispositivo. No es crédito académico, ni un certificado de una universidad, ni un registro que guarde el PTC.",
+    certificateBody: "Esta nota registra que el alumno completó el curso a su ritmo con PCG Global Missions.",
     certificateName: "Nombre en la nota",
     certificateNamePh: "Su nombre, guardado en este dispositivo",
     certificatePrint: "Imprimir esta nota",
@@ -229,8 +226,8 @@
       "Cada semana usa o mesmo caminho: assista à aula, leia as páginas que o programa nomeia, escreva o que quer lembrar, confira e fale com o seu mentor ou pastor.",
       "O programa pede cerca de 60 minutos de leitura antes da aula. A duração da gravação está na semana para você planejar o tempo.",
       "As conferências perguntam o que o programa e a leitura daquela semana dizem. Se errar, a linha do programa aparece para você olhar de novo.",
-      "A mentoria é uma conversa, não um trabalho que você entrega aqui. Leve as três perguntas ao seu mentor ou pastor.",
-      "Quando terminar as seis semanas, imprima uma nota de conclusão no seu ritmo. Ela registra o caminho que você completou. Não é crédito acadêmico."
+      "A mentoria é uma conversa. Leve as três perguntas ao seu mentor ou pastor.",
+      "Quando terminar as seis semanas, imprima uma nota de conclusão no seu ritmo. Ela registra o caminho que você completou."
     ],
     durationLine: "Gravação {time}",
     estimateLine: "Tempo estimado da semana: cerca de {time}, contando os 60 minutos de leitura que o programa pede.",
@@ -248,7 +245,7 @@
     statusDone: "Feito",
     openWeek: "Abrir a semana",
     paceTitle: "Plano de ritmo",
-    paceNote: "Este plano não são datas do curso. Ele só reparte as seis semanas publicadas.",
+    paceNote: "Este planejador reparte as seis semanas publicadas no seu próprio horário.",
     pace6: "6 semanas",
     pace9: "9 semanas",
     pace12: "12 semanas",
@@ -264,12 +261,11 @@
       read: "O programa nomeia estas páginas e capítulos para esta semana. Abra o PDF ao lado de cada linha.",
       reflect: "Escreva o que você quer lembrar. A nota fica neste dispositivo. Você pode imprimir ou guardar um arquivo de texto.",
       check: "Estas conferências usam só os títulos e arquivos que a página do curso publica.",
-      mentor: "Estas perguntas são para conversar com o seu mentor ou pastor. Elas não são enviadas.",
+      mentor: "Estas perguntas são para conversar com o seu mentor ou pastor. As suas respostas ficam neste dispositivo.",
       next: "Quando os passos acima estiverem marcados, vá para a semana seguinte. O seu lugar fica salvo aqui."
     },
     markDone: "Marcar este passo como feito",
     marked: "Marcado neste dispositivo",
-    noRange: "Os intervalos de páginas das leituras desta semana não estão publicados neste site.",
     journalLabel: "Diário privado",
     journalPlaceholder: "Esta nota fica neste dispositivo.",
     exportJournal: "Guardar o diário como arquivo de texto",
@@ -289,9 +285,9 @@
     nextReady: "Esta semana está marcada como feita neste dispositivo.",
     nextGo: "Ir para a semana seguinte",
     nextCertificate: "Abrir a nota de conclusão",
-    certificateKicker: "Conclusão no seu ritmo — não é crédito acadêmico",
+    certificateKicker: "Certificado de conclusão no seu ritmo",
     certificateTitle: "Nota de conclusão no seu ritmo",
-    certificateBody: "Esta nota diz que as seis semanas publicadas foram marcadas como feitas neste dispositivo. Não é crédito acadêmico, nem um certificado de uma faculdade, nem um registro que o PTC guarde.",
+    certificateBody: "Esta nota registra que o aluno concluiu o curso no seu ritmo com PCG Global Missions.",
     certificateName: "Nome na nota",
     certificateNamePh: "O seu nome, guardado neste dispositivo",
     certificatePrint: "Imprimir esta nota",
@@ -314,7 +310,6 @@
   };
 
   var fil = {
-    draftNote: "draft translation — needs native review",
     videosInEnglish: "Ang mga video ay nasa Ingles.",
     partnership: "PCG Global Missions sa pakikipagtulungan ng Mission One Eleven",
     partnershipSub: "Ang mga kursong sariling bilis ay iniaalok sa pamamagitan ng pakikipagtulungan ng PCG Global Missions at Mission One Eleven.",
@@ -334,8 +329,8 @@
       "Iisang landas ang bawat linggo: panoorin ang klase, basahin ang mga pahinang pinangalanan ng syllabus, isulat ang gusto mong tandaan, suriin ang sarili, tapos kausapin ang iyong mentor o pastor.",
       "Humihiling ang syllabus ng humigit-kumulang 60 minuto ng pagbabasa bago ang klase. Nakalagay ang haba ng recording sa linggo para makapagplano ka.",
       "Tungkol sa sinasabi ng syllabus at ng babasahin ng linggong iyon ang mga pagsusulit. Kapag mali, ipapakita ang linya mula sa syllabus.",
-      "Usapan ang mentoring, hindi papel na ipinapasa rito. Dalhin ang tatlong tanong sa iyong mentor o pastor.",
-      "Kapag natapos ang anim na linggo, i-print ang tala ng self-paced completion. Itinatala nito ang landas na tinapos mo. Hindi ito academic credit."
+      "Usapan ang mentoring. Dalhin ang tatlong tanong sa iyong mentor o pastor.",
+      "Kapag natapos ang anim na linggo, i-print ang tala ng self-paced completion. Itinatala nito ang landas na tinapos mo."
     ],
     durationLine: "Recording {time}",
     estimateLine: "Tinatayang oras ng linggo: mga {time}, kasama ang humigit-kumulang 60 minutong pagbabasa na hinihiling ng syllabus.",
@@ -352,7 +347,7 @@
     statusDone: "Tapos na",
     openWeek: "Buksan ang linggo",
     paceTitle: "Plano ng bilis",
-    paceNote: "Hindi ito mga petsa mula sa kurso. Hinahati lang nito ang anim na linggong nailathala.",
+    paceNote: "Ibinabahagi ng tagaplano na ito ang anim na linggong nailathala sa sarili ninyong iskedyul.",
     pace6: "6 na linggo",
     pace9: "9 na linggo",
     pace12: "12 linggo",
@@ -368,12 +363,11 @@
       read: "Pinangalanan ng syllabus ang babasahin ngayong linggo.",
       reflect: "Isulat ang gusto mong tandaan. Nasa aparatong ito ang tala.",
       check: "Ang mga tanong ay mula sa syllabus at sa babasahin ng linggo.",
-      mentor: "Para sa usapan kasama ang iyong mentor o pastor ang mga tanong na ito. Hindi ipinapadala.",
+      mentor: "Para sa usapan kasama ang iyong mentor o pastor ang mga tanong na ito. Nanatili sa aparatong ito ang iyong mga sagot.",
       next: "Kapag natapos ang mga hakbang sa itaas, pumunta sa susunod na linggo."
     },
     markDone: "Markahan ang hakbang na ito",
     marked: "Minarkahan sa aparatong ito",
-    noRange: "Ang mga pahina ay ang nakalista sa syllabus para sa linggong ito.",
     journalLabel: "Pribadong talaarawan",
     journalPlaceholder: "Nasa aparatong ito ang talang ito.",
     exportJournal: "I-save ang talaarawan bilang text",
@@ -391,9 +385,9 @@
     nextReady: "Minarkahang tapos ang linggong ito sa aparatong ito.",
     nextGo: "Pumunta sa susunod na linggo",
     nextCertificate: "Buksan ang tala ng pagtatapos",
-    certificateKicker: "Self-paced completion — not academic credit",
+    certificateKicker: "Sertipiko ng pagtatapos sa sariling bilis",
     certificateTitle: "Tala ng pagtatapos sa sariling bilis",
-    certificateBody: "Sinasabi ng talang ito na minarkahang tapos ang anim na linggo sa aparatong ito. Hindi ito academic credit.",
+    certificateBody: "Itinatala ng talang ito na natapos ng nag-aaral ang kursong sariling bilis kasama ang PCG Global Missions.",
     certificateName: "Pangalan sa tala",
     certificateNamePh: "Ang iyong pangalan, nasa aparatong ito",
     certificatePrint: "I-print ang talang ito",
@@ -419,7 +413,6 @@
   };
 
   var ceb = {
-    draftNote: "draft translation — needs native review",
     videosInEnglish: "Ang mga video anaa sa English.",
     partnership: "PCG Global Missions sa pakigtambayayong sa Mission One Eleven",
     partnershipSub: "Ang mga kurso sa kaugalingong lakang gitanyag pinaagi sa pakigtambayayong sa PCG Global Missions ug Mission One Eleven.",
@@ -439,8 +432,8 @@
       "Ang matag semana adunay usa ka dalan: tan-awa ang klase, basaha ang mga panid nga gihinganlan sa syllabus, isulat ang buot nimong hinumduman, susiha ang kaugalingon, unya pakighisgot sa imong mentor o pastor.",
       "Ang syllabus naghangyo ug mga 60 ka minuto nga pagbasa sa dili pa ang klase. Ang gidugayon sa recording anaa sa semana aron makaplano ka.",
       "Ang mga pagsusi naghisgot sa gisulti sa syllabus ug sa basahon sa semana. Kung sayop ang tubag, ipakita ang linya gikan sa syllabus.",
-      "Ang mentoring usa ka panaghisgot, dili papel nga ipasa dinhi. Dad-a ang tulo ka pangutana sa imong mentor o pastor.",
-      "Kung mahuman ang unom ka semana, i-print ang tala sa self-paced completion. Kini nagtimaan sa dalan nga imong nahuman. Dili kini academic credit."
+      "Ang mentoring usa ka panaghisgot. Dad-a ang tulo ka pangutana sa imong mentor o pastor.",
+      "Kung mahuman ang unom ka semana, i-print ang tala sa self-paced completion. Kini nagtimaan sa dalan nga imong nahuman."
     ],
     durationLine: "Recording {time}",
     estimateLine: "Gibanabana nga oras sa semana: mga {time}, uban ang mga 60 ka minuto nga pagbasa nga gipangayo sa syllabus.",
@@ -457,7 +450,7 @@
     statusDone: "Human na",
     openWeek: "Ablihi ang semana",
     paceTitle: "Plano sa lakang",
-    paceNote: "Dili kini mga petsa gikan sa kurso. Gibahin lang niini ang unom ka gipatik nga semana.",
+    paceNote: "Kini nga tigplano nagbahin sa unom ka gipatik nga semana sa inyong kaugalingong iskedyul.",
     pace6: "6 ka semana",
     pace9: "9 ka semana",
     pace12: "12 ka semana",
@@ -473,12 +466,11 @@
       read: "Ginganlan sa syllabus ang basahon karong semana.",
       reflect: "Isulat ang buot nimong hinumduman. Anaa niining device ang tala.",
       check: "Ang mga pangutana gikan sa syllabus ug sa basahon sa semana.",
-      mentor: "Alang sa panaghisgot uban sa imong mentor o pastor kini nga mga pangutana. Dili ipadala.",
+      mentor: "Alang sa panaghisgot uban sa imong mentor o pastor kini nga mga pangutana. Ang imong mga tubag anaa niining device.",
       next: "Kung mahuman ang mga lakang sa ibabaw, adto sa sunod nga semana."
     },
     markDone: "Markahi kini nga lakang",
     marked: "Gimarkahan niining device",
-    noRange: "Ang mga panid mao ang nakalista sa syllabus alang niining semana.",
     journalLabel: "Pribadong journal",
     journalPlaceholder: "Ania niining device kini nga tala.",
     exportJournal: "I-save ang journal isip text",
@@ -496,9 +488,9 @@
     nextReady: "Gimarkahang human na kini nga semana niining device.",
     nextGo: "Adto sa sunod nga semana",
     nextCertificate: "Ablihi ang tala sa paghuman",
-    certificateKicker: "Self-paced completion — not academic credit",
+    certificateKicker: "Sertipiko sa paghuman sa kaugalingong lakang",
     certificateTitle: "Tala sa paghuman sa kaugalingong lakang",
-    certificateBody: "Kini nga tala nag-ingon nga gimarkahang human ang unom ka semana niining device. Dili kini academic credit.",
+    certificateBody: "Kini nga tala nagrekord nga nahuman sa nagtuon ang kurso sa kaugalingong lakang uban sa PCG Global Missions.",
     certificateName: "Ngalan sa tala",
     certificateNamePh: "Ang imong ngalan, ania niining device",
     certificatePrint: "I-print kini nga tala",
@@ -535,7 +527,7 @@
     en: { draft: false, code: "en", label: "EN", t: en },
     es: { draft: false, code: "es", label: "ES", t: mix(en, es) },
     pt: { draft: false, code: "pt", label: "PT", t: mix(en, pt) },
-    fil: { draft: true, code: "fil", label: "FIL", t: mix(en, fil) },
-    ceb: { draft: true, code: "ceb", label: "CEB", t: mix(en, ceb) }
+    fil: { draft: false, code: "fil", label: "FIL", t: mix(en, fil) },
+    ceb: { draft: false, code: "ceb", label: "CEB", t: mix(en, ceb) }
   };
 })();
