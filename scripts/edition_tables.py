@@ -132,7 +132,7 @@ def _rows():
         ("College courses are listed here with a lock badge. This site publishes the overview only.", "Ang mga kurso ng kolehiyo ay nakalista rito na may marka ng kandado. Ang buod lamang ang inilalathala ng site na ito.", "Ang mga kurso sa kolehiyo gilista dinhi uban sa marka sa kandado. Ang kinatibuk-an ra ang gipatik niini nga site.", "Các khóa học đại học được liệt kê ở đây với dấu khóa. Site này chỉ đăng phần tóm tắt.", "Kursus kampus dicantum di sini dengan tanda kunci. Situs ini hanya menerbitkan ikhtisar."),
         ("Credit courses stay with Messenger College. Each card on this page is an overview. Full materials are not published here.", "Ang mga kursong may credit ay nananatili sa Messenger College. Bawat kard sa pahinang ito ay buod. Hindi inilalathala rito ang buong materyales.", "Ang mga kurso nga adunay credit magpabilin sa Messenger College. Ang matag kard niini nga panid kinatibuk-an. Wala gipatik dinhi ang tibuok nga materyales.", "Các khóa học có tín chỉ ở lại Messenger College. Mỗi thẻ trên trang này là phần tóm tắt. Tài liệu đầy đủ không đăng ở đây.", "Kursus ber kredit tetap di Messenger College. Setiap kartu di halaman ini adalah ikhtisar. Bahan lengkap tidak diterbitkan di sini."),
         ("Overview", "Buod", "Kinatibuk-an", "Tóm tắt", "Ikhtisar"),
-        ("Video", "Bidyo", "Bidyo", "Video", "Video"),
+        ("Video", "Bidyo", "Bidyo", "Phim", "Rekaman"),
         ("Reading", "Babasahin", "Basahon", "Bài đọc", "Bacaan"),
         ("Workbook", "Workbook", "Workbook", "Sổ bài tập", "Buku kerja"),
         ("Lecture slides", "Mga slide ng lektura", "Mga slide sa leksyon", "Slide bài giảng", "Slide kuliah"),
