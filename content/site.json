@@ -4,7 +4,7 @@
   "name": {
     "en": "Pentecostal Theological Consortium",
     "es": "Pentecostal Theological Consortium",
-    "pt": "Consórcio Teológico Pentecostal"
+    "pt": "Pentecostal Theological Consortium"
   },
   "ogAlt": {
     "en": "A Pentecostal worship gathering",
@@ -16,29 +16,29 @@
     "title": {
       "en": "PTC Online | Pentecostal Theological Consortium",
       "es": "PTC Online | Pentecostal Theological Consortium",
-      "pt": "PTC Online | Consórcio Teológico Pentecostal",
-      "fil": "PTC Online | Konsorsiyong Teolohiko Pentecostal",
-      "ceb": "PTC Online | Konsorsiyum Teolohikanhong Pentecostal",
+      "pt": "PTC Online | Pentecostal Theological Consortium",
+      "fil": "PTC Online | Pentecostal Theological Consortium",
+      "ceb": "PTC Online | Pentecostal Theological Consortium",
       "vi": "PTC Online | Pentecostal Theological Consortium",
-      "id": "PTC Online | Konsorsium Teologi Pentakosta"
+      "id": "PTC Online | Pentecostal Theological Consortium"
     },
     "description": {
       "en": "Pentecostal Theological Consortium (PTC) on ptconline.global trains harvest workers with open, self-paced courses from Mission One Eleven and Messenger College.",
       "es": "El Pentecostal Theological Consortium (PTC) en ptconline.global forma obreros de la cosecha con cursos abiertos, a su ritmo.",
-      "pt": "O Consórcio Teológico Pentecostal (PTC) em ptconline.global forma trabalhadores da colheita com cursos abertos, no seu ritmo.",
-      "fil": "Ang Konsorsiyong Teolohiko Pentecostal (PTC) sa ptconline.global ay nagsasanay ng mga manggagawa sa ani sa mga bukas na kurso, sa sariling bilis.",
-      "ceb": "Ang Konsorsiyum Teolohikanhong Pentecostal (PTC) sa ptconline.global nagbansay sa mga mamumuo sa ani pinaagi sa mga abli nga kurso, sa kaugalingong lakang.",
+      "pt": "O Pentecostal Theological Consortium (PTC) em ptconline.global forma trabalhadores da colheita com cursos abertos, no seu ritmo.",
+      "fil": "Ang Pentecostal Theological Consortium (PTC) sa ptconline.global ay nagsasanay ng mga manggagawa sa ani sa mga bukas na kurso, sa sariling bilis.",
+      "ceb": "Ang Pentecostal Theological Consortium (PTC) sa ptconline.global nagbansay sa mga mamumuo sa ani pinaagi sa mga abli nga kurso, sa kaugalingong lakang.",
       "vi": "Pentecostal Theological Consortium (PTC) trên ptconline.global đào tạo những người làm việc mùa gặt bằng các khóa học mở, theo nhịp riêng.",
-      "id": "Konsorsium Teologi Pentakosta (PTC) di ptconline.global melatih pekerja tuaian dengan kursus terbuka, sesuai ritme sendiri."
+      "id": "Pentecostal Theological Consortium (PTC) di ptconline.global melatih pekerja tuaian dengan kursus terbuka, sesuai ritme sendiri."
     },
     "h1": {
       "en": "Pentecostal Theological Consortium (PTC)",
       "es": "Pentecostal Theological Consortium (PTC)",
-      "pt": "Consórcio Teológico Pentecostal (PTC)",
-      "fil": "Konsorsiyong Teolohiko Pentecostal (PTC)",
-      "ceb": "Konsorsiyum Teolohikanhong Pentecostal (PTC)",
+      "pt": "Pentecostal Theological Consortium (PTC)",
+      "fil": "Pentecostal Theological Consortium (PTC)",
+      "ceb": "Pentecostal Theological Consortium (PTC)",
       "vi": "Pentecostal Theological Consortium (PTC)",
-      "id": "Konsorsium Teologi Pentakosta (PTC)"
+      "id": "Pentecostal Theological Consortium (PTC)"
     }
   },
   "lockNotice": {
@@ -61,7 +61,7 @@
     "bannerName": {
       "en": "Pentecostal Theological Consortium (PTC)",
       "es": "Pentecostal Theological Consortium (PTC)",
-      "pt": "Consórcio Teológico Pentecostal (PTC)"
+      "pt": "Pentecostal Theological Consortium (PTC)"
     },
     "flameAlt": {
       "en": "PCG flame",
@@ -86,7 +86,7 @@
     "courseFooterNote": {
       "en": "Pentecostal Theological Consortium (PTC) is an initiative of PCG Global Missions, Pentecostal Church of God.",
       "es": "El Pentecostal Theological Consortium (PTC) es una iniciativa de PCG Global Missions, Pentecostal Church of God.",
-      "pt": "O Consórcio Teológico Pentecostal (PTC) é uma iniciativa do PCG Global Missions, Pentecostal Church of God."
+      "pt": "O Pentecostal Theological Consortium (PTC) é uma iniciativa do PCG Global Missions, Pentecostal Church of God."
     },
     "home": { "en": "Home", "es": "Inicio", "pt": "Início" },
     "courses": { "en": "Courses", "es": "Cursos", "pt": "Cursos" },
@@ -106,7 +106,7 @@
     "contributedBy": { "en": "Contributed by", "es": "Aportado por", "pt": "Contribuição de" },
     "licence": { "en": "Licence", "es": "Licencia", "pt": "Licença" },
     "licencePtc": { "en": "Used with permission (PTC licence)", "es": "Usado con permiso (licencia de PTC)", "pt": "Usado com permissão (licença do PTC)" },
-    "ptcCoursesName": { "en": "Pentecostal Theological Consortium", "es": "Pentecostal Theological Consortium", "pt": "Consórcio Teológico Pentecostal" },
+    "ptcCoursesName": { "en": "Pentecostal Theological Consortium", "es": "Pentecostal Theological Consortium", "pt": "Pentecostal Theological Consortium" },
     "ptcCoursesLead": { "en": "Courses offered to PTC by churches, teachers and partners, local to global.", "es": "Cursos ofrecidos a PTC por iglesias, maestros y socios, de lo local a lo global.", "pt": "Cursos oferecidos ao PTC por igrejas, professores e parceiros, do local ao global." },
     "privacy": { "en": "Privacy", "es": "Privacidad", "pt": "Privacidade" },
     "terms": { "en": "Terms", "es": "Términos", "pt": "Termos" },
@@ -269,7 +269,7 @@
     "ptcName": {
       "en": "Pentecostal Theological Consortium",
       "es": "Pentecostal Theological Consortium",
-      "pt": "Consórcio Teológico Pentecostal"
+      "pt": "Pentecostal Theological Consortium"
     },
     "catalogTitle": { "en": "Courses", "es": "Cursos", "pt": "Cursos" },
     "catalogLead": {
