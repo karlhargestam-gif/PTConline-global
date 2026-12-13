@@ -19,6 +19,7 @@ from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+from course_pack import overview_strings  # noqa: E402
 from catalog_extra import (  # noqa: E402
     CODES as CATALOG_CODES,
     EXTRA as CATALOG_EXTRA,
@@ -54,6 +55,15 @@ EDITION_ROUTES = {
     "disciples-making-disciples",
     "courses/missiology",
     "courses/missiology/group",
+    "courses/orality",
+    "courses/formation",
+    "courses/acts",
+    "courses/mentoring",
+    "courses/practicum",
+    "courses/level2",
+    "courses/ethics",
+    "courses/messenger",
+    "apply",
     "start-a-mission-school",
     "start-a-mission-school/register",
     "start-a-mission-school/join",
@@ -463,10 +473,12 @@ class Site:
             self.site["homeSeo"]["description"][code] = HOME_DESC[code]
         gaps = []
         for lang in EDITION_LANGS:
+            strings = self.edition_tables[lang]["strings"]
+            for key, value in overview_strings(lang).items():
+                strings.setdefault(key, value)
             stamp_edition(self.site, lang, self.edition_tables[lang], gaps)
             for course in self.courses:
-                if course["id"] == "missiology":
-                    stamp_edition(course, lang, self.edition_tables[lang], gaps)
+                stamp_edition(course, lang, self.edition_tables[lang], gaps)
         if gaps:
             unique = list(dict.fromkeys(gaps))
             raise SystemExit("edition copy missing:\n" + "\n".join(unique))
@@ -1501,7 +1513,10 @@ class Site:
 
     def length_text(self, course, lang):
         if course["id"] in LENGTH_OVERRIDE:
-            return LENGTH_OVERRIDE[course["id"]][lang]
+            table = LENGTH_OVERRIDE[course["id"]]
+            if lang in table:
+                return table[lang]
+            return self.phrase(lang, table["en"])
         if course.get("weeks"):
             return f'{course["weeks"]} {self.ui["weeks"][lang]}'
         return course["level"][lang]
@@ -1613,7 +1628,8 @@ class Site:
         semester = next((course for course in moe if course.get("semesterLink")), None)
         semester_line = ""
         if semester:
-            semester_line = f'\n    <p><a href="/courses/missiology/semester/">{esc(semester["semesterLink"][lang])}</a></p>'
+            semester_href = self.semester_href(lang, query=lang in ("es", "pt"))
+            semester_line = f'\n    <p><a href="{semester_href}">{esc(semester["semesterLink"][lang])}</a></p>'
         messenger_cards = "\n".join(self.card(course, lang) for course in messenger)
         ptc = [course for course in self.courses if course["provider"] == "ptc"]
         ptc_block = ""
@@ -1851,7 +1867,7 @@ class Site:
         return f'<ul class="file-list">{items}</ul>'
 
     def render_apply(self, lang):
-        copy = {
+        tables = {
             "en": {
                 "title": "Apply to PTC",
                 "lead": "PTC is a global training portal for pastors, countries, and schools. Apply as a college, a country, a school, or a student.",
@@ -1987,7 +2003,17 @@ class Site:
                 "failed": "Não foi possível entregar a candidatura. Tente mais tarde.",
                 "select": "Selecione",
             },
-        }[lang]
+        }
+        if lang in tables:
+            copy = tables[lang]
+        else:
+            source = tables["en"]
+            copy = {}
+            for key, value in source.items():
+                if key == "heardOptions":
+                    copy[key] = [(code, self.phrase(lang, label)) for code, label in value]
+                else:
+                    copy[key] = self.phrase(lang, value)
         heard = "".join(
             f'<option value="{esc(value)}">{esc(label)}</option>'
             for value, label in copy["heardOptions"]
@@ -3814,6 +3840,11 @@ class Site:
         missiology = next(course for course in self.courses if course["id"] == "missiology")
         for lang in EDITION_LANGS:
             self.render_course(missiology, lang)
+            for course in self.courses:
+                if course["id"] != "missiology":
+                    self.render_course(course, lang)
+            self.render_messenger(lang)
+            self.render_apply(lang)
             self.patch_home(lang)
         self.patch_semester()
         self.sitemap()

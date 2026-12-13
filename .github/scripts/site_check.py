@@ -1174,6 +1174,55 @@ def catalog_problems(root):
             if f"lang={lang}" in href or path.startswith(f"/{lang}/"):
                 continue
             problems.append(f"{lang}/index.html: {href} drops the language")
+    overview_routes = {
+        "courses/orality",
+        "courses/formation",
+        "courses/acts",
+        "courses/mentoring",
+        "courses/practicum",
+        "courses/level2",
+        "courses/ethics",
+        "courses/messenger",
+        "apply",
+    }
+    lang_prefixes = set(packs) | {"en", "es", "pt"}
+
+    def route_of(href):
+        path = href.split("#", 1)[0].split("?", 1)[0].strip("/")
+        parts = path.split("/") if path else []
+        if parts and parts[0] in lang_prefixes:
+            parts = parts[1:]
+        return "/".join(parts)
+
+    def html_lang_of(href):
+        path = href.split("#", 1)[0].split("?", 1)[0]
+        rel = path.lstrip("/")
+        if not rel or rel.endswith("/"):
+            rel += "index.html"
+        full = os.path.join(root, rel)
+        if not os.path.isfile(full):
+            return None
+        with open(full, encoding="utf-8") as fh:
+            head = fh.read(1200)
+        match = re.search(r'<html\b[^>]*\blang="([^"]+)"', head)
+        return match.group(1) if match else ""
+
+    def check_overview(lang, href, label):
+        if route_of(href) not in overview_routes:
+            return
+        got = html_lang_of(href)
+        if got != lang:
+            problems.append(f"{label}: {href} resolves to html lang {got!r}, expected {lang}")
+
+    for lang, pack in packs.items():
+        for target in (pack.get("href") or {}).values():
+            check_overview(lang, target, f"catalog {lang}")
+        home = os.path.join(root, lang, "index.html")
+        if os.path.isfile(home):
+            with open(home, encoding="utf-8") as fh:
+                home_html = fh.read()
+            for href in re.findall(r'href="(/(?:courses|apply)[^"]*)"', home_html):
+                check_overview(lang, href, f"{lang}/index.html")
     for lang in ("es", "pt"):
         rel = f"{lang}/courses/index.html"
         path = os.path.join(root, rel)
@@ -1188,6 +1237,12 @@ def catalog_problems(root):
         for href in re.findall(r'<a class="catalog-card" href="([^"]+)"', page):
             if not href.startswith(f"/{lang}/"):
                 problems.append(f"{rel}: {href} drops the language")
+            check_overview(lang, href, rel)
+        for href in re.findall(r'href="(/apply[^"]*)"', page):
+            check_overview(lang, href, rel)
+        semester = f"/courses/missiology/semester/?lang={lang}"
+        if semester not in page:
+            problems.append(f"{rel}: Walk the semester must link to {semester}")
     return problems
 
 
