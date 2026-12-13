@@ -1214,7 +1214,32 @@ def check(root, host, max_page_kb):
     errors.extend(hreflang_problems(root, host))
     errors.extend(suggest_problems(root))
     errors.extend(label_problems(root))
+    errors.extend(church_name_problems(root))
     return pages, errors, warnings
+
+
+def church_name_problems(root):
+    """Vietnamese pages keep the English church name. This phrase is not that name."""
+    needle = "Chúa Toàn Năng"
+    problems = []
+    skip = {".git", "node_modules", "__pycache__"}
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in skip]
+        for name in filenames:
+            if not name.endswith((".html", ".js", ".json", ".md", ".txt", ".vtt", ".tpl", ".css", ".xml", ".yml", ".py")):
+                continue
+            path = os.path.join(dirpath, name)
+            rel = os.path.relpath(path, root)
+            if rel == os.path.join(".github", "scripts", "site_check.py"):
+                continue
+            try:
+                with open(path, encoding="utf-8") as fh:
+                    text = fh.read()
+            except (OSError, UnicodeError):
+                continue
+            if needle in text:
+                problems.append(f"{rel}: contains {needle}")
+    return problems
 
 
 def label_problems(root):
