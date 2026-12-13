@@ -25,6 +25,8 @@ from languages import (  # noqa: E402
     HOME_DESC,
     PATH_LABEL,
     LANG_LIST,
+    LESSON_BACK,
+    LESSON_NOTE,
     LOCALES,
     MENU_CODES,
     NAMES,
@@ -517,7 +519,7 @@ class Site:
         semester = route == "courses/missiology/semester"
         for code in MENU_LANGS:
             current = ' aria-current="true"' if code == lang else ""
-            if semester and code in SEMESTER_LANGS:
+            if semester:
                 href = self.semester_href(code, query=True)
                 extra = f' data-header-lang="{code}"'
             elif code in self.langs_for(route):
@@ -646,7 +648,7 @@ class Site:
     def footer_langs(self, lang, route):
         links = []
         for code in MENU_LANGS:
-            if route == "courses/missiology/semester" and code in SEMESTER_LANGS:
+            if route == "courses/missiology/semester":
                 href = self.semester_href(code, query=True)
             elif code in self.langs_for(route):
                 href = href_for(code, route)
@@ -931,7 +933,13 @@ class Site:
         if 'src="/assets/js/lang-suggest.js"' not in text:
             text = text.replace(
                 "</body>",
-                '<script src="/assets/js/lang-suggest.js"></script>\n</body>',
+                '<script src="/assets/js/lang-hold.js"></script>\n<script src="/assets/js/lang-suggest.js"></script>\n</body>',
+                1,
+            )
+        elif 'src="/assets/js/lang-hold.js"' not in text:
+            text = text.replace(
+                '<script src="/assets/js/lang-suggest.js"></script>',
+                '<script src="/assets/js/lang-hold.js"></script>\n<script src="/assets/js/lang-suggest.js"></script>',
                 1,
             )
         return text
@@ -3283,6 +3291,12 @@ class Site:
             text,
             count=1,
         )
+        if "course-chrome.js" not in text:
+            text = text.replace(
+                '<script src="/assets/sandbox/app.js"></script>',
+                '<script src="/assets/js/course-chrome.js"></script>\n<script src="/assets/sandbox/app.js"></script>',
+                1,
+            )
         if "vi-id.js" not in text:
             text = text.replace(
                 '<script src="/assets/sandbox/fil-ceb.js"></script>',
@@ -3552,7 +3566,47 @@ class Site:
                 ),
             )
 
+    def write_course_chrome(self):
+        """Banner words for the shared course player, which is one English file."""
+        packs = {}
+        for lang in MENU_LANGS:
+            table = self.edition_tables.get(lang, {}).get("strings", {})
+
+            def pick(english, ui_key=None, lang=lang, table=table):
+                node = self.ui.get(ui_key) if ui_key else None
+                if isinstance(node, dict) and node.get(lang):
+                    return node[lang]
+                if english in table and table[english]:
+                    return table[english]
+                return english
+
+            font = FONT.get(lang) or ""
+            packs[lang] = {
+                "name": NAMES[lang],
+                "home": pick("Home", "home"),
+                "courses": pick("Courses", "courses"),
+                "school": pick("Start a Mission School", "startSchool"),
+                "submit": pick("Submit a course", "submit"),
+                "resources": pick("Resources", "resources"),
+                "dmd": pick("Disciples Making Disciples", "dmdMenu"),
+                "gospel": pick("Short-hand Gospel", "gospelMenu"),
+                "cq": pick("CQ journey", "cqMenu"),
+                "story": pick("God's Story", "storyMenu"),
+                "explore": pick("Explore"),
+                "skip": pick("Skip to content", "skip"),
+                "word": LANG_LIST.get(lang, "Language"),
+                "search": SEARCH.get(lang, "Search languages"),
+                "help": MENU_HELP.get(lang) or LANG_LIST.get(lang, "Languages"),
+                "lessonNote": LESSON_NOTE.get(lang, ""),
+                "lessonBack": LESSON_BACK.get(lang, ""),
+                "font": f"/assets/css/fonts-{font}.css" if font else "",
+                "dir": "rtl" if lang in RTL_CODES else "ltr",
+            }
+        body = "window.PTC_CHROME = " + json.dumps(packs, ensure_ascii=False, separators=(",", ":")) + ";\n"
+        self.emit("assets/js/course-chrome.js", body)
+
     def build(self):
+        self.write_course_chrome()
         for course in self.courses:
             for lang in LANGS:
                 self.render_course(course, lang)

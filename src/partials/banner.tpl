@@ -2,19 +2,19 @@
       <a class="banner-brand" href="{{home_href}}" aria-label="{{name}}">
         <span class="banner-name">Theological Consortium</span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav">Explore</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav" data-chrome="explore">Explore</button>
       <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}">
-        <a href="{{home_href}}">{{home_label}}</a>
-        <a href="{{courses_href}}">{{courses_label}}</a>
-        <a href="{{school_href}}">{{school_label}}</a>
-        <a href="{{submit_href}}">{{submit_label}}</a>
+        <a href="{{home_href}}" data-chrome="home">{{home_label}}</a>
+        <a href="{{courses_href}}" data-chrome="courses">{{courses_label}}</a>
+        <a href="{{school_href}}" data-chrome="school">{{school_label}}</a>
+        <a href="{{submit_href}}" data-chrome="submit">{{submit_label}}</a>
         <details class="resources-menu">
-          <summary>{{resources_label}}</summary>
+          <summary data-chrome="resources">{{resources_label}}</summary>
           <div class="resources-panel">
-            <a class="nav-dmd" href="{{dmd_href}}">{{dmd_label}}</a>
-            <a class="nav-gospel" href="{{gospel_href}}">{{gospel_label}}</a>
-            <a class="nav-cq" href="{{cq_href}}">{{cq_label}}</a>
-            <a class="nav-story" href="{{story_href}}">{{story_label}}</a>
+            <a class="nav-dmd" href="{{dmd_href}}" data-chrome="dmd">{{dmd_label}}</a>
+            <a class="nav-gospel" href="{{gospel_href}}" data-chrome="gospel">{{gospel_label}}</a>
+            <a class="nav-cq" href="{{cq_href}}" data-chrome="cq">{{cq_label}}</a>
+            <a class="nav-story" href="{{story_href}}" data-chrome="story">{{story_label}}</a>
           </div>
         </details>
       </nav>

@@ -3,10 +3,32 @@
   var STEPS = ["watch", "read", "reflect", "check", "mentor", "next"];
   var STEP_KEYS = { watch: "stepsWatch", read: "stepsRead", reflect: "stepsReflect", check: "stepsCheck", mentor: "stepsMentor", next: "stepsNext" };
   var state = load();
+  var SITE_LANGS = ["en", "es", "pt", "fil", "ceb", "vi", "id", "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th", "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv"];
+
+  function rememberedLang() {
+    try { return localStorage.getItem("ptc-lang") || ""; }
+    catch (err) { return ""; }
+  }
+
+  function rememberLang(code) {
+    if (SITE_LANGS.indexOf(code) === -1) return;
+    try { localStorage.setItem("ptc-lang", code); }
+    catch (err) { /* private mode */ }
+  }
+
   try {
-    var queryLang = new URLSearchParams(window.location.search).get("lang");
-    if (queryLang && window.SANDBOX_I18N[queryLang]) state.lang = queryLang;
-  } catch (err) { /* keep saved language */ }
+    var queryLang = new URLSearchParams(window.location.search).get("lang") || "";
+    var chosen = "";
+    if (SITE_LANGS.indexOf(queryLang) !== -1) chosen = queryLang;
+    else if (SITE_LANGS.indexOf(rememberedLang()) !== -1) chosen = rememberedLang();
+    if (chosen) {
+      state.lang = chosen;
+      rememberLang(chosen);
+      if (!queryLang && window.history && history.replaceState) {
+        history.replaceState(null, "", "?lang=" + chosen);
+      }
+    }
+  } catch (err) { /* keep the saved place */ }
   var tourOpen = false;
 
   function load() {
@@ -473,6 +495,29 @@
       "</article>";
   }
 
+  function applyChrome(chrome) {
+    if (!chrome) return;
+    document.documentElement.lang = state.lang || "en";
+    document.documentElement.dir = chrome.dir || "ltr";
+    document.querySelectorAll("[data-chrome]").forEach(function (el) {
+      var key = el.getAttribute("data-chrome");
+      if (chrome[key]) el.textContent = chrome[key];
+    });
+    if (chrome.font && !document.querySelector('link[data-course-font]')) {
+      var link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = chrome.font;
+      link.setAttribute("data-course-font", "1");
+      document.head.appendChild(link);
+    }
+  }
+
+  function lessonNote(chrome) {
+    if (!chrome || !chrome.lessonNote) return "";
+    var href = "/" + state.lang + "/courses/missiology/";
+    return '<p class="lesson-lang-note">' + esc(chrome.lessonNote) + ' <a href="' + href + '">' + esc(chrome.lessonBack || "") + "</a></p>";
+  }
+
   function render() {
     var root = document.getElementById("sandbox-app");
     if (!root) return;
@@ -488,16 +533,20 @@
     var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino (Tagalog)", ceb: "Cebuano", vi: "Tiếng Việt (Vietnamese)", id: "Bahasa Indonesia" };
     var langWords = { en: "Language", es: "Idioma", pt: "Idioma", fil: "Wika", ceb: "Pinulongan", vi: "Ngôn ngữ", id: "Bahasa" };
     var langHelp = { en: "Choose your language", es: "Elige tu idioma", pt: "Escolha o seu idioma", fil: "Piliin ang wika", ceb: "Pilia ang pinulongan", vi: "Chọn ngôn ngữ", id: "Pilih bahasa" };
+    var chrome = window.PTC_CHROME && window.PTC_CHROME[state.lang];
     var langCurrent = document.querySelector(".lang-current");
-    if (langCurrent) langCurrent.textContent = langNames[state.lang] || langNames.en;
+    if (langCurrent) langCurrent.textContent = (chrome && chrome.name) || langNames[state.lang] || langNames.en;
+    applyChrome(chrome);
     var langSr = document.querySelector(".lang-picker-sr");
-    if (langSr) langSr.textContent = (langWords[state.lang] || langWords.en) + ": ";
+    if (langSr) langSr.textContent = ((chrome && chrome.word) || langWords[state.lang] || langWords.en) + ": ";
     var langHelpEl = document.getElementById("lang-menu-help");
-    if (langHelpEl) langHelpEl.textContent = langHelp[state.lang] || langHelp.en;
+    if (langHelpEl) langHelpEl.textContent = (chrome && chrome.help) || langHelp[state.lang] || langHelp.en;
+    var search = document.querySelector(".lang-search");
+    if (search && chrome && chrome.search) search.setAttribute("aria-label", chrome.search);
     var lead = document.getElementById("sandbox-lead");
     if (lead) lead.textContent = t().pageLead;
     var html = state.view === "map" ? renderMap() : state.view === "week" ? renderWeek() : state.view === "certificate" ? renderCertificate() : renderOrient();
-    root.innerHTML = html;
+    root.innerHTML = lessonNote(chrome) + html;
   }
 
   function onClick(event) {
@@ -505,6 +554,7 @@
     if (langLink) {
       event.preventDefault();
       state.lang = langLink.dataset.headerLang;
+      rememberLang(state.lang);
       if (window.history && history.replaceState) history.replaceState(null, "", "?lang=" + state.lang);
       save();
       render();
@@ -514,6 +564,8 @@
     if (!target) return;
     if (target.dataset.lang) {
       state.lang = target.dataset.lang;
+      rememberLang(state.lang);
+      if (window.history && history.replaceState) history.replaceState(null, "", "?lang=" + state.lang);
       save();
       render();
       return;
