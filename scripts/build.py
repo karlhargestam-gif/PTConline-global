@@ -100,11 +100,11 @@ MENU_WORD = {
 }
 SITE_SUFFIX = {
     "en": "Pentecostal Theological Consortium",
-    "es": "Consorcio Teológico Pentecostal",
+    "es": "Pentecostal Theological Consortium",
     "pt": "Consórcio Teológico Pentecostal",
     "fil": "Konsorsiyong Teolohiko Pentecostal",
     "ceb": "Konsorsiyum Teolohikanhong Pentecostal",
-    "vi": "Liên hiệp Thần học Ngũ Tuần",
+    "vi": "Pentecostal Theological Consortium",
     "id": "Konsorsium Teologi Pentakosta",
 }
 for _code in NEW_CODES:

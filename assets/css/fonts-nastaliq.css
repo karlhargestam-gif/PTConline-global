@@ -36,6 +36,13 @@ html[lang="ur"] .lang-current {
   text-overflow: unset;
 }
 
+html[lang="ur"] .official-bar a.official-bar-sign-in {
+  line-height: 1.8;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  overflow: visible;
+}
+
 html[lang="ur"] .official-bar,
 html[lang="ur"] .lang-picker-button,
 html[lang="ur"] .lang-menu,
