@@ -182,6 +182,33 @@ def _home():
     return _load("edition_home.py")
 
 
+def _i18n_tables(known):
+    import json
+    from pathlib import Path
+    folder = Path(__file__).resolve().parents[1] / "content" / "i18n"
+    tables = {}
+    if not folder.is_dir():
+        return tables
+    for path in sorted(folder.glob("*.json")):
+        code = path.stem
+        data = json.loads(path.read_text(encoding="utf-8"))
+        missing = [en for en in known if en not in data]
+        if missing:
+            raise SystemExit(
+                f"{code} is missing {len(missing)} strings. First: {missing[0][:120]}"
+            )
+        label = data.get("Ask for a visit") or "Ask for a visit"
+        para = data.get(
+            "Start with the free training here. When your church is ready, gather your pastors and ask us about a visit. Visits depend on our team's availability."
+        ) or ""
+        tables[code] = {
+            "strings": data,
+            "from_es": {},
+            "visit": {"label": label, "before": (para + " ") if para else "", "here": label, "after": ""},
+        }
+    return tables
+
+
 def _build():
     strings = {code: {} for code in ("fil", "ceb", "vi", "id")}
     for row in _rows() + _course() + _dmd() + _home():
@@ -197,6 +224,7 @@ def _build():
             "from_es": FROM_ES[code],
             "visit": VISIT[code],
         }
+    tables.update(_i18n_tables(strings["fil"]))
     return tables
 
 

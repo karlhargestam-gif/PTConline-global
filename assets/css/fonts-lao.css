@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Noto Sans Lao";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-lao-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans Lao";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-lao-700.woff2") format("woff2");
+}
+html[lang="lo"] body,
+html[lang="lo"] h1,
+html[lang="lo"] h2,
+html[lang="lo"] h3,
+html[lang="lo"] button,
+html[lang="lo"] input,
+html[lang="lo"] select,
+html[lang="lo"] textarea {
+  font-family: "Noto Sans Lao", "Open Sans", sans-serif;
+}

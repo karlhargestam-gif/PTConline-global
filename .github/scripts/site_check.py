@@ -974,10 +974,25 @@ def norm_url(url):
     return (parts.scheme.lower(), (parts.hostname or "").lower(), path, parts.query)
 
 
+def language_codes(root):
+    import ast
+    path = os.path.join(root, "scripts", "languages.py")
+    tree = ast.parse(open(path, encoding="utf-8").read())
+    found = {}
+    for node in tree.body:
+        if not isinstance(node, ast.Assign):
+            continue
+        for target in node.targets:
+            if isinstance(target, ast.Name) and target.id in ("MENU_CODES", "SEMESTER_CODES"):
+                found[target.id] = tuple(ast.literal_eval(node.value))
+    return found["MENU_CODES"], found["SEMESTER_CODES"]
+
+
 def hreflang_problems(root, host):
     """Every translated page lists each existing language, itself, and x-default as English."""
-    menu = ("en", "es", "pt", "fil", "ceb", "vi", "id")
-    prefixes = set(menu) - {"en"}
+    menu, semester_codes = language_codes(root)
+    prefixes = {code.lower() for code in menu if code.lower() != "en"}
+    canon = {code.lower(): code for code in menu}
     pages = {}
 
     class AltParser(HTMLParser):
@@ -1002,8 +1017,8 @@ def hreflang_problems(root, host):
         path = rel[:-len("index.html")] if rel.endswith("index.html") else rel
         parts = [part for part in path.split("/") if part]
         lang = "en"
-        if parts and parts[0] in prefixes:
-            lang = parts[0]
+        if parts and parts[0].lower() in prefixes:
+            lang = canon.get(parts[0].lower(), parts[0])
             parts = parts[1:]
         return lang, "/".join(parts)
 
@@ -1026,7 +1041,7 @@ def hreflang_problems(root, host):
     for rel, parser in pages.items():
         hrefs = {}
         for lang, href in parser.alts:
-            hrefs[lang] = href
+            hrefs[lang.lower()] = href
         rel_key = rel.replace(os.sep, "/")
         lang, route = route_of(rel_key)
         if "x-default" not in hrefs:
@@ -1035,11 +1050,12 @@ def hreflang_problems(root, host):
             problems.append(f"{rel_key}: hreflang x-default must match the English alternate")
         expected = set(groups.get(route, {}))
         if rel_key == "courses/missiology/semester/index.html":
-            expected = set(menu)
+            expected = set(semester_codes)
+        expected = {code.lower() for code in expected}
         missing = expected - set(hrefs)
         if missing:
             problems.append(f"{rel_key}: hreflang missing {', '.join(sorted(missing))}")
-        self_lang = parser.lang or lang
+        self_lang = (parser.lang or lang).lower()
         self_href = hrefs.get(self_lang)
         if parser.canon and self_href and norm_url(self_href) != norm_url(parser.canon):
             problems.append(f"{rel_key}: hreflang {self_lang} does not match its canonical")
@@ -1053,7 +1069,7 @@ def hreflang_problems(root, host):
             if not target:
                 problems.append(f"{rel_key}: hreflang {code} has no page ({href})")
                 continue
-            back = dict(pages[target].alts).get(self_lang)
+            back = {code.lower(): href for code, href in pages[target].alts}.get(self_lang)
             if not back:
                 problems.append(f"{rel_key}: {target} does not link back with hreflang {self_lang}")
             elif norm_url(back) != norm_url(parser.canon) and norm_url(back.split("?", 1)[0]) != norm_url(parser.canon):

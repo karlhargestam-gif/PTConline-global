@@ -7,7 +7,32 @@
     fil: "Filipino (Tagalog)",
     ceb: "Cebuano",
     vi: "Tiếng Việt (Vietnamese)",
-    id: "Bahasa Indonesia"
+    id: "Bahasa Indonesia",
+    fr: "Français",
+    sw: "Kiswahili",
+    am: "አማርኛ",
+    ht: "Kreyòl ayisyen",
+    hi: "हिन्दी",
+    bn: "বাংলা",
+    ne: "नेपाली",
+    ur: "اردو",
+    my: "မြန်မာ",
+    km: "ខ្មែរ",
+    lo: "ລາວ",
+    th: "ไทย",
+    "zh-Hans": "简体中文",
+    "zh-Hant": "繁體中文",
+    ja: "日本語",
+    ko: "한국어",
+    ms: "Bahasa Melayu",
+    dz: "རྫོང་ཁ",
+    ar: "العربية",
+    ru: "Русский",
+    ro: "Română",
+    hu: "Magyar",
+    mk: "Македонски",
+    de: "Deutsch",
+    sv: "Svenska"
   };
   var PROMPT = {
     en: "View this page in English?",
@@ -16,7 +41,32 @@
     fil: "Tingnan ang pahinang ito sa Filipino (Tagalog)?",
     ceb: "Tan-awa kini nga panid sa Cebuano?",
     vi: "Xem trang này bằng Tiếng Việt (Vietnamese)?",
-    id: "Lihat halaman ini dalam Bahasa Indonesia?"
+    id: "Lihat halaman ini dalam Bahasa Indonesia?",
+    fr: "Voir cette page en français?",
+    sw: "Tazama ukurasa huu kwa Kiswahili?",
+    am: "ይህን ገጽ በአማርኛ ይመልከቱ?",
+    ht: "Wè paj sa a an kreyòl ayisyen?",
+    hi: "यह पृष्ठ हिन्दी में देखें?",
+    bn: "এই পৃষ্ঠা বাংলায় দেখবেন?",
+    ne: "यो पृष्ठ नेपालीमा हेर्नुहुन्छ?",
+    ur: "یہ صفحہ اردو میں دیکھیں؟",
+    my: "ဤစာမျက်နှာကို မြန်မာဘာသာဖြင့် ကြည့်မလား?",
+    km: "មើលទំព័រនេះជាភាសាខ្មែរ?",
+    lo: "ເບິ່ງໜ້ານີ້ເປັນພາສາລາວ?",
+    th: "ดูหน้านี้เป็นภาษาไทย?",
+    "zh-Hans": "用简体中文查看此页？",
+    "zh-Hant": "用繁體中文查看此頁？",
+    ja: "このページを日本語で見ますか？",
+    ko: "이 페이지를 한국어로 볼까요?",
+    ms: "Lihat halaman ini dalam Bahasa Melayu?",
+    dz: "ཤོག་ངོས་འདི་རྫོང་ཁར་ལྟ་ཡིན་ནམ།",
+    ar: "عرض هذه الصفحة بالعربية؟",
+    ru: "Открыть эту страницу по-русски?",
+    ro: "Vedeți pagina aceasta în română?",
+    hu: "Megnézi ezt az oldalt magyarul?",
+    mk: "Да ја видите страницава на македонски?",
+    de: "Diese Seite auf Deutsch ansehen?",
+    sv: "Visa den här sidan på svenska?"
   };
   var DISMISS = {
     en: "Dismiss",
@@ -25,7 +75,32 @@
     fil: "Isara",
     ceb: "Sirad-i",
     vi: "Đóng",
-    id: "Tutup"
+    id: "Tutup",
+    fr: "Fermer",
+    sw: "Funga",
+    am: "ዝጋ",
+    ht: "Fèmen",
+    hi: "बंद करें",
+    bn: "বন্ধ করুন",
+    ne: "बन्द गर्नुहोस्",
+    ur: "بند کریں",
+    my: "ပိတ်ရန်",
+    km: "បិទ",
+    lo: "ປິດ",
+    th: "ปิด",
+    "zh-Hans": "关闭",
+    "zh-Hant": "關閉",
+    ja: "閉じる",
+    ko: "닫기",
+    ms: "Tutup",
+    dz: "ཁ་རྒྱག",
+    ar: "إغلاق",
+    ru: "Закрыть",
+    ro: "Închide",
+    hu: "Bezárás",
+    mk: "Затвори",
+    de: "Schließen",
+    sv: "Stäng"
   };
   // Browser language wins. Country is only used when no site language is listed.
   // The Philippines maps to Filipino. Cebuano appears when the browser language is ceb.
@@ -34,15 +109,24 @@
     CU: "es", DO: "es", PR: "es", CO: "es", VE: "es", EC: "es", PE: "es", BO: "es",
     PY: "es", CL: "es", AR: "es", UY: "es", GQ: "es",
     PT: "pt", BR: "pt", AO: "pt", MZ: "pt", CV: "pt", GW: "pt", ST: "pt", TL: "pt",
-    PH: "fil", VN: "vi", ID: "id"
+    PH: "fil", VN: "vi", ID: "id",
+    FR: "fr", BJ: "fr", BI: "fr", CD: "fr", CI: "fr", TG: "fr", RW: "fr",
+    HT: "ht", KE: "sw", TZ: "sw", UG: "sw", ET: "am", IN: "hi", BD: "bn",
+    NP: "ne", PK: "ur", MM: "my", KH: "km", LA: "lo", TH: "th", CN: "zh-Hans",
+    HK: "zh-Hant", MO: "zh-Hant", TW: "zh-Hant", JP: "ja", KR: "ko", MY: "ms",
+    BT: "dz", IQ: "ar", KW: "ar", SA: "ar", RU: "ru", RO: "ro", MD: "ro",
+    HU: "hu", MK: "mk", DE: "de", SE: "sv"
   };
 
   function mapTag(tag) {
-    var primary = String(tag || "").toLowerCase().replace(/_/g, "-").split("-")[0];
+    var norm = String(tag || "").toLowerCase().replace(/_/g, "-");
+    if (norm === "zh" || norm === "zh-cn" || norm === "zh-sg" || norm === "zh-hans") return "zh-Hans";
+    if (norm === "zh-tw" || norm === "zh-hk" || norm === "zh-mo" || norm === "zh-hant") return "zh-Hant";
+    var primary = norm.split("-")[0];
     if (primary === "tl" || primary === "fil") return "fil";
     if (primary === "ceb") return "ceb";
     if (primary === "id" || primary === "in") return "id";
-    if (primary === "en" || primary === "es" || primary === "pt" || primary === "vi") return primary;
+    if (NAMES[primary]) return primary;
     return "";
   }
 
@@ -93,7 +177,7 @@
     var i, lang;
     for (i = 0; i < links.length; i += 1) {
       lang = (links[i].getAttribute("hreflang") || "").toLowerCase();
-      if (lang === code) return links[i].getAttribute("href") || "";
+      if (lang === String(code).toLowerCase()) return links[i].getAttribute("href") || "";
     }
     return "";
   }

@@ -1,0 +1,32 @@
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-cyrillic-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-cyrillic-700.woff2") format("woff2");
+}
+html[lang="ru"] body,
+html[lang="ru"] h1,
+html[lang="ru"] h2,
+html[lang="ru"] h3,
+html[lang="ru"] button,
+html[lang="ru"] input,
+html[lang="ru"] select,
+html[lang="ru"] textarea,
+html[lang="mk"] body,
+html[lang="mk"] h1,
+html[lang="mk"] h2,
+html[lang="mk"] h3,
+html[lang="mk"] button,
+html[lang="mk"] input,
+html[lang="mk"] select,
+html[lang="mk"] textarea {
+  font-family: "Noto Sans", "Open Sans", sans-serif;
+}
