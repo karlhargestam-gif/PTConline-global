@@ -13,15 +13,32 @@ import html
 import json
 import math
 import re
+import sys
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from languages import (  # noqa: E402
+    CHURCH,
+    FONT,
+    HOME_DESC,
+    PATH_LABEL,
+    LANG_LIST,
+    LOCALES,
+    MENU_CODES,
+    NAMES,
+    NEW_CODES,
+    RTL_CODES,
+    SEARCH,
+    SEMESTER_CODES,
+)
 PARTIALS = ROOT / "src" / "partials"
 CONTENT = ROOT / "content"
 LANGS = ("en", "es", "pt")
-EDITION_LANGS = ("fil", "ceb", "vi", "id")
-MENU_LANGS = LANGS + EDITION_LANGS
+EDITION_LANGS = ("fil", "ceb", "vi", "id") + NEW_CODES
+MENU_LANGS = MENU_CODES
+SEMESTER_LANGS = SEMESTER_CODES
 # Pages that exist as /fil/, /ceb/, /vi/ and /id/ editions. Other routes stay en/es/pt.
 EDITION_ROUTES = {
     "",
@@ -45,15 +62,7 @@ EDITION_LINK_ROUTES = {
     "start-a-mission-school/register",
     "start-a-mission-school/join",
 }
-MENU_NAMES = {
-    "en": "English",
-    "es": "Español",
-    "pt": "Português",
-    "fil": "Filipino (Tagalog)",
-    "ceb": "Cebuano",
-    "vi": "Tiếng Việt (Vietnamese)",
-    "id": "Bahasa Indonesia",
-}
+MENU_NAMES = dict(NAMES)
 MENU_HELP = {
     "en": "Choose your language",
     "es": "Elige tu idioma",
@@ -81,6 +90,8 @@ SITE_SUFFIX = {
     "vi": "Liên hiệp Thần học Ngũ Tuần",
     "id": "Konsorsium Teologi Pentakosta",
 }
+for _code in NEW_CODES:
+    SITE_SUFFIX[_code] = "Pentecostal Theological Consortium"
 ORIENTATION = "ocbeb795lqkazli"
 ORIENTATION_TRACK = {
     "src": "/assets/orientation_pt.vtt",
@@ -115,7 +126,7 @@ def _is_copy(node):
     return (
         isinstance(node, dict)
         and isinstance(node.get("en"), str)
-        and set(node) <= {"en", "es", "pt", "fil", "ceb", "vi", "id"}
+        and set(node) <= set(MENU_LANGS)
     )
 
 
@@ -420,12 +431,13 @@ class Site:
         self.week_t = (PARTIALS / "week.tpl").read_text(encoding="utf-8")
         self.ui = self.site["ui"]
         self.edition_tables = load_edition_tables()
-        self.site["locale"].update({
-            "fil": "fil_PH",
-            "ceb": "ceb_PH",
-            "vi": "vi_VN",
-            "id": "id_ID",
-        })
+        self.site["locale"].update(LOCALES)
+        en_title = self.site["homeSeo"]["title"]["en"]
+        en_h1 = self.site["homeSeo"]["h1"]["en"]
+        for code in NEW_CODES:
+            self.site["homeSeo"]["title"][code] = en_title
+            self.site["homeSeo"]["h1"][code] = en_h1
+            self.site["homeSeo"]["description"][code] = HOME_DESC[code]
         gaps = []
         for lang in EDITION_LANGS:
             stamp_edition(self.site, lang, self.edition_tables[lang], gaps)
@@ -505,7 +517,7 @@ class Site:
         semester = route == "courses/missiology/semester"
         for code in MENU_LANGS:
             current = ' aria-current="true"' if code == lang else ""
-            if semester:
+            if semester and code in SEMESTER_LANGS:
                 href = self.semester_href(code, query=True)
                 extra = f' data-header-lang="{code}"'
             elif code in self.langs_for(route):
@@ -517,15 +529,18 @@ class Site:
             items.append(
                 f'<li><a href="{href}" hreflang="{code}" lang="{code}"{extra}{current}>{esc(MENU_NAMES[code])}</a></li>'
             )
+        word = MENU_WORD.get(lang) or LANG_LIST.get(lang, "Language")
+        help_text = MENU_HELP.get(lang) or LANG_LIST.get(lang, "Languages")
         return (
             '<div class="lang-picker">'
             '<button type="button" class="lang-picker-button" aria-expanded="false" aria-controls="lang-menu">'
             f"{globe}"
-            f'<span class="lang-picker-sr">{esc(MENU_WORD[lang])}: </span>'
+            f'<span class="lang-picker-sr">{esc(word)}: </span>'
             f'<span class="lang-current">{esc(MENU_NAMES[lang])}</span>'
             "</button>"
             '<div class="lang-menu" id="lang-menu" hidden>'
-            f'<p class="lang-menu-help" id="lang-menu-help">{esc(MENU_HELP[lang])}</p>'
+            f'<p class="lang-menu-help" id="lang-menu-help">{esc(help_text)}</p>'
+            f'<input class="lang-search" type="search" autocomplete="off" aria-label="{esc(SEARCH.get(lang, "Search languages"))}">'
             f'<ul aria-labelledby="lang-menu-help">{"".join(items)}</ul>'
             "</div></div>"
         )
@@ -583,7 +598,7 @@ class Site:
         return self.indented(block, indent) if indent else block
 
     def hero_affiliation(self, lang):
-        name = "Pentecostal Church of God"
+        name = CHURCH.get(lang, "Pentecostal Church of God")
         sentence = self.ui["schoolOf"][lang]
         if sentence.count(name) != 1:
             raise SystemExit(f"schoolOf[{lang}] must contain {name} once")
@@ -593,6 +608,7 @@ class Site:
             {
                 "before": esc(before),
                 "after": esc(after),
+                "church": esc(name),
                 "us_home_url": esc(self.site["usHomeUrl"]),
             },
         ).strip()
@@ -627,7 +643,22 @@ class Site:
         line = match.group(1) + self.hero_affiliation(lang)
         return text[: match.end()] + "\n" + line + text[match.end() :]
 
-    def footer(self, lang, home=False):
+    def footer_langs(self, lang, route):
+        links = []
+        for code in MENU_LANGS:
+            if route == "courses/missiology/semester" and code in SEMESTER_LANGS:
+                href = self.semester_href(code, query=True)
+            elif code in self.langs_for(route):
+                href = href_for(code, route)
+            else:
+                href = href_for(code, "")
+            links.append(
+                f'<a href="{esc(href)}" hreflang="{code}" lang="{code}">{esc(MENU_NAMES[code])}</a>'
+            )
+        label = LANG_LIST.get(lang, "Languages")
+        return f'<nav class="footer-langs" aria-label="{esc(label)}">{"".join(links)}</nav>'
+
+    def footer(self, lang, home=False, route=""):
         note_key = "homeFooterNote" if home else "courseFooterNote"
         label_key = "homeFooterLabel" if home else "courseFooterLabel"
         template = self.footer_home_t if home else self.footer_t
@@ -660,7 +691,7 @@ class Site:
         ).rstrip("\n")
         if home and lang == "en":
             block = block.replace("        </footer>", self.discovery_nav() + "\n        </footer>", 1)
-        return block
+        return block.replace("</footer>", self.footer_langs(lang, "" if home else route) + "\n</footer>", 1)
 
     def application_gate(self, lang):
         """PTC's own application. Not a missionary application."""
@@ -692,7 +723,7 @@ class Site:
     def semester_hreflang(self):
         base = canonical_for(self.site, "en", "courses/missiology/semester")
         lines = [f'<link rel="alternate" hreflang="en" href="{base}">']
-        for lang in MENU_LANGS:
+        for lang in SEMESTER_LANGS:
             if lang == "en":
                 continue
             lines.append(
@@ -850,7 +881,7 @@ class Site:
         """Visible links to locale pages the language menu keeps hidden until clicked."""
         if lang != "en" or route not in EDITION_LINK_ROUTES:
             return ""
-        others = [code for code in self.langs_for(route) if code != "en"]
+        others = [code for code in ("es", "pt", "fil", "ceb", "vi", "id") if code in self.langs_for(route)]
         if not others:
             return ""
         parts = [
@@ -876,6 +907,18 @@ class Site:
             f"{items}\n"
             "          </nav>"
         )
+
+    def with_face(self, text, lang):
+        face = FONT.get(lang)
+        if face and f"fonts-{face}.css" not in text:
+            text = text.replace(
+                "</head>",
+                f'<link rel="stylesheet" href="/assets/css/fonts-{face}.css">\n</head>',
+                1,
+            )
+        if lang in RTL_CODES and 'href="/assets/css/rtl.css"' not in text:
+            text = text.replace("</head>", '<link rel="stylesheet" href="/assets/css/rtl.css">\n</head>', 1)
+        return text
 
     def install_lang_suggest(self, text):
         """Suggestion bar assets. The bar itself is added in the browser, never as page text."""
@@ -911,13 +954,19 @@ class Site:
         )
         if extra_css:
             head += f'\n<link rel="stylesheet" href="{esc(extra_css)}">'
+        face = FONT.get(lang)
+        if face:
+            head += f'\n<link rel="stylesheet" href="/assets/css/fonts-{face}.css">'
+        if lang in RTL_CODES:
+            head += '\n<link rel="stylesheet" href="/assets/css/rtl.css">'
+        rtl = ' dir="rtl"' if lang in RTL_CODES else ""
         return self.install_lang_suggest(
-            f'<!doctype html>\n<html lang="{lang}">\n<head>\n{head}\n</head>\n<body>\n'
+            f'<!doctype html>\n<html lang="{lang}"{rtl}>\n<head>\n{head}\n</head>\n<body>\n'
             f'<a class="skip-link" href="#main">{esc(self.ui["skip"][lang])}</a>\n'
             f"{self.official_bar(lang, '    ')}\n"
             f"{self.banner(lang, route, english_only=english_only)}\n"
             f'<main id="main" class="{main_class}">\n{body}\n</main>\n'
-            f"{self.footer(lang)}\n</body>\n</html>\n"
+            f"{self.footer(lang, route=route)}\n</body>\n</html>\n"
         )
 
     def out_path(self, lang, route):
@@ -2101,7 +2150,7 @@ class Site:
                         "ceb": "Hapin sa Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, ni Noel E. Galvez.",
                         "vi": "Bìa của Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, của Noel E. Galvez.",
                         "id": "Sampul Build – Multiply – Scatter through TRIO 12: A Conquest Strategy, oleh Noel E. Galvez.",
-                    }[lang]
+                    }.get(lang, alt)
                 items.append(
                     "<li class=\"dmd-file\">"
                     + self.dmd_picture(thumb, cover_alt, tw, th)
@@ -2310,7 +2359,7 @@ class Site:
                 "ceb": "Tan-awa ang dalan sa misyon sa PCG Global Missions",
                 "vi": "Xem lối sứ mạng trên PCG Global Missions",
                 "id": "Lihat jalur misi di PCG Global Missions",
-            }[lang]
+            }.get(lang) or PATH_LABEL[lang]
 
             def drive_item(item):
                 body = esc(self.tx(item["text"], lang))
@@ -2608,7 +2657,11 @@ class Site:
             },
         }
         for lang in self.langs_for(route):
-            text = copy[lang]
+            if lang in copy:
+                text = copy[lang]
+            else:
+                strings = self.edition_tables[lang]["strings"]
+                text = {key: strings.get(english, english) for key, english in copy["en"].items()}
             apply_href = self.published_href(lang, "start-a-mission-school/register")
             body = (
                 '<header class="masthead">'
@@ -2856,9 +2909,15 @@ class Site:
         }
         req = '<span class="req" aria-hidden="true">*</span>'
         for lang in MENU_LANGS:
-            text = copy[lang]
+            if lang in copy:
+                text = copy[lang]
+            else:
+                strings = self.edition_tables[lang]["strings"]
+                text = {key: strings.get(english, english) for key, english in copy["en"].items()}
             options = "".join(
-                f'<option value="{esc(key)}"{" selected" if key == "missiology" else ""}>{esc(label.get(lang) or label["en"])}</option>'
+                f'<option value="{esc(key)}"{" selected" if key == "missiology" else ""}>'
+                f'{esc(label.get(lang) or self.edition_tables.get(lang, {}).get("strings", {}).get(label["en"]) or label["en"])}'
+                f"</option>"
                 for key, label in courses
             )
             register = f'''<header class="masthead"><p class="kicker">PCG Global Missions</p><h1>{esc(text["title"])}</h1><p class="lead">{esc(text["lead"])}</p><p>{esc(text["partnership"])}</p></header>
@@ -2956,7 +3015,7 @@ class Site:
                     alternates = f'<xhtml:link rel="alternate" hreflang="en" href="{base}"/>'
                     alternates += "".join(
                         f'<xhtml:link rel="alternate" hreflang="{code}" href="{base}?lang={code}"/>'
-                        for code in MENU_LANGS
+                        for code in SEMESTER_LANGS
                         if code != "en"
                     )
                 else:
@@ -3077,7 +3136,8 @@ class Site:
         """Filipino, Cebuano, Vietnamese and Indonesian homepages, from the English page."""
         text = (ROOT / "index.html").read_text(encoding="utf-8")
         text = text.replace('src="assets/', 'src="/assets/')
-        text = text.replace('<html lang="en">', f'<html lang="{lang}">', 1)
+        rtl = ' dir="rtl"' if lang in RTL_CODES else ""
+        text = text.replace('<html lang="en">', f'<html lang="{lang}"{rtl}>', 1)
         text = text.replace('content="en_US"', f'content="{self.site["locale"][lang]}"', 1)
         home = canonical_for(self.site, lang, "")
         text = text.replace('rel="canonical" href="https://ptconline.global"', f'rel="canonical" href="{home}"', 1)
@@ -3151,7 +3211,7 @@ class Site:
             count=1,
             flags=re.S,
         )
-        footer = self.footer(lang, home=True)
+        footer = self.footer(lang, home=True, route="")
         text = re.sub(
             r"[ \t]*<footer class=\"footer\">.*?</footer>",
             footer,
@@ -3162,7 +3222,7 @@ class Site:
         text = self.install_official_bar(text, lang, r'^([ \t]*)<div class="page">', rel)
         text = self.install_hero_affiliation(text, lang, rel)
         text = self.apply_home_seo(text, lang)
-        self.emit(rel, self.install_lang_suggest(text))
+        self.emit(rel, self.with_face(self.install_lang_suggest(text), lang))
 
     def install_banner(self, text, lang, route, home=False, english_only=False):
         if "lang-picker.css" not in text and "/assets/css/base.css" in text:
@@ -3207,7 +3267,7 @@ class Site:
             raise SystemExit(f"{rel}: site footer missing")
         text = re.sub(
             r"[ \t]*<footer class=\"site-footer\">.*?</footer>",
-            self.footer(lang),
+            self.footer(lang, route="submit"),
             text,
             count=1,
             flags=re.S,
