@@ -304,7 +304,7 @@
     },
     "overviewLabel": { "en": "Overview", "es": "Resumen", "pt": "Resumo" },
     "labels": {
-      "video": { "en": "Video", "es": "Video", "pt": "Vídeo" },
+      "video": { "en": "Video", "es": "Vídeo", "pt": "Vídeo" },
       "reading": { "en": "Reading", "es": "Lectura", "pt": "Leitura" },
       "workbook": { "en": "Workbook", "es": "Cuaderno", "pt": "Caderno" },
       "slides": { "en": "Lecture slides", "es": "Diapositivas", "pt": "Slides da aula" },
