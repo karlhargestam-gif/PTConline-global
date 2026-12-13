@@ -19,8 +19,8 @@
       "Kila wiki hutumia njia ileile: tazama darasa, soma kurasa ambazo muhtasari unazitaja, andika unachotaka kukumbuka, jipime, kisha zungumza na mshauri wako au mchungaji wako.",
       "Muhtasari unaomba kama dakika 60 za kusoma kabla ya darasa. Urefu wa rekodi uko kwenye wiki ili uweze kupanga muda wa kukaa.",
       "Vipimo vinauliza yale ambayo muhtasari na usomaji wa wiki hiyo vinasema kweli. Jibu lililokosekana linaonyesha mstari wa muhtasari ili uweze kuangalia tena.",
-      "Ushauri ni mazungumzo, si karatasi unayowasilisha hapa. Lete maswali matatu kwa mshauri wako au mchungaji wako.",
-      "Wiki sita zikimalizika, chapisha dokezo la kukamilisha kwa kasi yako. Linarekodi njia uliyoimaliza. Si mkopo wa masomo."
+      "Ushauri ni mazungumzo na mshauri wako au mchungaji wako. Lete maswali matatu kwa mshauri wako au mchungaji wako.",
+      "Wiki sita zikimalizika, chapisha dokezo la kukamilisha kwa kasi yako. Linarekodi njia uliyoimaliza."
     ],
     "durationLine": "Rekodi {time}",
     "estimateLine": "Muda wa wiki unaokadiriwa ni kama {time}, ukihesabu muda wa kusoma wa muhtasari wa kama dakika 60.",
@@ -54,7 +54,7 @@
       "read": "Muhtasari unataja kurasa na sura hizi kwa wiki hii. Fungua PDF kando ya kila mstari.",
       "reflect": "Andika unachotaka kukumbuka. Dokezo linabaki kwenye kifaa hiki. Unaweza kulichapisha au kuhifadhi faili ya maandishi.",
       "check": "Vipimo hivi vinatumia muhtasari wa wiki hii. Jibu lililokosekana linaonyesha mstari wa muhtasari.",
-      "mentor": "Maswali haya ni kwa mazungumzo na mshauri wako au mchungaji wako. Hayatumwi.",
+      "mentor": "Maswali haya ni kwa mazungumzo na mshauri wako au mchungaji wako. Majibu yako yanabaki kwenye kifaa hiki.",
       "next": "Hatua za juu zikiwekwa alama kuwa zimekamilika, nenda kwenye wiki inayofuata. Mahali pako panahifadhiwa hapa."
     },
     "markDone": "Weka alama hatua hii imekamilika",

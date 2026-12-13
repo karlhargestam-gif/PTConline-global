@@ -19,8 +19,8 @@
       "Minden hét ugyanazt az utat követi: nézze meg az órát, olvassa el a tantervben megnevezett oldalakat, írja le, mire szeretne emlékezni, ellenőrizze magát, majd beszéljen a mentorával vagy a lelkipásztorával.",
       "A tanterv körülbelül 60 perc olvasást kér az óra előtt. A felvétel hossza a hétnél látható, hogy megtervezhesse az ülést.",
       "Az ellenőrzések azt kérdezik, amit a tanterv és az adott hét olvasmánya valójában mond. A hibás válasz megmutatja a tanterv sorát, hogy újra megnézhesse.",
-      "A mentorálás beszélgetés, nem egy itt beadandó dolgozat. Vigye el a három kérdést a mentorához vagy a lelkipásztorához.",
-      "Amikor a hat hét kész, nyomtasson egy saját tempójú zárójegyzetet. Az a bejárt utat rögzíti. Nem tanulmányi kredit."
+      "A mentorálás beszélgetés a mentorral vagy a lelkipásztorral. Vigye el a három kérdést a mentorához vagy a lelkipásztorához.",
+      "Amikor a hat hét kész, nyomtasson egy saját tempójú zárójegyzetet. Az a bejárt utat rögzíti."
     ],
     "durationLine": "Felvétel {time}",
     "estimateLine": "A hét becsült ideje körülbelül {time}, beleszámítva a tanterv körülbelül 60 perces olvasási idejét.",
@@ -54,7 +54,7 @@
       "read": "A tanterv ezeket az oldalakat és fejezeteket nevezi meg erre a hétre. Nyissa meg a PDF-et minden sor mellett.",
       "reflect": "Írja le, mire szeretne emlékezni. A jegyzet ezen az eszközön marad. Kinyomtathatja, vagy szövegfájlként mentheti.",
       "check": "Ezek az ellenőrzések e hét tantervét használják. A hibás válasz megmutatja a tanterv sorát.",
-      "mentor": "Ezek a kérdések a mentorral vagy a lelkipásztorral folytatott beszélgetéshez valók. Nem kerülnek elküldésre.",
+      "mentor": "Ezek a kérdések a mentorral vagy a lelkipásztorral folytatott beszélgetéshez valók. A válaszai ezen az eszközön maradnak.",
       "next": "Amikor a fenti lépések késznek vannak jelölve, lépjen a következő hétre. A helye itt van elmentve."
     },
     "markDone": "Jelölje késznek ezt a lépést",

@@ -19,8 +19,8 @@
       "Chaque semaine suit le même chemin : regarder le cours, lire les pages que le plan de cours nomme, écrire ce que vous voulez retenir, vous examiner, puis parler avec votre mentor ou votre pasteur.",
       "Le plan de cours demande environ 60 minutes de lecture avant le cours. La durée de l'enregistrement est indiquée sur la semaine, afin que vous puissiez prévoir la séance.",
       "Les questions portent sur ce que le plan de cours et la lecture de cette semaine disent vraiment. Une réponse manquée montre la ligne du plan de cours, afin que vous puissiez regarder de nouveau.",
-      "Le mentorat est une conversation, non un devoir à remettre ici. Apportez les trois questions à votre mentor ou à votre pasteur.",
-      "Lorsque les six semaines sont achevées, imprimez une note d'achèvement à votre rythme. Elle consigne le chemin que vous avez achevé. Ce n'est pas un crédit universitaire."
+      "Le mentorat est une conversation avec votre mentor ou votre pasteur. Apportez les trois questions à votre mentor ou à votre pasteur.",
+      "Lorsque les six semaines sont achevées, imprimez une note d'achèvement à votre rythme. Elle consigne le chemin que vous avez achevé."
     ],
     "durationLine": "Enregistrement {time}",
     "estimateLine": "Temps estimé de la semaine : environ {time}, en comptant le temps de lecture du plan de cours d'environ 60 minutes.",
@@ -54,7 +54,7 @@
       "read": "Le plan de cours nomme ces pages et ces chapitres pour cette semaine. Ouvrez le PDF à côté de chaque ligne.",
       "reflect": "Écrivez ce que vous voulez retenir. La note reste sur cet appareil. Vous pouvez l'imprimer ou enregistrer un fichier texte.",
       "check": "Ces questions utilisent le plan de cours de cette semaine. Une réponse manquée montre la ligne du plan de cours.",
-      "mentor": "Ces questions sont pour une conversation avec votre mentor ou votre pasteur. Elles ne sont pas envoyées.",
+      "mentor": "Ces questions sont pour une conversation avec votre mentor ou votre pasteur. Vos réponses restent sur cet appareil.",
       "next": "Lorsque les étapes ci-dessus sont marquées terminées, passez à la semaine suivante. Votre place est enregistrée ici."
     },
     "markDone": "Marquer cette étape comme terminée",

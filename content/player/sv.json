@@ -19,8 +19,8 @@
       "Varje vecka följer samma väg: se lektionen, läs sidorna som kursplanen nämner, skriv vad du vill minnas, kontrollera dig själv och tala sedan med din mentor eller pastor.",
       "Kursplanen ber om omkring 60 minuters läsning före lektionen. Inspelningens längd står på veckan så att du kan planera sittningen.",
       "Kontrollerna frågar vad kursplanen och den veckans läsning faktiskt säger. Ett felaktigt svar visar raden från kursplanen så att du kan se igen.",
-      "Mentorskapet är ett samtal, inte en uppsats som lämnas in här. Ta med de tre frågorna till din mentor eller pastor.",
-      "När de sex veckorna är klara, skriv ut en avslutningsanteckning för egen takt. Den antecknar vägen du har gått. Det är inte akademiska poäng."
+      "Mentorskapet är ett samtal med din mentor eller pastor. Ta med de tre frågorna till din mentor eller pastor.",
+      "När de sex veckorna är klara, skriv ut en avslutningsanteckning för egen takt. Den antecknar vägen du har gått."
     ],
     "durationLine": "Inspelning {time}",
     "estimateLine": "Uppskattad veckotid omkring {time}, med kursplanens lästid på omkring 60 minuter.",
@@ -54,7 +54,7 @@
       "read": "Kursplanen nämner de här sidorna och kapitlen för den här veckan. Öppna PDF:en bredvid varje rad.",
       "reflect": "Skriv vad du vill minnas. Anteckningen stannar på den här enheten. Du kan skriva ut den eller spara en textfil.",
       "check": "De här kontrollerna använder kursplanen för den här veckan. Ett felaktigt svar visar raden från kursplanen.",
-      "mentor": "De här frågorna är till ett samtal med din mentor eller pastor. De skickas inte.",
+      "mentor": "De här frågorna är till ett samtal med din mentor eller pastor. Dina svar stannar på den här enheten.",
       "next": "När stegen ovan är markerade klara, gå till nästa vecka. Din plats sparas här."
     },
     "markDone": "Markera det här steget klart",

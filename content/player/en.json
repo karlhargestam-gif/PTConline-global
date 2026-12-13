@@ -19,8 +19,8 @@
       "Each week uses the same path: watch the class, read the pages the syllabus names, write what you want to remember, check yourself, then talk with your mentor or pastor.",
       "The syllabus asks for about 60 minutes of reading before class. The recording length is on the week so you can plan the sitting.",
       "The checks ask what the syllabus and that week’s reading actually say. A missed answer shows the line from the syllabus so you can look again.",
-      "Mentoring is a conversation, not a paper you turn in here. Bring the three questions to your mentor or pastor.",
-      "When the six weeks are done, print a self-paced completion note. It records the path you finished. It is not academic credit."
+      "Mentoring is a conversation with your mentor or pastor. Bring the three questions to your mentor or pastor.",
+      "When the six weeks are done, print a self-paced completion note. It records the path you finished."
     ],
     "durationLine": "Recording {time}",
     "estimateLine": "Estimated week time about {time}, counting the syllabus reading time of about 60 minutes.",
@@ -54,7 +54,7 @@
       "read": "The syllabus names these pages and chapters for this week. Open the PDF next to each line.",
       "reflect": "Write what you want to remember. The note stays on this device. You can print it or save a text file.",
       "check": "These checks use the syllabus for this week. A missed answer shows the line from the syllabus.",
-      "mentor": "These questions are for a conversation with your mentor or pastor. They are not sent.",
+      "mentor": "These questions are for a conversation with your mentor or pastor. Your answers stay on this device.",
       "next": "When the steps above are marked done, go to the next week. Your place is saved here."
     },
     "markDone": "Mark this step done",

@@ -20,8 +20,8 @@
       "Each week uses the same path: watch the class, read the pages the syllabus names, write what you want to remember, check yourself, then talk with your mentor or pastor.",
       "The syllabus asks for about 60 minutes of reading before class. The recording length is on the week so you can plan the sitting.",
       "The checks ask what the syllabus and that week’s reading actually say. A missed answer shows the line from the syllabus so you can look again.",
-      "Mentoring is a conversation, not a paper you turn in here. Bring the three questions to your mentor or pastor.",
-      "When the six weeks are done, print a self-paced completion note. It records the path you finished. It is not academic credit."
+      "Mentoring is a conversation with your mentor or pastor. Bring the three questions to your mentor or pastor.",
+      "When the six weeks are done, print a self-paced completion note. It records the path you finished."
     ],
     durationLine: "Recording {time}",
     estimateLine: "Estimated week time about {time}, counting the syllabus reading time of about 60 minutes.",
@@ -55,7 +55,7 @@
       read: "The syllabus names these pages and chapters for this week. Open the PDF next to each line.",
       reflect: "Write what you want to remember. The note stays on this device. You can print it or save a text file.",
       check: "These checks use the syllabus for this week. A missed answer shows the line from the syllabus.",
-      mentor: "These questions are for a conversation with your mentor or pastor. They are not sent.",
+      mentor: "These questions are for a conversation with your mentor or pastor. Your answers stay on this device.",
       next: "When the steps above are marked done, go to the next week. Your place is saved here."
     },
     markDone: "Mark this step done",
@@ -123,8 +123,8 @@
       "Cada semana usa el mismo camino: vea la clase, lea las páginas que nombra el programa, escriba lo que quiere recordar, compruebe y hable con su mentor o pastor.",
       "El programa pide unos 60 minutos de lectura antes de la clase. La duración de la grabación está en la semana para que planee el tiempo.",
       "Las comprobaciones preguntan lo que dicen el programa y la lectura de esa semana. Si falla, se muestra la línea del programa para que vuelva a mirar.",
-      "El acompañamiento es una conversación, no un trabajo que entrega aquí. Lleve las tres preguntas a su mentor o pastor.",
-      "Cuando termine las seis semanas, imprima una nota de finalización a su ritmo. Registra el camino que completó. No es crédito académico."
+      "El acompañamiento es una conversación con su mentor o pastor. Lleve las tres preguntas a su mentor o pastor.",
+      "Cuando termine las seis semanas, imprima una nota de finalización a su ritmo. Registra el camino que completó."
     ],
     durationLine: "Grabación {time}",
     estimateLine: "Tiempo estimado de la semana: unos {time}, contando los 60 minutos de lectura que pide el programa.",
@@ -158,7 +158,7 @@
       read: "El programa nombra estas páginas y capítulos para esta semana. Abra el PDF junto a cada línea.",
       reflect: "Escriba lo que quiere recordar. La nota queda en este dispositivo. Puede imprimirla o guardar un archivo de texto.",
       check: "Estas comprobaciones usan solo los títulos y archivos que publica la página del curso.",
-      mentor: "Estas preguntas son para conversar con su mentor o pastor. No se envían.",
+      mentor: "Estas preguntas son para conversar con su mentor o pastor. Sus respuestas quedan en este dispositivo.",
       next: "Cuando los pasos de arriba estén marcados, pase a la semana siguiente. Su lugar se guarda aquí."
     },
     markDone: "Marcar este paso como hecho",
@@ -226,8 +226,8 @@
       "Cada semana usa o mesmo caminho: assista à aula, leia as páginas que o programa nomeia, escreva o que quer lembrar, confira e fale com o seu mentor ou pastor.",
       "O programa pede cerca de 60 minutos de leitura antes da aula. A duração da gravação está na semana para você planejar o tempo.",
       "As conferências perguntam o que o programa e a leitura daquela semana dizem. Se errar, a linha do programa aparece para você olhar de novo.",
-      "A mentoria é uma conversa, não um trabalho que você entrega aqui. Leve as três perguntas ao seu mentor ou pastor.",
-      "Quando terminar as seis semanas, imprima uma nota de conclusão no seu ritmo. Ela registra o caminho que você completou. Não é crédito acadêmico."
+      "A mentoria é uma conversa com o seu mentor ou pastor. Leve as três perguntas ao seu mentor ou pastor.",
+      "Quando terminar as seis semanas, imprima uma nota de conclusão no seu ritmo. Ela registra o caminho que você completou."
     ],
     durationLine: "Gravação {time}",
     estimateLine: "Tempo estimado da semana: cerca de {time}, contando os 60 minutos de leitura que o programa pede.",
@@ -261,7 +261,7 @@
       read: "O programa nomeia estas páginas e capítulos para esta semana. Abra o PDF ao lado de cada linha.",
       reflect: "Escreva o que você quer lembrar. A nota fica neste dispositivo. Você pode imprimir ou guardar um arquivo de texto.",
       check: "Estas conferências usam só os títulos e arquivos que a página do curso publica.",
-      mentor: "Estas perguntas são para conversar com o seu mentor ou pastor. Elas não são enviadas.",
+      mentor: "Estas perguntas são para conversar com o seu mentor ou pastor. As suas respostas ficam neste dispositivo.",
       next: "Quando os passos acima estiverem marcados, vá para a semana seguinte. O seu lugar fica salvo aqui."
     },
     markDone: "Marcar este passo como feito",
@@ -329,8 +329,8 @@
       "Iisang landas ang bawat linggo: panoorin ang klase, basahin ang mga pahinang pinangalanan ng syllabus, isulat ang gusto mong tandaan, suriin ang sarili, tapos kausapin ang iyong mentor o pastor.",
       "Humihiling ang syllabus ng humigit-kumulang 60 minuto ng pagbabasa bago ang klase. Nakalagay ang haba ng recording sa linggo para makapagplano ka.",
       "Tungkol sa sinasabi ng syllabus at ng babasahin ng linggong iyon ang mga pagsusulit. Kapag mali, ipapakita ang linya mula sa syllabus.",
-      "Usapan ang mentoring, hindi papel na ipinapasa rito. Dalhin ang tatlong tanong sa iyong mentor o pastor.",
-      "Kapag natapos ang anim na linggo, i-print ang tala ng self-paced completion. Itinatala nito ang landas na tinapos mo. Hindi ito academic credit."
+      "Ang mentoring ay usapan kasama ang iyong mentor o pastor. Dalhin ang tatlong tanong sa iyong mentor o pastor.",
+      "Kapag natapos ang anim na linggo, i-print ang tala ng self-paced completion. Itinatala nito ang landas na tinapos mo."
     ],
     durationLine: "Recording {time}",
     estimateLine: "Tinatayang oras ng linggo: mga {time}, kasama ang humigit-kumulang 60 minutong pagbabasa na hinihiling ng syllabus.",
@@ -363,7 +363,7 @@
       read: "Pinangalanan ng syllabus ang babasahin ngayong linggo.",
       reflect: "Isulat ang gusto mong tandaan. Nasa aparatong ito ang tala.",
       check: "Ang mga tanong ay mula sa syllabus at sa babasahin ng linggo.",
-      mentor: "Para sa usapan kasama ang iyong mentor o pastor ang mga tanong na ito. Hindi ipinapadala.",
+      mentor: "Para sa usapan kasama ang iyong mentor o pastor ang mga tanong na ito. Nanatili sa aparatong ito ang iyong mga sagot.",
       next: "Kapag natapos ang mga hakbang sa itaas, pumunta sa susunod na linggo."
     },
     markDone: "Markahan ang hakbang na ito",
@@ -432,8 +432,8 @@
       "Ang matag semana adunay usa ka dalan: tan-awa ang klase, basaha ang mga panid nga gihinganlan sa syllabus, isulat ang buot nimong hinumduman, susiha ang kaugalingon, unya pakighisgot sa imong mentor o pastor.",
       "Ang syllabus naghangyo ug mga 60 ka minuto nga pagbasa sa dili pa ang klase. Ang gidugayon sa recording anaa sa semana aron makaplano ka.",
       "Ang mga pagsusi naghisgot sa gisulti sa syllabus ug sa basahon sa semana. Kung sayop ang tubag, ipakita ang linya gikan sa syllabus.",
-      "Ang mentoring usa ka panaghisgot, dili papel nga ipasa dinhi. Dad-a ang tulo ka pangutana sa imong mentor o pastor.",
-      "Kung mahuman ang unom ka semana, i-print ang tala sa self-paced completion. Kini nagtimaan sa dalan nga imong nahuman. Dili kini academic credit."
+      "Ang mentoring usa ka panaghisgot uban sa imong mentor o pastor. Dad-a ang tulo ka pangutana sa imong mentor o pastor.",
+      "Kung mahuman ang unom ka semana, i-print ang tala sa self-paced completion. Kini nagtimaan sa dalan nga imong nahuman."
     ],
     durationLine: "Recording {time}",
     estimateLine: "Gibanabana nga oras sa semana: mga {time}, uban ang mga 60 ka minuto nga pagbasa nga gipangayo sa syllabus.",
@@ -466,7 +466,7 @@
       read: "Ginganlan sa syllabus ang basahon karong semana.",
       reflect: "Isulat ang buot nimong hinumduman. Anaa niining device ang tala.",
       check: "Ang mga pangutana gikan sa syllabus ug sa basahon sa semana.",
-      mentor: "Alang sa panaghisgot uban sa imong mentor o pastor kini nga mga pangutana. Dili ipadala.",
+      mentor: "Alang sa panaghisgot uban sa imong mentor o pastor kini nga mga pangutana. Ang imong mga tubag anaa niining device.",
       next: "Kung mahuman ang mga lakang sa ibabaw, adto sa sunod nga semana."
     },
     markDone: "Markahi kini nga lakang",

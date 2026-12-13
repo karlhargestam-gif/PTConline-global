@@ -19,8 +19,8 @@
       "Setiap minggu menggunakan laluan yang sama: tonton kelas, baca halaman yang dinamakan sukatan pelajaran, tulis apa yang ingin anda ingat, semak diri, kemudian bercakap dengan pembimbing atau pastor anda.",
       "Sukatan pelajaran meminta kira-kira 60 minit bacaan sebelum kelas. Tempoh rakaman ada pada minggu itu supaya anda boleh merancang masa duduk.",
       "Semakan bertanya apa yang sebenarnya dikatakan oleh sukatan pelajaran dan bacaan minggu itu. Jawapan yang tersasar menunjukkan baris daripada sukatan pelajaran supaya anda boleh melihat semula.",
-      "Bimbingan ialah perbualan, bukan kertas yang diserahkan di sini. Bawa tiga soalan kepada pembimbing atau pastor anda.",
-      "Apabila enam minggu selesai, cetak nota penyiapan mengikut rentak sendiri. Ia merekod laluan yang anda habiskan. Ia bukan kredit akademik."
+      "Bimbingan ialah perbualan dengan pembimbing atau pastor anda. Bawa tiga soalan kepada pembimbing atau pastor anda.",
+      "Apabila enam minggu selesai, cetak nota penyiapan mengikut rentak sendiri. Ia merekod laluan yang anda habiskan."
     ],
     "durationLine": "Rakaman {time}",
     "estimateLine": "Anggaran masa minggu kira-kira {time}, termasuk masa bacaan sukatan pelajaran kira-kira 60 minit.",
@@ -54,7 +54,7 @@
       "read": "Sukatan pelajaran menamakan halaman dan bab ini untuk minggu ini. Buka PDF di sebelah setiap baris.",
       "reflect": "Tulis apa yang ingin anda ingat. Nota kekal pada peranti ini. Anda boleh mencetaknya atau menyimpan fail teks.",
       "check": "Semakan ini menggunakan sukatan pelajaran untuk minggu ini. Jawapan yang tersasar menunjukkan baris daripada sukatan pelajaran.",
-      "mentor": "Soalan ini untuk perbualan dengan pembimbing atau pastor anda. Ia tidak dihantar.",
+      "mentor": "Soalan ini untuk perbualan dengan pembimbing atau pastor anda. Jawapan anda kekal pada peranti ini.",
       "next": "Apabila langkah di atas ditanda selesai, pergi ke minggu berikutnya. Tempat anda disimpan di sini."
     },
     "markDone": "Tanda langkah ini selesai",

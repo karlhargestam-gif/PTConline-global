@@ -19,8 +19,8 @@
       "Jede Woche folgt demselben Weg: Sehen Sie den Unterricht, lesen Sie die Seiten, die der Lehrplan nennt, schreiben Sie auf, was Sie behalten möchten, prüfen Sie sich, und sprechen Sie dann mit Ihrem Mentor oder Pastor.",
       "Der Lehrplan sieht etwa 60 Minuten Lektüre vor dem Unterricht vor. Die Länge der Aufnahme steht bei der Woche, damit Sie die Sitzung planen können.",
       "Die Prüfungen fragen, was der Lehrplan und die Lektüre jener Woche tatsächlich sagen. Eine verfehlte Antwort zeigt die Zeile aus dem Lehrplan, damit Sie noch einmal nachsehen können.",
-      "Mentoring ist ein Gespräch, keine Arbeit, die Sie hier abgeben. Bringen Sie die drei Fragen zu Ihrem Mentor oder Pastor.",
-      "Wenn die sechs Wochen abgeschlossen sind, drucken Sie eine Abschlussnotiz im eigenen Tempo. Sie hält den Weg fest, den Sie beendet haben. Sie ist kein akademischer Leistungsnachweis."
+      "Mentoring ist ein Gespräch mit Ihrem Mentor oder Pastor. Bringen Sie die drei Fragen zu Ihrem Mentor oder Pastor.",
+      "Wenn die sechs Wochen abgeschlossen sind, drucken Sie eine Abschlussnotiz im eigenen Tempo. Sie hält den Weg fest, den Sie beendet haben."
     ],
     "durationLine": "Aufnahme {time}",
     "estimateLine": "Geschätzte Wochenzeit etwa {time}, einschließlich der Lesezeit aus dem Lehrplan von etwa 60 Minuten.",
@@ -54,7 +54,7 @@
       "read": "Der Lehrplan nennt diese Seiten und Kapitel für diese Woche. Öffnen Sie das PDF neben jeder Zeile.",
       "reflect": "Schreiben Sie auf, was Sie behalten möchten. Die Notiz bleibt auf diesem Gerät. Sie können sie drucken oder als Textdatei speichern.",
       "check": "Diese Prüfungen verwenden den Lehrplan für diese Woche. Eine verfehlte Antwort zeigt die Zeile aus dem Lehrplan.",
-      "mentor": "Diese Fragen sind für ein Gespräch mit Ihrem Mentor oder Pastor. Sie werden nicht gesendet.",
+      "mentor": "Diese Fragen sind für ein Gespräch mit Ihrem Mentor oder Pastor. Ihre Antworten bleiben auf diesem Gerät.",
       "next": "Wenn die Schritte oben als erledigt markiert sind, gehen Sie zur nächsten Woche. Ihr Platz ist hier gespeichert."
     },
     "markDone": "Diesen Schritt als erledigt markieren",
