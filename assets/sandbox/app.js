@@ -55,7 +55,17 @@
     return window.SANDBOX_I18N[state.lang] || window.SANDBOX_I18N.en;
   }
 
-  function t() { return pack().t; }
+  function t() {
+    var base = pack().t;
+    var chrome = window.PTC_CHROME && window.PTC_CHROME[state.lang];
+    if (!chrome || state.lang === "en" || window.SANDBOX_I18N[state.lang]) return base;
+    return Object.assign({}, base, {
+      guideLabel: chrome.guide || base.guideLabel,
+      langLabel: chrome.word || base.langLabel,
+      navMap: chrome.semesterMap || base.navMap,
+      mapTitle: chrome.semesterMap || base.mapTitle,
+    });
+  }
 
   function contentLang() {
     if (state.lang === "es" || state.lang === "pt" || state.lang === "fil" || state.lang === "ceb" || state.lang === "vi" || state.lang === "id") return state.lang;
@@ -522,6 +532,10 @@
     document.querySelectorAll("[data-chrome-href]").forEach(function (el) {
       var key = el.getAttribute("data-chrome-href");
       if (chrome[key]) el.setAttribute("href", chrome[key]);
+    });
+    document.querySelectorAll("[data-chrome-aria]").forEach(function (el) {
+      var key = el.getAttribute("data-chrome-aria");
+      if (chrome[key]) el.setAttribute("aria-label", chrome[key]);
     });
     if (chrome.font && !document.querySelector('link[data-course-font]')) {
       var link = document.createElement("link");

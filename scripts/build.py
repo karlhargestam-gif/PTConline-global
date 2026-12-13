@@ -19,6 +19,13 @@ from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+from course_pack import overview_strings  # noqa: E402
+from catalog_extra import (  # noqa: E402
+    CODES as CATALOG_CODES,
+    EXTRA as CATALOG_EXTRA,
+    SAME_OK as CATALOG_SAME_OK,
+    catalog_lines,
+)
 from languages import (  # noqa: E402
     CHURCH,
     FONT,
@@ -48,6 +55,15 @@ EDITION_ROUTES = {
     "disciples-making-disciples",
     "courses/missiology",
     "courses/missiology/group",
+    "courses/orality",
+    "courses/formation",
+    "courses/acts",
+    "courses/mentoring",
+    "courses/practicum",
+    "courses/level2",
+    "courses/ethics",
+    "courses/messenger",
+    "apply",
     "start-a-mission-school",
     "start-a-mission-school/register",
     "start-a-mission-school/join",
@@ -101,11 +117,11 @@ MENU_WORD = {
 SITE_SUFFIX = {
     "en": "Pentecostal Theological Consortium",
     "es": "Pentecostal Theological Consortium",
-    "pt": "Consórcio Teológico Pentecostal",
-    "fil": "Konsorsiyong Teolohiko Pentecostal",
-    "ceb": "Konsorsiyum Teolohikanhong Pentecostal",
+    "pt": "Pentecostal Theological Consortium",
+    "fil": "Pentecostal Theological Consortium",
+    "ceb": "Pentecostal Theological Consortium",
     "vi": "Pentecostal Theological Consortium",
-    "id": "Konsorsium Teologi Pentakosta",
+    "id": "Pentecostal Theological Consortium",
 }
 for _code in NEW_CODES:
     SITE_SUFFIX[_code] = "Pentecostal Theological Consortium"
@@ -457,10 +473,12 @@ class Site:
             self.site["homeSeo"]["description"][code] = HOME_DESC[code]
         gaps = []
         for lang in EDITION_LANGS:
+            strings = self.edition_tables[lang]["strings"]
+            for key, value in overview_strings(lang).items():
+                strings.setdefault(key, value)
             stamp_edition(self.site, lang, self.edition_tables[lang], gaps)
             for course in self.courses:
-                if course["id"] == "missiology":
-                    stamp_edition(course, lang, self.edition_tables[lang], gaps)
+                stamp_edition(course, lang, self.edition_tables[lang], gaps)
         if gaps:
             unique = list(dict.fromkeys(gaps))
             raise SystemExit("edition copy missing:\n" + "\n".join(unique))
@@ -487,6 +505,45 @@ class Site:
         if lang in self.langs_for(route):
             return href_for(lang, route)
         return href_for("en", route)
+
+    def catalog_phrase(self, lang, english):
+        """A catalog or shell line. The shared list is one English page until ?lang= is set."""
+        if lang == "en":
+            return english
+        extra = CATALOG_EXTRA.get(english, {}).get(lang)
+        if extra:
+            return extra
+        if english == "6 weeks":
+            eleven = self.phrase(lang, "11 weeks")
+            if eleven and "11" in eleven:
+                return eleven.replace("11", "6", 1)
+        return self.phrase(lang, english)
+
+    def course_link(self, lang, href):
+        """Keep a course link in the visitor's language. English pages stay unprefixed."""
+        if lang == "en" or not href.startswith("/"):
+            return href
+        path, _, query = href.partition("?")
+        if f"lang={lang}" in query.split("&") or path.startswith(f"/{lang}/"):
+            return href
+        route = path.strip("/")
+        if route == "courses":
+            return self.catalog_href(lang)
+        if lang in self.langs_for(route):
+            return href_for(lang, route)
+        base = path if path.endswith("/") else path + "/"
+        if query:
+            return f"{base}?{query}&lang={lang}"
+        return f"{base}?lang={lang}"
+
+    def localize_course_links(self, text, lang):
+        if lang == "en":
+            return text
+
+        def repl(match):
+            return f'href="{self.course_link(lang, match.group(1))}"'
+
+        return re.sub(r'href="(/(?:courses|apply)[^"]*)"', repl, text)
 
     def catalog_href(self, lang):
         """Spanish and Portuguese have a catalog. Every other language keeps the choice on the English catalog."""
@@ -648,6 +705,7 @@ class Site:
                 "missions_short": esc(self.phrase(lang, "Missions")),
                 "sign_in_full": esc(self.phrase(lang, "Portal sign-in", "portalSignIn")),
                 "sign_in_short": esc(self.phrase(lang, "Sign in")),
+                "official_label": esc(self.catalog_phrase(lang, "Official PCG sites")),
             },
         ).rstrip("\n")
         return self.indented(block, indent) if indent else block
@@ -713,7 +771,10 @@ class Site:
                 f'<a href="{esc(href)}" hreflang="{code}" lang="{code}">{esc(MENU_NAMES[code])}</a>'
             )
         label = LANG_LIST.get(lang, "Languages")
-        return f'<nav class="footer-langs" aria-label="{esc(label)}">{"".join(links)}</nav>'
+        return (
+            f'<nav class="footer-langs" aria-label="{esc(label)}" data-chrome-aria="langsLabel">'
+            f'{"".join(links)}</nav>'
+        )
 
     def footer(self, lang, home=False, route=""):
         note_key = "homeFooterNote" if home else "courseFooterNote"
@@ -744,6 +805,7 @@ class Site:
                 "us_home": esc(self.ui["usHome"][lang]),
                 "global_missions_url": esc(self.site["globalMissionsUrl"]),
                 "global_missions": esc(self.ui["globalMissions"][lang]),
+                "official_label": esc(self.catalog_phrase(lang, "Official PCG sites")),
             },
         ).rstrip("\n")
         if home and lang == "en":
@@ -803,17 +865,15 @@ class Site:
         """One organization, named exactly as the site already states it."""
         host = self.site["host"]
         name = self.site["name"]["en"]
-        alternate = [
+        alternate = []
+        for item in (
             "PTC",
             "PTC Online",
             "ptconline",
-            self.site["name"]["es"],
-            self.site["name"]["pt"],
-            SITE_SUFFIX["fil"],
-            SITE_SUFFIX["ceb"],
-            SITE_SUFFIX["vi"],
-            SITE_SUFFIX["id"],
-        ]
+            "Pentecostal Theological Consortium",
+        ):
+            if item not in alternate:
+                alternate.append(item)
         org = {
             "@type": ["Organization", "EducationalOrganization"],
             "@id": host + "/#organization",
@@ -1025,7 +1085,7 @@ class Site:
         rtl = ' dir="rtl"' if lang in RTL_CODES else ""
         return self.install_lang_suggest(
             f'<!doctype html>\n<html lang="{lang}"{rtl}>\n<head>\n{head}\n</head>\n<body>\n'
-            f'<a class="skip-link" href="#main">{esc(self.ui["skip"][lang])}</a>\n'
+            f'<a class="skip-link" href="#main" data-chrome="skip">{esc(self.ui["skip"][lang])}</a>\n'
             f"{self.official_bar(lang, '    ')}\n"
             f"{self.banner(lang, route, english_only=english_only)}\n"
             f'<main id="main" class="{main_class}">\n{body}\n</main>\n'
@@ -1451,7 +1511,10 @@ class Site:
 
     def length_text(self, course, lang):
         if course["id"] in LENGTH_OVERRIDE:
-            return LENGTH_OVERRIDE[course["id"]][lang]
+            table = LENGTH_OVERRIDE[course["id"]]
+            if lang in table:
+                return table[lang]
+            return self.phrase(lang, table["en"])
         if course.get("weeks"):
             return f'{course["weeks"]} {self.ui["weeks"][lang]}'
         return course["level"][lang]
@@ -1563,7 +1626,8 @@ class Site:
         semester = next((course for course in moe if course.get("semesterLink")), None)
         semester_line = ""
         if semester:
-            semester_line = f'\n    <p><a href="/courses/missiology/semester/">{esc(semester["semesterLink"][lang])}</a></p>'
+            semester_href = self.semester_href(lang, query=lang in ("es", "pt"))
+            semester_line = f'\n    <p><a href="{semester_href}">{esc(semester["semesterLink"][lang])}</a></p>'
         messenger_cards = "\n".join(self.card(course, lang) for course in messenger)
         ptc = [course for course in self.courses if course["provider"] == "ptc"]
         ptc_block = ""
@@ -1619,6 +1683,7 @@ class Site:
         page = page.replace(
             '<script src="/assets/js/lang-hold.js"></script>',
             '<script src="/assets/js/course-chrome.js"></script>\n'
+            '<script src="/assets/js/catalog-phrases.js"></script>\n'
             '<script src="/assets/js/catalog-lang.js"></script>\n'
             '<script src="/assets/js/lang-hold.js"></script>',
             1,
@@ -1800,7 +1865,7 @@ class Site:
         return f'<ul class="file-list">{items}</ul>'
 
     def render_apply(self, lang):
-        copy = {
+        tables = {
             "en": {
                 "title": "Apply to PTC",
                 "lead": "PTC is a global training portal for pastors, countries, and schools. Apply as a college, a country, a school, or a student.",
@@ -1936,7 +2001,17 @@ class Site:
                 "failed": "Não foi possível entregar a candidatura. Tente mais tarde.",
                 "select": "Selecione",
             },
-        }[lang]
+        }
+        if lang in tables:
+            copy = tables[lang]
+        else:
+            source = tables["en"]
+            copy = {}
+            for key, value in source.items():
+                if key == "heardOptions":
+                    copy[key] = [(code, self.phrase(lang, label)) for code, label in value]
+                else:
+                    copy[key] = self.phrase(lang, value)
         heard = "".join(
             f'<option value="{esc(value)}">{esc(label)}</option>'
             for value, label in copy["heardOptions"]
@@ -3292,6 +3367,7 @@ class Site:
         text = self.install_official_bar(text, lang, r'^([ \t]*)<div class="page">', rel)
         text = self.install_hero_affiliation(text, lang, rel)
         text = self.apply_home_seo(text, lang)
+        text = self.localize_course_links(text, lang)
         self.emit(rel, self.with_face(self.install_lang_suggest(text), lang))
 
     def install_banner(self, text, lang, route, home=False, english_only=False):
@@ -3664,7 +3740,12 @@ class Site:
                 "story": pick("God's Story", "storyMenu"),
                 "explore": self.phrase(lang, "Explore"),
                 "skip": pick("Skip to content", "skip"),
-                "word": LANG_LIST.get(lang, "Language"),
+                "primary": self.phrase(lang, "Primary", "navLabel"),
+                "langsLabel": LANG_LIST.get(lang, "Languages"),
+                "officialBar": self.catalog_phrase(lang, "Official PCG sites"),
+                "guide": self.catalog_phrase(lang, "Guide"),
+                "semesterMap": self.catalog_phrase(lang, "Semester map"),
+                "word": MENU_WORD.get(lang) or LANG_LIST.get(lang, "Language"),
                 "search": SEARCH.get(lang, "Search languages"),
                 "help": MENU_HELP.get(lang) or LANG_LIST.get(lang, "Languages"),
                 "lessonNote": LESSON_NOTE.get(lang, ""),
@@ -3698,6 +3779,40 @@ class Site:
         body = "window.PTC_CHROME = " + json.dumps(packs, ensure_ascii=False, separators=(",", ":")) + ";\n"
         self.emit("assets/js/course-chrome.js", body)
 
+    def write_catalog_pack(self):
+        """Translations for the one shared catalog. ?lang= applies them in the browser."""
+        html = (ROOT / "courses" / "index.html").read_text(encoding="utf-8")
+        lines = catalog_lines(html)
+        if not lines:
+            raise SystemExit("courses/index.html has no catalog body")
+        hrefs = []
+        main = re.search(r"<main\b[^>]*>(.*)</main>", html, flags=re.S)
+        for href in re.findall(r'href="(/(?:courses|apply)[^"]*)"', main.group(1)):
+            if href not in hrefs:
+                hrefs.append(href)
+        packs = {}
+        missing = []
+        for lang in CATALOG_CODES:
+            text = {}
+            for line in lines:
+                translated = self.catalog_phrase(lang, line)
+                if translated == line and line not in CATALOG_SAME_OK:
+                    missing.append(f"{lang}: {line[:120]}")
+                text[line] = translated
+            packs[lang] = {
+                "text": text,
+                "href": {href: self.course_link(lang, href) for href in hrefs},
+                "title": self.catalog_phrase(lang, "Courses") + " | Pentecostal Theological Consortium",
+                "description": self.catalog_phrase(
+                    lang,
+                    "Mission One Eleven courses are open to watch and study. Messenger College courses are listed as overviews until an agreement is in place.",
+                ),
+            }
+        if missing:
+            raise SystemExit("catalog copy still in English:\n" + "\n".join(missing[:12]))
+        body = "window.PTC_CATALOG = " + json.dumps(packs, ensure_ascii=False, separators=(",", ":")) + ";\n"
+        self.emit("assets/js/catalog-phrases.js", body)
+
     def build(self):
         self.write_course_chrome()
         for course in self.courses:
@@ -3719,9 +3834,15 @@ class Site:
         self.render_missiology_group()
         self.render_start_school()
         self.render_cohort_pages()
+        self.write_catalog_pack()
         missiology = next(course for course in self.courses if course["id"] == "missiology")
         for lang in EDITION_LANGS:
             self.render_course(missiology, lang)
+            for course in self.courses:
+                if course["id"] != "missiology":
+                    self.render_course(course, lang)
+            self.render_messenger(lang)
+            self.render_apply(lang)
             self.patch_home(lang)
         self.patch_semester()
         self.sitemap()

@@ -1113,6 +1113,139 @@ def suggest_problems(root):
     return problems
 
 
+def catalog_problems(root):
+    """Localized catalogs and home pages keep the language in the body and in course links."""
+    problems = []
+    pack_path = os.path.join(root, "assets", "js", "catalog-phrases.js")
+    catalog_path = os.path.join(root, "courses", "index.html")
+    if not os.path.isfile(pack_path) or not os.path.isfile(catalog_path):
+        return ["catalog language pack is missing"]
+    with open(pack_path, encoding="utf-8") as fh:
+        raw = fh.read()
+    prefix = "window.PTC_CATALOG = "
+    if not raw.startswith(prefix):
+        return ["catalog language pack is not readable"]
+    packs = json.loads(raw[len(prefix):].rstrip().rstrip(";"))
+    with open(catalog_path, encoding="utf-8") as fh:
+        catalog = fh.read()
+    main = re.search(r"<main\b[^>]*>(.*)</main>", catalog, flags=re.S)
+    body = re.sub(r"<script\b[^>]*>.*?</script>", " ", main.group(1), flags=re.S | re.I)
+    lines = []
+    for line in re.sub(r"<[^>]+>", "\n", body).splitlines():
+        line = re.sub(r"\s+", " ", line).strip()
+        if line and line not in lines:
+            lines.append(line)
+    same_ok = {
+        "PTC",
+        "Mission One Eleven",
+        "Messenger College",
+        "Doug Petersen and Jennifer Hargestam",
+    }
+    english_body = (
+        "Mission One Eleven courses are open to watch and study.",
+        "Open the course, self-paced, free, no login",
+        "Seven open courses, from missiology through the practicum and the Level 2 track.",
+    )
+    card_hrefs = re.findall(r'<a class="catalog-card" href="([^"]+)"', catalog)
+    for lang, pack in packs.items():
+        text = pack.get("text") or {}
+        for line in lines:
+            got = text.get(line)
+            if got is None:
+                problems.append(f"catalog {lang}: missing {line[:80]}")
+            elif got == line and line not in same_ok:
+                problems.append(f"catalog {lang}: still English: {line[:80]}")
+        hrefs = pack.get("href") or {}
+        for href in card_hrefs:
+            target = hrefs.get(href, "")
+            if lang not in target:
+                problems.append(f"catalog {lang}: {href} does not carry the language")
+        home = os.path.join(root, lang, "index.html")
+        if not os.path.isfile(home):
+            problems.append(f"{lang}/index.html: missing")
+            continue
+        with open(home, encoding="utf-8") as fh:
+            page = fh.read()
+        for sentence in english_body:
+            if sentence in page:
+                problems.append(f"{lang}/index.html: catalog sentence still in English")
+        for href in re.findall(r'href="(/(?:courses|apply)[^"]*)"', page):
+            path = href.split("?", 1)[0]
+            if f"lang={lang}" in href or path.startswith(f"/{lang}/"):
+                continue
+            problems.append(f"{lang}/index.html: {href} drops the language")
+    overview_routes = {
+        "courses/orality",
+        "courses/formation",
+        "courses/acts",
+        "courses/mentoring",
+        "courses/practicum",
+        "courses/level2",
+        "courses/ethics",
+        "courses/messenger",
+        "apply",
+    }
+    lang_prefixes = set(packs) | {"en", "es", "pt"}
+
+    def route_of(href):
+        path = href.split("#", 1)[0].split("?", 1)[0].strip("/")
+        parts = path.split("/") if path else []
+        if parts and parts[0] in lang_prefixes:
+            parts = parts[1:]
+        return "/".join(parts)
+
+    def html_lang_of(href):
+        path = href.split("#", 1)[0].split("?", 1)[0]
+        rel = path.lstrip("/")
+        if not rel or rel.endswith("/"):
+            rel += "index.html"
+        full = os.path.join(root, rel)
+        if not os.path.isfile(full):
+            return None
+        with open(full, encoding="utf-8") as fh:
+            head = fh.read(1200)
+        match = re.search(r'<html\b[^>]*\blang="([^"]+)"', head)
+        return match.group(1) if match else ""
+
+    def check_overview(lang, href, label):
+        if route_of(href) not in overview_routes:
+            return
+        got = html_lang_of(href)
+        if got != lang:
+            problems.append(f"{label}: {href} resolves to html lang {got!r}, expected {lang}")
+
+    for lang, pack in packs.items():
+        for target in (pack.get("href") or {}).values():
+            check_overview(lang, target, f"catalog {lang}")
+        home = os.path.join(root, lang, "index.html")
+        if os.path.isfile(home):
+            with open(home, encoding="utf-8") as fh:
+                home_html = fh.read()
+            for href in re.findall(r'href="(/(?:courses|apply)[^"]*)"', home_html):
+                check_overview(lang, href, f"{lang}/index.html")
+    for lang in ("es", "pt"):
+        rel = f"{lang}/courses/index.html"
+        path = os.path.join(root, rel)
+        if not os.path.isfile(path):
+            problems.append(f"{rel}: missing")
+            continue
+        with open(path, encoding="utf-8") as fh:
+            page = fh.read()
+        for sentence in english_body:
+            if sentence in page:
+                problems.append(f"{rel}: catalog sentence still in English")
+        for href in re.findall(r'<a class="catalog-card" href="([^"]+)"', page):
+            if not href.startswith(f"/{lang}/"):
+                problems.append(f"{rel}: {href} drops the language")
+            check_overview(lang, href, rel)
+        for href in re.findall(r'href="(/apply[^"]*)"', page):
+            check_overview(lang, href, rel)
+        semester = f"/courses/missiology/semester/?lang={lang}"
+        if semester not in page:
+            problems.append(f"{rel}: Walk the semester must link to {semester}")
+    return problems
+
+
 def check(root, host, max_page_kb):
     errors, warnings = [], []
     root = os.path.abspath(root)
@@ -1215,6 +1348,8 @@ def check(root, host, max_page_kb):
     errors.extend(suggest_problems(root))
     errors.extend(label_problems(root))
     errors.extend(church_name_problems(root))
+    errors.extend(site_name_problems(root))
+    errors.extend(catalog_problems(root))
     return pages, errors, warnings
 
 
@@ -1267,6 +1402,37 @@ def church_name_problems(root):
             for needle in needles:
                 if needle in text:
                     problems.append(f"{rel}: contains {needle}")
+    return problems
+
+
+def site_name_problems(root):
+    """The site name stays in English in every language."""
+    needles = (
+        "Consórcio Teológico Pentecostal",
+        "Konsorsiyong Teolohiko Pentecostal",
+        "Konsorsiyum Teolohikanhong Pentecostal",
+        "Konsorsium Teologi Pentakosta",
+    )
+    problems = []
+    skip = {".git", "node_modules", "__pycache__"}
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in skip]
+        for name in filenames:
+            if not name.endswith((".html", ".js", ".json", ".md", ".txt", ".vtt", ".tpl", ".css", ".xml", ".yml", ".py")):
+                continue
+            path = os.path.join(dirpath, name)
+            rel = os.path.relpath(path, root)
+            if rel == os.path.join(".github", "scripts", "site_check.py"):
+                continue
+            try:
+                with open(path, encoding="utf-8") as fh:
+                    text = fh.read()
+            except (OSError, UnicodeError):
+                continue
+            for needle in needles:
+                if needle in text:
+                    problems.append(f"{rel}: site name translated as {needle}")
+                    break
     return problems
 
 
