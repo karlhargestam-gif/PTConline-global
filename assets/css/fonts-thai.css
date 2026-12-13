@@ -22,3 +22,13 @@ html[lang="th"] select,
 html[lang="th"] textarea {
   font-family: "Noto Sans Thai", "Open Sans", sans-serif;
 }
+
+html[lang="th"] .official-bar,
+html[lang="th"] .lang-picker-button,
+html[lang="th"] .lang-menu,
+html[lang="th"] .lang-menu-help,
+html[lang="th"] .site-banner,
+html[lang="th"] .site-footer,
+html[lang="th"] .footer {
+  font-family: "Noto Sans Thai", "Open Sans", sans-serif;
+}

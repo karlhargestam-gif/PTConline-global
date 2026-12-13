@@ -459,8 +459,10 @@ body {
 
 .site-footer .footer-links {
   display: flex;
-  flex: none;
+  flex: 1 1 12rem;
   flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
   gap: 12px 22px;
 }
 

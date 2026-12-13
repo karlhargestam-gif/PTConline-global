@@ -30,3 +30,23 @@ html[lang="ne"] select,
 html[lang="ne"] textarea {
   font-family: "Noto Sans Devanagari", "Open Sans", sans-serif;
 }
+
+html[lang="hi"] .official-bar,
+html[lang="hi"] .lang-picker-button,
+html[lang="hi"] .lang-menu,
+html[lang="hi"] .lang-menu-help,
+html[lang="hi"] .site-banner,
+html[lang="hi"] .site-footer,
+html[lang="hi"] .footer {
+  font-family: "Noto Sans Devanagari", "Open Sans", sans-serif;
+}
+
+html[lang="ne"] .official-bar,
+html[lang="ne"] .lang-picker-button,
+html[lang="ne"] .lang-menu,
+html[lang="ne"] .lang-menu-help,
+html[lang="ne"] .site-banner,
+html[lang="ne"] .site-footer,
+html[lang="ne"] .footer {
+  font-family: "Noto Sans Devanagari", "Open Sans", sans-serif;
+}

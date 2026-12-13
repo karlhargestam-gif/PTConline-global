@@ -13,9 +13,9 @@ NAMES = {
     "en": "English",
     "es": "Español",
     "pt": "Português",
-    "fil": "Filipino (Tagalog)",
+    "fil": "Filipino",
     "ceb": "Cebuano",
-    "vi": "Tiếng Việt (Vietnamese)",
+    "vi": "Tiếng Việt",
     "id": "Bahasa Indonesia",
     "fr": "Français",
     "sw": "Kiswahili",
@@ -55,33 +55,10 @@ LOCALES = {
 }
 
 # Literal name of Pentecostal Church of God. Not a name for Almighty God.
-CHURCH = {
-    "fr": "Église de Dieu pentecôtiste",
-    "sw": "Kanisa la Mungu la Kipentekoste",
-    "am": "የእግዚአብሔር የጴንጤቆስጤ ቤተ ክርስቲያን",
-    "ht": "Legliz Pentekòt Bondye",
-    "hi": "परमेश्वर की पेंटेकोस्टल कलीसिया",
-    "bn": "ঈশ্বরের পেন্টেকস্টাল মণ্ডলী",
-    "ne": "परमेश्वरको पेन्टेकोस्टल मण्डली",
-    "ur": "خدا کی پینٹی کاسٹل کلیسیا",
-    "my": "ဘုရားသခင်၏ ပင်တေကုတ္တေအသင်းတော်",
-    "km": "ព្រះវិហារប៉ង់តេកូសនៃព្រះ",
-    "lo": "ຄຣິສຕະຈັກເປັນເຕໂກສຂອງພຣະເຈົ້າ",
-    "th": "คริสตจักรเพนเทคอสต์แห่งพระเจ้า",
-    "zh-Hans": "神的五旬节教会",
-    "zh-Hant": "神的五旬節教會",
-    "ja": "神のペンテコステ教会",
-    "ko": "하나님의 오순절 교회",
-    "ms": "Gereja Pentakosta Tuhan",
-    "dz": "དཀོན་མཆོག་གི་པེན་ཏེ་ཀོས་ཊལ་ཆོས་ཚོགས།",
-    "ar": "كنيسة الله الخمسينية",
-    "ru": "Пятидесятническая церковь Бога",
-    "ro": "Biserica Penticostală a lui Dumnezeu",
-    "hu": "Isten pünkösdi egyháza",
-    "mk": "Петдесетничка црква Божја",
-    "de": "Pfingstkirche Gottes",
-    "sv": "Guds pingstkyrka",
-}
+CHURCH = {code: "Pentecostal Church of God" for code in (
+    "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th",
+    "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv",
+)}
 
 # Script font file, loaded only on pages in that language. Empty means the shared Latin face.
 FONT = {

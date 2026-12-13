@@ -1219,8 +1219,35 @@ def check(root, host, max_page_kb):
 
 
 def church_name_problems(root):
-    """Vietnamese pages keep the English church name. This phrase is not that name."""
-    needle = "Chúa Toàn Năng"
+    """The church name stays in English. These are translated forms that must not ship."""
+    needles = (
+        "Chúa Toàn Năng",
+        "Guds pingstkyrka",
+        "Église de Dieu pentecôtiste",
+        "Pfingstkirche Gottes",
+        "Isten pünkösdi egyháza",
+        "كنيسة الله الخمسينية",
+        "神的五旬节教会",
+        "神的五旬節教會",
+        "神のペンテコステ教会",
+        "하나님의 오순절 교회",
+        "Gereja Pentakosta Tuhan",
+        "Пятидесятническая церковь Бога",
+        "Biserica Penticostală a lui Dumnezeu",
+        "Петдесетничка црква Божја",
+        "Kanisa la Mungu la Kipentekoste",
+        "Legliz Pentekòt Bondye",
+        "परमेश्वर की पेंटेकोस्टल कलीसिया",
+        "ঈশ্বরের পেন্টেকস্টাল মণ্ডলী",
+        "परमेश्वरको पेन्टेकोस्टल मण्डली",
+        "خدا کی پینٹی کاسٹل کلیسیا",
+        "ဘုရားသခင်၏ ပင်တေကုတ္တေအသင်းတော်",
+        "ព្រះវិហារប៉ង់តេកូសនៃព្រះ",
+        "ຄຣິສຕະຈັກເປັນເຕໂກສຂອງພຣະເຈົ້າ",
+        "คริสตจักรเพนเทคอสต์แห่งพระเจ้า",
+        "དཀོན་མཆོག་གི་པེན་ཏེ་ཀོས་ཊལ་ཆོས་ཚོགས",
+        "የእግዚአብሔር የጴንጤቆስጤ ቤተ ክርስቲያን",
+    )
     problems = []
     skip = {".git", "node_modules", "__pycache__"}
     for dirpath, dirnames, filenames in os.walk(root):
@@ -1237,8 +1264,9 @@ def church_name_problems(root):
                     text = fh.read()
             except (OSError, UnicodeError):
                 continue
-            if needle in text:
-                problems.append(f"{rel}: contains {needle}")
+            for needle in needles:
+                if needle in text:
+                    problems.append(f"{rel}: contains {needle}")
     return problems
 
 

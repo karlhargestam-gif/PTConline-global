@@ -550,7 +550,7 @@
       if (link.dataset.headerLang === state.lang) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });
-    var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino (Tagalog)", ceb: "Cebuano", vi: "Tiếng Việt (Vietnamese)", id: "Bahasa Indonesia" };
+    var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino", ceb: "Cebuano", vi: "Tiếng Việt", id: "Bahasa Indonesia" };
     var langWords = { en: "Language", es: "Idioma", pt: "Idioma", fil: "Wika", ceb: "Pinulongan", vi: "Ngôn ngữ", id: "Bahasa" };
     var langHelp = { en: "Choose your language", es: "Elige tu idioma", pt: "Escolha o seu idioma", fil: "Piliin ang wika", ceb: "Pilia ang pinulongan", vi: "Chọn ngôn ngữ", id: "Pilih bahasa" };
     var chrome = window.PTC_CHROME && window.PTC_CHROME[state.lang];

@@ -207,7 +207,7 @@
   }
   .lang-current {
     display: inline-block;
-    max-width: 7.4rem;
+    max-width: 9.2rem;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;

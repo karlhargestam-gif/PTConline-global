@@ -35,7 +35,7 @@
     estimateLine: "Thời gian tuần ước chừng {time}, kể khoảng 60 phút đọc mà đề cương xin.",
     streakLabel: "Các tuần xong liên tiếp",
     nextUp: "Tiếp theo",
-    openCourse: "Mở khóa Missiology đã đăng",
+    openCourse: "Mở khóa học Truyền giáo học đã xuất bản",
     openContact: "Trang liên hệ",
     materialsTitle: "Các tệp đã đăng",
     englishPage: "Trang đó bằng tiếng Anh.",

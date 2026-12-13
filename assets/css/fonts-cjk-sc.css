@@ -6,3 +6,13 @@ html[lang="zh-Hans"] button,
 html[lang="zh-Hans"] input {
   font-family: "PingFang SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
 }
+
+html[lang="zh-Hans"] .official-bar,
+html[lang="zh-Hans"] .lang-picker-button,
+html[lang="zh-Hans"] .lang-menu,
+html[lang="zh-Hans"] .lang-menu-help,
+html[lang="zh-Hans"] .site-banner,
+html[lang="zh-Hans"] .site-footer,
+html[lang="zh-Hans"] .footer {
+  font-family: "PingFang SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+}

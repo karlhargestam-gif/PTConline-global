@@ -22,3 +22,13 @@ html[lang="km"] select,
 html[lang="km"] textarea {
   font-family: "Noto Sans Khmer", "Open Sans", sans-serif;
 }
+
+html[lang="km"] .official-bar,
+html[lang="km"] .lang-picker-button,
+html[lang="km"] .lang-menu,
+html[lang="km"] .lang-menu-help,
+html[lang="km"] .site-banner,
+html[lang="km"] .site-footer,
+html[lang="km"] .footer {
+  font-family: "Noto Sans Khmer", "Open Sans", sans-serif;
+}
