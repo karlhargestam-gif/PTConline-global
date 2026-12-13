@@ -148,6 +148,18 @@
 .lang-menu a:hover,
 .lang-menu a.is-highlight { background: #f6f3ee; text-decoration: none; }
 
+.lesson-lang-note {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  background: #fff;
+  border: 1px solid #e6e0d6;
+  border-top: 4px solid #d42a1b;
+  color: #332d26;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.lesson-lang-note a { font-weight: 700; }
+
 .lang-menu a[aria-current="true"],
 .lang-menu a[aria-current="true"]:hover {
   background: #332D26;
