@@ -145,7 +145,8 @@
   opacity: 1;
 }
 
-.lang-menu a:hover { background: #f6f3ee; text-decoration: none; }
+.lang-menu a:hover,
+.lang-menu a.is-highlight { background: #f6f3ee; text-decoration: none; }
 
 .lang-menu a[aria-current="true"],
 .lang-menu a[aria-current="true"]:hover {
