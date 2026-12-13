@@ -13,9 +13,9 @@ NAMES = {
     "en": "English",
     "es": "Español",
     "pt": "Português",
-    "fil": "Filipino (Tagalog)",
+    "fil": "Filipino",
     "ceb": "Cebuano",
-    "vi": "Tiếng Việt (Vietnamese)",
+    "vi": "Tiếng Việt",
     "id": "Bahasa Indonesia",
     "fr": "Français",
     "sw": "Kiswahili",
@@ -55,33 +55,10 @@ LOCALES = {
 }
 
 # Literal name of Pentecostal Church of God. Not a name for Almighty God.
-CHURCH = {
-    "fr": "Église de Dieu pentecôtiste",
-    "sw": "Kanisa la Mungu la Kipentekoste",
-    "am": "የእግዚአብሔር የጴንጤቆስጤ ቤተ ክርስቲያን",
-    "ht": "Legliz Pentekòt Bondye",
-    "hi": "परमेश्वर की पेंटेकोस्टल कलीसिया",
-    "bn": "ঈশ্বরের পেন্টেকস্টাল মণ্ডলী",
-    "ne": "परमेश्वरको पेन्टेकोस्टल मण्डली",
-    "ur": "خدا کی پینٹی کاسٹل کلیسیا",
-    "my": "ဘုရားသခင်၏ ပင်တေကုတ္တေအသင်းတော်",
-    "km": "ព្រះវិហារប៉ង់តេកូសនៃព្រះ",
-    "lo": "ຄຣິສຕະຈັກເປັນເຕໂກສຂອງພຣະເຈົ້າ",
-    "th": "คริสตจักรเพนเทคอสต์แห่งพระเจ้า",
-    "zh-Hans": "神的五旬节教会",
-    "zh-Hant": "神的五旬節教會",
-    "ja": "神のペンテコステ教会",
-    "ko": "하나님의 오순절 교회",
-    "ms": "Gereja Pentakosta Tuhan",
-    "dz": "དཀོན་མཆོག་གི་པེན་ཏེ་ཀོས་ཊལ་ཆོས་ཚོགས།",
-    "ar": "كنيسة الله الخمسينية",
-    "ru": "Пятидесятническая церковь Бога",
-    "ro": "Biserica Penticostală a lui Dumnezeu",
-    "hu": "Isten pünkösdi egyháza",
-    "mk": "Петдесетничка црква Божја",
-    "de": "Pfingstkirche Gottes",
-    "sv": "Guds pingstkyrka",
-}
+CHURCH = {code: "Pentecostal Church of God" for code in (
+    "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th",
+    "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv",
+)}
 
 # Script font file, loaded only on pages in that language. Empty means the shared Latin face.
 FONT = {
@@ -192,7 +169,7 @@ PATH_LABEL = {
     "ne": "PCG Global Missions मा मिसनको बाटो हेर्नुहोस्",
     "my": "PCG Global Missions တွင် သာသနာလမ်းကို ကြည့်ပါ",
     "km": "មើលផ្លូវបេសកកម្មនៅ PCG Global Missions",
-    "lo": "ເບິ່ງເສັ້ນທາງພັນທະກິດຢູ່ PCG Global Missions",
+    "lo": "ເບິ່ງເສັ້ນທາງພາລະກິດຢູ່ PCG Global Missions",
     "th": "ดูเส้นทางพันธกิจบน PCG Global Missions",
     "ms": "Lihat laluan misi di PCG Global Missions",
     "zh-Hans": "在 PCG Global Missions 上看宣教之路",
@@ -258,6 +235,42 @@ LESSON_NOTE = {
     "de": "Die Lektionen auf dieser Seite sind vorerst auf Englisch.",
     "sv": "Lektionerna på den här sidan är på engelska tills vidare.",
 }
+# Player link under the published files. The seven original packs have their own line.
+OPEN_COURSE = {
+    "en": "Open the published Missiology course",
+    "es": "Abrir el curso publicado de Misiología",
+    "pt": "Abrir o curso publicado de Missiologia",
+    "fil": "Buksan ang nailathalang kursong Missiology",
+    "ceb": "Ablihi ang gipatik nga kurso sa Missiology",
+    "vi": "Mở khóa học Truyền giáo học đã xuất bản",
+    "id": "Buka kursus Misiologi yang sudah terbit",
+    "fr": "Ouvrir le cours publié de missiologie",
+    "sw": "Fungua kozi ya missiolojia iliyochapishwa",
+    "am": "የታተመውን የሚስዮሎጂ ኮርስ ክፈት",
+    "ht": "Louvri kou missyoloji ki pibliye a",
+    "hi": "प्रकाशित मिस्सियोलॉजी पाठ्यक्रम खोलें",
+    "bn": "প্রকাশিত মিসিওলজি কোর্সটি খুলুন",
+    "ne": "प्रकाशित मिसियोलोजी पाठ्यक्रम खोल्नुहोस्",
+    "ur": "شائع شدہ مسولوجی کورس کھولیں",
+    "my": "ထုတ်ဝေထားသော မစ်ရှင်ဗေဒ သင်တန်းကို ဖွင့်ပါ",
+    "km": "បើកវគ្គសិក្សាពុម្ពផ្សាយស្តីពីបេសកកម្ម",
+    "lo": "ເປີດຫຼັກສູດພິມເຜີຍແຜ່ກ່ຽວກັບພາລະກິດ",
+    "th": "เปิดหลักสูตรมิชชันวิทยาที่เผยแพร่แล้ว",
+    "zh-Hans": "打开已发布的宣教学课程",
+    "zh-Hant": "打開已發布的宣教學課程",
+    "ja": "公開されている宣教学コースを開く",
+    "ko": "게시된 선교학 과정을 열기",
+    "ms": "Buka kursus misiologi yang diterbitkan",
+    "dz": "པར་སྐྲུན་ཟིན་པའི་འཕྲིན་ལས་སློབ་ཚན་ཁ་ཕྱེ།",
+    "ar": "افتح مقرر علم الإرساليات المنشور",
+    "ru": "Открыть опубликованный курс миссиологии",
+    "ro": "Deschide cursul publicat de misiologie",
+    "hu": "A közzétett missziológia kurzus megnyitása",
+    "mk": "Отвори го објавениот курс по мисиологија",
+    "de": "Den veröffentlichten Missionskundekurs öffnen",
+    "sv": "Öppna den publicerade kursen i missiologi",
+}
+
 LESSON_BACK = {
     "fr": "Retour à la page du cours",
     "sw": "Rudi kwenye ukurasa wa kozi",

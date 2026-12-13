@@ -1213,7 +1213,127 @@ def check(root, host, max_page_kb):
     errors.extend(polish_problems(root))
     errors.extend(hreflang_problems(root, host))
     errors.extend(suggest_problems(root))
+    errors.extend(label_problems(root))
+    errors.extend(church_name_problems(root))
     return pages, errors, warnings
+
+
+def church_name_problems(root):
+    """The church name stays in English. These are translated forms that must not ship."""
+    needles = (
+        "Chúa Toàn Năng",
+        "Guds pingstkyrka",
+        "Église de Dieu pentecôtiste",
+        "Pfingstkirche Gottes",
+        "Isten pünkösdi egyháza",
+        "كنيسة الله الخمسينية",
+        "神的五旬节教会",
+        "神的五旬節教會",
+        "神のペンテコステ教会",
+        "하나님의 오순절 교회",
+        "Gereja Pentakosta Tuhan",
+        "Пятидесятническая церковь Бога",
+        "Biserica Penticostală a lui Dumnezeu",
+        "Петдесетничка црква Божја",
+        "Kanisa la Mungu la Kipentekoste",
+        "Legliz Pentekòt Bondye",
+        "परमेश्वर की पेंटेकोस्टल कलीसिया",
+        "ঈশ্বরের পেন্টেকস্টাল মণ্ডলী",
+        "परमेश्वरको पेन्टेकोस्टल मण्डली",
+        "خدا کی پینٹی کاسٹل کلیسیا",
+        "ဘုရားသခင်၏ ပင်တေကုတ္တေအသင်းတော်",
+        "ព្រះវិហារប៉ង់តេកូសនៃព្រះ",
+        "ຄຣິສຕະຈັກເປັນເຕໂກສຂອງພຣະເຈົ້າ",
+        "คริสตจักรเพนเทคอสต์แห่งพระเจ้า",
+        "དཀོན་མཆོག་གི་པེན་ཏེ་ཀོས་ཊལ་ཆོས་ཚོགས",
+        "የእግዚአብሔር የጴንጤቆስጤ ቤተ ክርስቲያን",
+    )
+    problems = []
+    skip = {".git", "node_modules", "__pycache__"}
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in skip]
+        for name in filenames:
+            if not name.endswith((".html", ".js", ".json", ".md", ".txt", ".vtt", ".tpl", ".css", ".xml", ".yml", ".py")):
+                continue
+            path = os.path.join(dirpath, name)
+            rel = os.path.relpath(path, root)
+            if rel == os.path.join(".github", "scripts", "site_check.py"):
+                continue
+            try:
+                with open(path, encoding="utf-8") as fh:
+                    text = fh.read()
+            except (OSError, UnicodeError):
+                continue
+            for needle in needles:
+                if needle in text:
+                    problems.append(f"{rel}: contains {needle}")
+    return problems
+
+
+def label_problems(root):
+    """Shared chrome on translated pages, and the catalog language list."""
+    problems = []
+    samples = [
+        ("sv/index.html", "Utforska", "Mission", "Logga in"),
+        ("sv/start-a-mission-school/index.html", "Utforska", "Mission", "Logga in"),
+        ("sv/courses/missiology/index.html", "Utforska", "Mission", "Logga in"),
+        ("fr/courses/missiology/index.html", "Explorer", "Missions", "Connexion"),
+    ]
+    for rel, explore, missions, sign_in in samples:
+        path = os.path.join(root, rel)
+        if not os.path.isfile(path):
+            problems.append(f"{rel}: missing")
+            continue
+        with open(path, encoding="utf-8") as fh:
+            html = fh.read()
+        if f">{explore}</button>" not in html:
+            problems.append(f"{rel}: Explore button is not {explore}")
+        if f'data-chrome="missionsShort">{missions}</span>' not in html:
+            problems.append(f"{rel}: top bar Missions is not {missions}")
+        if f'data-chrome="signInShort">{sign_in}</span>' not in html:
+            problems.append(f"{rel}: top bar Sign in is not {sign_in}")
+        if ">GIVE</a>" not in html:
+            problems.append(f"{rel}: GIVE button changed")
+    sv = os.path.join(root, "sv", "courses", "missiology", "index.html")
+    if os.path.isfile(sv):
+        with open(sv, encoding="utf-8") as fh:
+            html = fh.read()
+        if 'href="/courses/?lang=sv"' not in html:
+            problems.append("sv missiology: courses link does not keep Swedish")
+        if 'href="/courses/"' in html:
+            problems.append("sv missiology: a courses link still drops the language")
+    catalog = os.path.join(root, "courses", "index.html")
+    if os.path.isfile(catalog):
+        with open(catalog, encoding="utf-8") as fh:
+            html = fh.read()
+        if 'hreflang="sv" lang="sv" href="/courses/?lang=sv"' not in html and 'href="/courses/?lang=sv" hreflang="sv"' not in html:
+            # The menu is built as href then hreflang.
+            if 'href="/courses/?lang=sv"' not in html or "Svenska" not in html:
+                problems.append("courses catalog: Swedish is missing from the language list")
+        for name in ("Français", "العربية", "简体中文", "Svenska"):
+            if name not in html:
+                problems.append(f"courses catalog: language list is missing {name}")
+    chrome_path = os.path.join(root, "assets", "js", "course-chrome.js")
+    if not os.path.isfile(chrome_path):
+        problems.append("course-chrome.js is missing")
+    else:
+        with open(chrome_path, encoding="utf-8") as fh:
+            raw = fh.read()
+        raw = raw.split("=", 1)[1].strip().rstrip(";")
+        chrome = json.loads(raw)
+        sv_pack = chrome.get("sv") or {}
+        note = sv_pack.get("footerNote") or ""
+        if "Pentecostal Church of God" not in note or "PCG Global Missions" not in note or "PTC" not in note:
+            problems.append("sv player footer note dropped an English name")
+        if "Guds pingstkyrka" in note or "Guds pingstkyrka" in (sv_pack.get("officialSites") or ""):
+            problems.append("sv player footer translated Pentecostal Church of God")
+        if sv_pack.get("openCourse") != "Öppna den publicerade kursen i missiologi":
+            problems.append("sv player is missing the translated course link")
+        if sv_pack.get("submit") == "Submit a course":
+            problems.append("sv player footer still says Submit a course")
+        if sv_pack.get("explore") != "Utforska":
+            problems.append("sv player Explore is not Utforska")
+    return problems
 
 
 def main():

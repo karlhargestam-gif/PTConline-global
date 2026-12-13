@@ -22,3 +22,13 @@ html[lang="am"] select,
 html[lang="am"] textarea {
   font-family: "Noto Sans Ethiopic", "Open Sans", sans-serif;
 }
+
+html[lang="am"] .official-bar,
+html[lang="am"] .lang-picker-button,
+html[lang="am"] .lang-menu,
+html[lang="am"] .lang-menu-help,
+html[lang="am"] .site-banner,
+html[lang="am"] .site-footer,
+html[lang="am"] .footer {
+  font-family: "Noto Sans Ethiopic", "Open Sans", sans-serif;
+}

@@ -22,3 +22,13 @@ html[lang="ar"] select,
 html[lang="ar"] textarea {
   font-family: "Noto Naskh Arabic", "Open Sans", sans-serif;
 }
+
+html[lang="ar"] .official-bar,
+html[lang="ar"] .lang-picker-button,
+html[lang="ar"] .lang-menu,
+html[lang="ar"] .lang-menu-help,
+html[lang="ar"] .site-banner,
+html[lang="ar"] .site-footer,
+html[lang="ar"] .footer {
+  font-family: "Noto Naskh Arabic", "Open Sans", sans-serif;
+}

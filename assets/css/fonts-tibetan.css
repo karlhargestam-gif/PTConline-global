@@ -22,3 +22,13 @@ html[lang="dz"] select,
 html[lang="dz"] textarea {
   font-family: "Noto Serif Tibetan", "Open Sans", sans-serif;
 }
+
+html[lang="dz"] .official-bar,
+html[lang="dz"] .lang-picker-button,
+html[lang="dz"] .lang-menu,
+html[lang="dz"] .lang-menu-help,
+html[lang="dz"] .site-banner,
+html[lang="dz"] .site-footer,
+html[lang="dz"] .footer {
+  font-family: "Noto Serif Tibetan", "Open Sans", sans-serif;
+}

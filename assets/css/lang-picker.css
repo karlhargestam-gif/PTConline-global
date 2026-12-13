@@ -204,12 +204,15 @@
   .lang-picker-button {
     gap: 6px;
     padding: 4px 10px;
+    line-height: 1.6;
   }
   .lang-current {
     display: inline-block;
-    max-width: 7.4rem;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    max-width: 9.2rem;
+    overflow: visible;
+    line-height: 1.6;
+    padding-block: 3px;
+    text-overflow: unset;
     white-space: nowrap;
     vertical-align: bottom;
   }

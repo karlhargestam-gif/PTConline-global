@@ -22,3 +22,13 @@ html[lang="bn"] select,
 html[lang="bn"] textarea {
   font-family: "Noto Sans Bengali", "Open Sans", sans-serif;
 }
+
+html[lang="bn"] .official-bar,
+html[lang="bn"] .lang-picker-button,
+html[lang="bn"] .lang-menu,
+html[lang="bn"] .lang-menu-help,
+html[lang="bn"] .site-banner,
+html[lang="bn"] .site-footer,
+html[lang="bn"] .footer {
+  font-family: "Noto Sans Bengali", "Open Sans", sans-serif;
+}

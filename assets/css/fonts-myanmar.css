@@ -22,3 +22,13 @@ html[lang="my"] select,
 html[lang="my"] textarea {
   font-family: "Noto Sans Myanmar", "Open Sans", sans-serif;
 }
+
+html[lang="my"] .official-bar,
+html[lang="my"] .lang-picker-button,
+html[lang="my"] .lang-menu,
+html[lang="my"] .lang-menu-help,
+html[lang="my"] .site-banner,
+html[lang="my"] .site-footer,
+html[lang="my"] .footer {
+  font-family: "Noto Sans Myanmar", "Open Sans", sans-serif;
+}

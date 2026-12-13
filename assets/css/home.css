@@ -40,9 +40,11 @@
 
       .page {
         width: 100%;
+        min-width: 0;
         min-height: 100svh;
         margin: 0;
         display: grid;
+        grid-template-columns: minmax(0, 1fr);
         grid-template-rows: 1fr auto;
         overflow: visible;
         background: var(--surface);
@@ -198,8 +200,9 @@
       @media (max-width: 819px) {
         .nav-toggle { display: inline-flex; }
         .site-banner { flex-wrap: wrap; row-gap: 8px; }
-        .banner-brand { flex: 1 1 auto; min-width: 0; }
-        .banner-name { font-size: 1.15rem; }
+        .page > .site-banner { min-width: 0; width: 100%; max-width: 100%; }
+        .banner-brand { flex: 1 1 auto; min-width: 0; max-width: 100%; }
+        .banner-name { font-size: 1.15rem; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
         .lang-switch { margin-left: 0; }
         .give-button { min-height: 44px; padding: 8px 14px; font-size: 13px; margin-left: auto; }
         .site-banner .banner-nav { display: none; }
@@ -1217,12 +1220,14 @@
 
       .entity-name {
         margin: 0;
+        max-width: 100%;
         color: var(--red-deep);
         font-size: var(--size-small);
         font-weight: 700;
         letter-spacing: 0.13em;
         line-height: 1.5;
         text-transform: uppercase;
+        padding-inline-end: 0.13em;
       }
 
       .entity-heading h3 {
@@ -1426,8 +1431,10 @@
 
       .footer-links {
         display: flex;
-        flex: none;
+        flex: 1 1 12rem;
         flex-wrap: wrap;
+        min-width: 0;
+        max-width: 100%;
         gap: 12px 22px;
       }
 
@@ -1496,8 +1503,16 @@
         .section-heading,
         .entity-heading,
         .collaboration-section {
-          grid-template-columns: 1fr;
+          grid-template-columns: minmax(0, 1fr);
           gap: 30px;
+          min-width: 0;
+        }
+        .entity-heading h3,
+        .entity-heading p,
+        .course-card h3,
+        h1, h2 {
+          min-width: 0;
+          overflow-wrap: anywhere;
         }
         .section-label { margin-top: 0; }
         .pillars { grid-template-columns: 1fr; gap: 34px; }

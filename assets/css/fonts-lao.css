@@ -22,3 +22,13 @@ html[lang="lo"] select,
 html[lang="lo"] textarea {
   font-family: "Noto Sans Lao", "Open Sans", sans-serif;
 }
+
+html[lang="lo"] .official-bar,
+html[lang="lo"] .lang-picker-button,
+html[lang="lo"] .lang-menu,
+html[lang="lo"] .lang-menu-help,
+html[lang="lo"] .site-banner,
+html[lang="lo"] .site-footer,
+html[lang="lo"] .footer {
+  font-family: "Noto Sans Lao", "Open Sans", sans-serif;
+}
