@@ -27,6 +27,7 @@ from languages import (  # noqa: E402
     LANG_LIST,
     LESSON_BACK,
     LESSON_NOTE,
+    OPEN_COURSE,
     LOCALES,
     MENU_CODES,
     NAMES,
@@ -50,6 +51,20 @@ EDITION_ROUTES = {
     "start-a-mission-school",
     "start-a-mission-school/register",
     "start-a-mission-school/join",
+}
+# Labels the string tables leave in English, or that es/pt do not carry in a table.
+FIXED_PHRASES = {
+    "Explore": {
+        "en": "Explore",
+        "es": "Explorar",
+        "pt": "Explorar",
+        "fil": "Galugarin",
+        "ceb": "Susiha",
+        "vi": "Khám phá",
+        "id": "Jelajahi",
+    },
+    "Missions": {"en": "Missions", "es": "Misiones", "pt": "Missões"},
+    "Sign in": {"en": "Sign in", "es": "Entrar", "pt": "Entrar"},
 }
 ENGLISH_ONLY_ROUTES = {
     "resources/short-hand-gospel",
@@ -473,6 +488,36 @@ class Site:
             return href_for(lang, route)
         return href_for("en", route)
 
+    def catalog_href(self, lang):
+        """Spanish and Portuguese have a catalog. Every other language keeps the choice on the English catalog."""
+        if lang in LANGS:
+            return href_for(lang, "courses")
+        return f"/courses/?lang={lang}"
+
+    def phrase(self, lang, english, ui_key=None):
+        table = self.edition_tables.get(lang, {}).get("strings", {})
+        translated = table.get(english)
+        if translated and translated != english:
+            return translated
+        node = self.ui.get(ui_key) if ui_key else None
+        if isinstance(node, dict) and node.get(lang):
+            return node[lang]
+        fixed = FIXED_PHRASES.get(english, {}).get(lang)
+        if fixed:
+            return fixed
+        if translated:
+            return translated
+        if isinstance(node, dict) and node.get("en"):
+            return node["en"]
+        return english
+
+    def english_names(self, text, lang):
+        """Keep PTC, PCG Global Missions, and Pentecostal Church of God in English."""
+        local = CHURCH.get(lang)
+        if local and local != "Pentecostal Church of God":
+            text = text.replace(local, "Pentecostal Church of God")
+        return text
+
     def semester_href(self, lang, query=False):
         """Edition languages, and the semester menu, open the shared page in that language."""
         if query or lang in EDITION_LANGS:
@@ -522,6 +567,9 @@ class Site:
             if semester:
                 href = self.semester_href(code, query=True)
                 extra = f' data-header-lang="{code}"'
+            elif route == "courses":
+                href = self.catalog_href(code)
+                extra = ""
             elif code in self.langs_for(route):
                 href = href_for(code, route)
                 extra = ""
@@ -559,8 +607,9 @@ class Site:
             "flame_src": self.flame_src(lang, home),
             "flame_alt": esc(self.ui["flameAlt"][lang]),
             "nav_label": esc(self.ui["navLabel"][lang]),
-            "courses_href": self.published_href(lang, "courses"),
+            "courses_href": self.catalog_href(lang),
             "courses_label": esc(self.ui["courses"][lang]),
+            "explore_label": esc(self.phrase(lang, "Explore")),
             "school_href": self.published_href(lang, "start-a-mission-school"),
             "school_label": esc(self.ui["startSchool"][lang]),
             "submit_href": self.published_href(lang, "submit"),
@@ -595,6 +644,10 @@ class Site:
                 "global_missions_url": esc(self.site["globalMissionsUrl"]),
                 "ptc_url": href_for(lang, ""),
                 "portal_sign_in_url": esc(self.site["portalSignInUrl"]),
+                "missions_full": esc(self.phrase(lang, "Global Missions", "globalMissions")),
+                "missions_short": esc(self.phrase(lang, "Missions")),
+                "sign_in_full": esc(self.phrase(lang, "Portal sign-in", "portalSignIn")),
+                "sign_in_short": esc(self.phrase(lang, "Sign in")),
             },
         ).rstrip("\n")
         return self.indented(block, indent) if indent else block
@@ -650,6 +703,8 @@ class Site:
         for code in MENU_LANGS:
             if route == "courses/missiology/semester":
                 href = self.semester_href(code, query=True)
+            elif route == "courses":
+                href = self.catalog_href(code)
             elif code in self.langs_for(route):
                 href = href_for(code, route)
             else:
@@ -672,7 +727,7 @@ class Site:
                 "world_missions_url": esc(self.site["worldMissionsUrl"]),
                 "pcg_url": esc(self.site["pcgUrl"]),
                 "pcg": esc(self.ui["pcg"][lang]),
-                "courses_href": self.published_href(lang, "courses"),
+                "courses_href": self.catalog_href(lang),
                 "courses_label": esc(self.ui["courses"][lang]),
                 "school_href": self.published_href(lang, "start-a-mission-school"),
                 "school_label": esc(self.ui["startSchool"][lang]),
@@ -1560,6 +1615,13 @@ class Site:
             lang, "courses", title, description, self.with_figure("courses", body),
             self.jsonld("page", lang, "courses", title, description),
             "catalog-page",
+        )
+        page = page.replace(
+            '<script src="/assets/js/lang-hold.js"></script>',
+            '<script src="/assets/js/course-chrome.js"></script>\n'
+            '<script src="/assets/js/catalog-lang.js"></script>\n'
+            '<script src="/assets/js/lang-hold.js"></script>',
+            1,
         )
         self.emit(self.out_path(lang, "courses"), page)
 
@@ -3311,6 +3373,14 @@ class Site:
         for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
             text = re.sub(rf'(<meta {attr} content=")[^"]*"', rf'\1{esc(description)}"', text, count=1)
         text = self.install_banner(text, "en", "courses/missiology/semester")
+        text = self.install_official_bar(text, "en", r'^([ \t]*)<header class="site-banner">', rel)
+        text = re.sub(
+            r"[ \t]*<footer class=\"site-footer\">.*?</footer>",
+            self.footer("en", route="courses/missiology/semester"),
+            text,
+            count=1,
+            flags=re.S,
+        )
         text = self.ensure_identity(text)
         if "BreadcrumbList" not in text:
             host = self.site["host"]
@@ -3592,13 +3662,36 @@ class Site:
                 "gospel": pick("Short-hand Gospel", "gospelMenu"),
                 "cq": pick("CQ journey", "cqMenu"),
                 "story": pick("God's Story", "storyMenu"),
-                "explore": pick("Explore"),
+                "explore": self.phrase(lang, "Explore"),
                 "skip": pick("Skip to content", "skip"),
                 "word": LANG_LIST.get(lang, "Language"),
                 "search": SEARCH.get(lang, "Search languages"),
                 "help": MENU_HELP.get(lang) or LANG_LIST.get(lang, "Languages"),
                 "lessonNote": LESSON_NOTE.get(lang, ""),
                 "lessonBack": LESSON_BACK.get(lang, ""),
+                "missionsFull": self.phrase(lang, "Global Missions", "globalMissions"),
+                "missionsShort": self.phrase(lang, "Missions"),
+                "signInFull": self.phrase(lang, "Portal sign-in", "portalSignIn"),
+                "signInShort": self.phrase(lang, "Sign in"),
+                "officialSites": self.english_names(
+                    self.phrase(lang, "Official sites of the Pentecostal Church of God", "officialSites"),
+                    lang,
+                ),
+                "usHome": self.phrase(lang, "US Home", "usHome"),
+                "globalMissions": self.phrase(lang, "Global Missions", "globalMissions"),
+                "footerNote": self.english_names(
+                    self.phrase(
+                        lang,
+                        "Pentecostal Theological Consortium (PTC) is an initiative of PCG Global Missions, Pentecostal Church of God.",
+                        "courseFooterNote",
+                    ),
+                    lang,
+                ),
+                "openCourse": OPEN_COURSE.get(lang, OPEN_COURSE["en"]),
+                "coursesHref": self.catalog_href(lang),
+                "homeHref": href_for(lang, ""),
+                "schoolHref": self.published_href(lang, "start-a-mission-school"),
+                "dmdHref": self.published_href(lang, "disciples-making-disciples"),
                 "font": f"/assets/css/fonts-{font}.css" if font else "",
                 "dir": "rtl" if lang in RTL_CODES else "ltr",
             }

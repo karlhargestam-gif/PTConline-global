@@ -1,7 +1,7 @@
         <footer class="footer">
           <p>{{note}}</p>
           <nav class="footer-links" aria-label="{{label}}">
-            <a href="{{courses_href}}">{{courses_label}}</a>
+            <a href="{{courses_href}}" data-chrome="courses" data-chrome-href="coursesHref">{{courses_label}}</a>
             <a href="{{school_href}}">{{school_label}}</a>
             <a href="{{dmd_href}}">{{dmd_label}}</a>
             <a href="{{cq_href}}">{{cq_label}}</a>

@@ -48,10 +48,10 @@
       <span class="official-bar-links">
         <a href="https://www.pcg.org/"><span class="link-full">PCG US</span><span class="link-short">US</span></a>
         <span class="official-bar-dot" aria-hidden="true">·</span>
-        <a href="https://pcgmission.org/"><span class="link-full">Global Missions</span><span class="link-short">Missions</span></a>
+        <a href="https://pcgmission.org/"><span class="link-full" data-chrome="missionsFull">Global Missions</span><span class="link-short" data-chrome="missionsShort">Missions</span></a>
         <span class="official-bar-dot" aria-hidden="true">·</span>
-        <a href="/">PTC</a>
-        <a class="official-bar-sign-in" href="https://www.pcgmission.org/login"><span class="link-full">Portal sign-in</span><span class="link-short">Sign in</span></a>
+        <a href="/" aria-current="page">PTC</a>
+        <a class="official-bar-sign-in" href="https://www.pcgmission.org/login"><span class="link-full" data-chrome="signInFull">Portal sign-in</span><span class="link-short" data-chrome="signInShort">Sign in</span></a>
       </span>
     </nav>
     <header class="site-banner">
@@ -60,14 +60,14 @@
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav" data-chrome="explore">Explore</button>
       <nav class="banner-nav" id="banner-nav" aria-label="Primary">
-        <a href="/" data-chrome="home">Home</a>
-        <a href="/courses/" data-chrome="courses">Courses</a>
-        <a href="/start-a-mission-school/" data-chrome="school">Start a Mission School</a>
+        <a href="/" data-chrome="home" data-chrome-href="homeHref">Home</a>
+        <a href="/courses/" data-chrome="courses" data-chrome-href="coursesHref">Courses</a>
+        <a href="/start-a-mission-school/" data-chrome="school" data-chrome-href="schoolHref">Start a Mission School</a>
         <a href="/submit/" data-chrome="submit">Submit a course</a>
         <details class="resources-menu">
           <summary data-chrome="resources">Resources</summary>
           <div class="resources-panel">
-            <a class="nav-dmd" href="/disciples-making-disciples/" data-chrome="dmd">Disciples Making Disciples</a>
+            <a class="nav-dmd" href="/disciples-making-disciples/" data-chrome="dmd" data-chrome-href="dmdHref">Disciples Making Disciples</a>
             <a class="nav-gospel" href="/resources/short-hand-gospel/" data-chrome="gospel">Short-hand Gospel</a>
             <a class="nav-cq" href="/ecq/" data-chrome="cq">CQ journey</a>
             <a class="nav-story" href="/resources/gods-story/" data-chrome="story">God&#x27;s Story</a>
@@ -112,17 +112,23 @@
 </header>
 </main>
     <footer class="site-footer">
-      <p>Pentecostal Theological Consortium (PTC) is an initiative of PCG Global Missions, Pentecostal Church of God.</p>
+      <p data-chrome="footerNote">Pentecostal Theological Consortium (PTC) is an initiative of PCG Global Missions, Pentecostal Church of God.</p>
       <nav class="footer-links" aria-label="PCG Global Missions">
-        <a href="/submit/">Submit a course</a>
+        <a href="/courses/" data-chrome="courses" data-chrome-href="coursesHref">Courses</a>
+        <a href="/start-a-mission-school/" data-chrome="school" data-chrome-href="schoolHref">Start a Mission School</a>
+        <a href="/disciples-making-disciples/" data-chrome="dmd" data-chrome-href="dmdHref">Disciples Making Disciples</a>
+        <a href="/ecq/" data-chrome="cq">CQ journey</a>
+        <a href="/resources/gods-story/" data-chrome="story">God&#x27;s Story</a>
+        <a href="/submit/" data-chrome="submit">Submit a course</a>
         <a href="https://www.pcgmission.org/world-missions/" target="_blank" rel="noopener noreferrer">PCG Global Missions <span aria-hidden="true">↗</span></a>
       </nav>
       <nav class="official-sites" aria-label="Official PCG sites">
-        <span>Official sites of the Pentecostal Church of God</span>
-        <a href="https://www.pcg.org/">US Home</a>
-        <a href="https://pcgmission.org/">Global Missions</a>
+        <span data-chrome="officialSites">Official sites of the Pentecostal Church of God</span>
+        <a href="https://www.pcg.org/" data-chrome="usHome">US Home</a>
+        <a href="https://pcgmission.org/" data-chrome="globalMissions">Global Missions</a>
       </nav>
-    </footer>
+    <nav class="footer-langs" aria-label="Languages"><a href="/courses/missiology/semester/?lang=en" hreflang="en" lang="en">English</a><a href="/courses/missiology/semester/?lang=es" hreflang="es" lang="es">Español</a><a href="/courses/missiology/semester/?lang=pt" hreflang="pt" lang="pt">Português</a><a href="/courses/missiology/semester/?lang=fil" hreflang="fil" lang="fil">Filipino (Tagalog)</a><a href="/courses/missiology/semester/?lang=ceb" hreflang="ceb" lang="ceb">Cebuano</a><a href="/courses/missiology/semester/?lang=vi" hreflang="vi" lang="vi">Tiếng Việt (Vietnamese)</a><a href="/courses/missiology/semester/?lang=id" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/courses/missiology/semester/?lang=fr" hreflang="fr" lang="fr">Français</a><a href="/courses/missiology/semester/?lang=sw" hreflang="sw" lang="sw">Kiswahili</a><a href="/courses/missiology/semester/?lang=am" hreflang="am" lang="am">አማርኛ</a><a href="/courses/missiology/semester/?lang=ht" hreflang="ht" lang="ht">Kreyòl ayisyen</a><a href="/courses/missiology/semester/?lang=hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/courses/missiology/semester/?lang=bn" hreflang="bn" lang="bn">বাংলা</a><a href="/courses/missiology/semester/?lang=ne" hreflang="ne" lang="ne">नेपाली</a><a href="/courses/missiology/semester/?lang=ur" hreflang="ur" lang="ur">اردو</a><a href="/courses/missiology/semester/?lang=my" hreflang="my" lang="my">မြန်မာ</a><a href="/courses/missiology/semester/?lang=km" hreflang="km" lang="km">ខ្មែរ</a><a href="/courses/missiology/semester/?lang=lo" hreflang="lo" lang="lo">ລາວ</a><a href="/courses/missiology/semester/?lang=th" hreflang="th" lang="th">ไทย</a><a href="/courses/missiology/semester/?lang=zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/courses/missiology/semester/?lang=zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/courses/missiology/semester/?lang=ja" hreflang="ja" lang="ja">日本語</a><a href="/courses/missiology/semester/?lang=ko" hreflang="ko" lang="ko">한국어</a><a href="/courses/missiology/semester/?lang=ms" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/courses/missiology/semester/?lang=dz" hreflang="dz" lang="dz">རྫོང་ཁ</a><a href="/courses/missiology/semester/?lang=ar" hreflang="ar" lang="ar">العربية</a><a href="/courses/missiology/semester/?lang=ru" hreflang="ru" lang="ru">Русский</a><a href="/courses/missiology/semester/?lang=ro" hreflang="ro" lang="ro">Română</a><a href="/courses/missiology/semester/?lang=hu" hreflang="hu" lang="hu">Magyar</a><a href="/courses/missiology/semester/?lang=mk" hreflang="mk" lang="mk">Македонски</a><a href="/courses/missiology/semester/?lang=de" hreflang="de" lang="de">Deutsch</a><a href="/courses/missiology/semester/?lang=sv" hreflang="sv" lang="sv">Svenska</a></nav>
+</footer>
 <noscript><p>This page needs JavaScript to walk the weeks. The published course list is on the Missiology course page.</p></noscript>
 <script src="/assets/sandbox/i18n.js"></script>
 <script src="/assets/sandbox/course.js"></script>

@@ -115,6 +115,9 @@
     });
 
     links.forEach(function (link) {
+      link.addEventListener("click", function () {
+        setOpen(false);
+      });
       link.addEventListener("keydown", function (event) {
         var list = visible();
         var index = list.indexOf(link);

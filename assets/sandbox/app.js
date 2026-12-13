@@ -315,7 +315,7 @@
       '<div class="player-frame"><video controls preload="metadata" src="' + esc(orient.src) + '">' + tracks + "</video>" +
       '<span class="duration-chip">' + esc(orient.duration) + "</span></div>" +
       "<p>" + esc(t().captionNote) + " " + esc(fill(t().durationLine, { time: orient.duration })) + "</p></figure>" +
-      '<p><a href="' + (state.lang === "en" ? "/courses/missiology/" : "/" + state.lang + "/courses/missiology/") + '">' + esc(t().openCourse) + "</a></p>" +
+      '<p><a href="' + (state.lang === "en" ? "/courses/missiology/" : "/" + state.lang + "/courses/missiology/") + '">' + esc(openCourseLabel()) + "</a></p>" +
       '<p><button type="button" class="button secondary" data-go="map">' + esc(t().navMap) + "</button></p>" +
       "</section>"
     );
@@ -495,6 +495,22 @@
       "</article>";
   }
 
+  function openCourseLabel() {
+    if (window.SANDBOX_I18N[state.lang]) return t().openCourse;
+    var chrome = window.PTC_CHROME && window.PTC_CHROME[state.lang];
+    return (chrome && chrome.openCourse) || t().openCourse;
+  }
+
+  function closeLangMenu() {
+    var menu = document.getElementById("lang-menu");
+    var button = document.querySelector(".lang-picker-button");
+    if (menu) {
+      menu.setAttribute("hidden", "");
+      menu.dataset.holding = "";
+    }
+    if (button) button.setAttribute("aria-expanded", "false");
+  }
+
   function applyChrome(chrome) {
     if (!chrome) return;
     document.documentElement.lang = state.lang || "en";
@@ -502,6 +518,10 @@
     document.querySelectorAll("[data-chrome]").forEach(function (el) {
       var key = el.getAttribute("data-chrome");
       if (chrome[key]) el.textContent = chrome[key];
+    });
+    document.querySelectorAll("[data-chrome-href]").forEach(function (el) {
+      var key = el.getAttribute("data-chrome-href");
+      if (chrome[key]) el.setAttribute("href", chrome[key]);
     });
     if (chrome.font && !document.querySelector('link[data-course-font]')) {
       var link = document.createElement("link");
@@ -557,6 +577,7 @@
       rememberLang(state.lang);
       if (window.history && history.replaceState) history.replaceState(null, "", "?lang=" + state.lang);
       save();
+      closeLangMenu();
       render();
       return;
     }

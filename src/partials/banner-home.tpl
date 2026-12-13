@@ -2,9 +2,9 @@
           <a class="banner-brand" href="{{home_href}}" aria-label="{{name}}">
             <span class="banner-name">Theological Consortium</span>
           </a>
-          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav">Explore</button>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav" data-chrome="explore">{{explore_label}}</button>
           <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}">
-            <a href="{{courses_href}}">{{courses_label}}</a>
+            <a href="{{courses_href}}" data-chrome="courses" data-chrome-href="coursesHref">{{courses_label}}</a>
             <a href="{{school_href}}">{{school_label}}</a>
             <a href="{{submit_href}}">{{submit_label}}</a>
             <a href="{{pcg_url}}" target="_blank" rel="noopener noreferrer">{{pcg_label}}</a>
