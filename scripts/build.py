@@ -117,11 +117,11 @@ MENU_WORD = {
 SITE_SUFFIX = {
     "en": "Pentecostal Theological Consortium",
     "es": "Pentecostal Theological Consortium",
-    "pt": "Consórcio Teológico Pentecostal",
-    "fil": "Konsorsiyong Teolohiko Pentecostal",
-    "ceb": "Konsorsiyum Teolohikanhong Pentecostal",
+    "pt": "Pentecostal Theological Consortium",
+    "fil": "Pentecostal Theological Consortium",
+    "ceb": "Pentecostal Theological Consortium",
     "vi": "Pentecostal Theological Consortium",
-    "id": "Konsorsium Teologi Pentakosta",
+    "id": "Pentecostal Theological Consortium",
 }
 for _code in NEW_CODES:
     SITE_SUFFIX[_code] = "Pentecostal Theological Consortium"
@@ -865,17 +865,15 @@ class Site:
         """One organization, named exactly as the site already states it."""
         host = self.site["host"]
         name = self.site["name"]["en"]
-        alternate = [
+        alternate = []
+        for item in (
             "PTC",
             "PTC Online",
             "ptconline",
-            self.site["name"]["es"],
-            self.site["name"]["pt"],
-            SITE_SUFFIX["fil"],
-            SITE_SUFFIX["ceb"],
-            SITE_SUFFIX["vi"],
-            SITE_SUFFIX["id"],
-        ]
+            "Pentecostal Theological Consortium",
+        ):
+            if item not in alternate:
+                alternate.append(item)
         org = {
             "@type": ["Organization", "EducationalOrganization"],
             "@id": host + "/#organization",

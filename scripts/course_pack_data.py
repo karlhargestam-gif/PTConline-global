@@ -281,7 +281,7 @@ TITLES['Resources Mentioned in Session 2 \nHere are some of the resources that O
 'Resources Mentioned in Session 2 \nHär är några resurser som Oliver nämnde i samling 2. \nThe Bible - Youtube Playlist \nPrayer - Youtube Playlist \nAre You A Follower of Jesus - Video \nWaha App - en app med olika ämnen för bibelstudium, ensam eller med en grupp')
 
 TITLES["Syllabus Methods of Orality"] = R(
-"Syllabus: Methods of Orality","Syllabus: Methods of Orality","Đề cương: Methods of Orality","Silabus: Methods of Orality","Syllabus : Methods of Orality","Muhtasari: Methods of Orality","ሥርዓተ ትምህርት፦ Methods of Orality","Pwogram: Methods of Orality",
+"Silabus: Methods of Orality","Silabus: Methods of Orality","Đề cương: Methods of Orality","Silabus: Methods of Orality","Syllabus : Methods of Orality","Muhtasari: Methods of Orality","ሥርዓተ ትምህርት፦ Methods of Orality","Pwogram: Methods of Orality",
 "पाठ्यक्रम: Methods of Orality","পাঠ্যক্রম: Methods of Orality","पाठ्यक्रम: Methods of Orality","نصاب: Methods of Orality","သင်ရိုး: Methods of Orality","កម្មវិធីសិក្សា៖ Methods of Orality","ຫຼັກສູດ: Methods of Orality","หลักสูตร: Methods of Orality",
 "教学大纲：Methods of Orality","教學大綱：Methods of Orality","シラバス：Methods of Orality","강의계획: Methods of Orality","Sukatan: Methods of Orality","སློབ་ཚན་རེའུ་མིག Methods of Orality","منهج: Methods of Orality","Программа: Methods of Orality",
 "Program: Methods of Orality","Tanterv: Methods of Orality","Програма: Methods of Orality","Lehrplan: Methods of Orality","Kursplan: Methods of Orality")
@@ -316,7 +316,7 @@ TITLES["Unreached Presentation - Karl Hargestam"] = R(
 "未得之民的介绍 - Karl Hargestam","未得之民的介紹 - Karl Hargestam","未到達の人々の発表 - Karl Hargestam","미전도 종족 발표 - Karl Hargestam","Pembentangan tentang yang belum dijangkau - Karl Hargestam","མ་འབྱོར་བའི་ངོ་སྤྲོད - Karl Hargestam","عرض عن غير الموصولين - Karl Hargestam","Презентация о недостигнутых - Karl Hargestam",
 "Prezentare despre cei neatinși - Karl Hargestam","Előadás az el nem értekről - Karl Hargestam","Презентација за недостигнатите - Karl Hargestam","Vortrag über die Unerreichten - Karl Hargestam","Presentation om de onådda - Karl Hargestam")
 TITLES["Video: EE Tow"] = R(
-"Video: EE Tow","Video: EE Tow","Video: EE Tow","Video: EE Tow","Vidéo : EE Tow","Video: EE Tow","ቪዲዮ፦ EE Tow","Videyo: EE Tow",
+"Bidyo: EE Tow","Bidyo: EE Tow","Video: EE Tow","Video: EE Tow","Vidéo : EE Tow","Video: EE Tow","ቪዲዮ፦ EE Tow","Videyo: EE Tow",
 "वीडियो: EE Tow","ভিডিও: EE Tow","भिडियो: EE Tow","ویڈیو: EE Tow","ဗီဒီယို: EE Tow","វីដេអូ៖ EE Tow","ວິດີໂອ: EE Tow","วิดีโอ: EE Tow",
 "视频：EE Tow","影片：EE Tow","動画：EE Tow","영상: EE Tow","Video: EE Tow","བརྙན། EE Tow","فيديو: EE Tow","Видео: EE Tow",
 "Video: EE Tow","Videó: EE Tow","Видео: EE Tow","Video: EE Tow","Video: EE Tow")

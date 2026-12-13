@@ -396,6 +396,11 @@ def overview_strings(lang):
         out[f"Discussion: {topic}"] = f"{discussion}: {_one(lang, table)}"
     out.update(_titles(lang))
     out.update(_apply(lang))
+    heading = out.get("Resources Mentioned in Session 2")
+    for key in list(out):
+        if key.startswith("Resources Mentioned in Session 2 \n") and heading:
+            rest = out[key].split("\n", 1)[1]
+            out[key] = heading + "\n" + rest
     from catalog_extra import EXTRA
     for english, row in EXTRA.items():
         if lang in row:
