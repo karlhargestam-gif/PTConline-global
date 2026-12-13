@@ -1,4 +1,4 @@
-<nav class="official-bar" aria-label="Official PCG sites">
+<nav class="official-bar" aria-label="{{official_label}}" data-chrome-aria="officialBar">
   {{pcg_lockup}}
   <span class="official-bar-links">
     <a href="{{us_home_url}}"><span class="link-full">PCG US</span><span class="link-short">US</span></a>

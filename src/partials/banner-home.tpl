@@ -3,7 +3,7 @@
             <span class="banner-name">Theological Consortium</span>
           </a>
           <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav" data-chrome="explore">{{explore_label}}</button>
-          <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}">
+          <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}" data-chrome-aria="primary">
             <a href="{{courses_href}}" data-chrome="courses" data-chrome-href="coursesHref">{{courses_label}}</a>
             <a href="{{school_href}}">{{school_label}}</a>
             <a href="{{submit_href}}">{{submit_label}}</a>
