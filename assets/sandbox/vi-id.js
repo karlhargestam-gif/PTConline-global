@@ -27,7 +27,7 @@
       "Mỗi tuần một lối: xem lớp, đọc các trang đề cương nêu, viết điều bạn muốn nhớ, tự kiểm, rồi nói với mentor hoặc mục sư của bạn.",
       "Đề cương xin khoảng 60 phút đọc trước lớp. Độ dài bản ghi nằm trên tuần để bạn sắp xếp.",
       "Các câu kiểm nói điều đề cương và bài đọc tuần đó nói. Khi sai, dòng từ đề cương được chỉ ra.",
-      "Mentoring là cuộc nói chuyện với mentor hoặc mục sư của bạn. Mang ba câu hỏi tới mentor hoặc mục sư của bạn.",
+      "Mentoring là một cuộc nói chuyện. Mang ba câu hỏi tới mentor hoặc mục sư của bạn.",
       "Khi sáu tuần xong, hãy in ghi chú hoàn thành theo nhịp riêng. Nó ghi lối bạn đã đi."
     ],
     durationLine: "Bản ghi {time}",
@@ -129,7 +129,7 @@
       "Setiap minggu satu jalur: tonton kelas, baca halaman yang disebut silabus, tulis yang ingin Anda ingat, periksa diri, lalu bicara dengan mentor atau pendeta Anda.",
       "Silabus meminta sekitar 60 menit membaca sebelum kelas. Lama rekaman ada pada minggu supaya Anda dapat merencanakan.",
       "Pemeriksaan berbicara tentang yang dikatakan silabus dan bacaan minggu itu. Saat salah, baris dari silabus ditunjukkan.",
-      "Mentoring adalah percakapan dengan mentor atau pendeta Anda. Bawa tiga pertanyaan kepada mentor atau pendeta Anda.",
+      "Mentoring adalah percakapan. Bawa tiga pertanyaan kepada mentor atau pendeta Anda.",
       "Saat enam minggu selesai, cetak catatan selesai sesuai ritme sendiri. Catatan itu mencatat jalur yang Anda selesaikan."
     ],
     durationLine: "Rekaman {time}",
