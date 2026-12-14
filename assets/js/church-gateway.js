@@ -9,6 +9,19 @@
     return codes[value] ? value : "ceb";
   }
 
+  function pageUrl(lang) {
+    var canon = document.querySelector('link[rel="canonical"]').href;
+    if (lang === "ceb") return canon;
+    return canon + "?lang=" + lang;
+  }
+
+  function messengerHref(shareUrl) {
+    var link = encodeURIComponent(shareUrl);
+    var phone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if (phone) return "fb-messenger://share?link=" + link;
+    return "https://www.facebook.com/dialog/send?link=" + link + "&redirect_uri=" + link;
+  }
+
   function apply(lang) {
     document.documentElement.lang = lang;
     var copy = data.copy;
@@ -26,12 +39,50 @@
     document.querySelectorAll("[data-link='catalog']").forEach(function (el) {
       el.href = catalog;
     });
+    document.querySelectorAll("[data-story]").forEach(function (el) {
+      var row = data.stories && data.stories[el.getAttribute("data-story")];
+      if (!row) return;
+      el.href = row[lang] || row.en;
+    });
+    var messenger = document.querySelector("[data-messenger-share]");
+    if (messenger) messenger.href = messengerHref(pageUrl(lang));
     document.querySelectorAll("[data-set-lang]").forEach(function (el) {
       if (el.getAttribute("data-set-lang") === lang) el.setAttribute("aria-current", "true");
       else el.removeAttribute("aria-current");
     });
     if (data.title) document.title = data.title;
   }
+
+  function showFallback(lang) {
+    var shareUrl = pageUrl(lang);
+    var row = document.querySelector(".church-messenger-share");
+    var note = document.querySelector(".church-copied");
+    var messenger = document.querySelector("[data-messenger-share]");
+    if (messenger) messenger.href = messengerHref(shareUrl);
+    if (row) row.hidden = false;
+    if (note) note.hidden = true;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(shareUrl).then(function () {
+        if (note) note.hidden = false;
+      }, function () {});
+    }
+  }
+
+  document.querySelectorAll(".church-share").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var lang = document.documentElement.lang;
+      var shareUrl = pageUrl(lang);
+      var text = data.copy.startLine && data.copy.startLine[lang];
+      if (navigator.share) {
+        navigator.share({ title: data.title, text: text, url: shareUrl }).then(function () {}, function (err) {
+          if (err && err.name === "AbortError") return;
+          showFallback(lang);
+        });
+        return;
+      }
+      showFallback(lang);
+    });
+  });
 
   document.querySelectorAll("[data-set-lang]").forEach(function (el) {
     el.addEventListener("click", function (event) {

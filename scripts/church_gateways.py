@@ -3,6 +3,7 @@
 import html
 import json
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ("ceb", "fil", "en")
@@ -93,6 +94,41 @@ COPY = {
         "fil": "May tanong ka ba tungkol sa mga kurso o Mission Cell? Magtanong sa Messenger",
         "en": "Questions about the courses or Mission Cells? Ask on Messenger",
     },
+    "stepTell": {
+        "ceb": "Sultihi sila ug usa ka istorya.",
+        "fil": "Ikuwento sa kanila ang isang kuwento.",
+        "en": "Tell them one story.",
+    },
+    "stepRepeat": {
+        "ceb": "Ipabalik nila ang istorya.",
+        "fil": "Ipasabi ito ulit sa kanila.",
+        "en": "Have them repeat it back.",
+    },
+    "stepStay": {
+        "ceb": "Pabilina kini hangtod mahinumdoman nila.",
+        "fil": "Manatili rito hanggang maisaulo nila ito.",
+        "en": "Stay with it until they have memorized it.",
+    },
+    "share": {
+        "ceb": "Ipaambit sa group chat",
+        "fil": "Ibahagi sa group chat",
+        "en": "Share to group chat",
+    },
+    "copied": {
+        "ceb": "Nakopya ang link.",
+        "fil": "Nakopya ang link.",
+        "en": "Link copied.",
+    },
+    "messengerShare": {
+        "ceb": "Ipadala sa Messenger",
+        "fil": "Ipadala sa Messenger",
+        "en": "Send in Messenger",
+    },
+    "storiesTitle": {
+        "ceb": "29 Ka Mga Sugilanon sa Ebanghelyo",
+        "fil": "29 Kwento ng Ebanghelyo",
+        "en": "29 Gospel Stories",
+    },
     "footer": {
         "ceb": "Sa pakigtambayayong sa PCG Global Missions ug sa Pentecostal Theological Consortium.",
         "fil": "Sa pakikipagtulungan ng PCG Global Missions at ng Pentecostal Theological Consortium.",
@@ -107,8 +143,67 @@ LEAD = {
 }
 
 
+# Titles and anchors from https://www.pcgmission.org/one-chance/29-stories/
+# Filipino and Cebuano editions of that page are not published.
+STORY_TITLES = [
+    "God and the Spirits",
+    "Creation of the World",
+    "Fall of Man",
+    "God\u2019s Punishment and Promise",
+    "Cain and Abel",
+    "Noah\u2019s Ark",
+    "Sodom and Gomorrah and Abraham\u2019s promise",
+    "Abraham\u2019s Sacrifice",
+    "The Passover",
+    "The Ten Commandments",
+    "The Golden Calf",
+    "The Tabernacle and the Sin Offerings",
+    "The Snake on the Pole and Israel Into Canaan",
+    "David and Solomon and Israel\u2019s Sin",
+    "Prophesies about the Deliverer",
+    "Jesus\u2019 Birth",
+    "The Lamb of God, Jesus\u2019 Baptism and Temptation",
+    "The Kingdom of God, the Men in the Temple and Nicodemus",
+    "Jesus Forgives and Heals",
+    "The Disciples and the Good Shepherd",
+    "The Demon Possessed Man and Lazarus",
+    "The Samaritan Woman and the Bread Miracle",
+    "The Last Supper",
+    "Jesus Arrested and Crucified",
+    "Jesus\u2019 Death",
+    "Jesus\u2019 Resurrection",
+    "Looking Back into the Old Testament Part I",
+    "Looking Back into the Old Testament Part II",
+    "Your Decision",
+]
+STORY_PAGE = "https://www.pcgmission.org/one-chance/29-stories/"
+
+
 def esc(value):
     return html.escape(str(value), quote=True)
+
+
+def _stories():
+    rows = {}
+    for index, title in enumerate(STORY_TITLES, start=1):
+        href = f"{STORY_PAGE}#story-{index}"
+        rows[str(index)] = {"en": href, "fil": href, "ceb": href, "title": f"{index}. {title}"}
+    return rows
+
+
+def _messenger_web(page_url):
+    link = quote(page_url, safe="")
+    return f"https://www.facebook.com/dialog/send?link={link}&redirect_uri={link}"
+
+
+def _story_cards(stories):
+    cards = []
+    for key in sorted(stories, key=int):
+        row = stories[key]
+        cards.append(
+            f'<a class="story-card" data-story="{key}" href="{esc(row["ceb"])}" target="_blank" rel="noopener noreferrer">{esc(row["title"])}</a>'
+        )
+    return cards
 
 
 def _page_url(host, slug):
@@ -155,7 +250,8 @@ def _html(site, church):
     meta = " · ".join(bits)
     logo = (church.get("logo") or "").strip()
     messenger = (church.get("messenger_url") or church.get("messenger") or "").strip()
-    payload = {"title": title, "copy": copy, "messenger": messenger}
+    stories = _stories()
+    payload = {"title": title, "copy": copy, "messenger": messenger, "stories": stories}
     langs = []
     labels = (("ceb", "Bisaya"), ("fil", "Tagalog"), ("en", "English"))
     for index, (code, label) in enumerate(labels):
@@ -218,8 +314,20 @@ def _html(site, church):
         [
             f'<h1 data-i18n="headline">{esc(copy["headline"]["ceb"])}</h1>',
             f'<p class="church-lead" data-i18n="lead">{esc(copy["lead"]["ceb"])}</p>',
-            f'<p class="church-start" data-i18n="startLine">{esc(copy["startLine"]["ceb"])}</p>',
             f'<p><a class="button church-go" data-link="training" data-i18n="enter" href="{training}">{esc(copy["enter"]["ceb"])}</a></p>',
+            '<ol class="church-start-list">',
+            f'<li data-i18n="startLine">{esc(copy["startLine"]["ceb"])}</li>',
+            f'<li data-i18n="stepTell">{esc(copy["stepTell"]["ceb"])}</li>',
+            f'<li data-i18n="stepRepeat">{esc(copy["stepRepeat"]["ceb"])}</li>',
+            f'<li data-i18n="stepStay">{esc(copy["stepStay"]["ceb"])}</li>',
+            "</ol>",
+            '<p class="church-share-row">',
+            f'<button type="button" class="button secondary church-share" data-i18n="share">{esc(copy["share"]["ceb"])}</button>',
+            "</p>",
+            f'<p class="church-copied" data-i18n="copied" hidden>{esc(copy["copied"]["ceb"])}</p>',
+            '<p class="church-messenger-share" hidden>',
+            f'<a class="button secondary" data-messenger-share data-i18n="messengerShare" href="{esc(_messenger_web(canonical))}">{esc(copy["messengerShare"]["ceb"])}</a>',
+            "</p>",
             "</header>",
             '<section class="church-block">',
             f'<h2 data-i18n="cellsTitle">{esc(copy["cellsTitle"]["ceb"])}</h2>',
@@ -227,6 +335,12 @@ def _html(site, church):
             f'<p data-i18n="cellsWho">{esc(copy["cellsWho"]["ceb"])}</p>',
             f'<h3 data-i18n="inside">{esc(copy["inside"]["ceb"])}</h3>',
             f'<p data-i18n="cellsInside">{esc(copy["cellsInside"]["ceb"])}</p>',
+            "</section>",
+            '<section class="church-block" aria-labelledby="gospel-stories">',
+            f'<h2 id="gospel-stories" data-i18n="storiesTitle">{esc(copy["storiesTitle"]["ceb"])}</h2>',
+            '<div class="story-deck">',
+            *_story_cards(stories),
+            "</div>",
             "</section>",
             '<section class="church-block">',
             f'<h2 data-i18n="schoolTitle">{esc(copy["schoolTitle"]["ceb"])}</h2>',

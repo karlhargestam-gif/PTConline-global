@@ -90,6 +90,57 @@ a.button.church-go {
   font-size: var(--size-body);
 }
 
+.church-start-list {
+  margin: 18px 0 0;
+  padding: 0 0 0 1.25rem;
+  max-width: 38rem;
+}
+
+.church-start-list li {
+  margin: 8px 0 0;
+}
+
+.church-share-row,
+.church-messenger-share,
+.church-copied {
+  margin: 14px 0 0;
+}
+
+button.button.secondary.church-share,
+a.button.secondary[data-messenger-share] {
+  width: 100%;
+  max-width: 28rem;
+  min-height: 44px;
+  background: var(--white);
+  color: var(--brand-text);
+}
+
+.story-deck {
+  display: flex;
+  gap: 12px;
+  margin: 12px calc(var(--gutter) * -1) 0;
+  padding: 4px var(--gutter) 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.story-card {
+  flex: 0 0 72%;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: flex-end;
+  min-height: 112px;
+  padding: 16px;
+  border: 1px solid var(--sand);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--espresso);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
 .church-block {
   max-width: 880px;
   margin: 0 auto;
@@ -152,9 +203,15 @@ a.button.church-go {
 
 @media (min-width: 720px) {
   a.button.church-go,
-  .church-ask {
+  .church-ask,
+  button.button.secondary.church-share,
+  a.button.secondary[data-messenger-share] {
     width: auto;
     left: auto;
     max-width: 36rem;
+  }
+
+  .story-card {
+    flex-basis: 240px;
   }
 }
