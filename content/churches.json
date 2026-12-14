@@ -1,0 +1,40 @@
+{
+  "churches": [
+    {
+      "slug": "ekklesia",
+      "displayName": "Ekklesia Mission School",
+      "subtitle": "Cagayan de Oro",
+      "family": "Ekklesia",
+      "place": "",
+      "pastor": "Pastor Eyan Galvez",
+      "logo": "",
+      "defaultLang": "ceb",
+      "facebook": "",
+      "messenger_url": ""
+    },
+    {
+      "slug": "pcgami",
+      "displayName": "PCGAMI Mission School",
+      "subtitle": "Pentecostal Church of God Asian Missions, Inc.",
+      "family": "Pentecostal Church of God Asian Missions, Inc.",
+      "place": "",
+      "pastor": "",
+      "logo": "",
+      "defaultLang": "ceb",
+      "facebook": "",
+      "messenger_url": ""
+    },
+    {
+      "slug": "lagat",
+      "displayName": "BCC Mission School",
+      "subtitle": "Buhangin Community Church",
+      "family": "Buhangin Community Church",
+      "place": "Buhangin, Davao City",
+      "pastor": "Pastor Rufino Lagat",
+      "logo": "",
+      "defaultLang": "ceb",
+      "facebook": "",
+      "messenger_url": ""
+    }
+  ]
+}
