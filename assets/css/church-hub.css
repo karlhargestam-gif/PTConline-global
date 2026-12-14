@@ -1,4 +1,3 @@
-/* Phone hub. The scale rules below keep the shared heading check satisfied. */
 header.masthead {
   padding: var(--space-section) var(--gutter);
 }
@@ -8,56 +7,54 @@ header.masthead h1 {
 }
 
 body {
-  background: #e7eef5;
+  background: #e2e8f0;
+  overflow-x: hidden;
 }
 
-.hub-switch {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
+.hub-frame {
+  width: 100%;
   max-width: 440px;
   margin: 0 auto;
-  min-height: 44px;
+  overflow-x: hidden;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.hub-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
   background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
 }
 
-.hub-switch a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 4px;
-  color: #0A1324;
-  font-size: 1rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.hub-switch a[aria-current="true"] {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.hub-dot {
-  color: #5c6b7a;
-}
-
-.hub {
-  max-width: 440px;
-  margin: 0 auto;
-  padding: 0 0 52px;
-}
-
-.hub-top {
-  padding: 8px 14px 6px;
-  background: linear-gradient(180deg, #0A1324 0%, #172C52 100%);
-  color: #ffffff;
-}
-
-.hub-id {
+.hub-brand,
+.hub-langs {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
+  min-width: 0;
+}
+
+.hub-brand {
+  flex: 1 1 auto;
+}
+
+.hub-brand-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hub-brand-name {
+  font-weight: 800;
+  font-size: 1rem;
+  color: #0A1324;
 }
 
 .hub-badge,
@@ -69,161 +66,466 @@ body {
   height: 44px;
   flex: 0 0 44px;
   border-radius: 12px;
-  background: #ffffff;
-  color: #0A1324;
+  background: #0F1E3A;
+  color: #FBBF24;
+  font-weight: 800;
+}
+
+.hub-langs {
+  padding: 2px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f1f5f9;
+}
+
+.hub-langs a,
+.hub-red,
+.hub-msg,
+.hub-navy,
+.hub-line,
+.hub-week,
+.hub-text,
+.hub-icon,
+.hub-dir,
+.hub-tool,
+.hub-bar-msg,
+.hub-steps button,
+.hub-pills button,
+.hub-grid button,
+#faq-list button {
+  min-height: 44px;
+}
+
+.hub-langs a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 8px;
+  border-radius: 10px;
+  color: #475569;
   font-size: 1rem;
   font-weight: 700;
+  text-decoration: none;
 }
 
-.hub-name {
-  margin: 0;
+.hub-langs a[aria-current="true"] {
+  background: #0F1E3A;
   color: #ffffff;
+}
+
+.hub-main {
+  padding: 0 0 88px;
+}
+
+.hub-hero {
+  padding: 20px 16px 24px;
+  border-radius: 0 0 28px 28px;
+  background: linear-gradient(135deg, #0A1324 0%, #0F1E3A 55%, #172C52 100%);
+  color: #ffffff;
+}
+
+.hub-hero h1,
+.hub-card h2,
+.hub-story h3,
+.hub-sheet h2 {
   font-family: var(--heading);
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
-.hub-place,
-.hub-umbrella,
-.hub-welcome,
-.hub-pastor-name {
-  margin: 0;
+.hub-hero h1 {
+  margin: 8px 0 0;
+  color: #ffffff;
+  font-size: 1.7rem;
+}
+
+.hub-pill,
+.hub-sub,
+.hub-note,
+.hub-fellow,
+.hub-pastor-place,
+.hub-welcome {
+  margin: 6px 0 0;
   font-size: 1rem;
-  line-height: 1.3;
 }
 
-.hub-place {
-  margin-top: 2px;
+.hub-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #FDE68A;
 }
 
-.hub-umbrella {
-  margin-top: 4px;
+.hub-dot-gold {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #FBBF24;
 }
 
-.hub-panel {
-  padding: 8px 14px 0;
+.hub-sub,
+.hub-fellow,
+.hub-note {
+  color: #E2E8F0;
 }
 
 .hub-pastor {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 8px 10px;
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.1);
 }
 
-.hub-pastor-name {
-  font-weight: 700;
+.hub-avatar {
+  border-radius: 50%;
+  background: #FBBF24;
   color: #0A1324;
+}
+
+.hub-pastor-name,
+.hub-pastor-place {
+  margin: 0;
+}
+
+.hub-pastor-place {
+  color: #FDE68A;
 }
 
 .hub-welcome {
-  margin-top: 4px;
-  color: #0A1324;
+  grid-column: 1 / -1;
+  color: #F8FAFC;
 }
 
-.hub-action,
-.hub-share-row,
-.hub-more,
-.church-copied,
-.church-messenger-share {
-  margin: 6px 0 0;
-}
-
-a.button.hub-go {
-  width: 100%;
-  min-height: 48px;
-  padding: 12px 14px;
-  border-color: #DC2626;
-  background: #DC2626;
-  color: #ffffff;
-  font-size: 1rem;
-}
-
-.hub-directory h2 {
-  margin: 6px 0 0;
-  color: #0A1324;
-  font-family: var(--body);
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.3;
-}
-
+.hub-red,
+.hub-msg,
+.hub-navy,
+.hub-line,
+.hub-week,
 .hub-dir,
-.hub-lesson,
-.hub-tile,
-button.button.church-share {
+.hub-tool,
+.hub-bar-msg {
   display: flex;
   align-items: center;
+  justify-content: center;
   width: 100%;
-  min-height: 44px;
-  margin-top: 4px;
-  padding: 6px 12px;
-  border-radius: 10px;
-  background: #ffffff;
-  color: #0A1324;
+  margin-top: 10px;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 14px;
   font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.3;
-  text-align: left;
+  font-weight: 800;
+  text-align: center;
   text-decoration: none;
 }
 
-.hub-tile-school {
-  background: #f4f7fb;
-  font-weight: 600;
+.hub-red {
+  background: #DC2626;
+  color: #ffffff;
 }
 
-.hub-tile::after {
-  content: "";
-  width: 8px;
-  height: 8px;
-  margin-left: auto;
-  border-top: 2px solid #0A1324;
-  border-right: 2px solid #0A1324;
-  transform: rotate(45deg);
+.hub-msg,
+.hub-bar-msg {
+  background: #0084FF;
+  color: #ffffff;
 }
 
-.hub-lesson,
-button.button.church-share {
+.hub-navy {
+  background: #0F1E3A;
+  color: #ffffff;
+}
+
+.hub-line,
+.hub-week,
+.hub-dir,
+.hub-tool {
+  border: 1px solid #CBD5E1;
+  background: #ffffff;
+  color: #0A1324;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.hub-block,
+.hub-card {
+  margin: 16px;
+  padding: 16px;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  background: #ffffff;
+  color: #0A1324;
+}
+
+.hub-share {
+  border: 2px dashed #FBBF24;
+}
+
+.hub-ptc {
+  background: #FFFBEB;
+  border-color: #FDE68A;
+}
+
+.hub-kicker {
+  margin: 0;
+  color: #B45309;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.hub-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hub-card h2,
+.hub-block h2 {
+  margin: 4px 0 0;
+  font-size: 1.35rem;
+}
+
+.hub-text {
+  border: 0;
+  background: transparent;
+  color: #172C52;
+  font-weight: 800;
+  text-decoration: underline;
+}
+
+.hub-pills,
+.hub-weeks,
+.hub-grid {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(44px, 1fr));
+  overflow: visible;
+}
+
+.hub-pills button,
+.hub-grid button,
+.hub-icon {
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
-  border: 1px solid #0A1324;
-  text-align: center;
+  min-width: 44px;
+  padding: 0 8px;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #0A1324;
+  font-weight: 800;
 }
 
-.hub-more a {
+.hub-pills button.is-on {
+  background: #FBBF24;
+  border-color: #F59E0B;
+}
+
+.hub-story {
+  margin-top: 10px;
+  overflow: hidden;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+.hub-story-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+  background: #0F1E3A;
+  color: #ffffff;
+}
+
+.hub-story-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.hub-story-bar .hub-icon {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 0;
+}
+
+.hub-story-badge {
+  background: #FBBF24;
+  color: #0A1324;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-weight: 800;
+}
+
+.hub-story h3,
+.hub-copy,
+.hub-card p,
+.hub-guide {
+  font-size: 1rem;
+}
+
+.hub-story h3 {
+  margin: 0;
+  padding: 14px;
+}
+
+.hub-story-actions {
+  margin: 0;
+  padding: 0 14px 14px;
+}
+
+.hub-label {
+  margin: 14px 0 4px;
+  font-weight: 800;
+}
+
+.hub-copy {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 12px;
+  background: #F8FAFC;
+  white-space: pre-wrap;
+}
+
+.hub-steps {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hub-steps button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  background: #F8FAFC;
+  color: #0A1324;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.hub-steps button.is-on {
+  background: #ECFDF5;
+  border-color: #6EE7B7;
+}
+
+.hub-count {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: #0A1324;
-  font-size: 1rem;
-  font-weight: 700;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: #FEF3C7;
+  font-weight: 800;
 }
 
-.hub-ask {
+.hub-weeks {
+  flex-direction: column;
+}
+
+.hub-pastor-steps {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hub-pastor-steps li {
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  background: #F8FAFC;
+}
+
+.hub-pastor-steps strong,
+.hub-pastor-steps span {
+  display: block;
+  font-size: 1rem;
+}
+
+.hub-foot,
+.hub-quiet {
+  margin: 8px 16px;
+  color: #64748B;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.hub-quiet a,
+.hub-quiet-link {
+  color: #64748B;
+}
+
+.hub-bar-msg {
   position: fixed;
   bottom: 0;
   left: 50%;
-  z-index: 40;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  z-index: 30;
   width: min(440px, 100%);
-  min-height: 48px;
-  padding: 10px 16px;
-  background: #0084FF;
-  color: #ffffff;
-  font-size: 1rem;
-  font-weight: 700;
-  text-align: center;
-  text-decoration: none;
+  margin: 0;
+  border-radius: 0;
   transform: translateX(-50%);
 }
 
-.hub-switch a:focus-visible,
-.hub a:focus-visible,
-.hub button:focus-visible,
-.hub-ask:focus-visible {
-  outline: 3px solid #111827;
-  outline-offset: 3px;
+.hub-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(10, 19, 36, 0.6);
+}
+
+.hub-sheet[hidden] {
+  display: none;
+}
+
+.hub-sheet-card {
+  width: min(440px, 100%);
+  max-height: 86vh;
+  overflow: auto;
+  padding: 16px;
+  border-radius: 24px 24px 0 0;
+  background: #ffffff;
+}
+
+.hub-sheet video {
+  width: 100%;
+  margin-top: 8px;
+}
+
+#faq-list button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #BFDBFE;
+  border-radius: 999px;
+  background: #EFF6FF;
+  color: #0084FF;
+  font-weight: 800;
+  text-align: left;
+}
+
+.hub-guide {
+  padding-left: 1.2rem;
 }

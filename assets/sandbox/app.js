@@ -17,7 +17,9 @@
   }
 
   try {
-    var queryLang = new URLSearchParams(window.location.search).get("lang") || "";
+    var params = new URLSearchParams(window.location.search);
+    var queryLang = params.get("lang") || "";
+    var weekParam = Number(params.get("week") || "");
     var chosen = "";
     if (SITE_LANGS.indexOf(queryLang) !== -1) chosen = queryLang;
     else if (SITE_LANGS.indexOf(rememberedLang()) !== -1) chosen = rememberedLang();
@@ -25,8 +27,15 @@
       state.lang = chosen;
       rememberLang(chosen);
       if (!queryLang && window.history && history.replaceState) {
-        history.replaceState(null, "", "?lang=" + chosen);
+        params.set("lang", chosen);
+        history.replaceState(null, "", "?" + params.toString());
       }
+    }
+    if (weekParam >= 1 && weekParam <= 6) {
+      state.view = "week";
+      state.week = weekParam;
+      state.step = "watch";
+      state.last = { view: "week", week: weekParam, step: "watch" };
     }
   } catch (err) { /* keep the saved place */ }
   var tourOpen = false;

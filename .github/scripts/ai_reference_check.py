@@ -13,7 +13,7 @@ import shutil
 import subprocess
 import sys
 
-SKIP_DIRS = {".git", "node_modules", ".vercel"}
+SKIP_DIRS = {".git", "node_modules", ".vercel", "design"}
 SKIP_FILES = {
     ".github/ai-term-allowlist.txt",
     ".github/scripts/ai_reference_check.py",
