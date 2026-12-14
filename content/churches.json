@@ -125,6 +125,20 @@
       "national": true,
       "hubOnly": true,
       "messenger_url": ""
+    },
+    {
+      "slug": "nepal",
+      "displayName": "PCG मिसन",
+      "place": "नेपाल",
+      "pastor": "",
+      "initials": "NP",
+      "defaultLang": "ne",
+      "langs": [["ne", "नेपाली"], ["en", "English"]],
+      "player": {"ne": "ne", "en": "en"},
+      "subKey": "partnership",
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
     }
   ]
 }

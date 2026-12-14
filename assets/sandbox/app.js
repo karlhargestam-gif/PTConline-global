@@ -77,7 +77,7 @@
   }
 
   function contentLang() {
-    if (state.lang === "es" || state.lang === "pt" || state.lang === "fil" || state.lang === "ceb" || state.lang === "vi" || state.lang === "id") return state.lang;
+    if (state.lang === "es" || state.lang === "pt" || state.lang === "fil" || state.lang === "ceb" || state.lang === "vi" || state.lang === "id" || state.lang === "ne") return state.lang;
     return "en";
   }
 
@@ -588,9 +588,9 @@
       if (link.dataset.headerLang === state.lang) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });
-    var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino", ceb: "Cebuano", vi: "Tiếng Việt", id: "Bahasa Indonesia" };
-    var langWords = { en: "Language", es: "Idioma", pt: "Idioma", fil: "Wika", ceb: "Pinulongan", vi: "Ngôn ngữ", id: "Bahasa" };
-    var langHelp = { en: "Choose your language", es: "Elige tu idioma", pt: "Escolha o seu idioma", fil: "Piliin ang wika", ceb: "Pilia ang pinulongan", vi: "Chọn ngôn ngữ", id: "Pilih bahasa" };
+    var langNames = { en: "English", es: "Español", pt: "Português", fil: "Filipino", ceb: "Cebuano", vi: "Tiếng Việt", id: "Bahasa Indonesia", ne: "नेपाली" };
+    var langWords = { en: "Language", es: "Idioma", pt: "Idioma", fil: "Wika", ceb: "Pinulongan", vi: "Ngôn ngữ", id: "Bahasa", ne: "भाषा" };
+    var langHelp = { en: "Choose your language", es: "Elige tu idioma", pt: "Escolha o seu idioma", fil: "Piliin ang wika", ceb: "Pilia ang pinulongan", vi: "Chọn ngôn ngữ", id: "Pilih bahasa", ne: "आफ्नो भाषा छान्नुहोस्" };
     var chrome = window.PTC_CHROME && window.PTC_CHROME[state.lang];
     var langCurrent = document.querySelector(".lang-current");
     if (langCurrent) langCurrent.textContent = (chrome && chrome.name) || langNames[state.lang] || langNames.en;
