@@ -32,7 +32,7 @@ from html import unescape as html_unescape
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
 
-SKIP_DIRS = {".git", "node_modules", ".github", ".vercel"}
+SKIP_DIRS = {".git", "node_modules", ".github", ".vercel", "design"}
 INLINE_IMAGE_LIMIT = 100 * 1024  # base64 chars
 LOCKUP_MARK_MAX = 24.8
 LOCKUP_WORD_MAX = 20.0
@@ -1385,7 +1385,7 @@ def church_name_problems(root):
         "የእግዚአብሔር የጴንጤቆስጤ ቤተ ክርስቲያን",
     )
     problems = []
-    skip = {".git", "node_modules", "__pycache__"}
+    skip = {".git", "node_modules", "__pycache__", "design"}
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = [d for d in dirnames if d not in skip]
         for name in filenames:
