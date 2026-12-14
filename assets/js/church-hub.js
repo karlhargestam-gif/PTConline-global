@@ -157,11 +157,6 @@
     var recording = document.createElement("p");
     recording.textContent = week.videoTitle + " (" + week.duration + ")";
     body.appendChild(recording);
-    var video = document.createElement("video");
-    video.controls = true;
-    video.preload = "none";
-    video.src = week.videoSrc;
-    body.appendChild(video);
     var read = document.createElement("h3");
     read.textContent = text("readings");
     body.appendChild(read);

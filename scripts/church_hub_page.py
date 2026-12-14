@@ -242,7 +242,8 @@ def _weeks():
         titles = {"en": week["title"]}
         for lang in ("fil", "ceb"):
             titles[lang] = TITLES[lang].get(week["title"], week["title"])
-        weeks.append({**week, "titles": titles})
+        published = {key: value for key, value in week.items() if key != "videoSrc"}
+        weeks.append({**published, "titles": titles})
     return weeks
 
 
