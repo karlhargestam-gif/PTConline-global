@@ -183,6 +183,19 @@ def esc(value):
     return html.escape(str(value), quote=True)
 
 
+def _church_og(site):
+    image = f'{site.site["host"]}/assets/og/church-baptism-1200x630.jpg'
+    alt = "Hundreds of believers gathered in the sea for a mass baptism"
+    return [
+        f'<meta property="og:image" content="{esc(image)}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        f'<meta property="og:image:alt" content="{esc(alt)}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:image" content="{esc(image)}">',
+    ]
+
+
 def _stories():
     rows = {}
     for index, title in enumerate(STORY_TITLES, start=1):
@@ -291,9 +304,7 @@ def _html(site, church):
         f'<link rel="canonical" href="{canonical}">',
         f'<meta property="og:title" content="{esc(title)}">',
         f'<meta property="og:description" content="{esc(description)}">',
-        f'<meta property="og:image" content="{esc(site.site["ogImage"])}">',
-        '<meta name="twitter:card" content="summary_large_image">',
-        f'<meta name="twitter:image" content="{esc(site.site["ogImage"])}">',
+        *_church_og(site),
         *hreflang,
         '<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">',
         '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">',
@@ -493,9 +504,7 @@ def _hub_html(site, church):
         f'<link rel="canonical" href="{canonical}">',
         f'<meta property="og:title" content="{esc(title)}">',
         f'<meta property="og:description" content="{esc(welcome["ceb"])}">',
-        f'<meta property="og:image" content="{esc(site.site["ogImage"])}">',
-        '<meta name="twitter:card" content="summary_large_image">',
-        f'<meta name="twitter:image" content="{esc(site.site["ogImage"])}">',
+        *_church_og(site),
         *hreflang,
         '<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">',
         '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">',
