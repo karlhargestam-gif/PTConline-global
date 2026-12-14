@@ -373,16 +373,21 @@ def render_hub(site, church):
             '<section class="hub-card" id="directory">'
             f'<h2 data-i18n="findChurch">{esc(ui["findChurch"]["ceb"])}</h2>'
             + "".join(cards)
-            + f'<button type="button" class="hub-red" data-lesson="1">{esc(ui["lessonBtn"]["ceb"])}</button>'
+            + f'<a class="hub-red" data-player="1" href="/courses/missiology/semester/?lang=ceb&amp;week=1">{esc(ui["lessonBtn"]["ceb"])}</a>'
             "</section>"
         )
     week_buttons = []
     for week in weeks:
         week_buttons.append(
-            f'<button type="button" class="hub-week" data-lesson="{week["n"]}">'
+            f'<a class="hub-week" data-player="{week["n"]}" href="/courses/missiology/semester/?lang=ceb&amp;week={week["n"]}">'
             f'<span data-i18n="week">{esc(ui["week"]["ceb"])}</span> {week["n"]}'
             f'<strong data-week-title="{week["n"]}">{esc(week["titles"]["ceb"])}</strong>'
-            "</button>"
+            "</a>"
+        )
+    pills = []
+    for n in range(1, 30):
+        pills.append(
+            f'<a data-story-link="{n}" href="https://www.pcgmission.org/one-chance/29-stories/#story-{n}">{n}</a>'
         )
     how_items = "".join(f"<li>{esc(step)}</li>" for step in (gospel.get("howTo") or {}).get("steps") or [])
     rhythm_items = "".join(
@@ -432,26 +437,26 @@ def render_hub(site, church):
 </div>
 <p class="hub-welcome" data-i18n="welcome">{esc(welcome["ceb"])}</p>
 </div>
-<button type="button" class="hub-red" data-lesson="1" data-i18n="lessonBtn">{esc(ui["lessonBtn"]["ceb"])}</button>
+<a class="hub-red" data-player="1" href="/courses/missiology/semester/?lang=ceb&amp;week=1" data-i18n="lessonBtn">{esc(ui["lessonBtn"]["ceb"])}</a>
 <p class="hub-note" data-i18n="startLine">{esc(ui["startLine"]["ceb"])}</p>
 </section>
 <section class="hub-block" id="stories">
 <p class="hub-kicker" data-i18n="storiesEyebrow">{esc(ui["storiesEyebrow"]["ceb"])}</p>
 <div class="hub-row">
 <h2 data-i18n="storiesHeading">{esc(ui["storiesHeading"]["ceb"])}</h2>
-<button type="button" class="hub-text" data-open="picker" data-i18n="viewAll">{esc(ui["viewAll"]["ceb"])}</button>
+<a class="hub-text" data-story-link="0" href="https://www.pcgmission.org/one-chance/29-stories/" data-i18n="viewAll">{esc(ui["viewAll"]["ceb"])}</a>
 </div>
-<div class="hub-pills" id="story-pills"></div>
+<div class="hub-pills">{"".join(pills)}</div>
 <article class="hub-story">
 <div class="hub-story-bar">
-<span class="hub-story-badge" id="story-badge"></span>
+<span class="hub-story-badge">1. {esc(gospel["stories"][0]["title"])}</span>
 <div class="hub-story-nav">
-<button type="button" class="hub-icon" data-story="prev" data-i18n-aria="prev">{esc(ui["prev"]["ceb"])}</button>
-<button type="button" class="hub-icon" data-story="next" data-i18n-aria="next">{esc(ui["next"]["ceb"])}</button>
+<a class="hub-icon" data-story-link="29" href="https://www.pcgmission.org/one-chance/29-stories/#story-29">{esc(ui["prev"]["ceb"])}</a>
+<a class="hub-icon" data-story-link="2" href="https://www.pcgmission.org/one-chance/29-stories/#story-2">{esc(ui["next"]["ceb"])}</a>
 </div>
 </div>
-<h3 id="story-title"></h3>
-<p class="hub-story-actions"><button type="button" class="hub-text" data-open="reader" data-i18n="readFull">{esc(ui["readFull"]["ceb"])}</button></p>
+<h3>1. {esc(gospel["stories"][0]["title"])}</h3>
+<p class="hub-story-actions"><a class="hub-text" data-story-link="1" href="https://www.pcgmission.org/one-chance/29-stories/#story-1" data-i18n="readFull">{esc(ui["readFull"]["ceb"])}</a></p>
 </article>
 </section>
 {directory}
@@ -479,7 +484,7 @@ def render_hub(site, church):
 <span class="hub-count" id="step-count">0/4</span>
 </div>
 <ol class="hub-steps" id="step-list"></ol>
-<button type="button" class="hub-red" data-lesson="1" data-i18n="lessonBtn">{esc(ui["lessonBtn"]["ceb"])}</button>
+<a class="hub-red" data-player="1" href="/courses/missiology/semester/?lang=ceb&amp;week=1" data-i18n="lessonBtn">{esc(ui["lessonBtn"]["ceb"])}</a>
 <button type="button" class="hub-msg" data-open="faq" data-i18n="ask">{esc(ui["ask"]["ceb"])}</button>
 </section>
 <section class="hub-card" id="sequence">
@@ -535,25 +540,6 @@ def render_hub(site, church):
 <button type="button" class="hub-bar-msg" data-open="faq">
 <span data-i18n="ask">{esc(ui["ask"]["ceb"])}</span>
 </button>
-</div>
-<div class="hub-sheet" id="sheet-lesson" hidden>
-<div class="hub-sheet-card" role="dialog" aria-modal="true">
-<button type="button" class="hub-icon" data-close="sheet-lesson" data-i18n="close">{esc(ui["close"]["ceb"])}</button>
-<div id="lesson-body"></div>
-</div>
-</div>
-<div class="hub-sheet" id="sheet-reader" hidden>
-<div class="hub-sheet-card" role="dialog" aria-modal="true">
-<button type="button" class="hub-icon" data-close="sheet-reader" data-i18n="close">{esc(ui["close"]["ceb"])}</button>
-<div id="reader-body"></div>
-</div>
-</div>
-<div class="hub-sheet" id="sheet-picker" hidden>
-<div class="hub-sheet-card" role="dialog" aria-modal="true">
-<button type="button" class="hub-icon" data-close="sheet-picker" data-i18n="close">{esc(ui["close"]["ceb"])}</button>
-<h2 data-i18n="gridTitle">{esc(ui["gridTitle"]["ceb"])}</h2>
-<div class="hub-grid" id="story-grid"></div>
-</div>
 </div>
 <div class="hub-sheet" id="sheet-faq" hidden>
 <div class="hub-sheet-card" role="dialog" aria-modal="true">

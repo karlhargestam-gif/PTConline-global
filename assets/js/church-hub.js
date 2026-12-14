@@ -1,8 +1,8 @@
 (function () {
   var node = document.getElementById("hub-data");
-  if (!node || !window.GOSPEL_STORIES) return;
+  if (!node) return;
   var data = JSON.parse(node.textContent);
-  var stories = window.GOSPEL_STORIES.stories || [];
+  var stories = (window.GOSPEL_STORIES && window.GOSPEL_STORIES.stories) || [];
   var lang = "ceb";
   var storyIndex = 0;
   var checks = [false, false, false, false];
@@ -37,6 +37,18 @@
     });
     var ecq = document.querySelector("[data-ecq]");
     if (ecq) ecq.href = lang === "en" ? "/ecq/" : "/ecq/?lang=" + lang;
+    document.querySelectorAll("[data-player]").forEach(function (el) {
+      var n = el.getAttribute("data-player");
+      el.href = lang === "en"
+        ? "/courses/missiology/semester/?week=" + n
+        : "/courses/missiology/semester/?lang=" + lang + "&week=" + n;
+    });
+    document.querySelectorAll("[data-story-link]").forEach(function (el) {
+      var n = el.getAttribute("data-story-link");
+      var base = "https://www.pcgmission.org/one-chance/29-stories/";
+      if (n === "0") el.href = lang === "fil" ? base + "?lang=fil" : base;
+      else el.href = (lang === "fil" ? base + "?lang=fil" : base) + "#story-" + n;
+    });
     renderShares();
     renderSteps();
     renderPastorSteps();
@@ -114,7 +126,8 @@
 
   function renderPills() {
     var row = document.getElementById("story-pills");
-    if (!row || row.childElementCount === stories.length) {
+    if (!row) return;
+    if (row.childElementCount === stories.length) {
       row.querySelectorAll("button").forEach(function (button, index) {
         button.className = index === storyIndex ? "is-on" : "";
       });
