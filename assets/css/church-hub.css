@@ -541,3 +541,30 @@ body {
 .hub-guide {
   padding-left: 1.2rem;
 }
+
+html[dir="rtl"] .hub-steps button,
+html[dir="rtl"] #faq-list button {
+  text-align: right;
+}
+
+html[dir="rtl"] .hub-guide {
+  padding-left: 0;
+  padding-right: 1.2rem;
+}
+
+html[dir="rtl"] #learn,
+html[dir="rtl"] #reader-body,
+html[dir="rtl"] #story-title,
+html[dir="rtl"] #story-badge {
+  direction: ltr;
+  text-align: left;
+}
+
+html[lang="ur"] .hub-langs a,
+html[lang="ur"] .hub-red,
+html[lang="ur"] .hub-week,
+html[lang="ur"] .hub-bar-msg,
+html[lang="ur"] .hub-navy,
+html[lang="ur"] .hub-line {
+  line-height: 1.6;
+}

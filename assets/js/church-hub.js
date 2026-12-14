@@ -17,6 +17,7 @@
   function apply(next) {
     lang = allowed.indexOf(next) !== -1 ? next : home;
     document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ur" || lang === "ar" ? "rtl" : "ltr";
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var table = data.copy[el.getAttribute("data-i18n")];
       if (table && table[lang]) el.textContent = table[lang];

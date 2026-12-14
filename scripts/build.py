@@ -3436,6 +3436,12 @@ class Site:
                 '<script src="/assets/js/course-chrome.js"></script>\n<script src="/assets/sandbox/app.js"></script>',
                 1,
             )
+        if "ur.js" not in text:
+            text = text.replace(
+                '<script src="/assets/sandbox/ne.js"></script>',
+                '<script src="/assets/sandbox/ne.js"></script>\n<script src="/assets/sandbox/ur.js"></script>',
+                1,
+            )
         if "ne.js" not in text:
             text = text.replace(
                 '<script src="/assets/sandbox/packs-25.js"></script>',

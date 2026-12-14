@@ -139,6 +139,20 @@
       "national": true,
       "hubOnly": true,
       "messenger_url": ""
+    },
+    {
+      "slug": "pakistan",
+      "displayName": "PCG مشن",
+      "place": "پاکستان",
+      "pastor": "",
+      "initials": "PK",
+      "defaultLang": "ur",
+      "langs": [["ur", "اردو"], ["en", "English"]],
+      "player": {"ur": "ur", "en": "en"},
+      "subKey": "partnership",
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
     }
   ]
 }
