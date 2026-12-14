@@ -3,7 +3,9 @@
   if (!node) return;
   var data = JSON.parse(node.textContent);
   var stories = (window.GOSPEL_STORIES && window.GOSPEL_STORIES.stories) || [];
-  var lang = "ceb";
+  var home = data.defaultLang || "ceb";
+  var allowed = data.langs || ["ceb", "fil", "en"];
+  var lang = home;
   var storyIndex = 0;
   var checks = [false, false, false, false];
 
@@ -13,7 +15,7 @@
   }
 
   function apply(next) {
-    lang = next === "fil" || next === "en" ? next : "ceb";
+    lang = allowed.indexOf(next) !== -1 ? next : home;
     document.documentElement.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var table = data.copy[el.getAttribute("data-i18n")];
@@ -33,15 +35,17 @@
     });
     document.querySelectorAll("[data-hub]").forEach(function (el) {
       var slug = el.getAttribute("data-hub");
-      el.href = lang === "ceb" ? "/c/" + slug + "/hub/" : "/c/" + slug + "/hub/?lang=" + lang;
+      el.href = lang === home ? "/c/" + slug + "/hub/" : "/c/" + slug + "/hub/?lang=" + lang;
     });
     var ecq = document.querySelector("[data-ecq]");
     if (ecq) ecq.href = lang === "en" ? "/ecq/" : "/ecq/?lang=" + lang;
     document.querySelectorAll("[data-player]").forEach(function (el) {
       var n = el.getAttribute("data-player");
-      el.href = lang === "en"
-        ? "/courses/missiology/semester/?week=" + n
-        : "/courses/missiology/semester/?lang=" + lang + "&week=" + n;
+      var player = (data.player && data.player[lang]) || (lang === "en" ? "en" : lang);
+      var query = player === "en" && !data.forceEnQuery
+        ? "week=" + n
+        : "lang=" + player + "&week=" + n;
+      el.href = "/courses/missiology/semester/?" + query;
     });
     renderShares();
     renderSteps();
@@ -51,7 +55,7 @@
   }
 
   function renderShares() {
-    ["ceb", "fil", "en"].forEach(function (code) {
+    (data.shareLangs || ["ceb", "fil", "en"]).forEach(function (code) {
       var el = document.getElementById("share-" + code);
       if (!el) return;
       el.textContent = data.title + ". " + data.copy.startLine[code] + "\n" + data.hub[code];

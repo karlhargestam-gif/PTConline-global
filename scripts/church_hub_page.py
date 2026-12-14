@@ -4,6 +4,8 @@ import html
 import json
 from pathlib import Path
 
+from national_hub_copy import COPY, PASTOR_STEPS, WEEK_TITLES
+
 ROOT = Path(__file__).resolve().parent.parent
 
 TITLES = {
@@ -286,6 +288,8 @@ def _church_og(site):
 
 
 def render_hub(site, church):
+    if church.get("national"):
+        return _render_national(site, church)
     slug = church["slug"]
     host = site.site["host"]
     canonical = f"{host}/c/{slug}/hub/"
@@ -554,6 +558,259 @@ def render_hub(site, church):
 <div class="hub-sheet-card" role="dialog" aria-modal="true">
 <button type="button" class="hub-icon" data-close="sheet-faq" data-i18n="close">{esc(ui["close"]["ceb"])}</button>
 <h2 data-i18n="faqTitle">{esc(ui["faqTitle"]["ceb"])}</h2>
+<div id="faq-list"></div>
+</div>
+</div>
+<script type="application/json" id="hub-data">{json.dumps(payload, ensure_ascii=False)}</script>
+<script src="/assets/js/church-hub.js"></script>
+</body>
+</html>
+"""
+    return site.install_lang_suggest(parts if parts.endswith("\n") else parts + "\n")
+
+
+def _t(key, lang):
+    return COPY[key][lang]
+
+
+def _render_national(site, church):
+    slug = church["slug"]
+    host = site.site["host"]
+    canonical = f"{host}/c/{slug}/hub/"
+    title = church["displayName"]
+    code = church["defaultLang"]
+    pairs = church["langs"]
+    player = church["player"]
+    place = (church.get("place") or "").strip()
+    welcome = _t("welcome", code)
+    sub_key = church.get("subKey") or "sub"
+    sub = _t(sub_key, code)
+    place_html = f" · {esc(place)}" if place else ""
+    weeks = []
+    raw = json.loads((ROOT / "assets/data/semester-weeks.json").read_text(encoding="utf-8"))
+    for week in raw["weeks"]:
+        published = {key: value for key, value in week.items() if key != "videoSrc"}
+        titles = {"en": WEEK_TITLES["en"][week["n"] - 1]}
+        if code != "en":
+            titles[code] = WEEK_TITLES[code][week["n"] - 1]
+        weeks.append({**published, "titles": titles})
+    stories = json.loads((ROOT / "content/gods-story.json").read_text(encoding="utf-8"))
+    gospel = json.loads((ROOT / "assets/data/gospel-stories-29.json").read_text(encoding="utf-8"))
+    ui = {key: {lang: table[lang] for lang in ("en", code)} for key, table in COPY.items()}
+    share_langs = [code, "en"] if code != "en" else ["en"]
+    payload = {
+        "slug": slug,
+        "title": title,
+        "initials": church.get("initials") or "",
+        "avatar": "",
+        "pastor": "",
+        "place": place,
+        "fellowship": False,
+        "messenger": "",
+        "defaultLang": code,
+        "langs": [item[0] for item in pairs],
+        "player": player,
+        "forceEnQuery": True,
+        "shareLangs": share_langs,
+        "hub": {lang: canonical if lang == code else canonical + "?lang=" + lang for lang, _label in pairs},
+        "directory": [],
+        "copy": ui,
+        "weeks": weeks,
+        "weekCount": len(weeks),
+        "howTo": gospel.get("howTo") or {},
+        "rhythm": stories["rhythm"],
+        "rhythmIntro": stories["rhythmIntro"],
+        "pastorSteps": {"en": PASTOR_STEPS["en"], code: PASTOR_STEPS[code]},
+    }
+    langs = []
+    for index, (lang, label) in enumerate(pairs):
+        if index:
+            langs.append('<span class="hub-dot" aria-hidden="true">•</span>')
+        href = f"/c/{slug}/hub/" if lang == code else f"/c/{slug}/hub/?lang={lang}"
+        current = ' aria-current="true"' if lang == code else ""
+        langs.append(
+            f'<a href="{href}" data-set-lang="{lang}" hreflang="{lang}" lang="{lang}"{current}>{esc(label)}</a>'
+        )
+    hreflang = "".join(
+        f'<link rel="alternate" hreflang="{lang}" href="{canonical}">' for lang in ("en", code)
+    )
+    hreflang += f'<link rel="alternate" hreflang="x-default" href="{canonical}">'
+    font = ""
+    if code == "am" or any(lang == "am" for lang, _label in pairs):
+        font = '<link rel="stylesheet" href="/assets/css/fonts-ethiopic.css">'
+    player_code = player[code]
+    lesson_href = (
+        f"/courses/missiology/semester/?lang={player_code}&amp;week=1"
+    )
+    week_buttons = []
+    for week in weeks:
+        shown = week["titles"].get(code) or week["titles"]["en"]
+        target = player[code]
+        href = f"/courses/missiology/semester/?lang={target}&amp;week={week['n']}"
+        week_buttons.append(
+            f'<a class="hub-week" data-player="{week["n"]}" href="{href}">'
+            f'<span data-i18n="week">{esc(_t("week", code))}</span> {week["n"]}'
+            f'<strong data-week-title="{week["n"]}">{esc(shown)}</strong>'
+            "</a>"
+        )
+    pills = "".join(f'<button type="button" data-read="{n}">{n}</button>' for n in range(1, 30))
+    how_items = "".join(f"<li>{esc(step)}</li>" for step in (gospel.get("howTo") or {}).get("steps") or [])
+    rhythm_items = "".join(
+        f'<li><strong>{esc(item["title"])}.</strong> {esc(item["text"])}</li>' for item in stories["rhythm"]
+    )
+    if church.get("logo"):
+        mark = f'<img class="hub-logo" src="{esc(church["logo"])}" alt="">'
+    else:
+        mark = f'<span class="hub-badge">{esc(church.get("initials") or "")}</span>'
+    own_label = pairs[0][1]
+    parts = f"""<!doctype html>
+<html lang="{esc(code)}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, follow">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(welcome)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(welcome)}">
+{"".join(_church_og(site))}
+{hreflang}
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+{font}
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/church-hub.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">{esc(_t("skip", code))}</a>
+<div class="hub-frame">
+<header class="hub-bar">
+<div class="hub-brand">{mark}<span class="hub-brand-name">{esc(title)}</span></div>
+<nav class="hub-langs" aria-label="{esc(_t("language", code))}">{"".join(langs)}</nav>
+</header>
+<main id="main" class="hub-main">
+<section class="hub-hero">
+<p class="hub-pill"><span class="hub-dot-gold" aria-hidden="true"></span><span data-i18n="umbrella">{esc(_t("umbrella", code))}</span></p>
+<h1>{esc(title)}</h1>
+<p class="hub-sub"><span data-i18n="{esc(sub_key)}">{esc(sub)}</span>{place_html}</p>
+<p class="hub-welcome" data-i18n="welcome">{esc(welcome)}</p>
+<a class="hub-red" data-player="1" href="{lesson_href}" data-i18n="lessonBtn">{esc(_t("lessonBtn", code))}</a>
+<p class="hub-note" data-i18n="startLine">{esc(_t("startLine", code))}</p>
+</section>
+<section class="hub-block" id="stories">
+<p class="hub-kicker" data-i18n="storiesEyebrow">{esc(_t("storiesEyebrow", code))}</p>
+<div class="hub-row">
+<h2 data-i18n="storiesHeading">{esc(_t("storiesHeading", code))}</h2>
+<button type="button" class="hub-text" data-open="reader" data-i18n="viewAll">{esc(_t("viewAll", code))}</button>
+</div>
+<div class="hub-pills" id="story-pills">{pills}</div>
+<article class="hub-story">
+<div class="hub-story-bar">
+<span class="hub-story-badge" id="story-badge">1. {esc(gospel["stories"][0]["title"])}</span>
+<div class="hub-story-nav">
+<button type="button" class="hub-icon" data-story="prev">{esc(_t("prev", code))}</button>
+<button type="button" class="hub-icon" data-story="next">{esc(_t("next", code))}</button>
+</div>
+</div>
+<h3 id="story-title">1. {esc(gospel["stories"][0]["title"])}</h3>
+<p class="hub-story-actions"><button type="button" class="hub-text" data-open="reader" data-i18n="readFull">{esc(_t("readFull", code))}</button></p>
+</article>
+</section>
+<section class="hub-card hub-share">
+<h2 data-i18n="shareHeading">{esc(_t("shareHeading", code))}</h2>
+<p data-i18n="shareNote">{esc(_t("shareNote", code))}</p>
+<p class="hub-label">{esc(own_label)}</p>
+<p class="hub-copy" id="share-{esc(code)}"></p>
+<button type="button" class="hub-navy" data-copy="{esc(code)}">{esc(_t("copyOwn", code))}</button>
+<p class="hub-label">English</p>
+<p class="hub-copy" id="share-en"></p>
+<button type="button" class="hub-line" data-copy="en" data-i18n="copyEn">{esc(_t("copyEn", code))}</button>
+<p class="hub-copied" data-i18n="copied" hidden>{esc(_t("copied", code))}</p>
+</section>
+<section class="hub-card" id="steps">
+<div class="hub-row">
+<div>
+<p class="hub-kicker" data-i18n="cellBadge">{esc(_t("cellBadge", code))}</p>
+<h2 data-i18n="cellHeading">{esc(_t("cellHeading", code))}</h2>
+<p data-i18n="cellSub">{esc(_t("cellSub", code))}</p>
+</div>
+<span class="hub-count" id="step-count">0/4</span>
+</div>
+<ol class="hub-steps" id="step-list"></ol>
+<a class="hub-red" data-player="1" href="{lesson_href}" data-i18n="lessonBtn">{esc(_t("lessonBtn", code))}</a>
+<button type="button" class="hub-msg" data-open="faq" data-i18n="ask">{esc(_t("ask", code))}</button>
+</section>
+<section class="hub-card" id="sequence">
+<h2 data-i18n="sequence">{esc(_t("sequence", code))}</h2>
+<p data-i18n="sequenceLead">{esc(_t("sequenceLead", code))}</p>
+<p class="hub-count">{len(weeks)}</p>
+<div class="hub-weeks">{"".join(week_buttons)}</div>
+</section>
+<section class="hub-card" id="learn">
+<h2 data-i18n="learn">{esc(_t("learn", code))}</h2>
+<ol class="hub-guide">{how_items}</ol>
+<h3>{esc(stories["rhythmTitle"])}</h3>
+<p>{esc(stories["rhythmIntro"])}</p>
+<ol class="hub-guide">{rhythm_items}</ol>
+</section>
+<section class="hub-card" id="path">
+<h2 data-i18n="path">{esc(_t("path", code))}</h2>
+<p data-i18n="pathText">{esc(_t("pathText", code))}</p>
+<p data-i18n="ecq">{esc(_t("ecq", code))}</p>
+<p><a class="hub-tool" data-ecq href="/ecq/?lang={esc(code)}" data-i18n="ecqLink">{esc(_t("ecqLink", code))}</a></p>
+</section>
+<section class="hub-card" id="o326">
+<h2 data-i18n="explore">{esc(_t("explore", code))}</h2>
+<a class="hub-tool" href="https://www.pcgmission.org/o326-people-kumzari/">Kumzari</a>
+<p>Oman · Iran</p>
+<p>Kumzari · zum</p>
+<p>Unreached</p>
+<p><a class="hub-tool" href="https://www.pcgmission.org/o326/">Operation 326</a></p>
+<p><a class="hub-tool" href="https://ocfep.com/operation-326/research/">Regions 1–3</a></p>
+</section>
+<section class="hub-card" id="survey">
+<h2 data-i18n="survey">{esc(_t("survey", code))}</h2>
+<p data-i18n="surveyLead">{esc(_t("surveyLead", code))}</p>
+<p><a class="hub-tool" href="https://www.pcgmission.org/o326/survey/">Operation 326 survey</a></p>
+<p><a class="hub-tool" href="https://www.pcgmission.org/assets/o326-field-report-blank.pdf" data-i18n="blankPdf">{esc(_t("blankPdf", code))}</a></p>
+<p><a class="hub-tool" href="https://www.pcgmission.org/assets/o326-field-report-sample.pdf" data-i18n="samplePdf">{esc(_t("samplePdf", code))}</a></p>
+</section>
+<section class="hub-card hub-ptc" id="ptc">
+<p class="hub-kicker" data-i18n="ptcEyebrow">{esc(_t("ptcEyebrow", code))}</p>
+<h2 data-i18n="ptcHeading">{esc(_t("ptcHeading", code))}</h2>
+<p data-i18n="ptcDesc">{esc(_t("ptcDesc", code))}</p>
+</section>
+<section class="hub-card" id="pastors">
+<p class="hub-kicker" data-i18n="pastorTag">{esc(_t("pastorTag", code))}</p>
+<h2 data-i18n="pastorTitle">{esc(_t("pastorTitle", code))}</h2>
+<p data-i18n="pastorDesc">{esc(_t("pastorDesc", code))}</p>
+<ol class="hub-pastor-steps" id="pastor-steps"></ol>
+<button type="button" class="hub-msg" data-open="faq" data-i18n="pastorCta">{esc(_t("pastorCta", code))}</button>
+</section>
+<p class="hub-foot" data-i18n="footer">{esc(_t("footer", code))}</p>
+<p class="hub-quiet"><a href="{host}/">ptconline.global</a></p>
+</main>
+<button type="button" class="hub-bar-msg" data-open="faq">
+<span data-i18n="ask">{esc(_t("ask", code))}</span>
+</button>
+</div>
+<div class="hub-sheet" id="sheet-reader" hidden>
+<div class="hub-sheet-card" role="dialog" aria-modal="true">
+<div class="hub-story-nav">
+<button type="button" class="hub-icon" data-story="prev" data-i18n="prev">{esc(_t("prev", code))}</button>
+<button type="button" class="hub-icon" data-story="next" data-i18n="next">{esc(_t("next", code))}</button>
+<button type="button" class="hub-icon" data-close="sheet-reader" data-i18n="close">{esc(_t("close", code))}</button>
+</div>
+<div id="reader-body"></div>
+</div>
+</div>
+<div class="hub-sheet" id="sheet-faq" hidden>
+<div class="hub-sheet-card" role="dialog" aria-modal="true">
+<button type="button" class="hub-icon" data-close="sheet-faq" data-i18n="close">{esc(_t("close", code))}</button>
+<h2 data-i18n="faqTitle">{esc(_t("faqTitle", code))}</h2>
 <div id="faq-list"></div>
 </div>
 </div>
