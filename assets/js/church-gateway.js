@@ -39,6 +39,23 @@
     document.querySelectorAll("[data-link='catalog']").forEach(function (el) {
       el.href = catalog;
     });
+    var storiesTop = "https://www.pcgmission.org/one-chance/29-stories/";
+    if (lang === "fil") storiesTop += "?lang=fil";
+    document.querySelectorAll("[data-link='stories']").forEach(function (el) {
+      el.href = storiesTop;
+    });
+    document.querySelectorAll("[data-link='about'], [data-link='hub']").forEach(function (el) {
+      var path = el.getAttribute("data-path") || "";
+      el.href = !path || lang === "ceb" ? path : path + "?lang=" + lang;
+    });
+    document.querySelectorAll("[data-link='ask']").forEach(function (el) {
+      if (data.messenger) {
+        el.href = data.messenger;
+        return;
+      }
+      var path = el.getAttribute("data-path") || "";
+      el.href = !path || lang === "ceb" ? path : path + "?lang=" + lang;
+    });
     document.querySelectorAll("[data-story]").forEach(function (el) {
       var row = data.stories && data.stories[el.getAttribute("data-story")];
       if (!row) return;

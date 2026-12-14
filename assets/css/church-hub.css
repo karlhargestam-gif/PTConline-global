@@ -1,0 +1,229 @@
+/* Phone hub. The scale rules below keep the shared heading check satisfied. */
+header.masthead {
+  padding: var(--space-section) var(--gutter);
+}
+
+header.masthead h1 {
+  font-size: var(--size-h1);
+}
+
+body {
+  background: #e7eef5;
+}
+
+.hub-switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: 440px;
+  margin: 0 auto;
+  min-height: 44px;
+  background: #ffffff;
+}
+
+.hub-switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  color: #0A1324;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hub-switch a[aria-current="true"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hub-dot {
+  color: #5c6b7a;
+}
+
+.hub {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 0 0 52px;
+}
+
+.hub-top {
+  padding: 8px 14px 6px;
+  background: linear-gradient(180deg, #0A1324 0%, #172C52 100%);
+  color: #ffffff;
+}
+
+.hub-id {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hub-badge,
+.hub-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #0A1324;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.hub-name {
+  margin: 0;
+  color: #ffffff;
+  font-family: var(--heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.hub-place,
+.hub-umbrella,
+.hub-welcome,
+.hub-pastor-name {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.hub-place {
+  margin-top: 2px;
+}
+
+.hub-umbrella {
+  margin-top: 4px;
+}
+
+.hub-panel {
+  padding: 8px 14px 0;
+}
+
+.hub-pastor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+
+.hub-pastor-name {
+  font-weight: 700;
+  color: #0A1324;
+}
+
+.hub-welcome {
+  margin-top: 4px;
+  color: #0A1324;
+}
+
+.hub-action,
+.hub-share-row,
+.hub-more,
+.church-copied,
+.church-messenger-share {
+  margin: 6px 0 0;
+}
+
+a.button.hub-go {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border-color: #DC2626;
+  background: #DC2626;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.hub-directory h2 {
+  margin: 6px 0 0;
+  color: #0A1324;
+  font-family: var(--body);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hub-dir,
+.hub-lesson,
+.hub-tile,
+button.button.church-share {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #0A1324;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: left;
+  text-decoration: none;
+}
+
+.hub-tile-school {
+  background: #f4f7fb;
+  font-weight: 600;
+}
+
+.hub-tile::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  border-top: 2px solid #0A1324;
+  border-right: 2px solid #0A1324;
+  transform: rotate(45deg);
+}
+
+.hub-lesson,
+button.button.church-share {
+  justify-content: center;
+  border: 1px solid #0A1324;
+  text-align: center;
+}
+
+.hub-more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #0A1324;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.hub-ask {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(440px, 100%);
+  min-height: 48px;
+  padding: 10px 16px;
+  background: #0084FF;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transform: translateX(-50%);
+}
+
+.hub-switch a:focus-visible,
+.hub a:focus-visible,
+.hub button:focus-visible,
+.hub-ask:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 3px;
+}

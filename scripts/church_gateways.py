@@ -226,6 +226,7 @@ def render_church_gateways(site):
                     folder.rmdir()
     for church in churches:
         site.emit(f"c/{church['slug']}/index.html", _html(site, church))
+        site.emit(f"c/{church['slug']}/hub/index.html", _hub_html(site, church))
 
 
 def _family_copy(family):
@@ -361,3 +362,185 @@ def _html(site, church):
         ]
     )
     return site.install_lang_suggest("\n".join(part for part in parts if part is not None) + "\n")
+
+
+HUB = {
+    "welcome": {
+        "ceb": "Maayong pag-abot! Sugdi dinhi ang libre nga training.",
+        "fil": "Maligayang pagdating! Simulan dito ang libreng training.",
+        "en": "Welcome! Start the free training here.",
+    },
+    "findChurch": {
+        "ceb": "Pangitaa ang inyong iglesya",
+        "fil": "Hanapin ang inyong iglesya",
+        "en": "Find your church",
+    },
+    "lesson1": {
+        "ceb": "Sugdi ang Leksyon 1",
+        "fil": "Simulan ang Leksyon 1",
+        "en": "Start Lesson 1",
+    },
+    "more": {
+        "ceb": "Dugang bahin sa among eskwelahan",
+        "fil": "Higit pa tungkol sa aming paaralan",
+        "en": "More about our school",
+    },
+    "ask": {
+        "ceb": "Naa kay pangutana? Chat mi.",
+        "fil": "May tanong? Mag-chat sa amin.",
+        "en": "Questions? Chat with us.",
+    },
+}
+
+
+def _person_initials(name):
+    title = name.split(" ", 1)[-1] if name.startswith(("Pastor ", "Bishop ")) else name
+    parts = [part for part in title.split() if part]
+    if len(parts) >= 2:
+        return (parts[0][0] + parts[-1][0]).upper()
+    if parts:
+        return parts[0][:2].upper()
+    return ""
+
+
+def _place_line(church):
+    subtitle = (church.get("subtitle") or "").strip()
+    place = (church.get("place") or "").strip()
+    if subtitle and place:
+        return f"{subtitle}, {place}"
+    return place or subtitle
+
+
+def _hub_welcome(church):
+    raw = church.get("welcome") or {}
+    out = {}
+    for lang in LANGS:
+        text = raw.get(lang, "").strip() if isinstance(raw, dict) else ""
+        out[lang] = text or HUB["welcome"][lang]
+    return out
+
+
+def _hub_html(site, church):
+    """App-style screen. The /c/<slug>/ page is unchanged."""
+    slug = church["slug"]
+    host = site.site["host"]
+    canonical = f"{host}/c/{slug}/hub/"
+    title = church["displayName"]
+    place = _place_line(church)
+    pastor = church.get("pastor") or ""
+    welcome = _hub_welcome(church)
+    copy = {
+        "skip": COPY["skip"],
+        "language": COPY["language"],
+        "umbrella": COPY["umbrella"],
+        "enter": COPY["enter"],
+        "storiesTitle": COPY["storiesTitle"],
+        "schoolTitle": COPY["schoolTitle"],
+        "share": COPY["share"],
+        "copied": COPY["copied"],
+        "messengerShare": COPY["messengerShare"],
+        "startLine": COPY["startLine"],
+        "welcome": welcome,
+        "findChurch": HUB["findChurch"],
+        "lesson1": HUB["lesson1"],
+        "more": HUB["more"],
+        "ask": HUB["ask"],
+    }
+    messenger = (church.get("messenger_url") or church.get("messenger") or "").strip()
+    payload = {"title": title, "copy": copy, "messenger": messenger, "stories": _stories()}
+    langs = []
+    for index, (code, label) in enumerate((("ceb", "Bisaya"), ("fil", "Tagalog"), ("en", "English"))):
+        if index:
+            langs.append('<span class="hub-dot" aria-hidden="true">•</span>')
+        href = f"/c/{slug}/hub/" if code == "ceb" else f"/c/{slug}/hub/?lang={code}"
+        current = ' aria-current="true"' if code == "ceb" else ""
+        langs.append(
+            f'<a href="{href}" hreflang="{code}" lang="{code}" data-set-lang="{code}"{current}>{esc(label)}</a>'
+        )
+    hreflang = [
+        f'<link rel="alternate" hreflang="{code}" href="{canonical}">'
+        for code in ("en", "ceb", "fil")
+    ]
+    hreflang.append(f'<link rel="alternate" hreflang="x-default" href="{canonical}">')
+    training = "/courses/missiology/semester/?lang=ceb"
+    catalog = "/courses/?lang=ceb"
+    stories = "https://www.pcgmission.org/one-chance/29-stories/"
+    about = f"/c/{slug}/"
+    directory = []
+    for item in church.get("directory") or []:
+        directory.append(
+            f'<a class="hub-dir" data-link="hub" data-path="/c/{esc(item["slug"])}/hub/" href="/c/{esc(item["slug"])}/hub/">{esc(item["label"])}</a>'
+        )
+    finder = ""
+    if directory:
+        finder = (
+            '<section class="hub-directory">'
+            f'<h2 data-i18n="findChurch">{esc(copy["findChurch"]["ceb"])}</h2>'
+            + "".join(directory)
+            + f'<a class="hub-lesson" data-link="training" data-i18n="lesson1" href="{training}">{esc(copy["lesson1"]["ceb"])}</a>'
+            "</section>"
+        )
+    parts = [
+        "<!doctype html>",
+        '<html lang="ceb">',
+        "<head>",
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
+        '<meta name="color-scheme" content="light">',
+        '<meta name="robots" content="noindex, follow">',
+        f"<title>{esc(title)}</title>",
+        f'<meta name="description" content="{esc(welcome["ceb"])}">',
+        f'<link rel="canonical" href="{canonical}">',
+        f'<meta property="og:title" content="{esc(title)}">',
+        f'<meta property="og:description" content="{esc(welcome["ceb"])}">',
+        f'<meta property="og:image" content="{esc(site.site["ogImage"])}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:image" content="{esc(site.site["ogImage"])}">',
+        *hreflang,
+        '<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">',
+        '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">',
+        '<link rel="stylesheet" href="/assets/css/fonts.css">',
+        '<link rel="stylesheet" href="/assets/css/base.css">',
+        '<link rel="stylesheet" href="/assets/css/church-hub.css">',
+        "</head>",
+        "<body>",
+        f'<a class="skip-link" href="#main" data-i18n="skip">{esc(copy["skip"]["ceb"])}</a>',
+        f'<nav class="hub-switch" aria-label="{esc(copy["language"]["ceb"])}">{"".join(langs)}</nav>',
+        '<main id="main" class="hub">',
+        '<header class="hub-top">',
+        '<div class="hub-id">',
+        f'<span class="hub-badge" aria-hidden="true">{esc(church.get("initials") or "")}</span>',
+        "<div>",
+        f'<h1 class="hub-name">{esc(title)}</h1>',
+        f'<p class="hub-place">{esc(place)}</p>',
+        "</div>",
+        "</div>",
+        f'<p class="hub-umbrella" data-i18n="umbrella">{esc(copy["umbrella"]["ceb"])}</p>',
+        "</header>",
+        '<section class="hub-panel">',
+        '<div class="hub-pastor">',
+        f'<span class="hub-avatar" aria-hidden="true">{esc(_person_initials(pastor))}</span>',
+        f'<p class="hub-pastor-name">{esc(pastor)}</p>',
+        "</div>",
+        f'<p class="hub-welcome" data-i18n="welcome">{esc(welcome["ceb"])}</p>',
+        f'<p class="hub-action"><a class="button hub-go" data-link="training" data-i18n="enter" href="{training}">{esc(copy["enter"]["ceb"])}</a></p>',
+        finder,
+        f'<a class="hub-tile" data-link="stories" href="{esc(stories)}"><span data-i18n="storiesTitle">{esc(copy["storiesTitle"]["ceb"])}</span></a>',
+        f'<a class="hub-tile hub-tile-school" data-link="catalog" href="{catalog}"><span data-i18n="schoolTitle">{esc(copy["schoolTitle"]["ceb"])}</span></a>',
+        '<p class="hub-share-row">',
+        f'<button type="button" class="button church-share" data-i18n="share">{esc(copy["share"]["ceb"])}</button>',
+        "</p>",
+        f'<p class="church-copied" data-i18n="copied" hidden>{esc(copy["copied"]["ceb"])}</p>',
+        '<p class="church-messenger-share" hidden>',
+        f'<a class="hub-lesson" data-messenger-share data-i18n="messengerShare" href="{esc(_messenger_web(canonical))}">{esc(copy["messengerShare"]["ceb"])}</a>',
+        "</p>",
+        f'<p class="hub-more"><a data-link="about" data-path="{about}" href="{about}" data-i18n="more">{esc(copy["more"]["ceb"])}</a></p>',
+        "</section>",
+        "</main>",
+        f'<a class="hub-ask" data-link="ask" data-path="{about}" href="{about}" data-i18n="ask">{esc(copy["ask"]["ceb"])}</a>',
+        f'<script type="application/json" id="church-copy">{json.dumps(payload, ensure_ascii=False)}</script>',
+        '<script src="/assets/js/church-gateway.js"></script>',
+        "</body>",
+        "</html>",
+    ]
+    return site.install_lang_suggest("\n".join(part for part in parts if part) + "\n")
