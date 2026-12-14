@@ -43,12 +43,6 @@
         ? "/courses/missiology/semester/?week=" + n
         : "/courses/missiology/semester/?lang=" + lang + "&week=" + n;
     });
-    document.querySelectorAll("[data-story-link]").forEach(function (el) {
-      var n = el.getAttribute("data-story-link");
-      var base = "https://www.pcgmission.org/one-chance/29-stories/";
-      if (n === "0") el.href = lang === "fil" ? base + "?lang=fil" : base;
-      else el.href = (lang === "fil" ? base + "?lang=fil" : base) + "#story-" + n;
-    });
     renderShares();
     renderSteps();
     renderPastorSteps();
@@ -109,14 +103,24 @@
     return stories[index] || stories[0];
   }
 
-  function storyHref(story) {
-    var base = "https://www.pcgmission.org/one-chance/29-stories/#story-" + story.n;
-    if (lang === "fil") return "https://www.pcgmission.org/one-chance/29-stories/?lang=fil#story-" + story.n;
-    return base;
+  var storiesReady = null;
+
+  function loadStories() {
+    if (stories.length) return Promise.resolve(stories);
+    if (!storiesReady) {
+      storiesReady = fetch("/assets/data/gospel-stories-29.json").then(function (response) {
+        return response.json();
+      }).then(function (payload) {
+        stories = payload.stories || [];
+        return stories;
+      });
+    }
+    return storiesReady;
   }
 
   function renderStory() {
     var story = storyAt(storyIndex);
+    if (!story) return;
     var title = document.getElementById("story-title");
     var badge = document.getElementById("story-badge");
     if (title) title.textContent = story.n + ". " + story.title;
@@ -127,24 +131,9 @@
   function renderPills() {
     var row = document.getElementById("story-pills");
     if (!row) return;
-    if (row.childElementCount === stories.length) {
-      row.querySelectorAll("button").forEach(function (button, index) {
-        button.className = index === storyIndex ? "is-on" : "";
-      });
-      return;
-    }
-    row.innerHTML = "";
-    stories.forEach(function (story, index) {
-      var button = document.createElement("button");
-      button.type = "button";
-      button.textContent = String(story.n);
-      button.addEventListener("click", function () {
-        storyIndex = index;
-        renderStory();
-      });
-      row.appendChild(button);
+    row.querySelectorAll("button").forEach(function (button) {
+      button.className = Number(button.getAttribute("data-read")) === storyIndex + 1 ? "is-on" : "";
     });
-    renderPills();
   }
 
   function openSheet(id) {
@@ -200,21 +189,25 @@
   function fillReader() {
     var story = storyAt(storyIndex);
     var body = document.getElementById("reader-body");
-    if (!body) return;
+    if (!body || !story) return;
     body.innerHTML = "";
     var heading = document.createElement("h2");
     heading.textContent = story.n + ". " + story.title;
     body.appendChild(heading);
-    story.paragraphs.forEach(function (paragraph) {
+    (story.paragraphs || []).forEach(function (paragraph) {
       var p = document.createElement("p");
       p.textContent = paragraph;
       body.appendChild(p);
     });
-    var link = document.createElement("a");
-    link.className = "hub-quiet-link";
-    link.href = storyHref(story);
-    link.textContent = text("storyQuiet");
-    body.appendChild(link);
+    body.scrollTop = 0;
+  }
+
+  function showReader() {
+    loadStories().then(function () {
+      renderStory();
+      fillReader();
+      openSheet("sheet-reader");
+    });
   }
 
   function fillPicker() {
@@ -288,10 +281,21 @@
 
   document.querySelectorAll("[data-story]").forEach(function (el) {
     el.addEventListener("click", function () {
-      storyIndex = el.getAttribute("data-story") === "next"
-        ? (storyIndex + 1) % stories.length
-        : (storyIndex + stories.length - 1) % stories.length;
-      renderStory();
+      loadStories().then(function () {
+        var total = stories.length || 1;
+        storyIndex = el.getAttribute("data-story") === "next"
+          ? (storyIndex + 1) % total
+          : (storyIndex + total - 1) % total;
+        renderStory();
+        if (!document.getElementById("sheet-reader").hidden) fillReader();
+      });
+    });
+  });
+
+  document.querySelectorAll("[data-read]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      storyIndex = Number(el.getAttribute("data-read")) - 1;
+      showReader();
     });
   });
 
@@ -299,14 +303,7 @@
     el.addEventListener("click", function () {
       var name = el.getAttribute("data-open");
       if (name === "faq") openChat();
-      if (name === "reader") {
-        fillReader();
-        openSheet("sheet-reader");
-      }
-      if (name === "picker") {
-        fillPicker();
-        openSheet("sheet-picker");
-      }
+      if (name === "reader") showReader();
     });
   });
 
