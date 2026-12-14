@@ -638,6 +638,8 @@ def _render_national(site, church):
     font = ""
     if code == "am" or any(lang == "am" for lang, _label in pairs):
         font = '<link rel="stylesheet" href="/assets/css/fonts-ethiopic.css">'
+    elif code == "ne" or any(lang == "ne" for lang, _label in pairs):
+        font = '<link rel="stylesheet" href="/assets/css/fonts-devanagari.css">'
     player_code = player[code]
     lesson_href = (
         f"/courses/missiology/semester/?lang={player_code}&amp;week=1"

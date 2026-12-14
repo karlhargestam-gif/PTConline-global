@@ -189,3 +189,14 @@ window.MOE_QUIZ = {
     }
   ]
 };
+
+/* Nepali week titles on the same week objects the player reads. */
+(function () {
+  var titles = ["जिम्मा", "खुला स्वर्ग", "येशू सन्तुष्ट", "अधुरो जिम्मा", "सुसमाचारका आधार", "उहाँले डोर्‍याउनुहुनेछ"];
+  var talks = ["छलफल: जिम्मा", "छलफल: खुला स्वर्ग", "छलफल: येशू सन्तुष्ट", "छलफल: अधुरो जिम्मा", "छलफल: सुसमाचारका आधार", "छलफल: उहाँले डोर्‍याउनुहुनेछ"];
+  window.MOE_COURSE.weeks.forEach(function (week, index) {
+    week.title.ne = titles[index];
+    week.discussion.ne = talks[index];
+    week.video.title.ne = "हप्ता " + week.n + " को कक्षा रेकर्डिङ";
+  });
+})();
