@@ -295,6 +295,7 @@ def _html(site, church):
         f'<meta name="twitter:image" content="{esc(site.site["ogImage"])}">',
         *hreflang,
         '<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">',
+        '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">',
         '<link rel="stylesheet" href="/assets/css/fonts.css">',
         '<link rel="stylesheet" href="/assets/css/base.css">',
         '<link rel="stylesheet" href="/assets/css/church-gateway.css">',
