@@ -240,7 +240,8 @@ def render_church_gateways(site):
                 if folder.exists():
                     folder.rmdir()
     for church in churches:
-        site.emit(f"c/{church['slug']}/index.html", _html(site, church))
+        if not church.get("hubOnly"):
+            site.emit(f"c/{church['slug']}/index.html", _html(site, church))
         site.emit(f"c/{church['slug']}/hub/index.html", render_hub(site, church))
 
 

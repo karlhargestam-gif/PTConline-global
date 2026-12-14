@@ -45,6 +45,86 @@
       "defaultLang": "ceb",
       "facebook": "",
       "messenger_url": ""
+    },
+    {
+      "slug": "vietnam",
+      "displayName": "Sứ Mệnh PCG",
+      "place": "Việt Nam",
+      "pastor": "",
+      "initials": "VN",
+      "defaultLang": "vi",
+      "langs": [["vi", "Tiếng Việt"], ["en", "English"]],
+      "player": {"vi": "vi", "en": "en"},
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "indonesia",
+      "displayName": "Misi PCG",
+      "place": "Indonesia",
+      "pastor": "",
+      "initials": "ID",
+      "defaultLang": "id",
+      "langs": [["id", "Bahasa Indonesia"], ["en", "English"]],
+      "player": {"id": "id", "en": "en"},
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "brasil",
+      "displayName": "Missão PCG",
+      "place": "Brasil",
+      "pastor": "",
+      "initials": "BR",
+      "defaultLang": "pt",
+      "langs": [["pt", "Português"], ["en", "English"]],
+      "player": {"pt": "pt", "en": "en"},
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "espanol",
+      "displayName": "Misión PCG",
+      "place": "",
+      "pastor": "",
+      "initials": "ES",
+      "defaultLang": "es",
+      "langs": [["es", "Español"], ["en", "English"]],
+      "player": {"es": "es", "en": "en"},
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "ethiopia",
+      "displayName": "የPCG ሚሲዮን",
+      "place": "ኢትዮጵያ",
+      "pastor": "",
+      "initials": "ET",
+      "defaultLang": "am",
+      "langs": [["am", "አማርኛ"], ["en", "English"]],
+      "player": {"am": "en", "en": "en"},
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "sverige",
+      "displayName": "Mission One Eleven Sweden",
+      "place": "",
+      "pastor": "",
+      "initials": "",
+      "logo": "/assets/brand/mission-one-eleven.png",
+      "defaultLang": "sv",
+      "langs": [["sv", "Svenska"], ["en", "English"]],
+      "player": {"sv": "en", "en": "en"},
+      "subKey": "partnership",
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
     }
   ]
 }
