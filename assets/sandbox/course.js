@@ -200,3 +200,14 @@ window.MOE_QUIZ = {
     week.video.title.ne = "हप्ता " + week.n + " को कक्षा रेकर्डिङ";
   });
 })();
+
+/* Urdu week titles from content/i18n/ur.json, on the same week objects. */
+(function () {
+  var titles = ["The Assignment", "کھلا آسمان", "یسوع نے پورا کیا", "ادھورا کام", "انجیل کی بنیادیں", "وہ رہنمائی کرے گا"];
+  var talks = ["گفتگو: The Assignment", "گفتگو: کھلا آسمان", "گفتگو: یسوع نے پورا کیا", "گفتگو: ادھورا کام", "گفتگو: انجیل کی بنیادیں", "گفتگو: وہ رہنمائی کرے گا"];
+  window.MOE_COURSE.weeks.forEach(function (week, index) {
+    week.title.ur = titles[index];
+    week.discussion.ur = talks[index];
+    week.video.title.ur = "ہفتہ " + week.n + " کی کلاس ریکارڈنگ";
+  });
+})();

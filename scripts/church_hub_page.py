@@ -640,6 +640,8 @@ def _render_national(site, church):
         font = '<link rel="stylesheet" href="/assets/css/fonts-ethiopic.css">'
     elif code == "ne" or any(lang == "ne" for lang, _label in pairs):
         font = '<link rel="stylesheet" href="/assets/css/fonts-devanagari.css">'
+    elif code == "ur" or any(lang == "ur" for lang, _label in pairs):
+        font = '<link rel="stylesheet" href="/assets/css/fonts-nastaliq.css">'
     player_code = player[code]
     lesson_href = (
         f"/courses/missiology/semester/?lang={player_code}&amp;week=1"
@@ -666,7 +668,7 @@ def _render_national(site, church):
         mark = f'<span class="hub-badge">{esc(church.get("initials") or "")}</span>'
     own_label = pairs[0][1]
     parts = f"""<!doctype html>
-<html lang="{esc(code)}">
+<html lang="{esc(code)}"{' dir="rtl"' if code == "ur" else ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
