@@ -1,0 +1,134 @@
+header.masthead {
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 40rem;
+  padding: var(--space-section) var(--gutter);
+}
+
+header.masthead h1 {
+  font-size: var(--size-h1);
+}
+
+.ms-kicker {
+  margin: 0 0 0.4rem;
+  color: #8A5A12;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ms-crumbs {
+  margin: 0 0 0.8rem;
+}
+
+header.masthead a,
+.ms-panel a,
+.ms-crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.ms-panel {
+  box-sizing: border-box;
+  margin: 0 auto 1.5rem;
+  max-width: 40rem;
+  padding: 0 var(--gutter) 0.5rem;
+}
+
+.ms-panel h2 {
+  margin-top: 0;
+}
+
+.ms-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ms-panel a.ms-card {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  margin: 0 0 8px;
+  padding: 12px 14px;
+  border: 1px solid #D8D0C4;
+  border-radius: 12px;
+  background: #fff;
+  color: #332D26;
+  text-decoration: none;
+}
+
+.ms-card small {
+  color: #59554F;
+  font-size: 0.85rem;
+}
+
+.ms-go,
+.ms-stepper button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ms-go {
+  background: #8E1B1B;
+  color: #fff;
+}
+
+.ms-stepper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 1rem;
+}
+
+.ms-stepper button {
+  border: 1px solid #D8D0C4;
+  background: #fff;
+  color: #332D26;
+}
+
+.ms-stepper button[aria-current="step"] {
+  background: #332D26;
+  color: #fff;
+}
+
+.ms-slot,
+#slot-body {
+  margin: 0 0 0.6rem;
+  padding: 14px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ms-guide {
+  color: #59554F;
+}
+
+.ms-go:focus-visible,
+.ms-stepper button:focus-visible,
+.ms-card:focus-visible {
+  outline: 3px solid #8A5A12;
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .ms-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
