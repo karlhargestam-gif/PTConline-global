@@ -18,13 +18,60 @@ html.ms-lang .ms-us {
   display: none;
 }
 
+.ms-lang-fold {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 8px var(--gutter) 0;
+}
+
+.ms-lang-fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #d8d0c4;
+  border-radius: 12px;
+  background: #fff;
+  color: #332d26;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ms-lang-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
 .ms-langs {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   max-width: 40rem;
   margin: 0 auto;
-  padding: 12px var(--gutter) 0;
+  padding: 8px 0 0;
+}
+
+.ms-langs a[lang="km"],
+.lang-current[lang="km"],
+.ms-lang-current[lang="km"] {
+  font-family: "Noto Sans Khmer", "Open Sans", sans-serif;
+}
+
+.ms-langs a[lang="dz"],
+.lang-current[lang="dz"],
+.ms-lang-current[lang="dz"] {
+  font-family: "Noto Serif Tibetan", "Open Sans", sans-serif;
+}
+
+@media (min-width: 720px) {
+  .ms-lang-fold > summary {
+    display: none;
+  }
+
+  details.ms-lang-fold:not([open]) > nav.ms-langs {
+    display: flex;
+  }
 }
 
 .ms-langs a {

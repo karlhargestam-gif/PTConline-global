@@ -37,6 +37,13 @@
       if (code === lang) el.setAttribute("aria-current", "true");
       else el.removeAttribute("aria-current");
     });
+    var nativeName = pack.name || "";
+    if (nativeName) {
+      document.querySelectorAll(".lang-current, .ms-lang-current").forEach(function (el) {
+        el.textContent = nativeName;
+        el.lang = lang;
+      });
+    }
   }
 
   function guideText(pack, step) {
