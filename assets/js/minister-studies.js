@@ -1,6 +1,15 @@
 (function () {
   var params = new URLSearchParams(location.search);
   var requested = params.get("lang");
+  var wide = window.matchMedia("(min-width: 720px)");
+
+  function syncFold() {
+    var fold = document.querySelector(".ms-lang-fold");
+    if (!fold) return;
+    fold.open = wide.matches;
+  }
+  syncFold();
+  if (wide.addEventListener) wide.addEventListener("change", syncFold);
 
   function withLang(href, lang) {
     if (!lang) return href;

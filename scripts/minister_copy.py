@@ -518,6 +518,12 @@ COURSES = {
 
 UI = {
     "series": SERIES,
+    "language": L(
+        "Language", "Idioma", "Idioma", "Wika", "Pinulongan", "Ngôn ngữ", "Bahasa",
+        "Langue", "Lugha", "ቋንቋ", "Lang", "भाषा", "ভাষা", "भाषा", "زبان",
+        "ဘာသာစကား", "ភាសា", "ພາສາ", "ภาษา", "语言", "語言", "言語", "언어",
+        "Bahasa", "སྐད་ཡིག", "اللغة", "Язык", "Limbă", "Nyelv", "Јазик", "Sprache", "Språk",
+    ),
     "next": NEXT,
     "line": LINE,
     "national": NATIONAL,
