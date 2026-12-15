@@ -1,0 +1,329 @@
+"""English draft of the PCG Minister's Study Series.
+
+Facts are the public pages at pcg.org/multiply/minister-studies and
+pcg.org/about/credentials. Course lessons stay empty until PCG supplies them.
+"""
+
+import html
+import json
+
+HOST = "https://ptconline.global"
+SERIES = "PCG Minister's Study Series on PTC"
+SOURCE_STUDIES = "https://www.pcg.org/multiply/minister-studies"
+SOURCE_CREDENTIALS = "https://www.pcg.org/about/credentials"
+
+STEPS = [
+    ("watch", "Watch"),
+    ("read", "Read"),
+    ("reflect", "Reflect"),
+    ("check", "Check"),
+    ("mentor", "Be mentored"),
+    ("next", "What next"),
+]
+
+LEVELS = [
+    {
+        "id": "exhorter",
+        "name": "Exhorter",
+        "mark": "Locate the Target",
+        "summary": (
+            "Exhorter studies help learners engage in a process of discovering their callings, "
+            "engaging their spiritual gifts, and understanding the narrative of Scripture."
+        ),
+        "public_note": (
+            "On pcg.org this is Level 1. Ministers, whether in full-time vocational ministry or not, "
+            "serve the local church while exploring their gifts and calling. After one year and continued study, "
+            "an exhorter may apply for promotion. The published monthly fee is $30."
+        ),
+        "courses": [
+            ("nearer-to-god", "Nearer to God", "open", False),
+            ("radical-christianity", "Radical Christianity", "open", False),
+            ("bible-holy-spirit", "The Bible Says & the Holy Spirit", "open", False),
+            ("ot-survey-1", "Old Testament Survey Pt 1", "open", True),
+            ("ot-survey-2", "Old Testament Survey Pt 2", "open", True),
+            ("nt-survey", "New Testament Survey", "open", False),
+            ("basic-bible-truth", "Basic Bible Truth", "open", False),
+            ("pcg-101", "PCG 101", "open", False),
+            ("this-we-believe", "This We Believe", "coming", False),
+        ],
+    },
+    {
+        "id": "licensed",
+        "name": "Licensed",
+        "mark": "Lock Eyes with Mission",
+        "summary": (
+            "The Licensed Study Series is intended for those who have identified their spiritual gifts "
+            "and have recognized a call to vocational ministry."
+        ),
+        "public_note": (
+            "On pcg.org this is Level 2. Licensed ministers pursue vocational ministry and may apply "
+            "for promotion after two years and continued study. The published monthly fee is $30."
+        ),
+        "courses": [
+            ("spiritual-leadership", "Spiritual Leadership", "open", False),
+            ("celebration-of-discipline", "Celebration of Discipline", "open", True),
+            ("our-story", "Our Story", "open", False),
+            ("preaching-101", "Preaching 101", "open", False),
+            ("apologetics", "Apologetics", "open", False),
+            ("the-gospels", "The Gospels", "open", False),
+            ("truth-about-the-family", "Truth about the Family", "open", False),
+        ],
+    },
+    {
+        "id": "ordained",
+        "name": "Ordained",
+        "mark": "Launch into the Deep",
+        "summary": (
+            "Designed for experienced church leaders, the Ordained Study Series dives deeper "
+            "into issues concerning ministerial leadership and ethics."
+        ),
+        "public_note": (
+            "On pcg.org this is Level 3, the highest credential. Ordained ministers are commissioned "
+            "with the support and authority of the Pentecostal Church of God. Full-time vocational service "
+            "is not required. The published monthly fee is $30."
+        ),
+        "courses": [
+            ("21-laws-of-leadership", "21 Laws of Leadership", "open", True),
+            ("ministerial-ethics", "Ministerial Ethics", "open", False),
+            ("pentateuch", "Pentateuch", "open", False),
+            ("teams-that-thrive", "Teams that Thrive", "open", False),
+            ("emotionally-healthy-leaders", "Emotionally Healthy Leaders", "open", True),
+            ("christian-worldview", "Christian Worldview", "open", False),
+            ("church-story", "Church Story", "coming", False),
+        ],
+    },
+]
+
+
+def esc(value):
+    return html.escape(str(value), quote=True)
+
+
+def course_path(level_id, course_id):
+    return f"minister-studies/{level_id}/{course_id}/"
+
+
+def level_path(level_id):
+    return f"minister-studies/{level_id}/"
+
+
+def render(site):
+    strings = {
+        "title": SERIES,
+        "steps": [label for _key, label in STEPS],
+        "coming": "Content coming",
+    }
+    for level in LEVELS:
+        site.emit(f"{level_path(level['id'])}index.html", _level_page(site, level))
+        for index, (course_id, title, status, textbook) in enumerate(level["courses"]):
+            site.emit(
+                f"{course_path(level['id'], course_id)}index.html",
+                _course_page(site, level, index, course_id, title, status, textbook),
+            )
+    site.emit("minister-studies/index.html", _landing(site))
+    site.emit(
+        "assets/data/minister-studies.json",
+        json.dumps({"levels": _public_index(), "strings": strings}, ensure_ascii=False, indent=2) + "\n",
+    )
+
+
+def _public_index():
+    out = []
+    for level in LEVELS:
+        out.append({
+            "id": level["id"],
+            "name": level["name"],
+            "mark": level["mark"],
+            "summary": level["summary"],
+            "courses": [
+                {"id": course_id, "title": title, "status": status, "textbook": textbook}
+                for course_id, title, status, textbook in level["courses"]
+            ],
+        })
+    return out
+
+
+def _head(site, title, description, canonical_path):
+    canonical = f"{HOST}/{canonical_path}"
+    image = f"{HOST}/assets/og-image.jpg"
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, follow">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:image" content="{image}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{image}">
+<link rel="alternate" hreflang="en" href="{canonical}">
+<link rel="alternate" hreflang="x-default" href="{canonical}">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/minister-studies.css">
+<link rel="stylesheet" href="/assets/css/lang-suggest.css">
+</head>
+"""
+
+
+def _shell(site, title, description, canonical_path, body):
+    page = _head(site, title, description, canonical_path) + f"""<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+{body}
+</main>
+<script type="application/json" id="ms-strings">{json.dumps({"lang": "en"})}</script>
+<script src="/assets/js/minister-studies.js"></script>
+</body>
+</html>
+"""
+    return site.install_lang_suggest(page if page.endswith("\n") else page + "\n")
+
+
+def _crumbs(parts):
+    html_parts = ['<p class="ms-crumbs"><a href="/minister-studies/">Minister\'s Study Series</a>']
+    for href, label in parts:
+        html_parts.append(f' · <a href="{esc(href)}">{esc(label)}</a>')
+    html_parts.append("</p>")
+    return "".join(html_parts)
+
+
+def _course_list(level):
+    items = []
+    for course_id, title, status, textbook in level["courses"]:
+        href = "/" + course_path(level["id"], course_id)
+        mark = "Coming soon" if status == "coming" else "Open"
+        book = " · Published textbook" if textbook else ""
+        items.append(
+            f'<li><a class="ms-card" href="{esc(href)}"><span>{esc(title)}</span>'
+            f'<small>{esc(mark)}{esc(book)}</small></a></li>'
+        )
+    return "<ul class=\"ms-list\">" + "".join(items) + "</ul>"
+
+
+def _landing(site):
+    levels = []
+    for level in LEVELS:
+        levels.append(
+            f'<section class="ms-panel">'
+            f'<p class="ms-kicker">{esc(level["name"])}</p>'
+            f'<h2><a href="/{level_path(level["id"])}">{esc(level["mark"])}</a></h2>'
+            f'<p>{esc(level["summary"])}</p>'
+            f'{_course_list(level)}'
+            f'</section>'
+        )
+    body = f"""
+<header class="masthead">
+<p class="ms-kicker">Pentecostal Church of God</p>
+<h1>PCG Minister's Study Series on PTC</h1>
+<p>Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace. Study on this site is free.</p>
+<p><a class="ms-go" href="#start-here">Start here</a></p>
+<p><a href="/">PTC</a></p>
+</header>
+<section id="start-here" class="ms-panel">
+<h2>Start here</h2>
+<ol class="ms-steps">
+<li>Choose Exhorter, Licensed, or Ordained.</li>
+<li>Open a course.</li>
+<li>The guide walks you through Watch, Read, Reflect, Check, Be mentored, and What next.</li>
+<li>Your place stays on this device.</li>
+</ol>
+<p>Learners ages 17 and up may begin at any point in the year. The public catalogs are seven courses at each level, in Spiritual Formation, Biblical Studies, Practical Leadership, Doctrine &amp; Theology, and Pentecostal Heritage. The traditional book study series is still available for purchase through PCG Resource Development.</p>
+<p>Ephesians 4:11-14 is the Scripture the credentials page cites: equip the saints for the work of ministry.</p>
+</section>
+{''.join(levels)}
+<section class="ms-panel">
+<h2>After the coursework</h2>
+<p>Credentials with the Pentecostal Church of God are a separate approval: an application, a background check, and an interview. The district reviews the application. Final approval is at the International Mission Center. Ministers are also to know the current PCG bylaws.</p>
+<p>Published credential fees are separate from this free study. Each level lists a monthly fee of $30. The application includes a $25 background check and a $90 advance payment covering the first three months. If an application is denied, $60 is refunded and $55 is kept for processing. Messenger College and Forerunner students are exempt from those application and processing fees for a limited time.</p>
+<p>The Forerunner Experience is a separate 12-week path for ages 17–30, published at $99 plus one book, with Exhorter equivalency. An undergraduate degree at Messenger College or another Spirit-filled Bible college may also count as equivalency.</p>
+<p><a href="{SOURCE_STUDIES}">Minister's studies on pcg.org</a></p>
+<p><a href="{SOURCE_CREDENTIALS}">Credentials on pcg.org</a></p>
+</section>
+"""
+    description = "Free self-guided study for Exhorter, Licensed, and Ordained credentials with the Pentecostal Church of God."
+    return _shell(site, SERIES, description, "minister-studies/", body)
+
+
+def _level_page(site, level):
+    body = f"""
+<header class="masthead">
+{_crumbs([])}
+<p class="ms-kicker">{esc(level["name"])}</p>
+<h1>{esc(level["mark"])}</h1>
+<p>{esc(level["summary"])}</p>
+<p>{esc(level["public_note"])}</p>
+<p>Study on this site is free.</p>
+</header>
+<section class="ms-panel">
+<h2>Courses</h2>
+{_course_list(level)}
+</section>
+"""
+    description = level["summary"]
+    return _shell(site, f"{level['name']}: {level['mark']} | {SERIES}", description, level_path(level["id"]), body)
+
+
+def _next_course(level, index):
+    for course_id, title, status, _textbook in level["courses"][index + 1:]:
+        if status == "open":
+            return "/" + course_path(level["id"], course_id), title
+    return "/" + level_path(level["id"]), level["name"]
+
+
+def _course_page(site, level, index, course_id, title, status, textbook):
+    book = ""
+    if textbook:
+        book = "<p>This course uses a published textbook. The book text is not on this page.</p>"
+    if status == "coming":
+        main = "<p class=\"ms-slot\">Coming soon</p><p>pcg.org lists this course as coming soon.</p>"
+        player = ""
+    else:
+        main = ""
+        player = f"""
+<section class="ms-panel" id="lesson" aria-labelledby="lesson-title">
+<h2 id="lesson-title">Lesson</h2>
+<div class="ms-stepper" role="tablist">
+{''.join(f'<button type="button" data-step="{key}">{esc(label)}</button>' for key, label in STEPS)}
+</div>
+<div id="slot-body"></div>
+<p class="ms-guide" id="guide-line"></p>
+</section>
+"""
+    payload = {
+        "title": title,
+        "status": status,
+        "steps": {key: label for key, label in STEPS},
+        "slot": "Content coming",
+        "guide": {
+            "watch": "Content coming. The class recording is not on this page.",
+            "read": "Content coming. The reading list is not on this page.",
+            "reflect": "Content coming. The reflection is not on this page.",
+            "check": "Content coming. The review questions are not on this page.",
+            "mentor": "Be mentored. Do this step now with someone you trust. A mentoring offer will come later.",
+            "next": "What next.",
+        },
+        "nextHref": _next_course(level, index)[0],
+        "nextLabel": _next_course(level, index)[1],
+    }
+    body = f"""
+<header class="masthead">
+{_crumbs([("/" + level_path(level["id"]), level["name"])])}
+<p class="ms-kicker">{esc(level["mark"])}</p>
+<h1>{esc(title)}</h1>
+<p>{esc(level["summary"])}</p>
+{book}
+<p>Study on this site is free.</p>
+</header>
+{main}
+{player}
+<script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
+"""
+    return _shell(site, f"{title} | {SERIES}", level["summary"], course_path(level["id"], course_id), body)

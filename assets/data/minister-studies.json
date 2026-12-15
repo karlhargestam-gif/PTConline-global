@@ -1,0 +1,178 @@
+{
+  "levels": [
+    {
+      "id": "exhorter",
+      "name": "Exhorter",
+      "mark": "Locate the Target",
+      "summary": "Exhorter studies help learners engage in a process of discovering their callings, engaging their spiritual gifts, and understanding the narrative of Scripture.",
+      "courses": [
+        {
+          "id": "nearer-to-god",
+          "title": "Nearer to God",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "radical-christianity",
+          "title": "Radical Christianity",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "bible-holy-spirit",
+          "title": "The Bible Says & the Holy Spirit",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "ot-survey-1",
+          "title": "Old Testament Survey Pt 1",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "ot-survey-2",
+          "title": "Old Testament Survey Pt 2",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "nt-survey",
+          "title": "New Testament Survey",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "basic-bible-truth",
+          "title": "Basic Bible Truth",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "pcg-101",
+          "title": "PCG 101",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "this-we-believe",
+          "title": "This We Believe",
+          "status": "coming",
+          "textbook": false
+        }
+      ]
+    },
+    {
+      "id": "licensed",
+      "name": "Licensed",
+      "mark": "Lock Eyes with Mission",
+      "summary": "The Licensed Study Series is intended for those who have identified their spiritual gifts and have recognized a call to vocational ministry.",
+      "courses": [
+        {
+          "id": "spiritual-leadership",
+          "title": "Spiritual Leadership",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "celebration-of-discipline",
+          "title": "Celebration of Discipline",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "our-story",
+          "title": "Our Story",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "preaching-101",
+          "title": "Preaching 101",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "apologetics",
+          "title": "Apologetics",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "the-gospels",
+          "title": "The Gospels",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "truth-about-the-family",
+          "title": "Truth about the Family",
+          "status": "open",
+          "textbook": false
+        }
+      ]
+    },
+    {
+      "id": "ordained",
+      "name": "Ordained",
+      "mark": "Launch into the Deep",
+      "summary": "Designed for experienced church leaders, the Ordained Study Series dives deeper into issues concerning ministerial leadership and ethics.",
+      "courses": [
+        {
+          "id": "21-laws-of-leadership",
+          "title": "21 Laws of Leadership",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "ministerial-ethics",
+          "title": "Ministerial Ethics",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "pentateuch",
+          "title": "Pentateuch",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "teams-that-thrive",
+          "title": "Teams that Thrive",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "emotionally-healthy-leaders",
+          "title": "Emotionally Healthy Leaders",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "christian-worldview",
+          "title": "Christian Worldview",
+          "status": "open",
+          "textbook": false
+        },
+        {
+          "id": "church-story",
+          "title": "Church Story",
+          "status": "coming",
+          "textbook": false
+        }
+      ]
+    }
+  ],
+  "strings": {
+    "title": "PCG Minister's Study Series on PTC",
+    "steps": [
+      "Watch",
+      "Read",
+      "Reflect",
+      "Check",
+      "Be mentored",
+      "What next"
+    ],
+    "coming": "Content coming"
+  }
+}
