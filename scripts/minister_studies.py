@@ -220,7 +220,14 @@ def _picker(canonical_path):
         items.append(
             f'<a href="{href}" lang="{code}" hreflang="{code}" data-ms-lang="{code}"{current}>{esc(NAMES[code])}</a>'
         )
-    return '<nav class="ms-langs" aria-label="Language">' + "".join(items) + "</nav>"
+    nav = '<nav class="ms-langs" aria-label="Language">' + "".join(items) + "</nav>"
+    return (
+        '<details class="ms-lang-fold">'
+        '<summary><span class="ms-lang-label">Language</span> '
+        '<span class="ms-lang-current" lang="en">English</span></summary>'
+        + nav
+        + "</details>"
+    )
 
 
 def _national():
