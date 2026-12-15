@@ -11,6 +11,8 @@ HOST = "https://ptconline.global"
 SERIES = "PCG Minister's Study Series on PTC"
 SOURCE_STUDIES = "https://www.pcg.org/multiply/minister-studies"
 SOURCE_CREDENTIALS = "https://www.pcg.org/about/credentials"
+OG_IMAGE = f"{HOST}/assets/og/church-baptism-1200x630.jpg"
+OG_ALT = "Hundreds of believers gathered in the sea for a mass baptism"
 
 STEPS = [
     ("watch", "Watch"),
@@ -107,6 +109,15 @@ def level_path(level_id):
     return f"minister-studies/{level_id}/"
 
 
+def study_routes():
+    routes = ["minister-studies"]
+    for level in LEVELS:
+        routes.append(level_path(level["id"]).strip("/"))
+        for course_id, _title, _status, _textbook in level["courses"]:
+            routes.append(course_path(level["id"], course_id).strip("/"))
+    return routes
+
+
 def render(site):
     strings = {
         "title": SERIES,
@@ -145,28 +156,35 @@ def _public_index():
 
 def _head(site, title, description, canonical_path):
     canonical = f"{HOST}/{canonical_path}"
-    image = f"{HOST}/assets/og-image.jpg"
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
+<meta name="theme-color" content="#332D26">
 <meta name="robots" content="noindex, follow">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
-<meta property="og:image" content="{image}">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(OG_ALT)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{image}">
+<meta name="twitter:image" content="{OG_IMAGE}">
 <link rel="alternate" hreflang="en" href="{canonical}">
 <link rel="alternate" hreflang="x-default" href="{canonical}">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/lang-picker.css">
+<link rel="stylesheet" href="/assets/css/course.css">
 <link rel="stylesheet" href="/assets/css/minister-studies.css">
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
 </head>
@@ -174,11 +192,15 @@ def _head(site, title, description, canonical_path):
 
 
 def _shell(site, title, description, canonical_path, body):
+    route = canonical_path.strip("/")
     page = _head(site, title, description, canonical_path) + f"""<body>
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
+{site.official_bar("en")}
+{site.banner("en", route)}
 <main id="main">
 {body}
 </main>
+{site.footer("en", route=route)}
 <script type="application/json" id="ms-strings">{json.dumps({"lang": "en"})}</script>
 <script src="/assets/js/minister-studies.js"></script>
 </body>
@@ -223,9 +245,8 @@ def _landing(site):
 <header class="masthead">
 <p class="ms-kicker">Pentecostal Church of God</p>
 <h1>PCG Minister's Study Series on PTC</h1>
-<p>Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace. Study on this site is free.</p>
+<p>Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
 <p><a class="ms-go" href="#start-here">Start here</a></p>
-<p><a href="/">PTC</a></p>
 </header>
 <section id="start-here" class="ms-panel">
 <h2>Start here</h2>
