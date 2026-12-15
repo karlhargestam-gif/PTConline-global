@@ -8,6 +8,7 @@ import html
 import json
 
 HOST = "https://ptconline.global"
+SERIES = "PCG Minister's Study Series on PTC"
 SOURCE_STUDIES = "https://www.pcg.org/multiply/minister-studies"
 SOURCE_CREDENTIALS = "https://www.pcg.org/about/credentials"
 
@@ -108,7 +109,7 @@ def level_path(level_id):
 
 def render(site):
     strings = {
-        "title": "PCG Minister's Study Series",
+        "title": SERIES,
         "steps": [label for _key, label in STEPS],
         "coming": "Content coming",
     }
@@ -221,7 +222,7 @@ def _landing(site):
     body = f"""
 <header class="masthead">
 <p class="ms-kicker">Pentecostal Church of God</p>
-<h1>PCG Minister's Study Series</h1>
+<h1>PCG Minister's Study Series on PTC</h1>
 <p>Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace. Study on this site is free.</p>
 <p><a class="ms-go" href="#start-here">Start here</a></p>
 <p><a href="/">PTC</a></p>
@@ -248,7 +249,7 @@ def _landing(site):
 </section>
 """
     description = "Free self-guided study for Exhorter, Licensed, and Ordained credentials with the Pentecostal Church of God."
-    return _shell(site, "PCG Minister's Study Series", description, "minister-studies/", body)
+    return _shell(site, SERIES, description, "minister-studies/", body)
 
 
 def _level_page(site, level):
@@ -267,7 +268,7 @@ def _level_page(site, level):
 </section>
 """
     description = level["summary"]
-    return _shell(site, f"{level['name']}: {level['mark']}", description, level_path(level["id"]), body)
+    return _shell(site, f"{level['name']}: {level['mark']} | {SERIES}", description, level_path(level["id"]), body)
 
 
 def _next_course(level, index):
@@ -306,7 +307,7 @@ def _course_page(site, level, index, course_id, title, status, textbook):
             "read": "Content coming. The reading list is not on this page.",
             "reflect": "Content coming. The reflection is not on this page.",
             "check": "Content coming. The review questions are not on this page.",
-            "mentor": "Be mentored. When the questions are here, take them to the person who mentors you.",
+            "mentor": "Be mentored. Do this step now with someone you trust. A mentoring offer will come later.",
             "next": "What next.",
         },
         "nextHref": _next_course(level, index)[0],
@@ -325,4 +326,4 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 {player}
 <script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
 """
-    return _shell(site, title, level["summary"], course_path(level["id"], course_id), body)
+    return _shell(site, f"{title} | {SERIES}", level["summary"], course_path(level["id"], course_id), body)
