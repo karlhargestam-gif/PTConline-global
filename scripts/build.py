@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from church_gateways import render_church_gateways  # noqa: E402
 from minister_studies import render as render_minister_studies  # noqa: E402
+from minister_studies import study_routes as minister_study_routes  # noqa: E402
 from course_pack import overview_strings  # noqa: E402
 from catalog_extra import (  # noqa: E402
     CODES as CATALOG_CODES,
@@ -3900,6 +3901,7 @@ class Site:
             self.patch_home(lang)
         self.patch_semester()
         render_church_gateways(self)
+        ENGLISH_ONLY_ROUTES.update(minister_study_routes())
         render_minister_studies(self)
         self.sitemap()
         if self.errors:
