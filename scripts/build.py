@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from church_gateways import render_church_gateways  # noqa: E402
 from minister_studies import render as render_minister_studies  # noqa: E402
 from minister_studies import study_routes as minister_study_routes  # noqa: E402
+from minister_copy import bundle as minister_bundle  # noqa: E402
 from course_pack import overview_strings  # noqa: E402
 from catalog_extra import (  # noqa: E402
     CODES as CATALOG_CODES,
@@ -669,6 +670,8 @@ class Site:
             "nav_label": esc(self.ui["navLabel"][lang]),
             "courses_href": self.catalog_href(lang),
             "courses_label": esc(self.ui["courses"][lang]),
+            "studies_href": "/minister-studies/" if lang == "en" else f"/minister-studies/?lang={lang}",
+            "studies_label": esc(minister_bundle(lang)["series"]),
             "explore_label": esc(self.phrase(lang, "Explore")),
             "school_href": self.published_href(lang, "start-a-mission-school"),
             "school_label": esc(self.ui["startSchool"][lang]),
@@ -3307,6 +3310,42 @@ class Site:
             text = text.replace(old, new)
         return self.translate_markup(text, self.edition_tables[lang]["strings"])
 
+    def install_leader_training(self, text, lang):
+        """A short leader-training block on every home page. The hero stays as it is."""
+        pack = minister_bundle(lang)
+        query = "" if lang == "en" else f"?lang={lang}"
+        def card(level, name, mark):
+            return (
+                f'<a class="leader-card" href="/minister-studies/{level}/{query}">'
+                f"<strong>{esc(name)}</strong><span>{esc(mark)}</span></a>"
+            )
+        block = (
+            '        <section class="leader-training" aria-labelledby="leader-training-heading">\n'
+            f'          <p class="section-label">{esc(pack["series"])}</p>\n'
+            f'          <h2 id="leader-training-heading">{esc(pack["next"])}</h2>\n'
+            f'          <p>{esc(pack["line"])}</p>\n'
+            '          <div class="leader-cards">\n'
+            f'            {card("exhorter", pack["exName"], pack["exMark"])}\n'
+            f'            {card("licensed", pack["liName"], pack["liMark"])}\n'
+            f'            {card("ordained", pack["orName"], pack["orMark"])}\n'
+            "          </div>\n"
+            f'          <p>{esc(pack["national"])}</p>\n'
+            "        </section>\n"
+        )
+        needle = '<section class="vision-section"'
+        if needle not in text:
+            raise SystemExit(f"home {lang}: vision section missing")
+        text = re.sub(
+            r"(?:[ \t]*\n)*[ \t]*<section class=\"leader-training\"[\s\S]*?</section>\n",
+            "",
+            text,
+            count=1,
+        )
+        replacement = "\n" + block + "        " + needle
+        if replacement in text:
+            return text
+        return text.replace(needle, replacement, 1)
+
     def patch_home(self, lang):
         rel = "index.html" if lang == "en" else f"{lang}/index.html"
         text = self.edition_home(lang) if lang in EDITION_LANGS else (ROOT / rel).read_text(encoding="utf-8")
@@ -3349,6 +3388,7 @@ class Site:
             )
         if 'id="content"' not in text:
             text = text.replace('<div class="content"', '<div class="content" id="content"', 1)
+        text = self.install_leader_training(text, lang)
         banner = self.banner(lang, "", home=True)
         if not re.search(r'<header class="site-banner">', text):
             raise SystemExit(f"{rel}: site banner missing")

@@ -95,6 +95,7 @@ body {
 .hub-icon,
 .hub-dir,
 .hub-tool,
+.hub-study,
 .hub-bar-msg,
 .hub-steps button,
 .hub-pills button,
@@ -565,6 +566,29 @@ html[lang="ur"] .hub-red,
 html[lang="ur"] .hub-week,
 html[lang="ur"] .hub-bar-msg,
 html[lang="ur"] .hub-navy,
-html[lang="ur"] .hub-line {
+html[lang="ur"] .hub-line,
+html[lang="ur"] .hub-study {
   line-height: 1.6;
+}
+
+.hub-study {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 10px;
+  padding: 12px 14px;
+  border: 1px solid #CBD5E1;
+  border-radius: 14px;
+  background: #fff;
+  color: #0A1324;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.hub-study small {
+  font-weight: 600;
+  color: #475569;
 }

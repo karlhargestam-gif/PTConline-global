@@ -24,10 +24,23 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/fonts-arabic.css"><link rel="stylesheet" href="/assets/css/fonts-bengali.css"><link rel="stylesheet" href="/assets/css/fonts-cjk-ja.css"><link rel="stylesheet" href="/assets/css/fonts-cjk-ko.css"><link rel="stylesheet" href="/assets/css/fonts-cjk-sc.css"><link rel="stylesheet" href="/assets/css/fonts-cjk-tc.css"><link rel="stylesheet" href="/assets/css/fonts-cyrillic.css"><link rel="stylesheet" href="/assets/css/fonts-devanagari.css"><link rel="stylesheet" href="/assets/css/fonts-ethiopic.css"><link rel="stylesheet" href="/assets/css/fonts-khmer.css"><link rel="stylesheet" href="/assets/css/fonts-lao.css"><link rel="stylesheet" href="/assets/css/fonts-myanmar.css"><link rel="stylesheet" href="/assets/css/fonts-nastaliq.css"><link rel="stylesheet" href="/assets/css/fonts-thai.css"><link rel="stylesheet" href="/assets/css/fonts-tibetan.css">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
+<link rel="stylesheet" href="/assets/css/rtl.css">
 <link rel="stylesheet" href="/assets/css/minister-studies.css">
+<script>
+(function () {
+  var allowed = ["en", "es", "pt", "fil", "ceb", "vi", "id", "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th", "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv"];
+  var rtl = ["ar", "ur"];
+  var q = new URLSearchParams(location.search).get("lang");
+  if (!q || allowed.indexOf(q) < 0) return;
+  document.documentElement.lang = q;
+  document.documentElement.dir = rtl.indexOf(q) >= 0 ? "rtl" : "ltr";
+  document.documentElement.classList.add("ms-lang");
+})();
+</script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
 </head>
 <body>
@@ -51,11 +64,13 @@
       <nav class="banner-nav" id="banner-nav" aria-label="Primary" data-chrome-aria="primary">
         <a href="/" data-chrome="home" data-chrome-href="homeHref">Home</a>
         <a href="/courses/" data-chrome="courses" data-chrome-href="coursesHref">Courses</a>
+        <a class="studies-top" href="/minister-studies/">PCG Minister&#x27;s Study Series</a>
         <a href="/start-a-mission-school/" data-chrome="school" data-chrome-href="schoolHref">Start a Mission School</a>
         <a href="/submit/" data-chrome="submit">Submit a course</a>
         <details class="resources-menu">
           <summary data-chrome="resources">Resources</summary>
           <div class="resources-panel">
+            <a href="/minister-studies/">PCG Minister&#x27;s Study Series</a>
             <a class="nav-dmd" href="/disciples-making-disciples/" data-chrome="dmd" data-chrome-href="dmdHref">Disciples Making Disciples</a>
             <a class="nav-gospel" href="/resources/short-hand-gospel/" data-chrome="gospel">Short-hand Gospel</a>
             <a class="nav-cq" href="/ecq/" data-chrome="cq">CQ journey</a>
@@ -93,19 +108,20 @@
       <script src="/assets/js/lang-picker.js" defer></script>
     </header>
 <main id="main">
+<nav class="ms-langs" aria-label="Language"><a href="/minister-studies/licensed/spiritual-leadership/" lang="en" hreflang="en" data-ms-lang="en" aria-current="true">English</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=es" lang="es" hreflang="es" data-ms-lang="es">Español</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=pt" lang="pt" hreflang="pt" data-ms-lang="pt">Português</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=fil" lang="fil" hreflang="fil" data-ms-lang="fil">Filipino</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ceb" lang="ceb" hreflang="ceb" data-ms-lang="ceb">Cebuano</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=vi" lang="vi" hreflang="vi" data-ms-lang="vi">Tiếng Việt</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=id" lang="id" hreflang="id" data-ms-lang="id">Bahasa Indonesia</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=fr" lang="fr" hreflang="fr" data-ms-lang="fr">Français</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=sw" lang="sw" hreflang="sw" data-ms-lang="sw">Kiswahili</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=am" lang="am" hreflang="am" data-ms-lang="am">አማርኛ</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ht" lang="ht" hreflang="ht" data-ms-lang="ht">Kreyòl ayisyen</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=hi" lang="hi" hreflang="hi" data-ms-lang="hi">हिन्दी</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=bn" lang="bn" hreflang="bn" data-ms-lang="bn">বাংলা</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ne" lang="ne" hreflang="ne" data-ms-lang="ne">नेपाली</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ur" lang="ur" hreflang="ur" data-ms-lang="ur">اردو</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=my" lang="my" hreflang="my" data-ms-lang="my">မြန်မာ</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=km" lang="km" hreflang="km" data-ms-lang="km">ខ្មែរ</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=lo" lang="lo" hreflang="lo" data-ms-lang="lo">ລາວ</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=th" lang="th" hreflang="th" data-ms-lang="th">ไทย</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=zh-Hans" lang="zh-Hans" hreflang="zh-Hans" data-ms-lang="zh-Hans">简体中文</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=zh-Hant" lang="zh-Hant" hreflang="zh-Hant" data-ms-lang="zh-Hant">繁體中文</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ja" lang="ja" hreflang="ja" data-ms-lang="ja">日本語</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ko" lang="ko" hreflang="ko" data-ms-lang="ko">한국어</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ms" lang="ms" hreflang="ms" data-ms-lang="ms">Bahasa Melayu</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=dz" lang="dz" hreflang="dz" data-ms-lang="dz">རྫོང་ཁ</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ar" lang="ar" hreflang="ar" data-ms-lang="ar">العربية</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ru" lang="ru" hreflang="ru" data-ms-lang="ru">Русский</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=ro" lang="ro" hreflang="ro" data-ms-lang="ro">Română</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=hu" lang="hu" hreflang="hu" data-ms-lang="hu">Magyar</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=mk" lang="mk" hreflang="mk" data-ms-lang="mk">Македонски</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=de" lang="de" hreflang="de" data-ms-lang="de">Deutsch</a><a href="/minister-studies/licensed/spiritual-leadership/?lang=sv" lang="sv" hreflang="sv" data-ms-lang="sv">Svenska</a></nav>
 
 <header class="masthead">
 <p class="ms-crumbs"><a href="/minister-studies/">Minister's Study Series</a> · <a href="/minister-studies/licensed/">Licensed</a></p>
-<p class="ms-kicker">Lock Eyes with Mission</p>
-<h1>Spiritual Leadership</h1>
-<p>The Licensed Study Series is intended for those who have identified their spiritual gifts and have recognized a call to vocational ministry.</p>
+<p class="ms-kicker" data-ms="liMark">Lock Eyes with Mission</p>
+<h1 data-ms-course="spiritual-leadership">Spiritual Leadership</h1>
+<p data-ms="liSum">The Licensed Study Series is intended for those who have identified their spiritual gifts and have recognized a call to vocational ministry.</p>
 
-<p>Study on this site is free.</p>
+<p data-ms="freeLine">Study on this site is free.</p>
 </header>
 
 
 <section class="ms-panel" id="lesson" aria-labelledby="lesson-title">
-<h2 id="lesson-title">Lesson</h2>
+<h2 id="lesson-title" data-ms="lesson">Lesson</h2>
 <div class="ms-stepper" role="tablist">
 <button type="button" data-step="watch">Watch</button><button type="button" data-step="read">Read</button><button type="button" data-step="reflect">Reflect</button><button type="button" data-step="check">Check</button><button type="button" data-step="mentor">Be mentored</button><button type="button" data-step="next">What next</button>
 </div>
@@ -114,7 +130,7 @@
 </section>
 
 <script type="application/json" id="ms-course">{"title": "Spiritual Leadership", "status": "open", "steps": {"watch": "Watch", "read": "Read", "reflect": "Reflect", "check": "Check", "mentor": "Be mentored", "next": "What next"}, "slot": "Content coming", "guide": {"watch": "Content coming. The class recording is not on this page.", "read": "Content coming. The reading list is not on this page.", "reflect": "Content coming. The reflection is not on this page.", "check": "Content coming. The review questions are not on this page.", "mentor": "Be mentored. Do this step now with someone you trust. A mentoring offer will come later.", "next": "What next."}, "nextHref": "/minister-studies/licensed/celebration-of-discipline/", "nextLabel": "Celebration of Discipline"}</script>
-
+<p data-ms="national">Complete the series, then apply through your national Pentecostal Church of God leadership.</p><p><a data-ms="about" href="https://www.pcg.org/about/credentials">About PCG credentials</a></p>
 </main>
     <footer class="site-footer">
       <p data-chrome="footerNote">Pentecostal Theological Consortium (PTC) is an initiative of PCG Global Missions, Pentecostal Church of God.</p>

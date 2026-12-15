@@ -38,6 +38,9 @@
       var slug = el.getAttribute("data-hub");
       el.href = lang === home ? "/c/" + slug + "/hub/" : "/c/" + slug + "/hub/?lang=" + lang;
     });
+    document.querySelectorAll("[data-study]").forEach(function (el) {
+      el.href = "/minister-studies/" + el.getAttribute("data-study") + "/?lang=" + lang;
+    });
     var ecq = document.querySelector("[data-ecq]");
     if (ecq) ecq.href = lang === "en" ? "/ecq/" : "/ecq/?lang=" + lang;
     document.querySelectorAll("[data-player]").forEach(function (el) {
