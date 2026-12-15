@@ -3,10 +3,46 @@ header.masthead {
   margin: 0 auto;
   max-width: 40rem;
   padding: var(--space-section) var(--gutter);
+  overflow-wrap: anywhere;
+}
+
+.ms-panel {
+  overflow-wrap: anywhere;
 }
 
 header.masthead h1 {
   font-size: var(--size-h1);
+}
+
+html.ms-lang .ms-us {
+  display: none;
+}
+
+.ms-langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 12px var(--gutter) 0;
+}
+
+.ms-langs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 12px;
+  border: 1px solid #d8d0c4;
+  border-radius: 12px;
+  color: #332d26;
+  text-decoration: none;
+}
+
+.ms-langs a[aria-current="true"] {
+  background: #332d26;
+  color: #fff;
 }
 
 .ms-kicker {

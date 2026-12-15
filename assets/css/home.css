@@ -1953,3 +1953,40 @@
   }
 }
 
+.leader-training {
+  padding: var(--space-section) var(--gutter);
+  background: #fff;
+}
+
+.leader-training h2 {
+  margin: 0.2rem 0 0.6rem;
+}
+
+.leader-cards {
+  display: grid;
+  gap: 10px;
+  margin: 1rem 0;
+}
+
+.leader-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 12px 14px;
+  border: 1px solid #d8d0c4;
+  border-radius: 14px;
+  color: #332d26;
+  text-decoration: none;
+}
+
+.leader-card span {
+  color: #59554f;
+  font-size: 0.95rem;
+}
+
+@media (min-width: 820px) {
+  .leader-cards { grid-template-columns: 1fr; max-width: 40rem; }
+}
+

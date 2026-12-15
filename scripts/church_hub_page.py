@@ -4,6 +4,7 @@ import html
 import json
 from pathlib import Path
 
+from minister_copy import hub_fields
 from national_hub_copy import COPY, PASTOR_STEPS, WEEK_TITLES
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -303,6 +304,9 @@ def render_hub(site, church):
     gospel = json.loads((ROOT / "assets/data/gospel-stories-29.json").read_text(encoding="utf-8"))
     ui = {key: dict(value) for key, value in UI.items()}
     ui["welcome"] = welcome
+    for code in ("ceb", "fil", "en"):
+        for key, value in hub_fields(code).items():
+            ui.setdefault(key, {})[code] = value
     payload = {
         "slug": slug,
         "title": title,
@@ -496,6 +500,7 @@ def render_hub(site, church):
 <p class="hub-count">{len(weeks)}</p>
 <div class="hub-weeks">{"".join(week_buttons)}</div>
 </section>
+{_study_section("ceb")}
 <section class="hub-card" id="learn">
 <h2 data-i18n="learn">{esc(ui["learn"]["ceb"])}</h2>
 <ol class="hub-guide">{how_items}</ol>
@@ -573,6 +578,29 @@ def _t(key, lang):
     return COPY[key][lang]
 
 
+def _study_section(lang):
+    fields = hub_fields(lang)
+
+    def card(level, name_key, mark_key):
+        return (
+            f'<a class="hub-study" data-study="{level}" href="/minister-studies/{level}/?lang={esc(lang)}">'
+            f'<span data-i18n="{name_key}">{esc(fields[name_key])}</span>'
+            f'<small data-i18n="{mark_key}">{esc(fields[mark_key])}</small></a>'
+        )
+
+    return (
+        '<section class="hub-card" id="leader-training">'
+        f'<p class="hub-kicker" data-i18n="studySeries">{esc(fields["studySeries"])}</p>'
+        f'<h2 data-i18n="studyNext">{esc(fields["studyNext"])}</h2>'
+        f'<p data-i18n="studyLine">{esc(fields["studyLine"])}</p>'
+        + card("exhorter", "levelExhorter", "markExhorter")
+        + card("licensed", "levelLicensed", "markLicensed")
+        + card("ordained", "levelOrdained", "markOrdained")
+        + f'<p data-i18n="studyApply">{esc(fields["studyApply"])}</p>'
+        + "</section>"
+    )
+
+
 def _render_national(site, church):
     slug = church["slug"]
     host = site.site["host"]
@@ -597,6 +625,9 @@ def _render_national(site, church):
     stories = json.loads((ROOT / "content/gods-story.json").read_text(encoding="utf-8"))
     gospel = json.loads((ROOT / "assets/data/gospel-stories-29.json").read_text(encoding="utf-8"))
     ui = {key: {lang: table[lang] for lang in ("en", code)} for key, table in COPY.items()}
+    for tongue in ("en", code):
+        for key, value in hub_fields(tongue).items():
+            ui.setdefault(key, {})[tongue] = value
     share_langs = [code, "en"] if code != "en" else ["en"]
     payload = {
         "slug": slug,
@@ -753,6 +784,7 @@ def _render_national(site, church):
 <p class="hub-count">{len(weeks)}</p>
 <div class="hub-weeks">{"".join(week_buttons)}</div>
 </section>
+{_study_section(code)}
 <section class="hub-card" id="learn">
 <h2 data-i18n="learn">{esc(_t("learn", code))}</h2>
 <ol class="hub-guide">{how_items}</ol>

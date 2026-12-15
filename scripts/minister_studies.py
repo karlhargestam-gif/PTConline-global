@@ -7,6 +7,9 @@ pcg.org/about/credentials. Course lessons stay empty until PCG supplies them.
 import html
 import json
 
+from languages import FONT, MENU_CODES, NAMES, RTL_CODES
+from minister_copy import all_packs
+
 HOST = "https://ptconline.global"
 SERIES = "PCG Minister's Study Series on PTC"
 SOURCE_STUDIES = "https://www.pcg.org/multiply/minister-studies"
@@ -133,6 +136,10 @@ def render(site):
             )
     site.emit("minister-studies/index.html", _landing(site))
     site.emit(
+        "assets/data/minister-studies-i18n.json",
+        json.dumps(all_packs(), ensure_ascii=False, separators=(",", ":")) + "\n",
+    )
+    site.emit(
         "assets/data/minister-studies.json",
         json.dumps({"levels": _public_index(), "strings": strings}, ensure_ascii=False, indent=2) + "\n",
     )
@@ -182,13 +189,45 @@ def _head(site, title, description, canonical_path):
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
+{''.join(f'<link rel="stylesheet" href="/assets/css/fonts-{name}.css">' for name in sorted(set(FONT.values())))}
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
+<link rel="stylesheet" href="/assets/css/rtl.css">
 <link rel="stylesheet" href="/assets/css/minister-studies.css">
+<script>
+(function () {{
+  var allowed = {json.dumps(list(MENU_CODES))};
+  var rtl = {json.dumps(list(RTL_CODES))};
+  var q = new URLSearchParams(location.search).get("lang");
+  if (!q || allowed.indexOf(q) < 0) return;
+  document.documentElement.lang = q;
+  document.documentElement.dir = rtl.indexOf(q) >= 0 ? "rtl" : "ltr";
+  document.documentElement.classList.add("ms-lang");
+}})();
+</script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
 </head>
 """
+
+
+def _picker(canonical_path):
+    path = "/" + canonical_path
+    items = []
+    for code in MENU_CODES:
+        href = path if code == "en" else path + "?lang=" + code
+        current = ' aria-current="true"' if code == "en" else ""
+        items.append(
+            f'<a href="{href}" lang="{code}" hreflang="{code}" data-ms-lang="{code}"{current}>{esc(NAMES[code])}</a>'
+        )
+    return '<nav class="ms-langs" aria-label="Language">' + "".join(items) + "</nav>"
+
+
+def _national():
+    return (
+        '<p data-ms="national">Complete the series, then apply through your national Pentecostal Church of God leadership.</p>'
+        f'<p><a data-ms="about" href="{SOURCE_CREDENTIALS}">About PCG credentials</a></p>'
+    )
 
 
 def _shell(site, title, description, canonical_path, body):
@@ -198,6 +237,7 @@ def _shell(site, title, description, canonical_path, body):
 {site.official_bar("en")}
 {site.banner("en", route)}
 <main id="main">
+{_picker(canonical_path)}
 {body}
 </main>
 {site.footer("en", route=route)}
@@ -221,11 +261,14 @@ def _course_list(level):
     items = []
     for course_id, title, status, textbook in level["courses"]:
         href = "/" + course_path(level["id"], course_id)
-        mark = "Coming soon" if status == "coming" else "Open"
-        book = " · Published textbook" if textbook else ""
+        mark = "Content coming" if status == "coming" else "Open"
+        mark_key = "coming" if status == "coming" else "open"
+        book = (
+            ' · <span data-ms="bookTag">Published textbook</span>' if textbook else ""
+        )
         items.append(
-            f'<li><a class="ms-card" href="{esc(href)}"><span>{esc(title)}</span>'
-            f'<small>{esc(mark)}{esc(book)}</small></a></li>'
+            f'<li><a class="ms-card" href="{esc(href)}"><span data-ms-course="{esc(course_id)}">{esc(title)}</span>'
+            f'<small><span data-ms="{mark_key}">{esc(mark)}</span>{book}</small></a></li>'
         )
     return "<ul class=\"ms-list\">" + "".join(items) + "</ul>"
 
@@ -233,41 +276,42 @@ def _course_list(level):
 def _landing(site):
     levels = []
     for level in LEVELS:
+        prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
         levels.append(
             f'<section class="ms-panel">'
-            f'<p class="ms-kicker">{esc(level["name"])}</p>'
-            f'<h2><a href="/{level_path(level["id"])}">{esc(level["mark"])}</a></h2>'
-            f'<p>{esc(level["summary"])}</p>'
+            f'<p class="ms-kicker" data-ms="{prefix}Name">{esc(level["name"])}</p>'
+            f'<h2><a href="/{level_path(level["id"])}" data-ms="{prefix}Mark">{esc(level["mark"])}</a></h2>'
+            f'<p data-ms="{prefix}Sum">{esc(level["summary"])}</p>'
             f'{_course_list(level)}'
             f'</section>'
         )
     body = f"""
 <header class="masthead">
 <p class="ms-kicker">Pentecostal Church of God</p>
-<h1>PCG Minister's Study Series on PTC</h1>
-<p>Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
-<p><a class="ms-go" href="#start-here">Start here</a></p>
+<h1 data-ms="series">PCG Minister's Study Series on PTC</h1>
+<p data-ms="intro">Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
+<p><a class="ms-go" data-ms="start" href="#start-here">Start here</a></p>
 </header>
 <section id="start-here" class="ms-panel">
-<h2>Start here</h2>
+<h2 data-ms="start">Start here</h2>
 <ol class="ms-steps">
-<li>Choose Exhorter, Licensed, or Ordained.</li>
-<li>Open a course.</li>
-<li>The guide walks you through Watch, Read, Reflect, Check, Be mentored, and What next.</li>
-<li>Your place stays on this device.</li>
+<li data-ms="s1">Choose Exhorter, Licensed, or Ordained.</li>
+<li data-ms="s2">Open a course.</li>
+<li data-ms="s3">The guide walks you through Watch, Read, Reflect, Check, Be mentored, and What next.</li>
+<li data-ms="s4">Your place stays on this device.</li>
 </ol>
-<p>Learners ages 17 and up may begin at any point in the year. The public catalogs are seven courses at each level, in Spiritual Formation, Biblical Studies, Practical Leadership, Doctrine &amp; Theology, and Pentecostal Heritage. The traditional book study series is still available for purchase through PCG Resource Development.</p>
-<p>Ephesians 4:11-14 is the Scripture the credentials page cites: equip the saints for the work of ministry.</p>
+<p data-ms="ages">Learners ages 17 and up may begin at any point in the year. The public catalogs are seven courses at each level, in Spiritual Formation, Biblical Studies, Practical Leadership, Doctrine &amp; Theology, and Pentecostal Heritage. The traditional book study series is still available for purchase through PCG Resource Development.</p>
+<p data-ms="scripture">Ephesians 4:11-14 is the Scripture the credentials page cites: equip the saints for the work of ministry.</p>
 </section>
 {''.join(levels)}
-<section class="ms-panel">
+<section class="ms-panel ms-us">
 <h2>After the coursework</h2>
 <p>Credentials with the Pentecostal Church of God are a separate approval: an application, a background check, and an interview. The district reviews the application. Final approval is at the International Mission Center. Ministers are also to know the current PCG bylaws.</p>
-<p>Published credential fees are separate from this free study. Each level lists a monthly fee of $30. The application includes a $25 background check and a $90 advance payment covering the first three months. If an application is denied, $60 is refunded and $55 is kept for processing. Messenger College and Forerunner students are exempt from those application and processing fees for a limited time.</p>
+<p>Published credential fees are separate. Each level lists a monthly fee of $30. The application includes a $25 background check and a $90 advance payment covering the first three months. If an application is denied, $60 is refunded and $55 is kept for processing. Messenger College and Forerunner students are exempt from those application and processing fees for a limited time.</p>
 <p>The Forerunner Experience is a separate 12-week path for ages 17–30, published at $99 plus one book, with Exhorter equivalency. An undergraduate degree at Messenger College or another Spirit-filled Bible college may also count as equivalency.</p>
 <p><a href="{SOURCE_STUDIES}">Minister's studies on pcg.org</a></p>
-<p><a href="{SOURCE_CREDENTIALS}">Credentials on pcg.org</a></p>
 </section>
+{_national()}
 """
     description = "Free self-guided study for Exhorter, Licensed, and Ordained credentials with the Pentecostal Church of God."
     return _shell(site, SERIES, description, "minister-studies/", body)
@@ -288,6 +332,33 @@ def _level_page(site, level):
 {_course_list(level)}
 </section>
 """
+    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    body = body.replace(
+        f'<p class="ms-kicker">{esc(level["name"])}</p>',
+        f'<p class="ms-kicker" data-ms="{prefix}Name">{esc(level["name"])}</p>',
+        1,
+    ).replace(
+        f"<h1>{esc(level['mark'])}</h1>",
+        f'<h1 data-ms="{prefix}Mark">{esc(level["mark"])}</h1>',
+        1,
+    ).replace(
+        f"<p>{esc(level['summary'])}</p>",
+        f'<p data-ms="{prefix}Sum">{esc(level["summary"])}</p>',
+        1,
+    ).replace(
+        f"<p>{esc(level['public_note'])}</p>",
+        f'<p class="ms-us">{esc(level["public_note"])}</p>',
+        1,
+    ).replace(
+        "<p>Study on this site is free.</p>",
+        '<p data-ms="freeLine">Study on this site is free.</p>',
+        1,
+    ).replace(
+        "<h2>Courses</h2>",
+        '<h2 data-ms="coursesHeading">Courses</h2>',
+        1,
+    )
+    body += _national()
     description = level["summary"]
     return _shell(site, f"{level['name']}: {level['mark']} | {SERIES}", description, level_path(level["id"]), body)
 
@@ -303,12 +374,8 @@ def _course_page(site, level, index, course_id, title, status, textbook):
     book = ""
     if textbook:
         book = "<p>This course uses a published textbook. The book text is not on this page.</p>"
-    if status == "coming":
-        main = "<p class=\"ms-slot\">Coming soon</p><p>pcg.org lists this course as coming soon.</p>"
-        player = ""
-    else:
-        main = ""
-        player = f"""
+    main = ""
+    player = f"""
 <section class="ms-panel" id="lesson" aria-labelledby="lesson-title">
 <h2 id="lesson-title">Lesson</h2>
 <div class="ms-stepper" role="tablist">
@@ -347,4 +414,31 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 {player}
 <script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
 """
+    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    body = body.replace(
+        f'<p class="ms-kicker">{esc(level["mark"])}</p>',
+        f'<p class="ms-kicker" data-ms="{prefix}Mark">{esc(level["mark"])}</p>',
+        1,
+    ).replace(
+        f"<h1>{esc(title)}</h1>",
+        f'<h1 data-ms-course="{esc(course_id)}">{esc(title)}</h1>',
+        1,
+    ).replace(
+        f"<p>{esc(level['summary'])}</p>",
+        f'<p data-ms="{prefix}Sum">{esc(level["summary"])}</p>',
+        1,
+    ).replace(
+        "<p>This course uses a published textbook. The book text is not on this page.</p>",
+        '<p data-ms="textbook">This course uses a published textbook. The book text is not on this page.</p>',
+        1,
+    ).replace(
+        "<p>Study on this site is free.</p>",
+        '<p data-ms="freeLine">Study on this site is free.</p>',
+        1,
+    ).replace(
+        '<h2 id="lesson-title">Lesson</h2>',
+        '<h2 id="lesson-title" data-ms="lesson">Lesson</h2>',
+        1,
+    )
+    body += _national()
     return _shell(site, f"{title} | {SERIES}", level["summary"], course_path(level["id"], course_id), body)

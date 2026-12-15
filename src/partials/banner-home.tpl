@@ -5,12 +5,14 @@
           <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav" data-chrome="explore">{{explore_label}}</button>
           <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}" data-chrome-aria="primary">
             <a href="{{courses_href}}" data-chrome="courses" data-chrome-href="coursesHref">{{courses_label}}</a>
+            <a class="studies-top" href="{{studies_href}}">{{studies_label}}</a>
             <a href="{{school_href}}">{{school_label}}</a>
             <a href="{{submit_href}}">{{submit_label}}</a>
             <a href="{{pcg_url}}" target="_blank" rel="noopener noreferrer">{{pcg_label}}</a>
             <details class="resources-menu">
               <summary>{{resources_label}}</summary>
               <div class="resources-panel">
+                <a href="{{studies_href}}">{{studies_label}}</a>
                 <a class="nav-dmd" href="{{dmd_href}}">{{dmd_label}}</a>
                 <a class="nav-gospel" href="{{gospel_href}}">{{gospel_label}}</a>
                 <a class="nav-cq" href="{{cq_href}}">{{cq_label}}</a>

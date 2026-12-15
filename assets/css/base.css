@@ -350,9 +350,14 @@ body {
     border-bottom: 1px solid #e6e0d6;
     font-size: 16px;
   }
+  .site-banner .banner-nav.is-open a.studies-top { display: flex; }
 }
 
 .banner-nav { display: flex; align-items: center; flex-wrap: nowrap; gap: 22px; }
+.studies-top { display: none; }
+@media (min-width: 1400px) {
+  .studies-top { display: inline; }
+}
 
 .banner-nav a {
   color: #111827;
