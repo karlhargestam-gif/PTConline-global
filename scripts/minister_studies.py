@@ -223,7 +223,7 @@ def _picker(canonical_path):
     nav = '<nav class="ms-langs" aria-label="Language">' + "".join(items) + "</nav>"
     return (
         '<details class="ms-lang-fold">'
-        '<summary><span class="ms-lang-label">Language</span> '
+        '<summary><span class="ms-lang-label" data-ms="language">Language</span> '
         '<span class="ms-lang-current" lang="en">English</span></summary>'
         + nav
         + "</details>"

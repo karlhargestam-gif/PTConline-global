@@ -68,10 +68,6 @@ html.ms-lang .ms-us {
   .ms-lang-fold > summary {
     display: none;
   }
-
-  details.ms-lang-fold:not([open]) > nav.ms-langs {
-    display: flex;
-  }
 }
 
 .ms-langs a {
