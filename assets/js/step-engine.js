@@ -22,6 +22,7 @@
             chapterSize: activities.length,
             unitTitle: unit.title || "",
             chapterTitle: chapter.title || "",
+            titles: chapter.titles || null,
             type: activity.type || "",
             title: activity.title || "",
             body: activity.body || { kind: "coming" },

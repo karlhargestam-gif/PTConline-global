@@ -18,6 +18,19 @@
   var copy = {};
   var state = null;
   var quizPick = null;
+  var playerLang = "en";
+  var deepChapter = "";
+  var WEEK_WORD = {
+    es: "Semana",
+    pt: "Semana",
+    fil: "Linggo",
+    ceb: "Semana",
+    vi: "Tuần",
+    id: "Minggu",
+    ne: "हप्ता",
+    ur: "ہفتہ"
+  };
+  var PLAYER_LANGS = ["en", "es", "pt", "fil", "ceb", "vi", "id", "ne", "ur"];
 
   function fill(template, map) {
     return String(template || "").replace(/\{(\w+)\}/g, function (_, key) {
@@ -194,7 +207,8 @@
   function renderVideo(body) {
     if (body.src) {
       var tracks = (body.tracks || []).map(function (track) {
-        return '<track kind="subtitles" src="' + E.esc(track.src) + '" srclang="' + E.esc(track.srclang) + '" label="' + E.esc(track.label) + '">';
+        var chosen = playerLang && track.srclang === playerLang ? " default" : "";
+        return '<track kind="subtitles" src="' + E.esc(track.src) + '" srclang="' + E.esc(track.srclang) + '" label="' + E.esc(track.label) + '"' + chosen + ">";
       }).join("");
       return (
         '<div class="step-video"><video controls preload="none" src="' + E.esc(body.src) + '">' +
@@ -483,11 +497,22 @@
     return true;
   }
 
+  function chapterName(item) {
+    var raw = item.chapterTitle || "";
+    if (!playerLang || playerLang === "en" || !item.titles) return raw;
+    var name = item.titles[playerLang];
+    var match = raw.match(/^Week\s+(\d+)/);
+    if (!name || !match) return raw;
+    var word = WEEK_WORD[playerLang] || "Week";
+    return word + " " + match[1] + ": " + name;
+  }
+
   function showStep(index) {
     var item = items[index];
     if (!item) return;
     var set = E.doneSet(state.done);
-    if (!E.isOpen(set, index) && !set[index]) return;
+    var inDeepWeek = deepChapter && item.chapterTitle === deepChapter;
+    if (!inDeepWeek && !E.isOpen(set, index) && !set[index]) return;
     mode = "step";
     openStage();
     openIndex = index;
@@ -503,7 +528,7 @@
     var label = fill(copy.stepOf, {
       n: item.activityIndex + 1,
       m: chapterCount,
-      chapter: E.chapterLabel(item.chapterTitle)
+      chapter: E.chapterLabel(chapterName(item))
     });
     document.getElementById("step-pane").innerHTML =
       "<p class=\"step-kicker\">" + E.esc(label) + "</p>" +
@@ -618,13 +643,31 @@
     try { localStorage.setItem(cacheKey, JSON.stringify(course)); } catch (err) {}
     bind();
     paintOutline();
-    var hash = location.hash.match(/^#step-(\d+)$/);
-    if (hash) {
-      var n = Number(hash[1]);
-      var set = E.doneSet(state.done);
-      if (E.isOpen(set, n) || set[n]) showStep(n);
-      else showHome();
-    } else showHome();
+    var params = new URLSearchParams(location.search);
+    var queryLang = params.get("lang") || "";
+    if (PLAYER_LANGS.indexOf(queryLang) !== -1) playerLang = queryLang;
+    document.documentElement.lang = playerLang;
+    document.documentElement.dir = playerLang === "ur" || playerLang === "ar" ? "rtl" : "ltr";
+    var weekParam = Number(params.get("week") || "");
+    var weekItem = null;
+    if (weekParam >= 1 && weekParam <= 6) {
+      items.forEach(function (item) {
+        if (weekItem) return;
+        if (new RegExp("^Week\\s+" + weekParam + "\\b").test(item.chapterTitle || "")) weekItem = item;
+      });
+    }
+    if (weekItem) {
+      deepChapter = weekItem.chapterTitle;
+      showStep(weekItem.n);
+    } else {
+      var hash = location.hash.match(/^#step-(\d+)$/);
+      if (hash) {
+        var n = Number(hash[1]);
+        var set = E.doneSet(state.done);
+        if (E.isOpen(set, n) || set[n]) showStep(n);
+        else showHome();
+      } else showHome();
+    }
     document.documentElement.setAttribute("data-step-ready", "1");
     var sw = mount.getAttribute("data-sw") || (location.pathname.indexOf("/minister-studies/") === 0 ? "/minister-studies/sw.js" : "");
     if (sw && "serviceWorker" in navigator) {

@@ -162,29 +162,75 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "The syllabus lists Week One reading from The Core as which pages?",
+                    "text": "The Core says a person is qualified for God's assignment on what basis?",
                     "choices": [
-                      "Pages 7–28",
-                      "Pages 29–40",
-                      "Pages 41–50"
+                      "Being washed in the blood of Jesus, a child of God",
+                      "Having the skills of a trained builder",
+                      "Being chosen only if a congregation votes",
+                      "Waiting until every fear is gone"
                     ],
                     "answer": 0,
-                    "explain": "Week One reading in the syllabus is Core pages 7–28, The Assignment chapters 1–3, and workbook chapters 1–2."
+                    "explain": "The Core, People Who Change History, lesson 1. Ezra 1:3 calls anyone who belongs to the Lord. The book says salvation by the blood is the qualification, and the person still answers."
                   },
                   {
-                    "text": "How long does the syllabus say to plan for reading for each class session?",
+                    "text": "In the new covenant, what does The Core say the assignment is?",
                     "choices": [
-                      "About 60 minutes",
-                      "About 15 minutes",
-                      "About 3 hours"
+                      "Living stones fitted together, every tribe and language, with Jesus the cornerstone",
+                      "A brick temple rebuilt to Solomon's measurements",
+                      "A school that replaces the local church",
+                      "A journey only for people who already feel able"
                     ],
                     "answer": 0,
-                    "explain": "Under Readings, the syllabus says you should plan to read about 60 minutes for each class session."
+                    "explain": "The Core, People Who Change History, lesson 1. It cites the call to make disciples of all nations and says that house is not finished. Matthew 28:19."
+                  },
+                  {
+                    "text": "Ezra 2:64, as The Core reads it, shows what about the call?",
+                    "choices": [
+                      "Many were called, and 42,360 said yes",
+                      "Every person in captivity went to Jerusalem",
+                      "Only masons were allowed to go",
+                      "No one left Babylon"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 2. The call came to all who belonged to the Lord. The book says 42,360 answered. The person still chooses."
+                  },
+                  {
+                    "text": "What does The Core name as the pull to stay comfortable instead of obeying the call?",
+                    "choices": [
+                      "Favor in captivity",
+                      "A lack of any blessing from God",
+                      "The absence of a written assignment",
+                      "A command to abandon the Lord"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 2. God's favor can be present in a settled life, and that comfort can be the rival of the assignment. Ezra 2:64."
+                  },
+                  {
+                    "text": "After a person says yes, what does lesson 3 say often stands in the way?",
+                    "choices": [
+                      "Fear, discouragement, and counsel that sounds wise",
+                      "A promise that the work will have no opposition",
+                      "A rule that only loud enemies count",
+                      "A claim that the heart was never moved"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 3. Ezra 1:5 says the responders were those whose spirits God stirred. Ezra 4 shows the builders were discouraged. The person who said yes still has to keep going."
                   }
                 ]
               }
             }
-          ]
+          ],
+          "titles": {
+            "en": "The Assignment",
+            "fil": "Ang Takdang-Aralin",
+            "ceb": "Ang Buluhaton",
+            "vi": "Phần việc",
+            "id": "Penugasan",
+            "pt": "A tarefa",
+            "es": "La asignación",
+            "ne": "जिम्मा",
+            "ur": "The Assignment"
+          }
         },
         {
           "title": "Week 2: Open Heaven",
@@ -307,29 +353,75 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Week Two reading from The Core is which pages?",
+                    "text": "Haggai 1, as The Core reads it, describes God's people as what?",
                     "choices": [
-                      "Pages 29–40",
-                      "Pages 7–28",
-                      "Pages 51–62"
+                      "Planting much and harvesting little, and not lazy",
+                      "Refusing to work at all",
+                      "Already finished with the Lord's house",
+                      "Without any desire for a harvest"
                     ],
                     "answer": 0,
-                    "explain": "Week Two lists Core pages 29–40, The Assignment chapters 4–6, and workbook chapters 3–4."
+                    "explain": "The Core, Open Heaven, lesson 1. Haggai 1 says they sowed much and brought in little. The book says they wanted a harvest and still worked."
                   },
                   {
-                    "text": "Which video does the syllabus say to watch before class in Week Two?",
+                    "text": "What excuse does The Core quote from Haggai 1:2?",
                     "choices": [
-                      "Gospel Map Talk",
-                      "Orientation Video",
-                      "Ee-Taow. The Mouk Story."
+                      "The time has not yet come to build the Lord's house",
+                      "We have no King who ever spoke",
+                      "The temple was already finished",
+                      "Only priests may touch a stone"
                     ],
                     "answer": 0,
-                    "explain": "Week Two says to watch Gospel Map Talk before coming to class. Ee-Taow is recommended reading."
+                    "explain": "The Core, Open Heaven, lesson 1. The book calls that a godly-sounding excuse for not obeying the assignment, and it tells the reader to read Haggai 1."
+                  },
+                  {
+                    "text": "In Haggai 1:9, who does The Core say blew away what the people brought home?",
+                    "choices": [
+                      "The Lord, because his house still lay in ruins",
+                      "A foreign army, with no word from the Lord",
+                      "The harvest itself, apart from any cause",
+                      "The people, because they had stopped working"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 2. The Lord says he blew it away because his house remained in ruins while they were busy with their own. Haggai 1:9."
+                  },
+                  {
+                    "text": "What unfinished house does The Core connect to that word?",
+                    "choices": [
+                      "The church still sent to make disciples of every nation, Jesus the cornerstone",
+                      "A second brick temple required in every city",
+                      "A school that ends the need for a congregation",
+                      "A house that was finished in the apostles' lifetime"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 2. It sets Haggai's ruined house next to the charge to make disciples of every nation. The assignment is not described as already finished."
+                  },
+                  {
+                    "text": "What does Open Heaven, lesson 3, say the people did when they listened to Haggai?",
+                    "choices": [
+                      "They repented and began to build God's house again",
+                      "They left the assignment and returned to Babylon",
+                      "They decided the drought had no connection to the house",
+                      "They waited for a different prophet"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 3. It says that as they listened they repented and built again, and it points to Haggai 2:8-9. The person still turns and obeys."
                   }
                 ]
               }
             }
-          ]
+          ],
+          "titles": {
+            "en": "Open Heaven",
+            "fil": "Bukas na Langit",
+            "ceb": "Abli nga Langit",
+            "vi": "Trời Mở",
+            "id": "Langit Terbuka",
+            "pt": "Céu aberto",
+            "es": "Cielo abierto",
+            "ne": "खुला स्वर्ग",
+            "ur": "کھلا آسمان"
+          }
         },
         {
           "title": "Week 3: Jesus Satisfied",
@@ -448,19 +540,75 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Which reading does Week Three add besides The Core, The Assignment, and the workbook?",
+                    "text": "Isaiah 53:10-11, as The Core reads it, says the suffering servant will what?",
                     "choices": [
-                      "“Unreached People Groups” and Developing an AGWM Strategy for Response",
-                      "Path Unveiled",
-                      "Gospel Stories"
+                      "See the fruit of his labor and be satisfied",
+                      "See no result from the cross",
+                      "Be satisfied only with one city",
+                      "Leave the nations outside his work"
                     ],
                     "answer": 0,
-                    "explain": "Week Three adds that reading to Core pages 41–50, The Assignment chapters 7–9, and workbook chapters 5–6. Path Unveiled and Gospel Stories are recommended reading."
+                    "explain": "The Core, Jesus Satisfied, lesson 1. It reads Isaiah 53:10-11 as the Lord seeing the fruit of his suffering and being satisfied. The reader is told to read Isaiah 53."
+                  },
+                  {
+                    "text": "What multitude does The Core set next to that satisfaction?",
+                    "choices": [
+                      "People from every tribe, language, people, and nation, washed in the blood of the Lamb",
+                      "Only the tribe that already had a church",
+                      "A count small enough for one person to number",
+                      "Those who never heard the name of Jesus"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lessons 1 and 2. Revelation 7:9 and Revelation 5:9. The book says he bought people from every tribe with his blood."
+                  },
+                  {
+                    "text": "What question does The Core press about a small percent of a city?",
+                    "choices": [
+                      "Whether that small percent is the fruit Jesus saw, or whether he saw every tribe",
+                      "Whether a city with no church already satisfies the cross",
+                      "Whether the assignment ends when ten people believe",
+                      "Whether Revelation 7:9 names only one nation"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lesson 1. It asks if he is satisfied with 10 or 20 percent, then points to the multitude from every tribe. Revelation 7:9."
+                  },
+                  {
+                    "text": "In Genesis 12, as The Core tells it, what did God promise Abraham?",
+                    "choices": [
+                      "I will bless you and make you into a great nation",
+                      "I will keep you in one city with no journey",
+                      "I will give the promise to someone else first",
+                      "I will not speak until you feel able"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lesson 2. Genesis 12. The book says Abraham was called, blessed, and sent, and that God's plan is larger than what Abraham could see."
+                  },
+                  {
+                    "text": "When the promise had no child yet, what backup does The Core say Abraham considered?",
+                    "choices": [
+                      "A child by the maid",
+                      "Returning the promise to God as refused",
+                      "A decision that God had no plan",
+                      "A wait with no word from God at all"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lesson 3. Genesis 15 and the following story. The book says he was discouraged and reached for his own plan. God's promise still stood, and the person still answered."
                   }
                 ]
               }
             }
-          ]
+          ],
+          "titles": {
+            "en": "Jesus Satisfied",
+            "fil": "Nasapatan si Jesus",
+            "ceb": "Natagbaw si Jesus",
+            "vi": "Chúa Jêsus được thỏa lòng",
+            "id": "Yesus Dipuaskan",
+            "pt": "Jesus satisfeito",
+            "es": "Jesús satisfecho",
+            "ne": "येशू सन्तुष्ट",
+            "ur": "یسوع نے پورا کیا"
+          }
         },
         {
           "title": "Week 4: Unfinished Assignment",
@@ -600,19 +748,75 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "The syllabus limit for the critical website review is:",
+                    "text": "What does The Core say should be true for every person?",
                     "choices": [
-                      "Not to exceed 1,000 words",
-                      "Not to exceed 2,000 words",
-                      "Not to exceed 500 words"
+                      "A chance to hear the gospel at least once",
+                      "A church already present in every tribe",
+                      "No further messengers, because the work is done",
+                      "Hearing only if they already belong to a reached city"
                     ],
                     "answer": 0,
-                    "explain": "The Week Four short answer assignment says the website review is not to exceed 1,000 words. The 2,000-word limit belongs to the final paper."
+                    "explain": "The Core, Unfinished Assignment, lesson 1, and the vision 'One Chance for Every Person.' It cites Matthew 28:18-20 and says people remain who have not heard."
+                  },
+                  {
+                    "text": "What does the book say Jesus' blood was shed for?",
+                    "choices": [
+                      "Every tribe, language, people, and nation",
+                      "Only the nation of the preacher",
+                      "Only people who already had Scripture in their language",
+                      "A house made of brick"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 1, and Revelation 5:9. The book says he bought people from every tribe with his blood."
+                  },
+                  {
+                    "text": "How does The Core distinguish an unengaged unreached people?",
+                    "choices": [
+                      "A people with no church, no messenger, and no gospel witness among them",
+                      "Any neighbor who has not visited church this week",
+                      "A city that already has many congregations",
+                      "A people who have heard and refused"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 2. Unreached neighbors are not the same as a people who have never had a gospel witness. Revelation 7:9."
+                  },
+                  {
+                    "text": "What does the book say Jesus meant by 'Go and make disciples'?",
+                    "choices": [
+                      "The assignment he gave the church, still the heart of his blood for the nations",
+                      "A command only for the twelve who walked with him",
+                      "A call to stay in one city until it is perfect",
+                      "A word that ended when the temple fell"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 1. Matthew 28:18-20. The book ties that command to his heart for every tribe."
+                  },
+                  {
+                    "text": "What does The Core say about the size of the unfinished task compared with the day Jesus died?",
+                    "choices": [
+                      "More people are now unreached than were alive when he died",
+                      "Fewer people are unreached than in the first century",
+                      "The number has not changed",
+                      "Every people group is already engaged"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 2. It says about three billion are unreached, more than the living population when Jesus died, and that unengaged peoples are the sharper edge of that task."
                   }
                 ]
               }
             }
-          ]
+          ],
+          "titles": {
+            "en": "Unfinished Assignment",
+            "fil": "Hindi Tapos na Takdang-Aralin",
+            "ceb": "Wala pa mahuman nga buluhaton",
+            "vi": "Phần việc chưa xong",
+            "id": "Penugasan yang belum selesai",
+            "pt": "A tarefa inacabada",
+            "es": "La asignación inconclusa",
+            "ne": "अधुरो जिम्मा",
+            "ur": "ادھورا کام"
+          }
         },
         {
           "title": "Week 5: Gospel Basics",
@@ -745,19 +949,75 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Which question does the Week Five short essay ask you to answer?",
+                    "text": "What four parts of the gospel does The Core name?",
                     "choices": [
-                      "What happens to the unreached who never got the chance to hear about Jesus before they died? Do they have hope?",
-                      "What is (has been) your temptation to not respond to God’s assignment in your life?",
-                      "What does reaching the unreached mean to/for me? What is my part?"
+                      "God created a perfect world, sin destroyed it, Jesus made it right, and a person can receive him",
+                      "A person earns life, sin is small, Jesus is one teacher, and the church decides",
+                      "God hid from man, man found God first, the cross was an accident, and no one can answer",
+                      "Creation, a second chance with no cross, a ritual, and a closed door"
                     ],
                     "answer": 0,
-                    "explain": "The Week Five short essay prints that question. It asks you to use the text, a Biblical reference, and at least one other scholarly reference. The other two questions are discussion questions in Week One and Week Six."
+                    "explain": "The Core, Gospel Basics, lesson 1. Those four parts are the book's gospel outline. The person still receives him."
+                  },
+                  {
+                    "text": "After Adam's fall, what does The Core say God did?",
+                    "choices": [
+                      "He called out to Adam and asked what he had done, looking for the man to come",
+                      "He refused to speak until Adam found the right words",
+                      "He canceled the chance to answer",
+                      "He asked because he did not know the garden"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 1. Genesis 3. God sought the man and still wanted Adam to own what he had done. The person still answers."
+                  },
+                  {
+                    "text": "What does Gospel Basics, lesson 2, say saves?",
+                    "choices": [
+                      "The blood of Jesus",
+                      "The size of a sacrifice a person brings",
+                      "A mark of water apart from the blood",
+                      "The skill of the preacher"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 2. It points to Exodus 12:21-23, the blood on the door, and to Ephesians 1:7. The book says it is the blood of Jesus that saves."
+                  },
+                  {
+                    "text": "When a believer tells the gospel, what does lesson 1 say is already true?",
+                    "choices": [
+                      "God is at work in the hearer's heart; the result is not the speaker's polish",
+                      "The hearer cannot answer until the talk is perfect",
+                      "God waits outside the conversation",
+                      "The speaker's method replaces the cross"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 1. God loves people and is already calling them. The person still answers. The four-part gospel is the message, not a performance."
+                  },
+                  {
+                    "text": "In the Passover, as The Core reads Exodus 12, what marked the house?",
+                    "choices": [
+                      "The blood on the door, a sign to God and to the destroyer",
+                      "The name of the family written on the wall",
+                      "A lock on the door",
+                      "The wealth of the household"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 2. Exodus 12:21-23. The book says the marked blood is the sign, and it reads that sign as the blood of Jesus."
                   }
                 ]
               }
             }
-          ]
+          ],
+          "titles": {
+            "en": "Gospel Basics",
+            "fil": "Mga Batayan ng Ebanghelyo",
+            "ceb": "Mga Sukaranan sa Ebanghelyo",
+            "vi": "Những điều căn bản của Phúc Âm",
+            "id": "Dasar-dasar Injil",
+            "pt": "Fundamentos do evangelho",
+            "es": "Fundamentos del evangelio",
+            "ne": "सुसमाचारका आधार",
+            "ur": "انجیل کی بنیادیں"
+          }
         },
         {
           "title": "Week 6: He Will Lead",
@@ -883,29 +1143,75 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "The syllabus says the final essay is not to exceed:",
+                    "text": "John 7:37-38, as The Core reads it, promises what to the person who believes?",
                     "choices": [
-                      "2,000 words",
-                      "1,000 words",
-                      "250 words"
+                      "Streams of living water flowing from within",
+                      "A map that removes the need to be led",
+                      "A river with no destination",
+                      "A life that never has to choose"
                     ],
                     "answer": 0,
-                    "explain": "The syllabus says the final essay is not to exceed 2,000 words. It is worth 250 points. The 1,000-word limit is the website review in Week Four."
+                    "explain": "The Core, He Will Lead, lesson 1. Jesus said the one who believes would have streams of living water. The book connects John 7:37-38 with Ezekiel 47."
                   },
                   {
-                    "text": "The final paper starts from this statement in the syllabus. What does it ask next?",
+                    "text": "What does The Core say about the river Ezekiel saw?",
                     "choices": [
-                      "What is my responsibility?",
-                      "What is the grade scale?",
-                      "What is the attendance rule?"
+                      "It has a destination and a force; it is not aimless",
+                      "It stays in one pool and never moves",
+                      "It flows only when a person feels lost",
+                      "It has no direction a believer can discern"
                     ],
                     "answer": 0,
-                    "explain": "The final paper says: if we believe that 3 billion people live without the Gospel and the church has the responsibility to reach them, what is my responsibility?"
+                    "explain": "The Core, He Will Lead, lesson 1. Ezekiel 47. A river goes somewhere. The book says being led is not wandering without a direction."
+                  },
+                  {
+                    "text": "In the picture of the rising water, when does The Core say the Spirit, not the walker, sets the direction?",
+                    "choices": [
+                      "When the water is deep enough to swim",
+                      "At the first step, before any choice",
+                      "Only at the ankle, where the person is most in charge",
+                      "Never; the walker always steers"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 3. Ezekiel 47. Ankle, knee, and hip still leave the person in control. Surrender is the step into the depth. The person still chooses to step in."
+                  },
+                  {
+                    "text": "What does the book say about the apostles before the Holy Spirit sent them out?",
+                    "choices": [
+                      "They were afraid and not the most able, and the Spirit still sent them",
+                      "They were already strong enough that they did not need the Spirit",
+                      "They stayed in Jerusalem for the rest of their lives",
+                      "They refused the room where the Spirit was poured out"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 3. The book says they had fled and Peter had denied Jesus, yet the Holy Spirit propelled them outward. They still went."
+                  },
+                  {
+                    "text": "What battle does The Core name from Matthew 26?",
+                    "choices": [
+                      "The spirit is willing, but the flesh is weak",
+                      "The flesh is willing, and the spirit has no say",
+                      "Neither spirit nor flesh is in the struggle",
+                      "The struggle ends before a person prays"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 3. Matthew 26. Jesus prayed, and the book says the way through the overwhelming hour is surrender. The person still answers."
                   }
                 ]
               }
             }
-          ]
+          ],
+          "titles": {
+            "en": "He Will Lead",
+            "fil": "Siya ang Gagabay",
+            "ceb": "Siya ang Mogiya",
+            "vi": "Ngài sẽ dẫn dắt",
+            "id": "Ia akan memimpin",
+            "pt": "Ele guiará",
+            "es": "Él guiará",
+            "ne": "उहाँले डोर्‍याउनुहुनेछ",
+            "ur": "وہ رہنمائی کرے گا"
+          }
         }
       ]
     }
