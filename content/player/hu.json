@@ -90,7 +90,7 @@
     "startWeek": "Az 1. hét kezdése",
     "preKicker": "Az 1. hét előtt: előzetes olvasmány",
     "preNote": "Ez az előzetes olvasmány az el nem ért megbízatásról szól.",
-    "preLink": "Olvassa ingyen az interneten",
+    "preLink": "Olvassa az interneten",
     "prePaperback": "A puha kötésű kiadás megvásárlása",
     "preMark": "Az előzetes olvasmány késznek jelölése",
     "preMarked": "Az előzetes olvasmány késznek jelölve ezen az eszközön",
@@ -101,7 +101,8 @@
     "realItems": "A hetek címei, az órafelvételek, a feliratfájlok, amelyeket a kurzus oldala már tartalmaz, a hat PDF és a méretük, valamint a beszélgetések nevei.",
     "captionNote": "A videók angol nyelvűek. A feliratsávok azok, amelyeket a kurzus oldala közzétesz.",
     "courseTitle": "El nem ért népcsoportok missziológiája",
-    "paceKicker": "Saját tempó"
+    "paceKicker": "Saját tempó",
+    "oneChanceLine": "A PCG Global Missions One Chance kezdeményezése keretében, a Mission One Eleven partnerségével."
   },
   "phrases": {
     "1,000 words": "1,000 szó",

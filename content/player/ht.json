@@ -90,7 +90,7 @@
     "startWeek": "Kòmanse Semèn 1",
     "preKicker": "Anvan Semèn 1: Lekti anvan",
     "preNote": "Lekti anvan sa a pale sou devwa pou moun ki poko rive jwenn yo.",
-    "preLink": "Li l gratis sou entènèt",
+    "preLink": "Li l sou entènèt",
     "prePaperback": "Achte liv papye a",
     "preMark": "Make lekti anwan an fini",
     "preMarked": "Lekti anvan an make fini sou aparèy sa a",
@@ -101,7 +101,8 @@
     "realItems": "Tit semèn yo, anrejistreman klas yo, fichye soutit paj kou a deja genyen, sis PDF yo ak gwosè yo, ak non diskisyon yo.",
     "captionNote": "Videyo yo an anglè. Pis soutit yo se sa paj kou a pibliye.",
     "courseTitle": "Misiyoloji pèp ki poko rive jwenn yo",
-    "paceKicker": "Nan pwòp rit ou"
+    "paceKicker": "Nan pwòp rit ou",
+    "oneChanceLine": "Ofri anba inisyativ One Chance PCG Global Missions la, an patenarya ak Mission One Eleven."
   },
   "phrases": {
     "1,000 words": "1,000 mo",

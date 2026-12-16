@@ -90,7 +90,7 @@
     "startWeek": "Anza Wiki ya 1",
     "preKicker": "Kabla ya Wiki ya 1: Usomaji wa awali",
     "preNote": "Usomaji huu wa awali unahusu mgawo kwa wasiofikiwa.",
-    "preLink": "Soma bure mtandaoni",
+    "preLink": "Soma mtandaoni",
     "prePaperback": "Nunua toleo la karatasi",
     "preMark": "Weka alama usomaji wa awali umekamilika",
     "preMarked": "Usomaji wa awali umewekwa alama kuwa umekamilika kwenye kifaa hiki",
@@ -101,7 +101,8 @@
     "realItems": "Vichwa vya wiki, rekodi za darasa, faili za manukuu ambazo ukurasa wa kozi tayari una, PDF sita na ukubwa wake, na majina ya mijadala.",
     "captionNote": "Video ziko kwa Kiingereza. Njia za manukuu ni zile zilizochapishwa kwenye ukurasa wa kozi.",
     "courseTitle": "Misiolojia ya Makundi ya Watu Ambao Hawajafikiwa",
-    "paceKicker": "Kwa kasi yako"
+    "paceKicker": "Kwa kasi yako",
+    "oneChanceLine": "Inatolewa chini ya mpango wa One Chance wa PCG Global Missions, kwa ushirikiano na Mission One Eleven."
   },
   "phrases": {
     "1,000 words": "maneno 1,000",

@@ -9,10 +9,10 @@ def rows():
         "id": "Minta kunjungan",
     }
     visit_body = {
-        "fil": "Magsimula sa libreng pagsasanay dito. Kapag handa na ang inyong iglesya, tipunin ninyo ang inyong mga pastor at magtanong sa amin tungkol sa pagbisita. Nakasalalay ang pagbisita sa panahon ng aming pangkat.",
-        "ceb": "Sugdi ang libreng pagbansay dinhi. Kung andam na ang inyong iglesya, tiguma ang inyong mga pastor ug pangutana kami bahin sa pagbisita. Ang pagbisita nagdepende sa panahon sa among grupo.",
-        "vi": "Hãy bắt đầu với khóa học miễn phí tại đây. Khi hội thánh sẵn sàng, hãy tập hợp các mục sư và hỏi chúng tôi về một chuyến thăm. Chuyến thăm tùy thuộc vào thời gian của nhóm chúng tôi.",
-        "id": "Mulailah dengan pelatihan gratis di sini. Ketika gereja Anda siap, kumpulkan para pendeta dan tanyakan kepada kami tentang kunjungan. Kunjungan bergantung pada waktu tim kami.",
+        "fil": "Magsimula sa pagsasanay dito. Kapag handa na ang inyong iglesya, tipunin ninyo ang inyong mga pastor at magtanong sa amin tungkol sa pagbisita. Nakasalalay ang pagbisita sa panahon ng aming pangkat.",
+        "ceb": "Sugdi ang pagbansay dinhi. Kung andam na ang inyong iglesya, tiguma ang inyong mga pastor ug pangutana kami bahin sa pagbisita. Ang pagbisita nagdepende sa panahon sa among grupo.",
+        "vi": "Hãy bắt đầu với khóa học tại đây. Khi hội thánh sẵn sàng, hãy tập hợp các mục sư và hỏi chúng tôi về một chuyến thăm. Chuyến thăm tùy thuộc vào thời gian của nhóm chúng tôi.",
+        "id": "Mulailah dengan pelatihan di sini. Ketika gereja Anda siap, kumpulkan para pendeta dan tanyakan kepada kami tentang kunjungan. Kunjungan bergantung pada waktu tim kami.",
     }
     return [
         ("Disciples Making Disciples: from outreach to baptism. How Ekklesia in Cagayan de Oro grew, and how a church can adapt that outward work.",

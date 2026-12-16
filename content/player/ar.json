@@ -90,7 +90,7 @@
     "startWeek": "ابدأ الأسبوع 1",
     "preKicker": "قبل الأسبوع 1: قراءة مسبقة",
     "preNote": "هذه القراءة المسبقة تتحدث عن المهمة نحو من لم يُصل إليهم.",
-    "preLink": "اقرأها مجانًا على الإنترنت",
+    "preLink": "اقرأها على الإنترنت",
     "prePaperback": "اشترِ النسخة الورقية",
     "preMark": "علّم القراءة المسبقة تمّت",
     "preMarked": "القراءة المسبقة معلَّمة تمّت على هذا الجهاز",
@@ -101,7 +101,8 @@
     "realItems": "عناوين الأسابيع، وتسجيلات الصف، وملفات الترجمة المصاحبة التي على صفحة الدورة، وملفات PDF الستة وأحجامها، وأسماء النقاش.",
     "captionNote": "الفيديوهات باللغة الإنجليزية. مسارات الترجمة المصاحبة هي المنشورة على صفحة الدورة.",
     "courseTitle": "علم الإرسالية لمجموعات الشعوب التي لم يُصل إليها",
-    "paceKicker": "بوتيرة ذاتية"
+    "paceKicker": "بوتيرة ذاتية",
+    "oneChanceLine": "يُقدَّم في إطار مبادرة One Chance التابعة لـ PCG Global Missions، بالشراكة مع Mission One Eleven."
   },
   "phrases": {
     "1,000 words": "1,000 كلمة",
@@ -119,7 +120,7 @@
     "Discussion: Gospel Basics": "نقاش: أساسيات الإنجيل",
     "Discussion: He Will Lead": "نقاش: هو سيقود",
     "Discussion: Jesus Satisfied": "نقاش: يسوع يكفي",
-    "Discussion: Open Heaven": "نقاش: سماء مفتوحة",
+    "Discussion: Open Heaven": "نقاش: سماء وحة",
     "Discussion: The Assignment": "نقاش: المهمة",
     "Discussion: Unfinished Assignment": "نقاش: المهمة غير المكتملة",
     "Ee-Taow. The Mouk Story.": "Ee-Taow. قصة الموك.",
@@ -135,7 +136,7 @@
     "Not to exceed 1,000 words": "لا يتجاوز 1,000 كلمة",
     "Not to exceed 2,000 words": "لا يتجاوز 2,000 كلمة",
     "Not to exceed 500 words": "لا يتجاوز 500 كلمة",
-    "Open Heaven": "سماء مفتوحة",
+    "Open Heaven": "سماء وحة",
     "Orientation Video": "فيديو التوجيه",
     "Pages 29–40": "الصفحات 29–40",
     "Pages 41–50": "الصفحات 41–50",

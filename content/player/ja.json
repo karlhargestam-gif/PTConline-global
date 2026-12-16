@@ -90,7 +90,7 @@
     "startWeek": "第 1 週を始める",
     "preKicker": "第 1 週の前：事前の読書",
     "preNote": "この事前の読書は、未伝の民への務めについて語ります。",
-    "preLink": "オンラインで無料で読む",
+    "preLink": "オンラインで読む",
     "prePaperback": "並製本を買う",
     "preMark": "事前の読書を完了とする",
     "preMarked": "事前の読書はこの機器で完了と印されています",
@@ -101,7 +101,8 @@
     "realItems": "週の題、授業の録音、課程のページに既にある字幕ファイル、六つの PDF とその大きさ、話し合いの名称。",
     "captionNote": "動画は英語です。字幕トラックは、課程のページに公開されているものです。",
     "courseTitle": "未伝の民の宣教学",
-    "paceKicker": "自分のペース"
+    "paceKicker": "自分のペース",
+    "oneChanceLine": "PCG Global Missions の One Chance の取り組みとして、Mission One Eleven との提携により提供しています。"
   },
   "phrases": {
     "1,000 words": "1,000 語",

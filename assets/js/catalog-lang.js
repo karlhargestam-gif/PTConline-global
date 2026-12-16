@@ -51,7 +51,7 @@
     if (help && chrome.help) help.textContent = chrome.help;
     var search = document.querySelector(".lang-search");
     if (search && chrome.search) search.setAttribute("aria-label", chrome.search);
-    document.querySelectorAll(".lang-menu a[hreflang], .footer-langs a[hreflang]").forEach(function (link) {
+    document.querySelectorAll(".lang-menu a[hreflang],.footer-langs a[hreflang]").forEach(function (link) {
       if (link.getAttribute("hreflang") === lang) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });

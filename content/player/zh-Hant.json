@@ -90,7 +90,7 @@
     "startWeek": "開始第 1 週",
     "preKicker": "第 1 週之前：預讀",
     "preNote": "這份預讀談到未得之民的託付。",
-    "preLink": "線上免費閱讀",
+    "preLink": "線上閱讀",
     "prePaperback": "購買平裝本",
     "preMark": "將預讀標為完成",
     "preMarked": "預讀已在這台裝置上標為完成",
@@ -101,7 +101,8 @@
     "realItems": "週標題、課堂錄音、課程頁面已有的字幕檔、六份 PDF 及其大小，以及討論名稱。",
     "captionNote": "影片為英語。字幕軌是課程頁面上發佈的那些。",
     "courseTitle": "未得之民羣體的宣教學",
-    "paceKicker": "自定進度"
+    "paceKicker": "自定進度",
+    "oneChanceLine": "由 PCG Global Missions 的 One Chance 倡議提供，並與 Mission One Eleven 合作。"
   },
   "phrases": {
     "1,000 words": "1,000 字",

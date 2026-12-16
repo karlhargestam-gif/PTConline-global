@@ -1,0 +1,688 @@
+/* The lesson is the page. Landing stays short. The player fills the viewport. */
+body.step-course {
+  background: #f6f4f1;
+  color: #2c2824;
+}
+
+body.step-course .ms-lang-fold,
+body.step-course .footer-langs {
+  display: none !important;
+}
+
+.course-landing {
+  box-sizing: border-box;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px var(--gutter) 64px;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.course-landing h1 {
+  margin: 0 0 18px;
+  font-size: 2.25rem;
+  line-height: 1.15;
+}
+
+.course-level {
+  margin: 0 0 6px;
+  color: #6b645c;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.course-facts {
+  margin-top: 28px;
+}
+
+.course-facts p,
+.course-landing .ms-desc,
+.course-landing .ms-book {
+  margin: 0 0 12px;
+}
+
+.course-start-row {
+  margin: 18px 0 0;
+}
+
+.course-start-row .button {
+  min-height: 52px;
+  min-width: 220px;
+  padding: 12px 28px;
+  font-size: 1.05rem;
+}
+
+.guide-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+
+.step-avatar {
+  flex: 0 0 120px;
+  width: 120px;
+  height: 146px;
+}
+
+.step-avatar img,
+.step-avatar svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.speech {
+  flex: 1;
+  min-height: 72px;
+  margin: 0 0 12px;
+  padding: 14px 16px;
+  border: 1px solid #e4ddd3;
+  border-radius: 18px 18px 18px 6px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(51, 45, 38, 0.05);
+}
+
+.speech p {
+  margin: 0 0 8px;
+}
+
+.step-guide-dismiss,
+.step-outline-toggle,
+.step-outline-close,
+#step-exit,
+#cert-exit {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #d8d0c4;
+  border-radius: 12px;
+  background: #fff;
+  color: #2c2824;
+  font: inherit;
+  font-weight: 700;
+}
+
+.step-progress {
+  height: 8px;
+  margin: 8px 0 0;
+  border-radius: 999px;
+  background: #e7e1d8;
+  overflow: hidden;
+}
+
+.step-progress-bar {
+  display: block;
+  height: 8px;
+  width: 0;
+  background: #8e1b1b;
+}
+
+.step-progress-label {
+  margin: 8px 0 0;
+  color: #6b645c;
+  font-weight: 700;
+}
+
+.step-bar [data-step-count]::before,
+.step-progress-label [data-step-count]::before {
+  content: "· ";
+}
+
+@media (min-width: 820px) {
+  .step-outline-close,
+  .step-phone-tools,
+  .step-bar .step-outline-toggle {
+    display: none !important;
+  }
+}
+
+.step-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  background: #f6f4f1;
+  color: #2c2824;
+}
+
+.step-stage[hidden],
+.cert-screen[hidden] {
+  display: none !important;
+}
+
+.step-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 16px;
+  background: #fff;
+  border-bottom: 1px solid #e6e1d8;
+}
+
+.step-bar strong {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.step-bar .step-progress {
+  flex: 0 0 120px;
+  margin: 0;
+}
+
+.step-workspace {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+.step-side {
+  flex: 0 0 320px;
+  width: 320px;
+  overflow: auto;
+  background: #fff;
+  border-inline-end: 1px solid #ece7e0;
+  padding: 12px 8px 24px;
+}
+
+.step-side h2,
+.step-side h3 {
+  margin: 16px 8px 6px;
+  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: #6b645c;
+}
+
+.step-side h2 {
+  font-size: 0.82rem;
+  color: #2c2824;
+}
+
+.step-side ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.step-side button {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #2c2824;
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: start;
+}
+
+.step-side button.is-current {
+  background: #f8f1ea;
+  box-shadow: inset 3px 0 0 #8e1b1b;
+}
+
+.step-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.step-ico,
+.step-check,
+.step-lock {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.step-ico {
+  fill: none;
+  stroke: #6b645c;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.step-state {
+  display: flex;
+  justify-content: center;
+  color: #1f6b3a;
+}
+
+.step-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.step-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #f6f4f1;
+}
+
+.step-read {
+  flex: 1;
+  overflow: auto;
+  padding: 28px 32px 48px;
+}
+
+.step-phone-tools {
+  display: none;
+  margin: 0 0 12px;
+}
+
+.guide-compact .step-avatar {
+  flex-basis: 96px;
+  width: 96px;
+  height: 116px;
+}
+
+.step-pane {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.step-pane h2 {
+  margin: 0 0 12px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.step-pane h3 {
+  margin: 18px 0 8px;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.step-kicker,
+.step-type-label {
+  margin: 0;
+  color: #6b645c;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.step-piece,
+.step-scripture,
+.step-coming {
+  margin: 16px 0;
+}
+
+.step-credit,
+.step-note {
+  color: #6b645c;
+}
+
+.step-video {
+  aspect-ratio: 16 / 9;
+  margin: 16px 0;
+  border-radius: 12px;
+  background: #efeae3;
+  overflow: hidden;
+}
+
+.step-play,
+.step-frame {
+  width: 100%;
+  height: 100%;
+  min-height: 44px;
+  border: 0;
+}
+
+.step-play {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #efeae3;
+  color: #2c2824;
+  font: inherit;
+  font-weight: 700;
+}
+
+.step-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 24px calc(12px + env(safe-area-inset-bottom));
+  background: #fff;
+  border-top: 1px solid #e6e1d8;
+}
+
+.step-footer .button {
+  min-height: 48px;
+  min-width: 44px;
+}
+
+.step-footer #step-back.button.secondary {
+  background: #fff;
+  color: #8e1b1b;
+  border: 1px solid #8e1b1b;
+}
+
+.step-countline {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.step-bar .step-outline-toggle {
+  display: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.step-bar .step-outline-toggle .step-ico {
+  width: 18px;
+  height: 18px;
+}
+
+.read-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border: 1px solid #e4ddd3;
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.read-card .step-ico {
+  flex: none;
+  margin-top: 2px;
+  stroke: #8e1b1b;
+}
+
+.step-choice {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 48px;
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border: 1px solid #d8d0c4;
+  border-radius: 12px;
+  background: #fff;
+  font: inherit;
+  text-align: start;
+}
+
+.step-label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 700;
+}
+
+#step-learner {
+  width: min(420px, 100%);
+  min-height: 44px;
+  margin: 0 auto 8px;
+  padding: 10px 12px;
+  border: 1px solid #d8d0c4;
+  border-radius: 12px;
+  font: inherit;
+  display: block;
+}
+
+.cert-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  background: #efeae3;
+  padding: 12px 16px 12px;
+  text-align: center;
+}
+
+.cert-tools {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 0 16px;
+}
+
+.cert-tools .button,
+#cert-exit,
+#step-exit,
+.step-outline-close,
+.step-outline-toggle,
+.step-guide-dismiss,
+.step-play,
+.step-choice,
+.step-side button,
+.step-footer .button {
+}
+
+.cert-tools .button:focus-visible,
+#cert-exit:focus-visible,
+#step-exit:focus-visible,
+.step-outline-close:focus-visible,
+.step-outline-toggle:focus-visible,
+.step-guide-dismiss:focus-visible,
+.step-play:focus-visible,
+.step-choice:focus-visible,
+.step-side button:focus-visible,
+.step-footer .button:focus-visible,
+.course-start-row .button:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 2px;
+}
+
+.cert {
+  box-sizing: border-box;
+  width: min(100%, 920px);
+  margin: 0 auto;
+  padding: 16px 28px 14px;
+  border: 8px solid #332d26;
+  outline: 1px solid #8e1b1b;
+  outline-offset: -14px;
+  background: #fff;
+  text-align: center;
+}
+
+.cert-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 16px;
+  width: 100%;
+  margin: 0 auto 8px;
+}
+
+.cert-logos img {
+  height: 42px;
+  width: auto;
+  max-width: 23%;
+  object-fit: contain;
+}
+
+.cert-logos.is-single img {
+  height: auto;
+  width: 36%;
+  max-width: 36%;
+}
+
+.cert h2 {
+  margin: 4px 0;
+  font-size: 1.6rem;
+}
+
+.cert-name,
+.cert-course {
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  margin: 2px 0;
+}
+
+.cert p {
+  margin: 2px 0;
+}
+
+.cert-sign {
+  width: 280px;
+  margin: 28px auto 8px;
+  padding-top: 8px;
+  border-top: 1px solid #332d26;
+  font-weight: 700;
+}
+
+.cert-note {
+  max-width: 36rem;
+  margin: 16px auto 0;
+  color: #6b645c;
+  font-size: 0.95rem;
+}
+
+.cert-scores {
+  width: 100%;
+  margin: 8px auto 0;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.cert-scores td {
+  width: 50%;
+  padding: 2px 8px;
+  text-align: start;
+}
+
+.cert-scores span {
+  font-weight: 700;
+}
+
+.ms-us-gate {
+  display: none;
+}
+
+html[data-ms-region="US"] .ms-us-gate {
+  display: block;
+}
+
+html[data-ms-region="US"] #step-stage {
+  position: static;
+  display: block !important;
+  background: transparent;
+}
+
+html[data-ms-region="US"] .guide-row,
+html[data-ms-region="US"] .step-bar,
+html[data-ms-region="US"] .step-main,
+html[data-ms-region="US"] #step-start,
+html[data-ms-region="US"] .step-outline-close {
+  display: none !important;
+}
+
+html[data-ms-region="US"] .step-side {
+  display: block !important;
+  position: static;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  border: 0;
+}
+
+@media (max-width: 819px) {
+  .step-side {
+    display: none;
+    position: fixed;
+    z-index: 5;
+    inset: 56px 0 0 0;
+    width: auto;
+    flex: none;
+  }
+
+  .step-stage.is-outline .step-side {
+    display: block;
+  }
+
+  .step-bar .step-outline-toggle {
+    display: inline-flex;
+  }
+
+  .step-avatar {
+    flex-basis: 72px;
+    width: 72px;
+    height: 88px;
+  }
+
+  .guide-compact .step-avatar {
+    flex-basis: 64px;
+    width: 64px;
+    height: 78px;
+  }
+
+  .speech {
+    padding: 10px 12px;
+  }
+
+  .step-read {
+    padding: 16px 16px 32px;
+  }
+
+  .course-landing h1 {
+    font-size: 1.85rem;
+  }
+
+  .cert {
+    padding: 24px 16px;
+  }
+}
+
+@media print {
+  body.step-printing .site-banner,
+  body.step-printing .official-bar,
+  body.step-printing .skip-link,
+  body.step-printing .course-landing,
+  body.step-printing .step-stage,
+  body.step-printing .cert-tools,
+  body.step-printing .site-footer,
+  body.step-printing #step-learner,
+  body.step-printing .step-label {
+    display: none !important;
+  }
+
+  body.step-printing .cert-screen {
+    position: static;
+    background: #fff;
+  }
+
+  @page {
+    size: landscape;
+    margin: 12mm;
+  }
+}

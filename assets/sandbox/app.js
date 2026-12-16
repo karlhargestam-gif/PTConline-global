@@ -166,6 +166,23 @@
     window.setTimeout(function () { if (layer.parentNode) layer.parentNode.removeChild(layer); }, 1300);
   }
 
+  function oneChanceLine() {
+    return t().oneChanceLine || "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.";
+  }
+
+  function certLogos() {
+    var ids = ["pcg-global-missions", "ptc", "one-chance"];
+    (window.MOE_COURSE.partners || []).forEach(function (partner) {
+      if (partner.logo) ids.push(partner.logo);
+    });
+    var marks = window.PTC_CERT_MARKS || {};
+    return '<div class="cert-logos">' + ids.map(function (id) {
+      var mark = marks[id];
+      if (!mark) return "";
+      return '<img src="' + mark.uri + '" alt="' + esc(mark.name) + '">';
+    }).join("") + "</div>";
+  }
+
   function lockup() {
     return (
       '<aside class="partner-lockup">' +
@@ -332,7 +349,7 @@
       lockup() +
       '<section class="rest">' +
       '<p class="kicker">' + esc(t().orientKicker) + "</p>" +
-      '<p><button type="button" class="button secondary" data-tour="open" aria-expanded="' + (tourOpen ? "true" : "false") + '">' + esc(t().takeTour) + "</button></p>" +
+      '<p><button type="button" class="button secondary" data-tour="open" aria-expanded="' + (tourOpen? "true" : "false") + '">' + esc(t().takeTour) + "</button></p>" +
       '<ol class="tour-list"' + (tourOpen ? "" : " hidden") + ">" + tourList + "</ol>" +
       "<h2>" + esc(t().materialsTitle) + "</h2>" +
       '<ul class="file-list">' + files + "</ul>" +
@@ -369,7 +386,7 @@
       var reading = week.readings.map(function (item) { return esc(tx(item)); }).join("<br>");
       var node = status === "done" ? "✓" : String(week.n);
       return (
-        '<li class="map-card ' + status + (week.n === here ? " is-here" : "") + '">' +
+        '<li class="map-card ' + status + (week.n === here? " is-here" : "") + '">' +
         '<span class="node" aria-hidden="true">' + node + "</span>" +
         '<p class="map-num">' + esc(fill(t().weekLabel, { n: week.n })) + ' <span class="status-pill">' + esc(label) + "</span></p>" +
         "<h3>" + esc(tx(week.title)) + "</h3>" +
@@ -393,7 +410,7 @@
       '<section class="map-section" aria-labelledby="map-title">' +
       '<aside class="next-card"><div class="next-copy"><p class="kicker">' + esc(t().nextUp) + "</p><h2 id=\"map-title\">" + esc(up.title) + "</h2><p>" + esc(t().streakLabel) + ": " + streakCount() + "</p><p>" + upButton + "</p></div>" + progressHead() + "</aside>" +
       '<h2 class="path-title">' + esc(t().mapTitle) + "</h2>" +
-      '<ol class="timeline"><li class="map-card preread' + (state.preread ? " done" : "") + '"><span class="node" aria-hidden="true">' + preNode + "</span>" + bookCard() + "</li>" + cards + "</ol>" +
+      '<ol class="timeline"><li class="map-card preread' + (state.preread? " done" : "") + '"><span class="node" aria-hidden="true">' + preNode + "</span>" + bookCard() + "</li>" + cards + "</ol>" +
       tools() +
       lockup() +
       "<h3>" + esc(t().paceTitle) + "</h3>" +
@@ -493,12 +510,12 @@
     var chosen = state.quiz[week.n + ":" + index];
     var buttons = question.options.map(function (option, optionIndex) {
       var pressed = chosen != null && chosen !== "" && Number(chosen) === optionIndex;
-      return '<button type="button" class="choice" data-quiz="' + index + '" data-value="' + optionIndex + '" aria-pressed="' + (pressed ? "true" : "false") + '">' + esc(tx(option)) + "</button>";
+      return '<button type="button" class="choice" data-quiz="' + index + '" data-value="' + optionIndex + '" aria-pressed="' + (pressed? "true" : "false") + '">' + esc(tx(option)) + "</button>";
     }).join("");
     var feedback = "";
     if (chosen != null && chosen !== "") {
       var ok = Number(chosen) === question.answer;
-      feedback = '<p class="quiz-feedback ' + (ok ? "is-right" : "is-wrong") + '" role="status"><strong>' + esc(ok ? t().quizRight : t().quizWrong) + "</strong> " + esc(tx(question.explain)) + "</p>";
+      feedback = '<p class="quiz-feedback ' + (ok? "is-right" : "is-wrong") + '" role="status"><strong>' + esc(ok ? t().quizRight : t().quizWrong) + "</strong> " + esc(tx(question.explain)) + "</p>";
     }
     return '<fieldset class="quiz"><legend>' + esc(tx(question.prompt)) + "</legend>" + buttons + feedback + "</fieldset>";
   }
@@ -509,7 +526,8 @@
     }
     return tools() +
       '<article class="certificate" id="certificate">' +
-      lockup() +
+      certLogos() +
+      '<p class="cert-offer">' + esc(oneChanceLine()) + "</p>" +
       '<p class="kicker">' + esc(t().certificateKicker) + "</p>" +
       "<h2>" + esc(t().certificateTitle) + "</h2>" +
       "<p class=\"cert-name\">" + esc(state.name || t().certificateNamePh) + "</p>" +
@@ -603,6 +621,8 @@
     if (search && chrome && chrome.search) search.setAttribute("aria-label", chrome.search);
     var lead = document.getElementById("sandbox-lead");
     if (lead) lead.textContent = t().pageLead;
+    var offer = document.getElementById("one-chance-line");
+    if (offer) offer.textContent = oneChanceLine();
     var courseTitle = document.getElementById("course-title");
     if (courseTitle && t().courseTitle) courseTitle.textContent = t().courseTitle;
     var courseKicker = document.getElementById("course-kicker");

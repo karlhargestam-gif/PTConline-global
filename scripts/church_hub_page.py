@@ -47,9 +47,9 @@ UI = {
         "en": "Ekklesia is one of our fellowshipping churches",
     },
     "welcome": {
-        "ceb": "Maayong pag-abot! Sugdi dinhi ang libre nga training.",
-        "fil": "Maligayang pagdating! Simulan dito ang libreng training.",
-        "en": "Welcome! Start the free training here.",
+        "ceb": "Maayong pag-abot! Sugdi dinhi ang training.",
+        "fil": "Maligayang pagdating! Simulan dito ang training.",
+        "en": "Welcome! Start the training here.",
     },
     "lessonBtn": {"ceb": "Sugdi ang Leksyon 1", "fil": "Simulan ang Leksyon 1", "en": "Start Lesson 1"},
     "startLine": {
@@ -94,7 +94,7 @@ UI = {
     "next": {"ceb": "Sunod", "fil": "Susunod", "en": "Next"},
     "gridTitle": {"ceb": "Pilia ang estorya", "fil": "Piliin ang kuwento", "en": "Choose a story"},
     "close": {"ceb": "Sirado", "fil": "Isara", "en": "Close"},
-    "cellBadge": {"ceb": "Libre", "fil": "Libre", "en": "Free"},
+    "cellBadge": {"ceb": "Mission Cell", "fil": "Mission Cell", "en": "Mission Cell"},
     "cellHeading": {
         "ceb": "Unsaon pagsugod",
         "fil": "Paano magsimula",
@@ -205,7 +205,7 @@ UI = {
     },
     "faqTitle": {"ceb": "Mga pangutana", "fil": "Mga tanong", "en": "Questions"},
     "faqCell": {"ceb": "Pagsugod og cell", "fil": "Pagsisimula ng cell", "en": "Start a cell"},
-    "faqLessons": {"ceb": "Libreng mga leksyon", "fil": "Libreng mga aralin", "en": "Free lessons"},
+    "faqLessons": {"ceb": "Mga leksyon", "fil": "Mga aralin", "en": "Lessons"},
     "faqPtc": {"ceb": "PTC alang sa mga lider", "fil": "PTC para sa mga lider", "en": "PTC for leaders"},
     "faqTalk": {"ceb": "Makigsulti sa usa", "fil": "Kausapin ang isang tao", "en": "Talk to someone"},
     "faqCellBody": {

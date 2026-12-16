@@ -375,9 +375,9 @@
 
   function applyMeta() {
     var meta = content.meta;
-    var kicker = document.querySelector(".masthead .kicker");
+    var kicker = document.querySelector(".masthead.kicker");
     var title = document.querySelector(".masthead h1");
-    var lead = document.querySelector(".masthead .lead");
+    var lead = document.querySelector(".masthead.lead");
     if (kicker) kicker.textContent = meta.kicker;
     if (title) title.textContent = meta.title;
     if (lead) lead.textContent = meta.lead;

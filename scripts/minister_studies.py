@@ -6,6 +6,7 @@ pcg.org/about/credentials. Course lessons stay empty until PCG supplies them.
 
 import html
 import json
+import os
 
 from languages import FONT, MENU_CODES, NAMES, RTL_CODES
 from minister_copy import all_packs
@@ -38,7 +39,7 @@ LEVELS = [
         "public_note": (
             "On pcg.org this is Level 1. Ministers, whether in full-time vocational ministry or not, "
             "serve the local church while exploring their gifts and calling. After one year and continued study, "
-            "an exhorter may apply for promotion. The published monthly fee is $30."
+            "an exhorter may apply for promotion."
         ),
         "courses": [
             ("nearer-to-god", "Nearer to God", "open", False),
@@ -62,7 +63,7 @@ LEVELS = [
         ),
         "public_note": (
             "On pcg.org this is Level 2. Licensed ministers pursue vocational ministry and may apply "
-            "for promotion after two years and continued study. The published monthly fee is $30."
+            "for promotion after two years and continued study."
         ),
         "courses": [
             ("spiritual-leadership", "Spiritual Leadership", "open", False),
@@ -85,7 +86,7 @@ LEVELS = [
         "public_note": (
             "On pcg.org this is Level 3, the highest credential. Ordained ministers are commissioned "
             "with the support and authority of the Pentecostal Church of God. Full-time vocational service "
-            "is not required. The published monthly fee is $30."
+            "is not required."
         ),
         "courses": [
             ("21-laws-of-leadership", "21 Laws of Leadership", "open", True),
@@ -102,6 +103,50 @@ LEVELS = [
 
 def esc(value):
     return html.escape(str(value), quote=True)
+
+
+def _catalog():
+    path = os.path.join(os.path.dirname(__file__), "data", "minister_catalog.json")
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+CATALOG = _catalog()
+
+
+def _outline(course_id):
+    row = CATALOG.get(course_id) or {}
+    parts = []
+    if row.get("description"):
+        parts.append(
+            f'<p class="ms-desc" data-cat-desc="{esc(course_id)}">{esc(row["description"])}</p>'
+        )
+    if row.get("book"):
+        author = ""
+        if row.get("author"):
+            author = f', <span class="ms-book-author">{esc(row["author"])}</span>'
+        parts.append(
+            '<p class="ms-book"><span data-ms="requiredBook">Required book</span>: '
+            f'<span class="ms-book-title">{esc(row["book"])}</span>{author}</p>'
+        )
+    lessons = row.get("lessons") or []
+    if lessons:
+        items = []
+        for index, lesson in enumerate(lessons):
+            activities = "".join(
+                f'<li data-ol data-en="{esc(activity)}">{esc(activity)}</li>'
+                for activity in lesson["activities"]
+            )
+            items.append(
+                '<li class="map-card">'
+                f'<span class="node" aria-hidden="true">{index + 1}</span>'
+                f'<button type="button" class="ms-unit" data-lesson="{index}" data-ol data-en="{esc(lesson["title"])}">'
+                f'{esc(lesson["title"])}</button>'
+                f'<ol class="ms-activities">{activities}</ol>'
+                "</li>"
+            )
+        parts.append('<ol class="timeline ms-outline">' + "".join(items) + "</ol>")
+    return "\n".join(parts), lessons
 
 
 def course_path(level_id, course_id):
@@ -122,6 +167,7 @@ def study_routes():
 
 
 def render(site):
+    _publish_step_files(site)
     strings = {
         "title": SERIES,
         "steps": [label for _key, label in STEPS],
@@ -135,9 +181,15 @@ def render(site):
                 _course_page(site, level, index, course_id, title, status, textbook),
             )
     site.emit("minister-studies/index.html", _landing(site))
+    from minister_catalog_i18n import catalog_packs
+
     site.emit(
         "assets/data/minister-studies-i18n.json",
         json.dumps(all_packs(), ensure_ascii=False, separators=(",", ":")) + "\n",
+    )
+    site.emit(
+        "assets/data/minister-catalog-i18n.json",
+        json.dumps(catalog_packs(), ensure_ascii=False, separators=(",", ":")) + "\n",
     )
     site.emit(
         "assets/data/minister-studies.json",
@@ -194,6 +246,7 @@ def _head(site, title, description, canonical_path):
 <link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
 <link rel="stylesheet" href="/assets/css/rtl.css">
+<link rel="stylesheet" href="/assets/sandbox/sandbox.css">
 <link rel="stylesheet" href="/assets/css/minister-studies.css">
 <script>
 (function () {{
@@ -207,6 +260,12 @@ def _head(site, title, description, canonical_path):
 }})();
 </script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
+<script>
+(function () {{
+  var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{{2}})/);
+  if (match && match[1].toUpperCase() === "US") document.documentElement.setAttribute("data-ms-region", "US");
+}})();
+</script>
 </head>
 """
 
@@ -239,7 +298,16 @@ def _national():
 
 def _shell(site, title, description, canonical_path, body):
     route = canonical_path.strip("/")
-    page = _head(site, title, description, canonical_path) + f"""<body>
+    head = _head(site, title, description, canonical_path)
+    if "data-step-player" in body:
+        head = head.replace(
+            '<link rel="stylesheet" href="/assets/css/minister-studies.css">',
+            '<link rel="stylesheet" href="/assets/css/minister-studies.css">\n'
+            '<link rel="stylesheet" href="/assets/css/step-player.css">',
+            1,
+        )
+    body_class = "step-course" if "data-step-player" in body else ""
+    page = head + f"""<body{(' class="' + body_class + '"') if body_class else ''}>
 <a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
 {site.official_bar("en")}
 {site.banner("en", route)}
@@ -249,11 +317,37 @@ def _shell(site, title, description, canonical_path, body):
 </main>
 {site.footer("en", route=route)}
 <script type="application/json" id="ms-strings">{json.dumps({"lang": "en"})}</script>
+<script src="/assets/sandbox/i18n.js"></script>
+<script src="/assets/sandbox/packs-25.js"></script>
+<script src="/assets/sandbox/vi-id.js"></script>
 <script src="/assets/js/minister-studies.js"></script>
+<script src="/assets/js/course-start.js"></script>
 </body>
 </html>
 """
     return site.install_lang_suggest(page if page.endswith("\n") else page + "\n")
+
+
+def _first_open(level):
+    for course_id, _title, status, _textbook in level["courses"]:
+        if status == "open":
+            return course_id
+    return level["courses"][0][0]
+
+
+def _launch(href, progress_key="", course_id=""):
+    extra = ""
+    if progress_key:
+        extra += f' data-progress-key="{esc(progress_key)}"'
+    if course_id:
+        extra += f' data-course-id="{esc(course_id)}"'
+    return (
+        '<div class="course-launch">'
+        '<img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
+        f'<a class="button start-course" href="{esc(href)}"{extra} '
+        'data-ms="startCourse" data-continue="Continue where you left off">Start course</a>'
+        "</div>"
+    )
 
 
 def _crumbs(parts):
@@ -296,7 +390,8 @@ def _landing(site):
 <header class="masthead">
 <p class="ms-kicker">Pentecostal Church of God</p>
 <h1 data-ms="series">PCG Minister's Study Series on PTC</h1>
-<p data-ms="intro">Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
+<div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""><a class="button start-course" href="/minister-studies/exhorter/nearer-to-god/" data-progress-key="ptc-step-player-v1" data-course-id="nearer-to-god" data-ms="startCourse" data-continue="Continue where you left off">Start course</a></div>
+<p data-ms="intro">Flexible studies according to your own unique schedule. Self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
 <p><a class="ms-go" data-ms="start" href="#start-here">Start here</a></p>
 </header>
 <section id="start-here" class="ms-panel">
@@ -307,20 +402,19 @@ def _landing(site):
 <li data-ms="s3">The guide walks you through Watch, Read, Reflect, Check, Be mentored, and What next.</li>
 <li data-ms="s4">Your place stays on this device.</li>
 </ol>
-<p data-ms="ages">Learners ages 17 and up may begin at any point in the year. The public catalogs are seven courses at each level, in Spiritual Formation, Biblical Studies, Practical Leadership, Doctrine &amp; Theology, and Pentecostal Heritage. The traditional book study series is still available for purchase through PCG Resource Development.</p>
+<p data-ms="ages">Learners ages 17 and up may begin at any point in the year. The public catalogs are seven courses at each level, in Spiritual Formation, Biblical Studies, Practical Leadership, Doctrine &amp; Theology, and Pentecostal Heritage. The traditional book study series is still available through PCG Resource Development.</p>
 <p data-ms="scripture">Ephesians 4:11-14 is the Scripture the credentials page cites: equip the saints for the work of ministry.</p>
 </section>
 {''.join(levels)}
 <section class="ms-panel ms-us">
 <h2>After the coursework</h2>
 <p>Credentials with the Pentecostal Church of God are a separate approval: an application, a background check, and an interview. The district reviews the application. Final approval is at the International Mission Center. Ministers are also to know the current PCG bylaws.</p>
-<p>Published credential fees are separate. Each level lists a monthly fee of $30. The application includes a $25 background check and a $90 advance payment covering the first three months. If an application is denied, $60 is refunded and $55 is kept for processing. Messenger College and Forerunner students are exempt from those application and processing fees for a limited time.</p>
-<p>The Forerunner Experience is a separate 12-week path for ages 17–30, published at $99 plus one book, with Exhorter equivalency. An undergraduate degree at Messenger College or another Spirit-filled Bible college may also count as equivalency.</p>
+<p>The Forerunner Experience is a separate 12-week path for ages 17–30, with Exhorter equivalency. An undergraduate degree at Messenger College or another Spirit-filled Bible college may also count as equivalency.</p>
 <p><a href="{SOURCE_STUDIES}">Minister's studies on pcg.org</a></p>
 </section>
 {_national()}
 """
-    description = "Free self-guided study for Exhorter, Licensed, and Ordained credentials with the Pentecostal Church of God."
+    description = "Self-guided study for Exhorter, Licensed, and Ordained credentials with the Pentecostal Church of God."
     return _shell(site, SERIES, description, "minister-studies/", body)
 
 
@@ -330,9 +424,9 @@ def _level_page(site, level):
 {_crumbs([])}
 <p class="ms-kicker">{esc(level["name"])}</p>
 <h1>{esc(level["mark"])}</h1>
+{_launch("/" + course_path(level["id"], _first_open(level)), "ptc-step-player-v1" if _first_open(level) == "nearer-to-god" else "ptc-minister-progress-v1", _first_open(level))}
 <p>{esc(level["summary"])}</p>
 <p>{esc(level["public_note"])}</p>
-<p>Study on this site is free.</p>
 </header>
 <section class="ms-panel">
 <h2>Courses</h2>
@@ -357,10 +451,6 @@ def _level_page(site, level):
         f'<p class="ms-us">{esc(level["public_note"])}</p>',
         1,
     ).replace(
-        "<p>Study on this site is free.</p>",
-        '<p data-ms="freeLine">Study on this site is free.</p>',
-        1,
-    ).replace(
         "<h2>Courses</h2>",
         '<h2 data-ms="coursesHeading">Courses</h2>',
         1,
@@ -377,19 +467,176 @@ def _next_course(level, index):
     return "/" + level_path(level["id"]), level["name"]
 
 
-def _course_page(site, level, index, course_id, title, status, textbook):
+def _us_gate():
+    return (
+        '<p class="ms-us-gate">In the United States, this course is taken on the Pentecostal Church of God site.</p>'
+        f'<p class="ms-us-gate"><a class="button" href="{SOURCE_STUDIES}">Minister\'s studies on pcg.org</a></p>'
+    )
+
+
+def _load_step_course(course_id):
+    path = os.path.join(os.path.dirname(__file__), "data", "step-courses", course_id + ".json")
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as handle:
+        data = json.load(handle)
+    data.pop("samples", None)
+    return data
+
+
+def _type_icon(kind):
+    paths = {
+        "Video": '<path d="M9 7v10l8-5z"/>',
+        "Article": '<path d="M7 4h7l4 4v12H7z"/>',
+        "Reflection Assignment": '<path d="M6 18h12M8 15l7-7 2 2-7 7H8z"/>',
+        "Quiz": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+    }
+    path = paths.get(kind, '<path d="M6 4h8a3 3 0 0 1 3 3v13H9a3 3 0 0 0-3 3z"/>')
+    return f'<svg class="step-ico" viewBox="0 0 24 24" aria-hidden="true">{path}</svg>'
+
+
+def _step_outline(course):
+    index = 0
+    units = []
+    for unit in course.get("units") or []:
+        chapters = []
+        for chapter in unit.get("chapters") or []:
+            buttons = []
+            for activity in chapter.get("activities") or []:
+                disabled = "" if index == 0 else " disabled"
+                kind = activity.get("type") or ""
+                buttons.append(
+                    f'<li><button type="button" data-step="{index}"{disabled}>'
+                    f'{_type_icon(kind)}'
+                    f'<span class="step-name">{esc(activity.get("title") or "")}</span>'
+                    f'<span class="step-state"><span class="step-sr"></span></span></button></li>'
+                )
+                index += 1
+            chapters.append(
+                f'<li><h3>{esc(chapter.get("title") or "")}</h3><ol>{"".join(buttons)}</ol></li>'
+            )
+        units.append(f'<li><h2>{esc(unit.get("title") or "")}</h2><ol>{"".join(chapters)}</ol></li>')
+    return '<ol class="step-units">' + "".join(units) + "</ol>"
+
+
+def _publish_step_files(site):
+    base = os.path.join(os.path.dirname(__file__), "data")
+    for name in ("step-courses/nearer-to-god.json", "step-guide.json"):
+        with open(os.path.join(base, name), encoding="utf-8") as handle:
+            payload = json.load(handle)
+        payload.pop("samples", None)
+        site.emit("assets/data/" + name, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+
+
+def _step_course_page(site, level, course_id, title, textbook, step):
+    row = CATALOG.get(course_id) or {}
     book = ""
-    if textbook:
+    if textbook or row.get("book"):
         book = "<p>This course uses a published textbook. The book text is not on this page.</p>"
+    desc = ""
+    if row.get("description"):
+        desc = f'<p class="ms-desc" data-cat-desc="{esc(course_id)}">{esc(row["description"])}</p>'
+    book_line = ""
+    if row.get("book"):
+        author = f', <span class="ms-book-author">{esc(row["author"])}</span>' if row.get("author") else ""
+        book_line = (
+            '<p class="ms-book"><span data-ms="requiredBook">Required book</span>: '
+            f'<span class="ms-book-title">{esc(row["book"])}</span>{author}</p>'
+        )
+    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    body = f"""
+<article class="course-landing" id="course-landing" data-step-player data-course="{esc(course_id)}" data-src="/assets/data/step-courses/{esc(course_id)}.json" data-guide="/assets/data/step-guide.json">
+{_crumbs([("/" + level_path(level["id"]), level["name"])])}
+<p class="course-level" data-ms="{prefix}Name">{esc(level["name"])}</p>
+<h1>{esc(title)}</h1>
+<div class="guide-row">
+<div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div>
+<div class="speech"><p class="step-guide-line" aria-live="polite"></p><button type="button" class="step-guide-dismiss">Dismiss</button></div>
+</div>
+<div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
+<p class="step-progress-label"><span data-progress-label>0%</span> <span data-step-count></span></p>
+<p class="course-start-row"><button type="button" class="button start-course" id="step-start" data-progress-key="ptc-step-player-v1" data-course-id="{esc(course_id)}" data-continue="Continue where you left off">Start course</button></p>
+<div class="course-facts">
+{desc}
+{book_line}
+{book}
+<p>Completion rules. {esc(step.get("rule") or "Complete all units.")}</p>
+{_national()}
+{_us_gate()}
+</div>
+</article>
+<div class="step-stage" id="step-stage" hidden>
+<header class="step-bar">
+<button type="button" id="step-exit">Exit</button>
+<button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false"><svg class="step-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Outline</span></button>
+<strong>{esc(title)}</strong>
+<span class="step-countline"><span data-progress-label>0%</span><span data-step-count>0/59</span></span>
+<div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
+</header>
+<div class="step-workspace">
+<aside class="step-side" id="step-outline"><p><button type="button" class="step-outline-close" id="step-outline-close">Close outline</button></p>{_step_outline(step)}</aside>
+<div class="step-main">
+<div class="step-read">
+<div class="guide-row guide-compact">
+<div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div>
+<div class="speech"><p class="step-guide-line" aria-live="polite"></p></div>
+</div>
+<div class="step-pane" id="step-pane"></div>
+</div>
+<footer class="step-footer"><button type="button" class="button secondary" id="step-back">Back</button><button type="button" class="button" id="step-primary">Complete &amp; continue</button></footer>
+</div>
+</div>
+</div>
+<div class="cert-screen" id="cert-screen" hidden>
+<p class="cert-tools"><button type="button" id="cert-exit">Exit</button><button type="button" class="button" id="step-print-cert">Print</button><button type="button" class="button secondary" id="step-download-cert">Download PDF</button></p>
+<label class="step-label" for="step-learner">Your name</label>
+<input id="step-learner" autocomplete="name">
+<div id="cert-sheet"></div>
+</div>
+<script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/step-engine.js"></script>
+<script src="/assets/js/step-player.js"></script>
+"""
+    body = body.replace(
+        f"<h1>{esc(title)}</h1>",
+        f'<h1 data-ms-course="{esc(course_id)}">{esc(title)}</h1>',
+        1,
+    ).replace(
+        "<p>This course uses a published textbook. The book text is not on this page.</p>",
+        '<p data-ms="textbook">This course uses a published textbook. The book text is not on this page.</p>',
+        1,
+    )
+    return _shell(site, f"{title} | {SERIES}", level["summary"], course_path(level["id"], course_id), body)
+
+
+def _course_page(site, level, index, course_id, title, status, textbook):
+    step = _load_step_course(course_id)
+    if step:
+        return _step_course_page(site, level, course_id, title, textbook, step)
+    outline, lessons = _outline(course_id)
+    book = ""
+    if textbook or (CATALOG.get(course_id) or {}).get("book"):
+        book = "<p>This course uses a published textbook. The book text is not on this page.</p>"
+    lesson_title = lessons[0]["title"] if lessons else "Lesson"
+    lesson_attr = ' data-ol data-en="' + esc(lesson_title) + '"' if lessons else ' data-ms="lesson"'
+    first_acts = ""
+    if lessons:
+        first_acts = "".join(
+            f'<li data-ol data-en="{esc(activity)}">{esc(activity)}</li>'
+            for activity in lessons[0]["activities"]
+        )
     main = ""
+    kicker = '<p class="kicker" data-ms="lesson">Lesson</p>' if lessons else ""
     player = f"""
 <section class="ms-panel" id="lesson" aria-labelledby="lesson-title">
-<h2 id="lesson-title">Lesson</h2>
+<div class="guide-row guide-compact"><div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div><p class="ms-guide" id="guide-line"></p></div>
+{kicker}
+<h2 id="lesson-title"{lesson_attr}>{esc(lesson_title)}</h2>
+<div id="slot-body"></div>
+<ol class="ms-activities" id="lesson-activities">{first_acts}</ol>
 <div class="ms-stepper" role="tablist">
 {''.join(f'<button type="button" data-step="{key}">{esc(label)}</button>' for key, label in STEPS)}
 </div>
-<div id="slot-body"></div>
-<p class="ms-guide" id="guide-line"></p>
 </section>
 """
     payload = {
@@ -413,11 +660,14 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 {_crumbs([("/" + level_path(level["id"]), level["name"])])}
 <p class="ms-kicker">{esc(level["mark"])}</p>
 <h1>{esc(title)}</h1>
+{_launch("#unit-1", "ptc-minister-progress-v1", course_id)}
 <p>{esc(level["summary"])}</p>
 {book}
-<p>Study on this site is free.</p>
 </header>
-{main}
+<div class="ms-body">
+{outline}
+{_us_gate()}
+</div>
 {player}
 <script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
 """
@@ -437,14 +687,6 @@ def _course_page(site, level, index, course_id, title, status, textbook):
     ).replace(
         "<p>This course uses a published textbook. The book text is not on this page.</p>",
         '<p data-ms="textbook">This course uses a published textbook. The book text is not on this page.</p>',
-        1,
-    ).replace(
-        "<p>Study on this site is free.</p>",
-        '<p data-ms="freeLine">Study on this site is free.</p>',
-        1,
-    ).replace(
-        '<h2 id="lesson-title">Lesson</h2>',
-        '<h2 id="lesson-title" data-ms="lesson">Lesson</h2>',
         1,
     )
     body += _national()

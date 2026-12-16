@@ -90,7 +90,7 @@
     "startWeek": "Woche 1 beginnen",
     "preKicker": "Vor Woche 1: Vorlektüre",
     "preNote": "Diese Vorlektüre spricht vom Auftrag an die Unerreichten.",
-    "preLink": "Kostenlos online lesen",
+    "preLink": " online lesen",
     "prePaperback": "Taschenbuch kaufen",
     "preMark": "Die Vorlektüre als erledigt markieren",
     "preMarked": "Vorlektüre auf diesem Gerät als erledigt markiert",
@@ -101,7 +101,8 @@
     "realItems": "Wochentitel, Kursaufnahmen, Untertiteldateien, die die Kursseite bereits hat, die sechs PDFs und ihre Größen sowie die Namen der Gespräche.",
     "captionNote": "Die Videos sind auf Englisch. Die Untertitelspuren sind die auf der Kursseite veröffentlichten.",
     "courseTitle": "Missiologie unerreichter Volksgruppen",
-    "paceKicker": "Im eigenen Tempo"
+    "paceKicker": "Im eigenen Tempo",
+    "oneChanceLine": "Angeboten im Rahmen der One Chance-Initiative von PCG Global Missions, in Partnerschaft mit Mission One Eleven."
   },
   "phrases": {
     "1,000 words": "1,000 Wörter",

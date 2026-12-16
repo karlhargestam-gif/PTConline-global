@@ -198,7 +198,7 @@ HOME_DESC = {
     "ko": "Pentecostal Theological Consortium (PTC)는 ptconline.global에서 Mission One Eleven과 Messenger College의 열린 과정으로, 각자의 속도에 맞춰 추수 일꾼을 훈련합니다.",
     "ms": "Pentecostal Theological Consortium (PTC) di ptconline.global melatih pekerja tuaian dengan kursus terbuka, mengikut rentak mereka, dari Mission One Eleven dan Messenger College.",
     "dz": "Pentecostal Theological Consortium (PTC) ཡིས་ ptconline.global ནང་ Mission One Eleven དང་ Messenger College ཡི་སྒོ་ཕྱེ་བའི་སློབ་ཚན་གྱིས་སྟོན་ཐོག་གི་ལས་མི་རྣམས་རང་གི་གོམ་སྟབས་ལྟར་སྦྱོང་བརྡར་བྱེད།",
-    "ar": "يُعدّ Pentecostal Theological Consortium (PTC) على ptconline.global عمال الحصاد بدورات مفتوحة، حسب سرعتهم، من Mission One Eleven وMessenger College.",
+    "ar": "يُعدّ Pentecostal Theological Consortium (PTC) على ptconline.global عمال الحصاد بدورات وحة، حسب سرعتهم، من Mission One Eleven وMessenger College.",
     "ru": "Pentecostal Theological Consortium (PTC) на ptconline.global готовит работников жатвы открытыми курсами, в их собственном темпе, от Mission One Eleven и Messenger College.",
     "ro": "Pentecostal Theological Consortium (PTC) pe ptconline.global formează lucrători pentru seceriș cu cursuri deschise, în ritmul lor, de la Mission One Eleven și Messenger College.",
     "hu": "A Pentecostal Theological Consortium (PTC) a ptconline.global oldalon aratómunkásokat képez nyílt tanfolyamokkal, a saját tempójukban, a Mission One Eleven és a Messenger College anyagából.",

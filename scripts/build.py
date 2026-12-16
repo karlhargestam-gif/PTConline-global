@@ -511,7 +511,7 @@ class Site:
         return href_for("en", route)
 
     def catalog_phrase(self, lang, english):
-        """A catalog or shell line. The shared list is one English page until ?lang= is set."""
+        """A catalog or shell line. The shared list is one English page until?lang= is set."""
         if lang == "en":
             return english
         extra = CATALOG_EXTRA.get(english, {}).get(lang)
@@ -815,7 +815,7 @@ class Site:
             },
         ).rstrip("\n")
         if home and lang == "en":
-            block = block.replace("        </footer>", self.discovery_nav() + "\n        </footer>", 1)
+            block = block.replace("        </footer>", self.discovery_nav() + "\n </footer>", 1)
         return block.replace("</footer>", self.footer_langs(lang, "" if home else route) + "\n</footer>", 1)
 
     def application_gate(self, lang):
@@ -1092,7 +1092,7 @@ class Site:
         return self.install_lang_suggest(
             f'<!doctype html>\n<html lang="{lang}"{rtl}>\n<head>\n{head}\n</head>\n<body>\n'
             f'<a class="skip-link" href="#main" data-chrome="skip">{esc(self.ui["skip"][lang])}</a>\n'
-            f"{self.official_bar(lang, '    ')}\n"
+            f"{self.official_bar(lang, ' ')}\n"
             f"{self.banner(lang, route, english_only=english_only)}\n"
             f'<main id="main" class="{main_class}">\n{body}\n</main>\n'
             f"{self.footer(lang, route=route)}\n</body>\n</html>\n"
@@ -1485,7 +1485,7 @@ class Site:
             self.application_gate(lang)
             + '\n  <div class="actions">\n    '
             + "\n    ".join(parts)
-            + "\n  </div>\n"
+            + "\n </div>\n"
             + f'  <p class="hint cohort-how">{how}</p>\n'
             + f'  <p class="hint cohort-minimum">{minimum}</p>'
         )
@@ -1510,10 +1510,33 @@ class Site:
             "description": course["description"][lang],
             "inLanguage": "en",
             "provider": {"@type": "Organization", "name": provider, "url": provider_url},
-            "isAccessibleForFree": not course.get("locked", False),
             "publisher": {"@id": self.site["host"] + "/#organization"},
         }
         return self.jsonld("course", lang, route, course["title"][lang], course["description"][lang], data)
+
+    def course_launch(self, course, lang):
+        if course.get("locked"):
+            return ""
+        if course["id"] == "missiology":
+            href = self.semester_href(lang, query=lang not in ("en",))
+            key = "ptc-sandbox-missiology-v1"
+        else:
+            href = "#section-0"
+            key = ""
+        start = self.ui["startCourseBtn"][lang]
+        cont = self.ui["continueCourse"][lang]
+        return (
+            '<div class="course-launch">'
+            '<img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
+            f'<a class="button start-course" href="{esc(href)}" data-progress-key="{esc(key)}" '
+            f'data-continue="{esc(cont)}">{esc(start)}</a>'
+            "</div>"
+        )
+
+    def one_chance_line(self, course, lang):
+        if course.get("provider") != "moe":
+            return ""
+        return f'\n  <p class="one-chance-line">{esc(self.ui["oneChanceLine"][lang])}</p>'
 
     def length_text(self, course, lang):
         if course["id"] in LENGTH_OVERRIDE:
@@ -1565,7 +1588,8 @@ class Site:
 <header class="masthead">
   <p class="kicker">{esc(self.provider_name(course["provider"], lang))}</p>
   <h1>{esc(title)}</h1>
-  <p class="lead">{esc(description)}</p>
+  {self.course_launch(course, lang)}
+  <p class="lead">{esc(description)}</p>{self.one_chance_line(course, lang)}
   <dl class="course-meta">
     <div><dt>{esc(self.ui["provider"][lang])}</dt><dd>{esc(self.provider_name(course["provider"], lang))}</dd></div>
     <div><dt>{esc(self.ui["length"][lang])}</dt><dd>{esc(self.length_text(course, lang))}</dd></div>
@@ -1588,6 +1612,11 @@ class Site:
             self.with_figure(route, body, course.get("provider")),
             self.course_schema(course, lang, route),
             "course-page",
+        )
+        page = page.replace(
+            '<script src="/assets/js/lang-hold.js"></script>',
+            '<script src="/assets/js/course-start.js"></script>\n<script src="/assets/js/lang-hold.js"></script>',
+            1,
         )
         self.emit(self.out_path(lang, route), page)
 
@@ -2725,6 +2754,7 @@ class Site:
             "en": {
                 "title": "Start a Mission School",
                 "lead": "The school leader signs up, shares a join link, and students start the course on their own.",
+                "take": "Take the course",
                 "partnership": "Offered through the PCG Global Missions partnership with Mission One Eleven.",
                 "step1": "The school leader signs up",
                 "step1body": "A church that wants to start a school begins here. This is not an application to PTC.",
@@ -2737,6 +2767,7 @@ class Site:
             "es": {
                 "title": "Empiece una escuela de misión",
                 "lead": "El líder de la escuela se inscribe, comparte un enlace y los estudiantes empiezan el curso por su cuenta.",
+                "take": "Tome el curso",
                 "partnership": "Se ofrece mediante la colaboración de PCG Global Missions con Mission One Eleven.",
                 "step1": "El líder de la escuela se inscribe",
                 "step1body": "Una iglesia que quiere empezar una escuela comienza aquí. Esto no es una postulación a PTC.",
@@ -2749,6 +2780,7 @@ class Site:
             "pt": {
                 "title": "Comece uma escola de missão",
                 "lead": "O líder da escola se inscreve, compartilha um link e os alunos começam o curso por conta própria.",
+                "take": "Faça o curso",
                 "partnership": "Oferecida pela parceria do PCG Global Missions com a Mission One Eleven.",
                 "step1": "O líder da escola se inscreve",
                 "step1body": "Uma igreja que quer começar uma escola começa aqui. Isto não é uma candidatura ao PTC.",
@@ -2761,6 +2793,7 @@ class Site:
             "fil": {
                 "title": "Magsimula ng Mission School",
                 "lead": "Ang lider ng paaralan ang mag-sign up, magbabahagi ng join link, at ang mga estudyante ang magsisimula ng kurso sa sarili nilang bilis.",
+                "take": "Kunin ang kurso",
                 "partnership": "Iniaalok sa pamamagitan ng pakikipagtulungan ng PCG Global Missions at Mission One Eleven.",
                 "step1": "Mag-sign up ang lider ng paaralan",
                 "step1body": "Ang iglesyang gustong magsimula ng paaralan ay nagsisimula rito. Hindi ito aplikasyon sa PTC.",
@@ -2773,6 +2806,7 @@ class Site:
             "ceb": {
                 "title": "Sugdi ang Mission School",
                 "lead": "Ang lider sa eskwelahan mag-sign up, mopaambit sa join link, ug ang mga estudyante magsugod sa kurso sa ilang kaugalingon.",
+                "take": "Kuhaa ang kurso",
                 "partnership": "Gitanyag pinaagi sa pakigtambayayong sa PCG Global Missions ug Mission One Eleven.",
                 "step1": "Mag-sign up ang lider sa eskwelahan",
                 "step1body": "Ang iglesya nga buot magsugod ug eskwelahan nagsugod dinhi. Dili kini aplikasyon sa PTC.",
@@ -2785,6 +2819,7 @@ class Site:
             "vi": {
                 "title": "Bắt đầu một Mission School",
                 "lead": "Người dẫn trường ghi danh, chia sẻ liên kết tham gia, và học viên tự bắt đầu khóa học.",
+                "take": "Học khóa này",
                 "partnership": "Được dâng qua sự hợp tác của PCG Global Missions với Mission One Eleven.",
                 "step1": "Người dẫn trường ghi danh",
                 "step1body": "Hội thánh muốn bắt đầu một trường thì bắt đầu tại đây. Đây không phải đơn xin vào PTC.",
@@ -2797,6 +2832,7 @@ class Site:
             "id": {
                 "title": "Mulai Mission School",
                 "lead": "Pemimpin sekolah mendaftar, membagikan tautan bergabung, dan siswa memulai kursus sendiri.",
+                "take": "Ikuti kursus",
                 "partnership": "Ditawarkan melalui kerja sama PCG Global Missions dengan Mission One Eleven.",
                 "step1": "Pemimpin sekolah mendaftar",
                 "step1body": "Gereja yang ingin memulai sekolah mulai di sini. Ini bukan lamaran ke PTC.",
@@ -2818,6 +2854,8 @@ class Site:
                 '<header class="masthead">'
                 '<p class="kicker">PCG Global Missions</p>'
                 f'<h1>{esc(text["title"])}</h1>'
+                f'<div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
+                f'<a class="button start-course" href="{esc(self.semester_href(lang, query=lang not in ("en",)))}">{esc(text.get("take") or "Take the course")}</a></div>'
                 f'<p class="lead">{esc(text["lead"])}</p>'
                 f'<p>{esc(text["partnership"])}</p>'
                 "</header>"
@@ -2826,7 +2864,7 @@ class Site:
                 "<li>"
                 f'<h2>{esc(text["step1"])}</h2>'
                 f'<p>{esc(text["step1body"])}</p>'
-                f'<p><a class="button" href="{esc(apply_href)}">{esc(text["register"])}</a></p>'
+                f'<p><a class="button secondary" href="{esc(apply_href)}">{esc(text["register"])}</a></p>'
                 "</li>"
                 "<li>"
                 f'<h2>{esc(text["step2"])}</h2>'
@@ -3841,7 +3879,7 @@ class Site:
         self.emit("assets/js/course-chrome.js", body)
 
     def write_catalog_pack(self):
-        """Translations for the one shared catalog. ?lang= applies them in the browser."""
+        """Translations for the one shared catalog.?lang= applies them in the browser."""
         html = (ROOT / "courses" / "index.html").read_text(encoding="utf-8")
         lines = catalog_lines(html)
         if not lines:
