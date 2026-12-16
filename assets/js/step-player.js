@@ -1,0 +1,567 @@
+/* Step player. One course file, one guide file, this script.
+   US visitors never reach this mount: the page hides it before paint. */
+(function () {
+  var E = window.StepEngine;
+  var root = document.querySelector("[data-step-player]");
+  if (!root || !E) return;
+  if (document.documentElement.getAttribute("data-ms-region") === "US") {
+    document.documentElement.setAttribute("data-step-ready", "1");
+    return;
+  }
+
+  var cacheKey = "ptc-step-cache-" + (root.getAttribute("data-course") || "course");
+  var mode = "home";
+  var openIndex = -1;
+  var course = null;
+  var items = [];
+  var copy = {};
+  var state = null;
+  var quizPick = null;
+
+  function fill(template, map) {
+    return String(template || "").replace(/\{(\w+)\}/g, function (_, key) {
+      return map[key] == null ? "" : String(map[key]);
+    });
+  }
+
+  function avatar() {
+    return (
+      '<div class="step-avatar" aria-hidden="true"><svg viewBox="0 0 280 340">' +
+      '<circle cx="140" cy="168" r="124" fill="#fff"/>' +
+      '<ellipse cx="140" cy="322" rx="86" ry="12" fill="#e7dfd4"/>' +
+      '<path d="M78 196c-18 18-22 58-16 92h36l8-64 14 64h40l-16-70 18 70h36c8-36 2-76-18-96-16 22-40 34-62 34s-28-8-40-30z" fill="#fff"/>' +
+      '<path d="M118 168h46c10 22 8 44-2 62h-44c-8-18-10-40 0-62z" fill="#d42a1b"/>' +
+      '<path d="M186 188c28 6 42 34 46 62" fill="none" stroke="#c4896a" stroke-width="18" stroke-linecap="round"/>' +
+      '<g transform="translate(196,214)"><rect width="58" height="44" rx="5" fill="#243044"/>' +
+      '<rect x="5" y="5" width="48" height="34" rx="3" fill="#fbf8f4"/>' +
+      '<path d="M12 16h34M12 24h34M12 32h22" stroke="#c9bfb2" stroke-width="2" stroke-linecap="round"/></g>' +
+      '<rect x="122" y="150" width="36" height="22" rx="10" fill="#c4896a"/>' +
+      '<circle cx="140" cy="118" r="58" fill="#c4896a"/>' +
+      '<ellipse cx="86" cy="122" rx="9" ry="13" fill="#b87b5e"/>' +
+      '<ellipse cx="194" cy="122" rx="9" ry="13" fill="#b87b5e"/>' +
+      '<path d="M90 112c6-46 94-50 108 2-12-28-36-40-54-40s-46 12-54 38z" fill="#3a2a22"/>' +
+      '<ellipse cx="120" cy="122" rx="7" ry="8" fill="#332D26"/>' +
+      '<ellipse cx="162" cy="122" rx="7" ry="8" fill="#332D26"/>' +
+      '<circle cx="122" cy="120" r="2.2" fill="#fff"/><circle cx="164" cy="120" r="2.2" fill="#fff"/>' +
+      '<path d="M122 146c10 12 28 12 38 0" fill="none" stroke="#6b3d32" stroke-width="3.5" stroke-linecap="round"/>' +
+      "</svg></div>"
+    );
+  }
+
+  function checkMark() {
+    return '<svg class="step-check" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M5 12l5 5L20 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  }
+
+  function save() {
+    E.writeCourse(course.id, state);
+  }
+
+  function speak(text) {
+    var line = document.getElementById("step-guide-line");
+    if (!line) return;
+    line.textContent = state.guideClosed ? "" : text;
+  }
+
+  function guideFor(item, freshChapter, extra) {
+    if (state.guideClosed) {
+      speak("");
+      return;
+    }
+    var bits = [];
+    if (!state.welcomed && state.done.length === 0 && mode === "home") {
+      bits.push(copy.welcome);
+    } else if (mode === "home" && (state.done.length || state.place)) {
+      var place = items[E.currentIndex(E.doneSet(state.done), items.length)];
+      if (place) bits.push(fill(copy.welcomeBack, { place: place.title }));
+    }
+    if (freshChapter) bits.push(copy.chapter);
+    if (item) {
+      var kind = (item.body && item.body.kind) || "coming";
+      var typeKey = item.type === "Reflection Assignment" ? "assignment" : item.type === "Quiz" ? "quiz" : kind === "video" ? "video" : kind === "article" || kind === "stack" ? "article" : kind === "link" ? "link" : kind === "reading" ? "reading" : "coming";
+      bits.push(copy[typeKey] || copy.coming);
+    }
+    if (extra) bits.push(extra);
+    speak(bits.filter(Boolean).join(" "));
+  }
+
+  function paintProgress() {
+    var total = items.length;
+    var done = E.countDone(state.done, total);
+    var pct = E.percent(done, total);
+    var bar = root.querySelector(".step-progress-bar");
+    var label = root.querySelector("[data-progress-label]");
+    var count = root.querySelector("[data-step-count]");
+    var meter = root.querySelector(".step-progress");
+    if (bar) bar.style.width = pct + "%";
+    if (label) label.textContent = pct + "%";
+    if (count) count.textContent = fill(copy.courseCount, { done: done, total: total });
+    if (meter) {
+      meter.setAttribute("aria-valuenow", String(pct));
+      meter.setAttribute("aria-valuetext", pct + "%");
+    }
+  }
+
+  function paintOutline() {
+    var set = E.doneSet(state.done);
+    var current = E.currentIndex(set, items.length);
+    root.querySelectorAll("[data-step]").forEach(function (button) {
+      var n = Number(button.getAttribute("data-step"));
+      var name = set[n] ? "done" : n === current ? "current" : "locked";
+      button.classList.toggle("is-done", name === "done");
+      button.classList.toggle("is-current", name === "current");
+      button.classList.toggle("is-locked", name === "locked");
+      button.disabled = name === "locked";
+      if (name === "current") button.setAttribute("aria-current", "step");
+      else button.removeAttribute("aria-current");
+      var mark = button.querySelector(".step-state");
+      if (!mark) return;
+      var word = name === "done" ? copy.done : name === "current" ? copy.current : copy.locked;
+      mark.innerHTML = (name === "done" ? checkMark() + " " : "") + E.esc(word);
+    });
+  }
+
+  function setHash(hash) {
+    var next = location.pathname + location.search + (hash || "");
+    if (history.replaceState) history.replaceState(null, "", next);
+  }
+
+  function closeOutline() {
+    root.classList.remove("is-outline");
+    var toggle = document.getElementById("step-outline-toggle");
+    if (toggle) {
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.textContent = copy.outline;
+    }
+  }
+
+  function paragraphs(list) {
+    return (list || []).map(function (line) { return "<p>" + E.esc(line) + "</p>"; }).join("");
+  }
+
+  function renderArticle(part) {
+    return (
+      "<article class=\"step-piece\">" +
+      "<h3>" + E.esc(part.title) + "</h3>" +
+      "<p class=\"step-credit\">" + E.esc(part.credit || part.author || "") + "</p>" +
+      paragraphs(part.paragraphs) +
+      "<p><a href=\"" + E.esc(part.source) + "\">" + E.esc(copy.source) + "</a></p>" +
+      "</article>"
+    );
+  }
+
+  function renderLink(part) {
+    return (
+      "<p><a href=\"" + E.esc(part.source) + "\">" + E.esc(part.title) + "</a></p>" +
+      "<p>" + E.esc(part.author || "") + "</p>" +
+      "<p>" + E.esc(part.note || "") + "</p>"
+    );
+  }
+
+  function renderReading(body) {
+    var html = "<p class=\"step-book\">" + E.esc(body.bookLine || "") + "</p>";
+    html += "<p class=\"step-note\">" + E.esc(copy.bookNote) + "</p>";
+    (body.scripture || []).forEach(function (row) {
+      html += "<blockquote class=\"step-scripture\"><p>" + E.esc(row.text) + "</p><p>" + E.esc(row.translation) + ". " + E.esc(row.ref) + ".</p></blockquote>";
+    });
+    (body.excerpts || []).forEach(function (row) {
+      html += "<section class=\"step-piece\"><h3>" + E.esc(row.heading || "") + "</h3>" + paragraphs(row.paragraphs) + "<p class=\"step-credit\">" + E.esc(row.credit) + "</p></section>";
+    });
+    return html;
+  }
+
+  function renderVideo(body) {
+    return (
+      "<div class=\"step-video\">" +
+      "<button type=\"button\" class=\"step-play\" data-yt=\"" + E.esc(body.youtube) + "\">" +
+      "<span>" + E.esc(copy.play) + "</span>" +
+      "<span>" + E.esc(body.videoTitle || "") + "</span>" +
+      "</button></div>"
+    );
+  }
+
+  function renderComing() {
+    return "<p class=\"step-coming\">" + E.esc(copy.contentComing) + "</p>";
+  }
+
+  function renderBody(item) {
+    var body = item.body || { kind: "coming" };
+    if (body.kind === "reading") return renderReading(body);
+    if (body.kind === "video") return renderVideo(body);
+    if (body.kind === "article") return renderArticle(body);
+    if (body.kind === "link") return renderLink(body);
+    if (body.kind === "stack") {
+      return (body.parts || []).map(function (part) {
+        if (part.kind === "article") return renderArticle(part);
+        if (part.kind === "link") return renderLink(part);
+        return renderComing();
+      }).join("");
+    }
+    if (item.assessment && item.assessment.status === "live" && item.assessment.kind === "assignment" && item.assessment.prompt) {
+      var value = state.answers[item.assessment.id] || "";
+      return (
+        "<p>" + E.esc(item.assessment.prompt) + "</p>" +
+        "<label class=\"step-label\" for=\"step-answer\">" + E.esc(copy.yourAnswer) + "</label>" +
+        "<textarea id=\"step-answer\" rows=\"6\">" + E.esc(value) + "</textarea>" +
+        "<p class=\"step-note\">" + E.esc(copy.save) + "</p>" +
+        "<p class=\"step-actions\"><button type=\"button\" class=\"button secondary\" id=\"step-print-answer\">" + E.esc(copy.printAnswer) + "</button>" +
+        "<button type=\"button\" class=\"button secondary\" id=\"step-download-answer\">" + E.esc(copy.downloadAnswer) + "</button></p>"
+      );
+    }
+    if (item.assessment && item.assessment.status === "live" && item.assessment.kind === "quiz" && item.assessment.questions && item.assessment.questions.length) {
+      return renderQuiz(item);
+    }
+    return renderComing();
+  }
+
+  function renderQuiz(item) {
+    var questions = item.assessment.questions;
+    var index = quizPick.index || 0;
+    var question = questions[index];
+    var choices = (question.choices || []).map(function (choice, choiceIndex) {
+      return "<button type=\"button\" class=\"step-choice\" data-choice=\"" + choiceIndex + "\">" + E.esc(choice) + "</button>";
+    }).join("");
+    var feedback = quizPick.feedback ? "<p class=\"step-feedback\" role=\"status\">" + E.esc(quizPick.feedback) + "</p>" : "";
+    return (
+      "<p>" + E.esc(copy.passMark) + "</p>" +
+      "<p class=\"step-qcount\">" + (index + 1) + " / " + questions.length + "</p>" +
+      "<h3>" + E.esc(question.text) + "</h3>" +
+      "<div class=\"step-choices\">" + choices + "</div>" +
+      feedback
+    );
+  }
+
+  function bindBody(item) {
+    var play = root.querySelector(".step-play");
+    if (play) {
+      play.addEventListener("click", function () {
+        var id = play.getAttribute("data-yt");
+        var frame = document.createElement("iframe");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + id;
+        frame.title = play.querySelector("span:last-child").textContent;
+        frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+        frame.allowFullscreen = true;
+        frame.className = "step-frame";
+        play.parentNode.replaceChild(frame, play);
+      });
+    }
+    var answer = document.getElementById("step-answer");
+    if (answer && item.assessment) {
+      answer.addEventListener("input", function () {
+        state.answers[item.assessment.id] = answer.value;
+        save();
+      });
+    }
+    var printBtn = document.getElementById("step-print-answer");
+    if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+    var downloadBtn = document.getElementById("step-download-answer");
+    if (downloadBtn && item.assessment) {
+      downloadBtn.addEventListener("click", function () {
+        var blob = new Blob([state.answers[item.assessment.id] || ""], { type: "text/plain" });
+        var url = URL.createObjectURL(blob);
+        var link = document.createElement("a");
+        link.href = url;
+        link.download = item.assessment.id + "-reflection.txt";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+      });
+    }
+    root.querySelectorAll(".step-choice").forEach(function (button) {
+      button.addEventListener("click", function () { answerQuestion(item, Number(button.getAttribute("data-choice"))); });
+    });
+  }
+
+  function answerQuestion(item, choice) {
+    var questions = item.assessment.questions;
+    var index = quizPick.index || 0;
+    var question = questions[index];
+    var right = Number(choice) === Number(question.answer);
+    quizPick.picks[index] = choice;
+    quizPick.feedback = right ? (copy.right + " " + (question.explain || "")) : (copy.wrong + " " + (question.explain || ""));
+    if (!right) guideFor(item, false, copy.wrong);
+    if (index + 1 < questions.length) {
+      window.setTimeout(function () {
+        quizPick.index = index + 1;
+        quizPick.feedback = "";
+        showStep(item.n);
+      }, 700);
+      showStep(item.n);
+      return;
+    }
+    var scored = E.scoreQuiz(questions, quizPick.picks, item.assessment.passMark || course.passMark || 80);
+    var prior = state.quizzes[item.assessment.id] || { best: 0, attempts: 0, passed: false };
+    prior.attempts += 1;
+    prior.best = E.bestScore(prior.best, scored.percent);
+    prior.passed = prior.passed || scored.passed;
+    state.quizzes[item.assessment.id] = prior;
+    save();
+    quizPick.feedback = scored.percent + "%. " + (scored.passed ? copy.right : copy.wrong);
+    quizPick.finished = scored.passed;
+    showStep(item.n);
+  }
+
+  function showHome() {
+    mode = "home";
+    openIndex = -1;
+    closeOutline();
+    setHash("");
+    var pane = document.getElementById("step-pane");
+    pane.innerHTML = "<h2>" + E.esc(course.title) + "</h2><p>" + E.esc(course.rule || "") + "</p>";
+    var primary = document.getElementById("step-primary");
+    var back = document.getElementById("step-back");
+    primary.hidden = false;
+    primary.disabled = false;
+    primary.textContent = copy.continue;
+    if (back) back.hidden = true;
+    guideFor(null);
+    paintProgress();
+    paintOutline();
+    if (E.countDone(state.done, items.length) === items.length) showFinish();
+  }
+
+  function showFinish() {
+    mode = "finish";
+    var pane = document.getElementById("step-pane");
+    if (E.quizzesReady(items, state.quizzes)) {
+      if (!state.completedOn) state.completedOn = E.todayISO();
+      if (!state.certificateNumber) state.certificateNumber = E.certificateNumber(state.completedOn, E.randomSalt(4));
+      save();
+      var record = {
+        name: state.name || "",
+        title: course.title,
+        code: course.code,
+        level: course.level,
+        completionLine: course.completionLine,
+        credentialLine: course.credentialLine,
+        dateLabel: E.displayDate(state.completedOn),
+        average: E.averageScore(items, state.quizzes),
+        number: state.certificateNumber,
+        scores: E.chapterScores(items, state.quizzes)
+      };
+      pane.innerHTML =
+        "<label class=\"step-label\" for=\"step-learner\">Your name</label>" +
+        "<input id=\"step-learner\" value=\"" + E.esc(state.name) + "\">" +
+        E.certificateHtml(record) +
+        "<p class=\"step-actions\"><button type=\"button\" class=\"button\" id=\"step-print-cert\">Print</button>" +
+        "<button type=\"button\" class=\"button secondary\" id=\"step-download-cert\">Download PDF</button></p>";
+      speak(copy.certificate);
+      document.getElementById("step-learner").addEventListener("input", function (event) {
+        state.name = event.target.value;
+        save();
+        var shown = document.querySelector(".cert-name");
+        if (shown) shown.textContent = event.target.value;
+      });
+      document.getElementById("step-print-cert").addEventListener("click", function () {
+        document.body.classList.add("step-printing");
+        window.print();
+        window.setTimeout(function () { document.body.classList.remove("step-printing"); }, 500);
+      });
+      document.getElementById("step-download-cert").addEventListener("click", function () {
+        var lines = [
+          "Certificate of Completion",
+          record.completionLine,
+          record.name,
+          record.title + " " + record.code,
+          record.level,
+          record.dateLabel,
+          "Average quiz score " + record.average + "%",
+          record.number,
+          record.credentialLine
+        ];
+        var blob = new Blob([E.pdfBytes(lines)], { type: "application/pdf" });
+        var url = URL.createObjectURL(blob);
+        var link = document.createElement("a");
+        link.href = url;
+        link.download = course.id + "-completion.pdf";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+      });
+      document.getElementById("step-primary").hidden = true;
+      return;
+    }
+    pane.innerHTML = "<h2>" + E.esc(copy.courseWalked) + "</h2><p>" + E.esc(copy.quizWait) + "</p>";
+    speak(copy.quizWait);
+    document.getElementById("step-primary").hidden = true;
+  }
+
+  function showCelebrate(item) {
+    mode = "celebrate";
+    var lastInUnit = true;
+    items.forEach(function (other) {
+      if (other.unitIndex === item.unitIndex && other.n > item.n) lastInUnit = false;
+    });
+    var message = lastInUnit ? copy.unitDone : copy.chapterDone;
+    document.getElementById("step-pane").innerHTML = "<h2>" + E.esc(message) + "</h2>";
+    speak(message);
+    var primary = document.getElementById("step-primary");
+    primary.hidden = false;
+    primary.disabled = false;
+    primary.textContent = copy.continue;
+    paintProgress();
+    paintOutline();
+  }
+
+  function canComplete(item) {
+    var assessment = item.assessment;
+    if (!assessment || assessment.status !== "live") return true;
+    if (assessment.kind === "assignment") return E.assignmentReady(state.answers[assessment.id], assessment.minChars);
+    if (assessment.kind === "quiz") return !!(state.quizzes[assessment.id] && state.quizzes[assessment.id].passed);
+    return true;
+  }
+
+  function showStep(index) {
+    var item = items[index];
+    if (!item) return;
+    var set = E.doneSet(state.done);
+    if (!E.isOpen(set, index) && !set[index]) return;
+    mode = "step";
+    openIndex = index;
+    state.place = index;
+    var freshChapter = !state.seenChapters[item.chapterTitle];
+    state.seenChapters[item.chapterTitle] = true;
+    state.welcomed = true;
+    save();
+    closeOutline();
+    setHash("#step-" + index);
+    if (!quizPick || quizPick.n !== index) quizPick = { n: index, index: 0, picks: [], feedback: "", finished: false };
+    var chapterCount = item.chapterSize;
+    var label = fill(copy.stepOf, {
+      n: item.activityIndex + 1,
+      m: chapterCount,
+      chapter: E.chapterLabel(item.chapterTitle)
+    });
+    document.getElementById("step-pane").innerHTML =
+      "<p class=\"step-kicker\">" + E.esc(label) + "</p>" +
+      "<p class=\"step-type-label\">" + E.esc(item.type) + "</p>" +
+      "<h2>" + E.esc(item.title) + "</h2>" +
+      renderBody(item);
+    bindBody(item);
+    var primary = document.getElementById("step-primary");
+    var back = document.getElementById("step-back");
+    primary.hidden = false;
+    primary.textContent = copy.complete;
+    primary.disabled = !canComplete(item);
+    if (back) back.hidden = false;
+    guideFor(item, freshChapter);
+    paintProgress();
+    paintOutline();
+    var current = root.querySelector("[data-step=\"" + index + "\"]");
+    if (current) current.setAttribute("aria-current", "step");
+  }
+
+  function completeCurrent() {
+    var item = items[openIndex];
+    if (!item || !canComplete(item)) return;
+    if (state.done.indexOf(item.n) === -1) state.done.push(item.n);
+    var next = item.n + 1;
+    state.place = next < items.length ? next : item.n;
+    save();
+    var endOfChapter = item.activityIndex + 1 === item.chapterSize;
+    paintProgress();
+    paintOutline();
+    if (next >= items.length) {
+      showFinish();
+      return;
+    }
+    if (endOfChapter) {
+      showCelebrate(item);
+      return;
+    }
+    showStep(next);
+  }
+
+  function bind() {
+    var slot = document.getElementById("step-guide-avatar");
+    if (slot && !slot.firstChild) slot.innerHTML = avatar();
+    var dismiss = document.getElementById("step-guide-dismiss");
+    if (dismiss) {
+      dismiss.textContent = state.guideClosed ? copy.showGuide : copy.dismiss;
+      dismiss.addEventListener("click", function () {
+        state.guideClosed = !state.guideClosed;
+        save();
+        dismiss.textContent = state.guideClosed ? copy.showGuide : copy.dismiss;
+        if (mode === "step") showStep(openIndex);
+        else showHome();
+      });
+    }
+    root.querySelectorAll("[data-step]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        if (button.disabled) return;
+        showStep(Number(button.getAttribute("data-step")));
+      });
+    });
+    var toggle = document.getElementById("step-outline-toggle");
+    if (toggle) {
+      toggle.textContent = copy.outline;
+      toggle.addEventListener("click", function () {
+        var open = root.classList.toggle("is-outline");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        toggle.textContent = open ? copy.closeOutline : copy.outline;
+      });
+    }
+    var closeOutlineBtn = document.getElementById("step-outline-close");
+    if (closeOutlineBtn) closeOutlineBtn.addEventListener("click", closeOutline);
+    document.getElementById("step-primary").addEventListener("click", function () {
+      if (mode === "home") {
+        var set = E.doneSet(state.done);
+        var current = E.currentIndex(set, items.length);
+        showStep(current < 0 ? 0 : current);
+        return;
+      }
+      if (mode === "celebrate") {
+        var next = openIndex + 1;
+        if (next < items.length) showStep(next);
+        else showFinish();
+        return;
+      }
+      if (mode === "step") completeCurrent();
+    });
+    var back = document.getElementById("step-back");
+    if (back) {
+      back.textContent = copy.back;
+      back.addEventListener("click", function () {
+        if (openIndex > 0) showStep(openIndex - 1);
+        else showHome();
+      });
+    }
+  }
+
+  function start(data, guidePack) {
+    course = data;
+    items = E.flatten(course);
+    copy = guidePack.en || guidePack;
+    state = E.courseState(E.readStore(), course.id);
+    try { localStorage.setItem(cacheKey, JSON.stringify(course)); } catch (err) {}
+    bind();
+    paintOutline();
+    var hash = location.hash.match(/^#step-(\d+)$/);
+    if (hash) {
+      var n = Number(hash[1]);
+      var set = E.doneSet(state.done);
+      if (E.isOpen(set, n) || set[n]) showStep(n);
+      else showHome();
+    } else showHome();
+    document.documentElement.setAttribute("data-step-ready", "1");
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/minister-studies/sw.js").catch(function () {});
+    }
+  }
+
+  function fromCache() {
+    try { return JSON.parse(localStorage.getItem(cacheKey)); } catch (err) { return null; }
+  }
+
+  Promise.all([
+    fetch(root.getAttribute("data-src"), { cache: "force-cache" }).then(function (response) { return response.json(); }),
+    fetch(root.getAttribute("data-guide"), { cache: "force-cache" }).then(function (response) { return response.json(); })
+  ]).then(function (pair) {
+    start(pair[0], pair[1]);
+  }).catch(function () {
+    var cached = fromCache();
+    if (cached) start(cached, { en: {} });
+    else document.documentElement.setAttribute("data-step-ready", "1");
+  });
+})();

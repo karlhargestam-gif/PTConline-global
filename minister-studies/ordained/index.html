@@ -43,6 +43,12 @@
 })();
 </script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
+<script>
+(function () {
+  var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{2})/);
+  if (match && match[1].toUpperCase() === "US") document.documentElement.setAttribute("data-ms-region", "US");
+})();
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
@@ -117,7 +123,6 @@
 <h1 data-ms="orMark">Launch into the Deep</h1>
 <p data-ms="orSum">Designed for experienced church leaders, the Ordained Study Series dives deeper into issues concerning ministerial leadership and ethics.</p>
 <p class="ms-us">On pcg.org this is Level 3, the highest credential. Ordained ministers are commissioned with the support and authority of the Pentecostal Church of God. Full-time vocational service is not required. The published monthly fee is $30.</p>
-<p data-ms="freeLine">Study on this site is free.</p>
 </header>
 <section class="ms-panel">
 <h2 data-ms="coursesHeading">Courses</h2>

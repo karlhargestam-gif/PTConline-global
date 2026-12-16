@@ -43,6 +43,12 @@
 })();
 </script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
+<script>
+(function () {
+  var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{2})/);
+  if (match && match[1].toUpperCase() === "US") document.documentElement.setAttribute("data-ms-region", "US");
+})();
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
@@ -117,7 +123,6 @@
 <h1 data-ms="exMark">Locate the Target</h1>
 <p data-ms="exSum">Exhorter studies help learners engage in a process of discovering their callings, engaging their spiritual gifts, and understanding the narrative of Scripture.</p>
 <p class="ms-us">On pcg.org this is Level 1. Ministers, whether in full-time vocational ministry or not, serve the local church while exploring their gifts and calling. After one year and continued study, an exhorter may apply for promotion. The published monthly fee is $30.</p>
-<p data-ms="freeLine">Study on this site is free.</p>
 </header>
 <section class="ms-panel">
 <h2 data-ms="coursesHeading">Courses</h2>

@@ -167,6 +167,7 @@ def study_routes():
 
 
 def render(site):
+    _publish_step_files(site)
     strings = {
         "title": SERIES,
         "steps": [label for _key, label in STEPS],
@@ -259,6 +260,12 @@ def _head(site, title, description, canonical_path):
 }})();
 </script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
+<script>
+(function () {{
+  var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{{2}})/);
+  if (match && match[1].toUpperCase() === "US") document.documentElement.setAttribute("data-ms-region", "US");
+}})();
+</script>
 </head>
 """
 
@@ -291,7 +298,15 @@ def _national():
 
 def _shell(site, title, description, canonical_path, body):
     route = canonical_path.strip("/")
-    page = _head(site, title, description, canonical_path) + f"""<body>
+    head = _head(site, title, description, canonical_path)
+    if "data-step-player" in body:
+        head = head.replace(
+            '<link rel="stylesheet" href="/assets/css/minister-studies.css">',
+            '<link rel="stylesheet" href="/assets/css/minister-studies.css">\n'
+            '<link rel="stylesheet" href="/assets/css/step-player.css">',
+            1,
+        )
+    page = head + f"""<body>
 <a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
 {site.official_bar("en")}
 {site.banner("en", route)}
@@ -351,7 +366,7 @@ def _landing(site):
 <header class="masthead">
 <p class="ms-kicker">Pentecostal Church of God</p>
 <h1 data-ms="series">PCG Minister's Study Series on PTC</h1>
-<p data-ms="intro">Flexible studies according to your own unique schedule. Free, self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
+<p data-ms="intro">Flexible studies according to your own unique schedule. Self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
 <p><a class="ms-go" data-ms="start" href="#start-here">Start here</a></p>
 </header>
 <section id="start-here" class="ms-panel">
@@ -375,7 +390,7 @@ def _landing(site):
 </section>
 {_national()}
 """
-    description = "Free self-guided study for Exhorter, Licensed, and Ordained credentials with the Pentecostal Church of God."
+    description = "Self-guided study for Exhorter, Licensed, and Ordained credentials with the Pentecostal Church of God."
     return _shell(site, SERIES, description, "minister-studies/", body)
 
 
@@ -387,7 +402,6 @@ def _level_page(site, level):
 <h1>{esc(level["mark"])}</h1>
 <p>{esc(level["summary"])}</p>
 <p>{esc(level["public_note"])}</p>
-<p>Study on this site is free.</p>
 </header>
 <section class="ms-panel">
 <h2>Courses</h2>
@@ -412,10 +426,6 @@ def _level_page(site, level):
         f'<p class="ms-us">{esc(level["public_note"])}</p>',
         1,
     ).replace(
-        "<p>Study on this site is free.</p>",
-        '<p data-ms="freeLine">Study on this site is free.</p>',
-        1,
-    ).replace(
         "<h2>Courses</h2>",
         '<h2 data-ms="coursesHeading">Courses</h2>',
         1,
@@ -432,7 +442,127 @@ def _next_course(level, index):
     return "/" + level_path(level["id"]), level["name"]
 
 
+def _us_gate():
+    return (
+        '<p class="ms-us-gate">In the United States, this course is taken on the Pentecostal Church of God site.</p>'
+        f'<p class="ms-us-gate"><a class="button" href="{SOURCE_STUDIES}">Minister\'s studies on pcg.org</a></p>'
+    )
+
+
+def _load_step_course(course_id):
+    path = os.path.join(os.path.dirname(__file__), "data", "step-courses", course_id + ".json")
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as handle:
+        data = json.load(handle)
+    data.pop("samples", None)
+    return data
+
+
+def _step_outline(course):
+    index = 0
+    units = []
+    for unit in course.get("units") or []:
+        chapters = []
+        for chapter in unit.get("chapters") or []:
+            buttons = []
+            for activity in chapter.get("activities") or []:
+                disabled = "" if index == 0 else " disabled"
+                buttons.append(
+                    f'<li><button type="button" data-step="{index}"{disabled}>'
+                    f'<span class="step-type">{esc(activity.get("type") or "")}</span>'
+                    f'<span class="step-name">{esc(activity.get("title") or "")}</span>'
+                    f'<span class="step-state"></span></button></li>'
+                )
+                index += 1
+            chapters.append(f'<li><h3>{esc(chapter.get("title") or "")}</h3><ol>{"".join(buttons)}</ol></li>')
+        units.append(f'<li><h2>{esc(unit.get("title") or "")}</h2><ol>{"".join(chapters)}</ol></li>')
+    return '<ol class="step-units">' + "".join(units) + "</ol>"
+
+
+def _publish_step_files(site):
+    base = os.path.join(os.path.dirname(__file__), "data")
+    for name in ("step-courses/nearer-to-god.json", "step-guide.json"):
+        with open(os.path.join(base, name), encoding="utf-8") as handle:
+            payload = json.load(handle)
+        payload.pop("samples", None)
+        site.emit("assets/data/" + name, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+
+
+def _step_course_page(site, level, course_id, title, textbook, step):
+    row = CATALOG.get(course_id) or {}
+    book = ""
+    if textbook or row.get("book"):
+        book = "<p>This course uses a published textbook. The book text is not on this page.</p>"
+    desc = ""
+    if row.get("description"):
+        desc = f'<p class="ms-desc" data-cat-desc="{esc(course_id)}">{esc(row["description"])}</p>'
+    book_line = ""
+    if row.get("book"):
+        author = f', <span class="ms-book-author">{esc(row["author"])}</span>' if row.get("author") else ""
+        book_line = (
+            '<p class="ms-book"><span data-ms="requiredBook">Required book</span>: '
+            f'<span class="ms-book-title">{esc(row["book"])}</span>{author}</p>'
+        )
+    body = f"""
+<header class="masthead">
+{_crumbs([("/" + level_path(level["id"]), level["name"])])}
+<p class="ms-kicker">{esc(level["mark"])}</p>
+<h1>{esc(title)}</h1>
+<p>{esc(level["summary"])}</p>
+{book}
+</header>
+<div class="ms-body">
+{desc}
+{book_line}
+<p>Completion rules. {esc(step.get("rule") or "Complete all units.")}</p>
+{_us_gate()}
+</div>
+<div class="step-layout" data-step-player data-course="{esc(course_id)}" data-src="/assets/data/step-courses/{esc(course_id)}.json" data-guide="/assets/data/step-guide.json">
+<div class="step-top">
+<p class="step-brand"><img class="step-mark" src="/assets/brand/pcg-icon-white.png" width="25" height="25" alt=""><img class="step-word" src="/assets/brand/pcg-wordmark-white.png" width="57" height="20" alt="Pentecostal Church of God"><span>Pentecostal Theological Consortium</span></p>
+<div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
+<p class="step-progress-label"><span data-progress-label>0%</span> <span data-step-count></span></p>
+<div class="step-guide"><div id="step-guide-avatar"></div><p class="step-guide-line" id="step-guide-line" aria-live="polite"></p><button type="button" class="step-guide-dismiss" id="step-guide-dismiss">Dismiss</button></div>
+</div>
+<div class="step-body-grid">
+<aside class="step-side" id="step-outline"><p><button type="button" class="step-outline-close" id="step-outline-close">Close outline</button></p>{_step_outline(step)}</aside>
+<div class="step-main">
+<p><button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false">Outline</button></p>
+<div class="step-pane" id="step-pane"></div>
+<div class="step-footer"><button type="button" class="button secondary" id="step-back" hidden>Back</button><button type="button" class="button" id="step-primary">Continue where you left off</button></div>
+</div>
+</div>
+</div>
+<script src="/assets/js/step-engine.js"></script>
+<script src="/assets/js/step-player.js"></script>
+"""
+    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    body = body.replace(
+        f'<p class="ms-kicker">{esc(level["mark"])}</p>',
+        f'<p class="ms-kicker" data-ms="{prefix}Mark">{esc(level["mark"])}</p>',
+        1,
+    ).replace(
+        f"<h1>{esc(title)}</h1>",
+        f'<h1 data-ms-course="{esc(course_id)}">{esc(title)}</h1>',
+        1,
+    ).replace(
+        f"<p>{esc(level['summary'])}</p>",
+        f'<p data-ms="{prefix}Sum">{esc(level["summary"])}</p>',
+        1,
+    ).replace(
+        "<p>This course uses a published textbook. The book text is not on this page.</p>",
+        '<p data-ms="textbook">This course uses a published textbook. The book text is not on this page.</p>',
+        1,
+    )
+    body += _national()
+    return _shell(site, f"{title} | {SERIES}", level["summary"], course_path(level["id"], course_id), body)
+
+
 def _course_page(site, level, index, course_id, title, status, textbook):
+    step = _load_step_course(course_id)
+    if step:
+        return _step_course_page(site, level, course_id, title, textbook, step)
     outline, lessons = _outline(course_id)
     book = ""
     if textbook or (CATALOG.get(course_id) or {}).get("book"):
@@ -482,9 +612,11 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 <h1>{esc(title)}</h1>
 <p>{esc(level["summary"])}</p>
 {book}
-<p>Study on this site is free.</p>
 </header>
+<div class="ms-body">
 {outline}
+{_us_gate()}
+</div>
 {player}
 <script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
 """
@@ -504,10 +636,6 @@ def _course_page(site, level, index, course_id, title, status, textbook):
     ).replace(
         "<p>This course uses a published textbook. The book text is not on this page.</p>",
         '<p data-ms="textbook">This course uses a published textbook. The book text is not on this page.</p>',
-        1,
-    ).replace(
-        "<p>Study on this site is free.</p>",
-        '<p data-ms="freeLine">Study on this site is free.</p>',
         1,
     )
     body += _national()

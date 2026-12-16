@@ -1,3 +1,23 @@
+.ms-body {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0 var(--gutter) 1rem;
+}
+
+.ms-us-gate {
+  display: none;
+}
+
+html[data-ms-region="US"] .ms-us-gate {
+  display: block;
+}
+
+html[data-ms-region="US"] #lesson,
+html[data-ms-region="US"] #sandbox-app {
+  display: none !important;
+}
+
 header.masthead {
   box-sizing: border-box;
   margin: 0 auto;

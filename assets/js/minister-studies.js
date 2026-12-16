@@ -362,11 +362,19 @@
     .then(function (packs) {
       var lang = requested && packs[requested] ? requested : "";
       if (lang) apply(packs[lang], lang);
+      if (document.documentElement.getAttribute("data-ms-region") === "US" || document.querySelector("[data-step-player]")) {
+        markReady();
+        return;
+      }
       startPlayer(lang ? packs[lang] : null, lang);
       mountGuide(lang || "en");
       loadCatalog(lang || "en");
     })
     .catch(function () {
+      if (document.documentElement.getAttribute("data-ms-region") === "US" || document.querySelector("[data-step-player]")) {
+        markReady();
+        return;
+      }
       startPlayer(null, "");
       mountGuide("en");
       loadCatalog("en");

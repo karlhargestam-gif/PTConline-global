@@ -43,6 +43,12 @@
 })();
 </script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
+<script>
+(function () {
+  var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{2})/);
+  if (match && match[1].toUpperCase() === "US") document.documentElement.setAttribute("data-ms-region", "US");
+})();
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
@@ -117,9 +123,11 @@
 <h1 data-ms-course="this-we-believe">This We Believe</h1>
 <p data-ms="exSum">Exhorter studies help learners engage in a process of discovering their callings, engaging their spiritual gifts, and understanding the narrative of Scripture.</p>
 <p data-ms="textbook">This course uses a published textbook. The book text is not on this page.</p>
-<p data-ms="freeLine">Study on this site is free.</p>
 </header>
+<div class="ms-body">
 <p class="ms-book"><span data-ms="requiredBook">Required book</span>: <span class="ms-book-title">This We Believe</span></p>
+<p class="ms-us-gate">In the United States, this course is taken on the Pentecostal Church of God site.</p><p class="ms-us-gate"><a class="button" href="https://www.pcg.org/multiply/minister-studies">Minister's studies on pcg.org</a></p>
+</div>
 
 <section class="ms-panel" id="lesson" aria-labelledby="lesson-title">
 

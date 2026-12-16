@@ -43,6 +43,12 @@
 })();
 </script>
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
+<script>
+(function () {
+  var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{2})/);
+  if (match && match[1].toUpperCase() === "US") document.documentElement.setAttribute("data-ms-region", "US");
+})();
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
@@ -117,7 +123,6 @@
 <h1 data-ms="liMark">Lock Eyes with Mission</h1>
 <p data-ms="liSum">The Licensed Study Series is intended for those who have identified their spiritual gifts and have recognized a call to vocational ministry.</p>
 <p class="ms-us">On pcg.org this is Level 2. Licensed ministers pursue vocational ministry and may apply for promotion after two years and continued study. The published monthly fee is $30.</p>
-<p data-ms="freeLine">Study on this site is free.</p>
 </header>
 <section class="ms-panel">
 <h2 data-ms="coursesHeading">Courses</h2>

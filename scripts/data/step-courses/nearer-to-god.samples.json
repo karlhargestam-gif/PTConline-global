@@ -1,0 +1,53 @@
+{
+  "status": "sample",
+  "note": "Build check only. Not shown on the course.",
+  "assignment": {
+    "minChars": 40,
+    "prompt": "Build-check sample prompt. Not shown to learners."
+  },
+  "quiz": {
+    "passMark": 80,
+    "questions": [
+      {
+        "id": "s1",
+        "kind": "true-false",
+        "text": "Build-check sample 1. Not a course question.",
+        "choices": ["True", "False"],
+        "answer": 0,
+        "explain": "Build-check sample note."
+      },
+      {
+        "id": "s2",
+        "kind": "multiple-choice",
+        "text": "Build-check sample 2. Not a course question.",
+        "choices": ["Sample A", "Sample B", "Sample C"],
+        "answer": 1,
+        "explain": "Build-check sample note."
+      },
+      {
+        "id": "s3",
+        "kind": "multiple-choice",
+        "text": "Build-check sample 3. Not a course question.",
+        "choices": ["Sample A", "Sample B", "Sample C"],
+        "answer": 2,
+        "explain": "Build-check sample note."
+      },
+      {
+        "id": "s4",
+        "kind": "true-false",
+        "text": "Build-check sample 4. Not a course question.",
+        "choices": ["True", "False"],
+        "answer": 1,
+        "explain": "Build-check sample note."
+      },
+      {
+        "id": "s5",
+        "kind": "multiple-choice",
+        "text": "Build-check sample 5. Not a course question.",
+        "choices": ["Sample A", "Sample B", "Sample C"],
+        "answer": 0,
+        "explain": "Build-check sample note."
+      }
+    ]
+  }
+}
