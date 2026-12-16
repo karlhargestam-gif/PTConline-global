@@ -544,16 +544,15 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 <div class="step-stage" id="step-stage" hidden>
 <header class="step-bar">
 <button type="button" id="step-exit">Exit</button>
+<button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false"><svg class="step-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Outline</span></button>
 <strong>{esc(title)}</strong>
-<span data-progress-label>0%</span>
-<span data-step-count></span>
+<span class="step-countline"><span data-progress-label>0%</span><span data-step-count>0/59</span></span>
 <div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
 </header>
 <div class="step-workspace">
 <aside class="step-side" id="step-outline"><p><button type="button" class="step-outline-close" id="step-outline-close">Close outline</button></p>{_step_outline(step)}</aside>
 <div class="step-main">
 <div class="step-read">
-<p class="step-phone-tools"><button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false">Outline</button></p>
 <div class="guide-row guide-compact">
 <div class="step-avatar"></div>
 <div class="speech"><p class="step-guide-line" aria-live="polite"></p></div>

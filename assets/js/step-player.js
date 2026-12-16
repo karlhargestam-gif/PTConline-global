@@ -106,7 +106,7 @@
     root.querySelectorAll(".step-progress-bar").forEach(function (bar) { bar.style.width = pct + "%"; });
     root.querySelectorAll("[data-progress-label]").forEach(function (label) { label.textContent = pct + "%"; });
     root.querySelectorAll("[data-step-count]").forEach(function (count) {
-      count.textContent = fill(copy.courseCount, { done: done, total: total });
+      count.textContent = done + "/" + total;
     });
     root.querySelectorAll(".step-progress").forEach(function (meter) {
       meter.setAttribute("aria-valuenow", String(pct));
@@ -145,7 +145,8 @@
     var toggle = document.getElementById("step-outline-toggle");
     if (toggle) {
       toggle.setAttribute("aria-expanded", "false");
-      toggle.textContent = copy.outline || "Outline";
+      var label = toggle.querySelector("span");
+      if (label) label.textContent = copy.outline || "Outline";
     }
   }
 
@@ -172,9 +173,12 @@
     );
   }
 
-  function renderReading(body) {
-    var html = "<p class=\"step-book\">" + E.esc(body.bookLine || "") + "</p>";
-    html += "<p class=\"step-note\">" + E.esc(copy.bookNote) + "</p>";
+  function renderReading(item) {
+    var body = item.body || {};
+    var raw = item.chapterTitle || "";
+    var number = (raw.match(/^Chapter\s+\d+/i) || [""])[0].replace(/^chapter/i, "Chapter");
+    var name = raw.replace(/^Chapter\s+\d+\s*[-–—]\s*/i, "");
+    var html = "<p class=\"read-card\"><svg class=\"step-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 4h8a3 3 0 0 1 3 3v13H9a3 3 0 0 0-3 3z\"/></svg><span>Read: " + E.esc(number) + ", \"" + E.esc(name) + "\" — Nearer to God by Dr. Wayman Ming Jr. (Chosen)</span></p>";
     (body.scripture || []).forEach(function (row) {
       html += "<blockquote class=\"step-scripture\"><p>" + E.esc(row.text) + "</p><p>" + E.esc(row.translation) + ". " + E.esc(row.ref) + ".</p></blockquote>";
     });
@@ -200,7 +204,7 @@
 
   function renderBody(item) {
     var body = item.body || { kind: "coming" };
-    if (body.kind === "reading") return renderReading(body);
+    if (body.kind === "reading") return renderReading(item);
     if (body.kind === "video") return renderVideo(body);
     if (body.kind === "article") return renderArticle(body);
     if (body.kind === "link") return renderLink(body);
@@ -525,7 +529,8 @@
         var stage = document.getElementById("step-stage");
         var open = stage ? stage.classList.toggle("is-outline") : false;
         toggle.setAttribute("aria-expanded", open ? "true" : "false");
-        toggle.textContent = open ? (copy.closeOutline || "Close outline") : (copy.outline || "Outline");
+        var label = toggle.querySelector("span");
+        if (label) label.textContent = open ? (copy.closeOutline || "Close outline") : (copy.outline || "Outline");
       });
     }
     var start = document.getElementById("step-start");

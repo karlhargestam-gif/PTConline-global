@@ -209,16 +209,23 @@
       .replace(/"/g, "&quot;");
   }
 
+  function scoreCell(row) {
+    if (!row) return "<td></td>";
+    var value = row.score == null ? "—" : row.score + "%";
+    return "<td><span>" + esc(row.chapter) + "</span> " + esc(value) + "</td>";
+  }
+
   function certificateHtml(record) {
-    var scores = (record.scores || []).map(function (row) {
-      var value = row.score == null ? "—" : row.score + "%";
-      return "<li>" + esc(row.chapter) + " · " + esc(row.title) + " · " + esc(value) + "</li>";
-    }).join("");
+    var scores = record.scores || [];
+    var rows = "";
+    var i;
+    for (i = 0; i < scores.length; i += 2) {
+      rows += "<tr>" + scoreCell(scores[i]) + scoreCell(scores[i + 1]) + "</tr>";
+    }
     return (
       '<article class="cert" id="step-record">' +
       '<header class="cert-brand">' +
-      '<img class="step-mark" src="/assets/brand/pcg-icon-white.png" width="25" height="25" alt="">' +
-      '<img class="step-word" src="/assets/brand/pcg-wordmark-white.png" width="57" height="20" alt="Pentecostal Church of God">' +
+      '<img class="cert-flame" src="/assets/pcg-flame.png" width="72" height="72" alt="">' +
       "<p>Pentecostal Theological Consortium</p>" +
       "</header>" +
       "<h2>Certificate of Completion</h2>" +
@@ -231,7 +238,7 @@
       "<p>Date · " + esc(record.dateLabel) + "</p>" +
       "<p>Average quiz score · " + esc(String(record.average)) + "%</p>" +
       "<p>Certificate number · " + esc(record.number) + "</p>" +
-      "<ul class=\"cert-scores\">" + scores + "</ul>" +
+      "<table class=\"cert-scores\"><tbody>" + rows + "</tbody></table>" +
       "<p class=\"cert-sign\">Pentecostal Theological Consortium</p>" +
       "<p class=\"cert-note\">" + esc(record.credentialLine) + "</p>" +
       "</article>"
