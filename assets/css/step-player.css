@@ -513,18 +513,26 @@ body.step-course .footer-langs {
   text-align: center;
 }
 
-.cert-brand {
+.cert-logos {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin-bottom: 12px;
+  justify-content: space-evenly;
+  gap: 16px;
+  width: 100%;
+  margin: 0 auto 8px;
 }
 
-.cert-flame {
-  width: calc(72px * 0.8);
-  height: calc(72px * 0.8);
-  display: block;
+.cert-logos img {
+  height: 42px;
+  width: auto;
+  max-width: 23%;
+  object-fit: contain;
+}
+
+.cert-logos.is-single img {
+  height: auto;
+  width: 36%;
+  max-width: 36%;
 }
 
 .cert h2 {

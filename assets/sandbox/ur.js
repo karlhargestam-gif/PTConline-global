@@ -12,6 +12,7 @@
     videosInEnglish: "ویڈیوز انگریزی میں ہیں۔",
     partnership: "PCG Global Missions کی Mission One Eleven کے ساتھ شراکت",
     partnershipSub: "PCG Global Missions کی Mission One Eleven کے ساتھ شراکت کے ذریعے پیش کیا گیا۔",
+    oneChanceLine: "PCG Global Missions کے One Chance اقدام کے تحت، Mission One Eleven کے ساتھ شراکت میں پیش کیا گیا۔",
     pageLead: "6 ہفتوں کا علمِ مشن، اپنی رفتار پر۔ آپ کی جگہ اسی آلے پر رہتی ہے۔",
     courseTitle: "غیر رسیدہ قوموں کا علمِ مشن",
     paceKicker: "اپنی رفتار پر",

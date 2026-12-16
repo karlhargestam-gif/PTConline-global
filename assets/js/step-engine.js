@@ -215,18 +215,27 @@
     return "<td><span>" + esc(row.chapter) + "</span> " + esc(value) + "</td>";
   }
 
+  function markImg(id) {
+    var mark = window.PTC_CERT_MARKS && window.PTC_CERT_MARKS[id];
+    if (!mark) return "";
+    return '<img src="' + mark.uri + '" alt="' + esc(mark.name) + '">';
+  }
+
   function certificateHtml(record) {
     var scores = record.scores || [];
     var rows = "";
     var i;
+    var partners = record.partners || [];
+    var ids = partners.length
+      ? ["pcg-global-missions", "ptc", "one-chance"].concat(partners.map(function (partner) { return partner.logo; }))
+      : ["ptc"];
     for (i = 0; i < scores.length; i += 2) {
       rows += "<tr>" + scoreCell(scores[i]) + scoreCell(scores[i + 1]) + "</tr>";
     }
     return (
       '<article class="cert" id="step-record">' +
-      '<header class="cert-brand">' +
-      '<img class="cert-flame" src="/assets/pcg-flame.png" width="72" height="72" alt="">' +
-      "<p>Pentecostal Theological Consortium</p>" +
+      '<header class="cert-logos' + (ids.length === 1 ? " is-single" : "") + '">' +
+      ids.map(markImg).join("") +
       "</header>" +
       "<h2>Certificate of Completion</h2>" +
       "<p class=\"cert-series\">" + esc(record.completionLine) + "</p>" +
@@ -249,35 +258,98 @@
     return String(value || "").replace(/\\/g, "\\\\").replace(/\(/g, "\\(").replace(/\)/g, "\\)");
   }
 
-  function pdfBytes(lines) {
-    var commands = ["BT", "/F1 18 Tf", "72 520 Td"];
+  function pdfBytes(lines, image) {
+    var encoder = new TextEncoder();
+    var chunks = [];
+    var length = 0;
+    function push(part) {
+      if (typeof part === "string") part = encoder.encode(part);
+      chunks.push(part);
+      length += part.length;
+    }
+    function join() {
+      var out = new Uint8Array(length);
+      var offset = 0;
+      chunks.forEach(function (part) {
+        out.set(part, offset);
+        offset += part.length;
+      });
+      return out;
+    }
+    var commands = [];
+    if (image && image.bytes && image.width && image.height) {
+      var maxW = image.single ? 792 * 0.36 : 792 * 0.86;
+      var scale = maxW / image.width;
+      var drawW = image.width * scale;
+      var drawH = image.height * scale;
+      if (drawH > 78) {
+        scale = 78 / image.height;
+        drawW = image.width * scale;
+        drawH = image.height * scale;
+      }
+      var x = (792 - drawW) / 2;
+      commands.push(
+        "q",
+        drawW.toFixed(2) + " 0 0 " + drawH.toFixed(2) + " " + x.toFixed(2) + " 500 cm",
+        "/Im1 Do",
+        "Q"
+      );
+    }
+    commands.push("BT", "/F1 16 Tf", "64 470 Td");
     (lines || []).forEach(function (line, index) {
-      if (index) commands.push("0 -22 Td");
+      if (index) commands.push("0 -20 Td");
       commands.push("(" + pdfEscape(line) + ") Tj");
     });
     commands.push("ET");
-    var stream = commands.join("\n");
+    var stream = encoder.encode(commands.join("\n"));
     var objects = [];
     function add(body) { objects.push(body); return objects.length; }
-    add("<< /Type /Catalog /Pages 2 0 R >>");
-    add("<< /Type /Pages /Count 1 /Kids [3 0 R] >>");
-    add("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>");
-    add("<< /Length " + stream.length + " >>\nstream\n" + stream + "\nendstream");
-    add("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>");
-    var body = "%PDF-1.4\n";
+    add(encoder.encode("<< /Type /Catalog /Pages 2 0 R >>"));
+    add(encoder.encode("<< /Type /Pages /Count 1 /Kids [3 0 R] >>"));
+    var resources = image && image.bytes
+      ? "<< /Font << /F1 5 0 R >> /XObject << /Im1 6 0 R >> >>"
+      : "<< /Font << /F1 5 0 R >> >>";
+    add(encoder.encode("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R /Resources " + resources + " >>"));
+    add((function () {
+      var head = encoder.encode("<< /Length " + stream.length + " >>\nstream\n");
+      var tail = encoder.encode("\nendstream");
+      var all = new Uint8Array(head.length + stream.length + tail.length);
+      all.set(head, 0);
+      all.set(stream, head.length);
+      all.set(tail, head.length + stream.length);
+      return all;
+    })());
+    add(encoder.encode("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"));
+    if (image && image.bytes) {
+      var head = encoder.encode(
+        "<< /Type /XObject /Subtype /Image /Width " + image.width +
+        " /Height " + image.height +
+        " /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length " +
+        image.bytes.length + " >>\nstream\n"
+      );
+      var tail = encoder.encode("\nendstream");
+      var all = new Uint8Array(head.length + image.bytes.length + tail.length);
+      all.set(head, 0);
+      all.set(image.bytes, head.length);
+      all.set(tail, head.length + image.bytes.length);
+      add(all);
+    }
+    push("%PDF-1.4\n");
     var offsets = [0];
     objects.forEach(function (object, index) {
-      offsets.push(body.length);
-      body += (index + 1) + " 0 obj\n" + object + "\nendobj\n";
+      offsets.push(length);
+      push((index + 1) + " 0 obj\n");
+      push(object);
+      push("\nendobj\n");
     });
-    var xref = body.length;
-    body += "xref\n0 " + (objects.length + 1) + "\n";
-    body += "0000000000 65535 f \n";
+    var xref = length;
+    push("xref\n0 " + (objects.length + 1) + "\n");
+    push("0000000000 65535 f \n");
     offsets.slice(1).forEach(function (offset) {
-      body += String(offset).padStart(10, "0") + " 00000 n \n";
+      push(String(offset).padStart(10, "0") + " 00000 n \n");
     });
-    body += "trailer << /Size " + (objects.length + 1) + " /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF";
-    return body;
+    push("trailer << /Size " + (objects.length + 1) + " /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF");
+    return join();
   }
 
   return {

@@ -166,6 +166,23 @@
     window.setTimeout(function () { if (layer.parentNode) layer.parentNode.removeChild(layer); }, 1300);
   }
 
+  function oneChanceLine() {
+    return t().oneChanceLine || "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.";
+  }
+
+  function certLogos() {
+    var ids = ["pcg-global-missions", "ptc", "one-chance"];
+    (window.MOE_COURSE.partners || []).forEach(function (partner) {
+      if (partner.logo) ids.push(partner.logo);
+    });
+    var marks = window.PTC_CERT_MARKS || {};
+    return '<div class="cert-logos">' + ids.map(function (id) {
+      var mark = marks[id];
+      if (!mark) return "";
+      return '<img src="' + mark.uri + '" alt="' + esc(mark.name) + '">';
+    }).join("") + "</div>";
+  }
+
   function lockup() {
     return (
       '<aside class="partner-lockup">' +
@@ -509,6 +526,8 @@
     }
     return tools() +
       '<article class="certificate" id="certificate">' +
+      certLogos() +
+      '<p class="cert-offer">' + esc(oneChanceLine()) + "</p>" +
       lockup() +
       '<p class="kicker">' + esc(t().certificateKicker) + "</p>" +
       "<h2>" + esc(t().certificateTitle) + "</h2>" +
@@ -603,6 +622,8 @@
     if (search && chrome && chrome.search) search.setAttribute("aria-label", chrome.search);
     var lead = document.getElementById("sandbox-lead");
     if (lead) lead.textContent = t().pageLead;
+    var offer = document.getElementById("one-chance-line");
+    if (offer) offer.textContent = oneChanceLine();
     var courseTitle = document.getElementById("course-title");
     if (courseTitle && t().courseTitle) courseTitle.textContent = t().courseTitle;
     var courseKicker = document.getElementById("course-kicker");

@@ -1,5 +1,6 @@
-var CACHE = "ptc-ms-steps-v1";
+var CACHE = "ptc-ms-steps-v2";
 var PRECACHE = [
+  "/assets/js/cert-marks.js",
   "/assets/js/step-engine.js",
   "/assets/js/step-player.js",
   "/assets/css/step-player.css",

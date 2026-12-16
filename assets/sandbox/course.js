@@ -1,6 +1,9 @@
 /* Published Missiology facts from the course file and the class syllabus. */
 window.MOE_COURSE = {
   weeksCount: 6,
+  partners: [
+    { name: "Mission One Eleven", logo: "mission-one-eleven" }
+  ],
   coreBytesLabel: "8.7 MB",
   readMinutes: 60,
   materials: [

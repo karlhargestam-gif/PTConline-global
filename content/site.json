@@ -175,6 +175,11 @@
       "es": "Esta página es el curso a su ritmo. Vea y lea aquí, gratis y sin iniciar sesión.",
       "pt": "Esta página é o curso no seu ritmo. Assista e leia aqui, grátis e sem login."
     },
+    "oneChanceLine": {
+      "en": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+      "es": "Se ofrece bajo la iniciativa One Chance de PCG Global Missions, en colaboración con Mission One Eleven.",
+      "pt": "Oferecido sob a iniciativa One Chance do PCG Global Missions, em parceria com a Mission One Eleven."
+    },
     "cohortHowBefore": {
       "en": "Optional. Canvas is for a live, teacher-led class on Zoom or online. This website is the self-paced course. Create a free Canvas Lite account, choose Student, and enter the join code from ",
       "es": "Opcional. Canvas es para una clase en vivo con un profesor, por Zoom o en línea. Este sitio es el curso a su ritmo. Cree una cuenta gratuita de Canvas Lite, elija Estudiante (Student) e introduzca el código de unión de ",

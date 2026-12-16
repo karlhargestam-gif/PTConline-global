@@ -69,6 +69,13 @@
   text-wrap: balance;
 }
 
+.one-chance-line {
+  max-width: 42rem;
+  margin: 12px 0 0;
+  font-weight: 600;
+  color: #332D26;
+}
+
 .kicker,
 .meta-label {
   margin: 0;

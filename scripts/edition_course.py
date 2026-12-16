@@ -82,4 +82,11 @@ def rows():
         ("The Core, pages 77–88; The Assignment, chapter 15; the workbook, chapters 11–12", "The Core, mga pahina 77–88; The Assignment, kabanata 15; ang workbook, mga kabanata 11–12", "The Core, mga panid 77–88; The Assignment, kapitulo 15; ang workbook, mga kapitulo 11–12", "The Core, trang 77–88; The Assignment, chương 15; sổ bài tập, chương 11–12", "The Core, halaman 77–88; The Assignment, pasal 15; buku kerja, pasal 11–12"),
         ("Each person opens the semester and keeps their own place there.", "Binubuksan ng bawat isa ang semestre at doon itinatago ang sariling lugar.", "Ang matag tawo nag-abli sa semestre ug didto nagtipig sa kaugalingong dapit.", "Mỗi người mở học kỳ và giữ chỗ của mình ở đó.", "Setiap orang membuka semester dan menyimpan tempatnya sendiri di sana."),
         ("Open the semester", "Buksan ang semestre", "Ablihi ang semestre", "Mở học kỳ", "Buka semester"),
+        (
+            "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+            "Iniaalok sa ilalim ng inisyatiba ng One Chance ng PCG Global Missions, sa pakikipagtulungan ng Mission One Eleven.",
+            "Gitanyag ilalom sa inisyatiba nga One Chance sa PCG Global Missions, sa pakigtambayayong sa Mission One Eleven.",
+            "Được dâng trong sáng kiến One Chance của PCG Global Missions, hợp tác với Mission One Eleven.",
+            "Ditawarkan di bawah inisiatif One Chance dari PCG Global Missions, dalam kerja sama dengan Mission One Eleven.",
+        ),
     ]

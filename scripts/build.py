@@ -1515,6 +1515,11 @@ class Site:
         }
         return self.jsonld("course", lang, route, course["title"][lang], course["description"][lang], data)
 
+    def one_chance_line(self, course, lang):
+        if course.get("provider") != "moe":
+            return ""
+        return f'\n  <p class="one-chance-line">{esc(self.ui["oneChanceLine"][lang])}</p>'
+
     def length_text(self, course, lang):
         if course["id"] in LENGTH_OVERRIDE:
             table = LENGTH_OVERRIDE[course["id"]]
@@ -1565,7 +1570,7 @@ class Site:
 <header class="masthead">
   <p class="kicker">{esc(self.provider_name(course["provider"], lang))}</p>
   <h1>{esc(title)}</h1>
-  <p class="lead">{esc(description)}</p>
+  <p class="lead">{esc(description)}</p>{self.one_chance_line(course, lang)}
   <dl class="course-meta">
     <div><dt>{esc(self.ui["provider"][lang])}</dt><dd>{esc(self.provider_name(course["provider"], lang))}</dd></div>
     <div><dt>{esc(self.ui["length"][lang])}</dt><dd>{esc(self.length_text(course, lang))}</dd></div>

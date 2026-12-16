@@ -569,6 +569,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 <input id="step-learner" autocomplete="name">
 <div id="cert-sheet"></div>
 </div>
+<script src="/assets/js/cert-marks.js"></script>
 <script src="/assets/js/step-engine.js"></script>
 <script src="/assets/js/step-player.js"></script>
 """

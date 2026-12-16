@@ -357,7 +357,8 @@
         dateLabel: E.displayDate(state.completedOn),
         average: E.averageScore(items, state.quizzes),
         number: state.certificateNumber,
-        scores: E.chapterScores(items, state.quizzes)
+        scores: E.chapterScores(items, state.quizzes),
+        partners: course.partners || []
       };
       if (sheet) sheet.innerHTML = E.certificateHtml(record);
       if (screen) screen.hidden = false;
@@ -397,15 +398,43 @@
             record.number,
             record.credentialLine
           ];
-          var blob = new Blob([E.pdfBytes(lines)], { type: "application/pdf" });
-          var url = URL.createObjectURL(blob);
-          var link = document.createElement("a");
-          link.href = url;
-          link.download = course.id + "-completion.pdf";
-          document.body.appendChild(link);
-          link.click();
-          link.remove();
-          URL.revokeObjectURL(url);
+          function save(image) {
+            var blob = new Blob([E.pdfBytes(lines, image)], { type: "application/pdf" });
+            var url = URL.createObjectURL(blob);
+            var link = document.createElement("a");
+            link.href = url;
+            link.download = course.id + "-completion.pdf";
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            URL.revokeObjectURL(url);
+          }
+          var box = document.querySelector("#cert-sheet .cert-logos");
+          var imgs = box ? Array.prototype.slice.call(box.querySelectorAll("img")) : [];
+          if (!imgs.length || imgs.some(function (img) { return !img.complete || !img.naturalWidth; })) {
+            save(null);
+            return;
+          }
+          var gap = 28;
+          var height = 140;
+          var widths = imgs.map(function (img) { return Math.round(height * img.naturalWidth / img.naturalHeight); });
+          var total = widths.reduce(function (sum, width) { return sum + width; }, 0) + gap * Math.max(0, imgs.length - 1);
+          var canvas = document.createElement("canvas");
+          canvas.width = total;
+          canvas.height = height;
+          var ctx = canvas.getContext("2d");
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, total, height);
+          var x = 0;
+          imgs.forEach(function (img, index) {
+            ctx.drawImage(img, x, 0, widths[index], height);
+            x += widths[index] + gap;
+          });
+          var data = canvas.toDataURL("image/jpeg", 0.92);
+          var bin = atob(data.split(",")[1]);
+          var bytes = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          save({ bytes: bytes, width: total, height: height, single: box.classList.contains("is-single") });
         });
       }
       return;

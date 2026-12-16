@@ -96,6 +96,23 @@ main:has(#sandbox-app) {
 }
 #sandbox-app .partner-title { margin: 0 0 2px; font-weight: 700; color: #332D26; }
 #sandbox-app .partner-sub { margin: 0; max-width: 68ch; color: #59554F; }
+#sandbox-app .one-chance-line,
+.masthead .one-chance-line,
+.certificate .cert-offer { margin: 8px 0 0; font-weight: 600; color: #332D26; }
+.cert-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 12px;
+  width: 100%;
+  margin: 0 0 12px;
+}
+.cert-logos img {
+  height: 42px;
+  width: auto;
+  max-width: 23%;
+  object-fit: contain;
+}
 .about-preview { margin: 0 0 16px; }
 .about-preview summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
 .rest { margin-top: 8px; }
@@ -414,8 +431,9 @@ main:has(#sandbox-app) {
 }
 @media print {
   @page { size: landscape; margin: 12mm; }
-  .site-banner, .official-bar, .sandbox-tools, .sandbox-nav, .tour-actions, .button, .progress-head, .site-footer, .course-bar, .stepper, .guide-card, .masthead .kicker, .masthead h1, .masthead .lead, .confetti { display: none !important; }
+  .site-banner, .official-bar, .sandbox-tools, .sandbox-nav, .tour-actions, .button, .progress-head, .site-footer, .course-bar, .stepper, .guide-card, .masthead .kicker, .masthead h1, .masthead .lead, .masthead > .one-chance-line, .confetti { display: none !important; }
   main:has(#sandbox-app) { background: #fff; }
   .certificate { width: 100%; box-shadow: none; }
+  .certificate .cert-offer { display: block !important; color: #000; }
   .partner-title, .partner-sub { color: #000; }
 }

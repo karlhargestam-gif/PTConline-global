@@ -12,6 +12,7 @@
     videosInEnglish: "भिडियो अङ्ग्रेजीमा छन्।",
     partnership: "PCG Global Missions को Mission One Eleven सँगको साझेदारी",
     partnershipSub: "यो PCG Global Missions को Mission One Eleven सँगको साझेदारीमार्फत दिइन्छ।",
+    oneChanceLine: "PCG Global Missions को One Chance पहलअन्तर्गत, Mission One Eleven सँगको साझेदारीमा प्रस्तुत।",
     pageLead: "६ हप्ताको मिसियोलोजी, आफ्नै गतिमा। तपाईंको ठाउँ यस उपकरणमा रहन्छ।",
     courseTitle: "नपुगेका जनसमूहको मिसियोलोजी",
     paceKicker: "आफ्नै गतिमा",
