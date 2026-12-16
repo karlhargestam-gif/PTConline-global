@@ -232,6 +232,7 @@
       "<p>Average quiz score · " + esc(String(record.average)) + "%</p>" +
       "<p>Certificate number · " + esc(record.number) + "</p>" +
       "<ul class=\"cert-scores\">" + scores + "</ul>" +
+      "<p class=\"cert-sign\">Pentecostal Theological Consortium</p>" +
       "<p class=\"cert-note\">" + esc(record.credentialLine) + "</p>" +
       "</article>"
     );

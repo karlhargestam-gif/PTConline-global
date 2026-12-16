@@ -2,14 +2,15 @@
    US visitors never reach this mount: the page hides it before paint. */
 (function () {
   var E = window.StepEngine;
-  var root = document.querySelector("[data-step-player]");
-  if (!root || !E) return;
+  var mount = document.querySelector("[data-step-player]");
+  if (!mount || !E) return;
+  var root = document.getElementById("main") || mount;
   if (document.documentElement.getAttribute("data-ms-region") === "US") {
     document.documentElement.setAttribute("data-step-ready", "1");
     return;
   }
 
-  var cacheKey = "ptc-step-cache-" + (root.getAttribute("data-course") || "course");
+  var cacheKey = "ptc-step-cache-" + (mount.getAttribute("data-course") || "course");
   var mode = "home";
   var openIndex = -1;
   var course = null;
@@ -26,7 +27,7 @@
 
   function avatar() {
     return (
-      '<div class="step-avatar" aria-hidden="true"><svg viewBox="0 0 280 340">' +
+      '<svg viewBox="0 0 280 340" aria-hidden="true">' +
       '<circle cx="140" cy="168" r="124" fill="#fff"/>' +
       '<ellipse cx="140" cy="322" rx="86" ry="12" fill="#e7dfd4"/>' +
       '<path d="M78 196c-18 18-22 58-16 92h36l8-64 14 64h40l-16-70 18 70h36c8-36 2-76-18-96-16 22-40 34-62 34s-28-8-40-30z" fill="#fff"/>' +
@@ -44,7 +45,7 @@
       '<ellipse cx="162" cy="122" rx="7" ry="8" fill="#332D26"/>' +
       '<circle cx="122" cy="120" r="2.2" fill="#fff"/><circle cx="164" cy="120" r="2.2" fill="#fff"/>' +
       '<path d="M122 146c10 12 28 12 38 0" fill="none" stroke="#6b3d32" stroke-width="3.5" stroke-linecap="round"/>' +
-      "</svg></div>"
+      "</svg>"
     );
   }
 
@@ -57,9 +58,23 @@
   }
 
   function speak(text) {
-    var line = document.getElementById("step-guide-line");
-    if (!line) return;
-    line.textContent = state.guideClosed ? "" : text;
+    root.querySelectorAll(".step-guide-line").forEach(function (line) {
+      line.textContent = state.guideClosed ? "" : text;
+    });
+  }
+
+  function openStage() {
+    var stage = document.getElementById("step-stage");
+    if (stage) stage.hidden = false;
+    document.body.classList.add("step-open");
+  }
+
+  function closeStage() {
+    var stage = document.getElementById("step-stage");
+    var cert = document.getElementById("cert-screen");
+    if (stage) stage.hidden = true;
+    if (cert) cert.hidden = true;
+    document.body.classList.remove("step-open");
   }
 
   function guideFor(item, freshChapter, extra) {
@@ -88,17 +103,15 @@
     var total = items.length;
     var done = E.countDone(state.done, total);
     var pct = E.percent(done, total);
-    var bar = root.querySelector(".step-progress-bar");
-    var label = root.querySelector("[data-progress-label]");
-    var count = root.querySelector("[data-step-count]");
-    var meter = root.querySelector(".step-progress");
-    if (bar) bar.style.width = pct + "%";
-    if (label) label.textContent = pct + "%";
-    if (count) count.textContent = fill(copy.courseCount, { done: done, total: total });
-    if (meter) {
+    root.querySelectorAll(".step-progress-bar").forEach(function (bar) { bar.style.width = pct + "%"; });
+    root.querySelectorAll("[data-progress-label]").forEach(function (label) { label.textContent = pct + "%"; });
+    root.querySelectorAll("[data-step-count]").forEach(function (count) {
+      count.textContent = fill(copy.courseCount, { done: done, total: total });
+    });
+    root.querySelectorAll(".step-progress").forEach(function (meter) {
       meter.setAttribute("aria-valuenow", String(pct));
       meter.setAttribute("aria-valuetext", pct + "%");
-    }
+    });
   }
 
   function paintOutline() {
@@ -116,7 +129,8 @@
       var mark = button.querySelector(".step-state");
       if (!mark) return;
       var word = name === "done" ? copy.done : name === "current" ? copy.current : copy.locked;
-      mark.innerHTML = (name === "done" ? checkMark() + " " : "") + E.esc(word);
+      var icon = name === "done" ? checkMark() : name === "locked" ? '<svg class="step-lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="11" width="12" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>' : "";
+      mark.innerHTML = icon + '<span class="step-sr">' + E.esc(word) + "</span>";
     });
   }
 
@@ -126,11 +140,12 @@
   }
 
   function closeOutline() {
-    root.classList.remove("is-outline");
+    var stage = document.getElementById("step-stage");
+    if (stage) stage.classList.remove("is-outline");
     var toggle = document.getElementById("step-outline-toggle");
     if (toggle) {
       toggle.setAttribute("aria-expanded", "false");
-      toggle.textContent = copy.outline;
+      toggle.textContent = copy.outline || "Outline";
     }
   }
 
@@ -305,24 +320,25 @@
     mode = "home";
     openIndex = -1;
     closeOutline();
+    closeStage();
     setHash("");
-    var pane = document.getElementById("step-pane");
-    pane.innerHTML = "<h2>" + E.esc(course.title) + "</h2><p>" + E.esc(course.rule || "") + "</p>";
-    var primary = document.getElementById("step-primary");
-    var back = document.getElementById("step-back");
-    primary.hidden = false;
-    primary.disabled = false;
-    primary.textContent = copy.continue;
-    if (back) back.hidden = true;
+    var start = document.getElementById("step-start");
+    if (start) {
+      start.hidden = false;
+      start.disabled = false;
+      start.textContent = state.done.length ? (copy.continue || "Continue where you left off") : "Start";
+    }
     guideFor(null);
     paintProgress();
     paintOutline();
-    if (E.countDone(state.done, items.length) === items.length) showFinish();
+    window.scrollTo(0, 0);
   }
 
   function showFinish() {
     mode = "finish";
-    var pane = document.getElementById("step-pane");
+    openStage();
+    var screen = document.getElementById("cert-screen");
+    var sheet = document.getElementById("cert-sheet");
     if (E.quizzesReady(items, state.quizzes)) {
       if (!state.completedOn) state.completedOn = E.todayISO();
       if (!state.certificateNumber) state.certificateNumber = E.certificateNumber(state.completedOn, E.randomSalt(4));
@@ -339,56 +355,64 @@
         number: state.certificateNumber,
         scores: E.chapterScores(items, state.quizzes)
       };
-      pane.innerHTML =
-        "<label class=\"step-label\" for=\"step-learner\">Your name</label>" +
-        "<input id=\"step-learner\" value=\"" + E.esc(state.name) + "\">" +
-        E.certificateHtml(record) +
-        "<p class=\"step-actions\"><button type=\"button\" class=\"button\" id=\"step-print-cert\">Print</button>" +
-        "<button type=\"button\" class=\"button secondary\" id=\"step-download-cert\">Download PDF</button></p>";
+      if (sheet) sheet.innerHTML = E.certificateHtml(record);
+      if (screen) screen.hidden = false;
+      var learner = document.getElementById("step-learner");
+      if (learner) learner.value = state.name || "";
       speak(copy.certificate);
-      document.getElementById("step-learner").addEventListener("input", function (event) {
-        state.name = event.target.value;
-        save();
-        var shown = document.querySelector(".cert-name");
-        if (shown) shown.textContent = event.target.value;
-      });
-      document.getElementById("step-print-cert").addEventListener("click", function () {
-        document.body.classList.add("step-printing");
-        window.print();
-        window.setTimeout(function () { document.body.classList.remove("step-printing"); }, 500);
-      });
-      document.getElementById("step-download-cert").addEventListener("click", function () {
-        var lines = [
-          "Certificate of Completion",
-          record.completionLine,
-          record.name,
-          record.title + " " + record.code,
-          record.level,
-          record.dateLabel,
-          "Average quiz score " + record.average + "%",
-          record.number,
-          record.credentialLine
-        ];
-        var blob = new Blob([E.pdfBytes(lines)], { type: "application/pdf" });
-        var url = URL.createObjectURL(blob);
-        var link = document.createElement("a");
-        link.href = url;
-        link.download = course.id + "-completion.pdf";
-        document.body.appendChild(link);
-        link.click();
-        link.remove();
-        URL.revokeObjectURL(url);
-      });
-      document.getElementById("step-primary").hidden = true;
+      if (learner && !learner.dataset.bound) {
+        learner.dataset.bound = "1";
+        learner.addEventListener("input", function (event) {
+          state.name = event.target.value;
+          save();
+          var shown = document.querySelector(".cert-name");
+          if (shown) shown.textContent = event.target.value;
+        });
+      }
+      var printCert = document.getElementById("step-print-cert");
+      var downloadCert = document.getElementById("step-download-cert");
+      if (printCert && !printCert.dataset.bound) {
+        printCert.dataset.bound = "1";
+        printCert.addEventListener("click", function () {
+          document.body.classList.add("step-printing");
+          window.print();
+          window.setTimeout(function () { document.body.classList.remove("step-printing"); }, 500);
+        });
+      }
+      if (downloadCert && !downloadCert.dataset.bound) {
+        downloadCert.dataset.bound = "1";
+        downloadCert.addEventListener("click", function () {
+          var lines = [
+            "Certificate of Completion",
+            record.completionLine,
+            state.name,
+            record.title + " " + record.code,
+            record.level,
+            record.dateLabel,
+            "Average quiz score " + record.average + "%",
+            record.number,
+            record.credentialLine
+          ];
+          var blob = new Blob([E.pdfBytes(lines)], { type: "application/pdf" });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = course.id + "-completion.pdf";
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          URL.revokeObjectURL(url);
+        });
+      }
       return;
     }
-    pane.innerHTML = "<h2>" + E.esc(copy.courseWalked) + "</h2><p>" + E.esc(copy.quizWait) + "</p>";
+    document.getElementById("step-pane").innerHTML = "<h2>" + E.esc(copy.courseWalked) + "</h2><p>" + E.esc(copy.quizWait) + "</p>";
     speak(copy.quizWait);
-    document.getElementById("step-primary").hidden = true;
   }
 
   function showCelebrate(item) {
     mode = "celebrate";
+    openStage();
     var lastInUnit = true;
     items.forEach(function (other) {
       if (other.unitIndex === item.unitIndex && other.n > item.n) lastInUnit = false;
@@ -418,6 +442,7 @@
     var set = E.doneSet(state.done);
     if (!E.isOpen(set, index) && !set[index]) return;
     mode = "step";
+    openStage();
     openIndex = index;
     state.place = index;
     var freshChapter = !state.seenChapters[item.chapterTitle];
@@ -474,19 +499,19 @@
   }
 
   function bind() {
-    var slot = document.getElementById("step-guide-avatar");
-    if (slot && !slot.firstChild) slot.innerHTML = avatar();
-    var dismiss = document.getElementById("step-guide-dismiss");
-    if (dismiss) {
-      dismiss.textContent = state.guideClosed ? copy.showGuide : copy.dismiss;
+    root.querySelectorAll(".step-avatar").forEach(function (slot) {
+      if (!slot.firstChild) slot.innerHTML = avatar();
+    });
+    root.querySelectorAll(".step-guide-dismiss").forEach(function (dismiss) {
+      dismiss.textContent = state.guideClosed ? (copy.showGuide || "Show the guide") : (copy.dismiss || "Dismiss");
       dismiss.addEventListener("click", function () {
         state.guideClosed = !state.guideClosed;
         save();
-        dismiss.textContent = state.guideClosed ? copy.showGuide : copy.dismiss;
+        dismiss.textContent = state.guideClosed ? (copy.showGuide || "Show the guide") : (copy.dismiss || "Dismiss");
         if (mode === "step") showStep(openIndex);
         else showHome();
       });
-    }
+    });
     root.querySelectorAll("[data-step]").forEach(function (button) {
       button.addEventListener("click", function () {
         if (button.disabled) return;
@@ -497,20 +522,28 @@
     if (toggle) {
       toggle.textContent = copy.outline;
       toggle.addEventListener("click", function () {
-        var open = root.classList.toggle("is-outline");
+        var stage = document.getElementById("step-stage");
+        var open = stage ? stage.classList.toggle("is-outline") : false;
         toggle.setAttribute("aria-expanded", open ? "true" : "false");
-        toggle.textContent = open ? copy.closeOutline : copy.outline;
+        toggle.textContent = open ? (copy.closeOutline || "Close outline") : (copy.outline || "Outline");
       });
     }
+    var start = document.getElementById("step-start");
+    if (start) {
+      start.addEventListener("click", function () {
+        var set = E.doneSet(state.done);
+        var current = E.currentIndex(set, items.length);
+        if (current < 0) showFinish();
+        else showStep(current);
+      });
+    }
+    var exit = document.getElementById("step-exit");
+    if (exit) exit.addEventListener("click", showHome);
+    var certExit = document.getElementById("cert-exit");
+    if (certExit) certExit.addEventListener("click", showHome);
     var closeOutlineBtn = document.getElementById("step-outline-close");
     if (closeOutlineBtn) closeOutlineBtn.addEventListener("click", closeOutline);
     document.getElementById("step-primary").addEventListener("click", function () {
-      if (mode === "home") {
-        var set = E.doneSet(state.done);
-        var current = E.currentIndex(set, items.length);
-        showStep(current < 0 ? 0 : current);
-        return;
-      }
       if (mode === "celebrate") {
         var next = openIndex + 1;
         if (next < items.length) showStep(next);
@@ -555,8 +588,8 @@
   }
 
   Promise.all([
-    fetch(root.getAttribute("data-src"), { cache: "force-cache" }).then(function (response) { return response.json(); }),
-    fetch(root.getAttribute("data-guide"), { cache: "force-cache" }).then(function (response) { return response.json(); })
+    fetch(mount.getAttribute("data-src"), { cache: "force-cache" }).then(function (response) { return response.json(); }),
+    fetch(mount.getAttribute("data-guide"), { cache: "force-cache" }).then(function (response) { return response.json(); })
   ]).then(function (pair) {
     start(pair[0], pair[1]);
   }).catch(function () {

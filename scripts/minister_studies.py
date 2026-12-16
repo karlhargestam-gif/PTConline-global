@@ -306,7 +306,8 @@ def _shell(site, title, description, canonical_path, body):
             '<link rel="stylesheet" href="/assets/css/step-player.css">',
             1,
         )
-    page = head + f"""<body>
+    body_class = "step-course" if "data-step-player" in body else ""
+    page = head + f"""<body{(' class="' + body_class + '"') if body_class else ''}>
 <a class="skip-link" href="#main" data-chrome="skip">Skip to content</a>
 {site.official_bar("en")}
 {site.banner("en", route)}
@@ -459,6 +460,17 @@ def _load_step_course(course_id):
     return data
 
 
+def _type_icon(kind):
+    paths = {
+        "Video": '<path d="M9 7v10l8-5z"/>',
+        "Article": '<path d="M7 4h7l4 4v12H7z"/>',
+        "Reflection Assignment": '<path d="M6 18h12M8 15l7-7 2 2-7 7H8z"/>',
+        "Quiz": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+    }
+    path = paths.get(kind, '<path d="M6 4h8a3 3 0 0 1 3 3v13H9a3 3 0 0 0-3 3z"/>')
+    return f'<svg class="step-ico" viewBox="0 0 24 24" aria-hidden="true">{path}</svg>'
+
+
 def _step_outline(course):
     index = 0
     units = []
@@ -468,14 +480,17 @@ def _step_outline(course):
             buttons = []
             for activity in chapter.get("activities") or []:
                 disabled = "" if index == 0 else " disabled"
+                kind = activity.get("type") or ""
                 buttons.append(
                     f'<li><button type="button" data-step="{index}"{disabled}>'
-                    f'<span class="step-type">{esc(activity.get("type") or "")}</span>'
+                    f'{_type_icon(kind)}'
                     f'<span class="step-name">{esc(activity.get("title") or "")}</span>'
-                    f'<span class="step-state"></span></button></li>'
+                    f'<span class="step-state"><span class="step-sr"></span></span></button></li>'
                 )
                 index += 1
-            chapters.append(f'<li><h3>{esc(chapter.get("title") or "")}</h3><ol>{"".join(buttons)}</ol></li>')
+            chapters.append(
+                f'<li><h3>{esc(chapter.get("title") or "")}</h3><ol>{"".join(buttons)}</ol></li>'
+            )
         units.append(f'<li><h2>{esc(unit.get("title") or "")}</h2><ol>{"".join(chapters)}</ol></li>')
     return '<ol class="step-units">' + "".join(units) + "</ol>"
 
@@ -504,58 +519,69 @@ def _step_course_page(site, level, course_id, title, textbook, step):
             '<p class="ms-book"><span data-ms="requiredBook">Required book</span>: '
             f'<span class="ms-book-title">{esc(row["book"])}</span>{author}</p>'
         )
+    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
     body = f"""
-<header class="masthead">
+<article class="course-landing" id="course-landing" data-step-player data-course="{esc(course_id)}" data-src="/assets/data/step-courses/{esc(course_id)}.json" data-guide="/assets/data/step-guide.json">
 {_crumbs([("/" + level_path(level["id"]), level["name"])])}
-<p class="ms-kicker">{esc(level["mark"])}</p>
+<p class="course-level" data-ms="{prefix}Name">{esc(level["name"])}</p>
 <h1>{esc(title)}</h1>
-<p>{esc(level["summary"])}</p>
-{book}
-</header>
-<div class="ms-body">
-{desc}
-{book_line}
-<p>Completion rules. {esc(step.get("rule") or "Complete all units.")}</p>
-{_us_gate()}
+<div class="guide-row">
+<div class="step-avatar"></div>
+<div class="speech"><p class="step-guide-line" aria-live="polite"></p><button type="button" class="step-guide-dismiss">Dismiss</button></div>
 </div>
-<div class="step-layout" data-step-player data-course="{esc(course_id)}" data-src="/assets/data/step-courses/{esc(course_id)}.json" data-guide="/assets/data/step-guide.json">
-<div class="step-top">
-<p class="step-brand"><img class="step-mark" src="/assets/brand/pcg-icon-white.png" width="25" height="25" alt=""><img class="step-word" src="/assets/brand/pcg-wordmark-white.png" width="57" height="20" alt="Pentecostal Church of God"><span>Pentecostal Theological Consortium</span></p>
 <div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
 <p class="step-progress-label"><span data-progress-label>0%</span> <span data-step-count></span></p>
-<div class="step-guide"><div id="step-guide-avatar"></div><p class="step-guide-line" id="step-guide-line" aria-live="polite"></p><button type="button" class="step-guide-dismiss" id="step-guide-dismiss">Dismiss</button></div>
+<p class="course-start-row"><button type="button" class="button" id="step-start">Start</button></p>
+<div class="course-facts">
+{desc}
+{book_line}
+{book}
+<p>Completion rules. {esc(step.get("rule") or "Complete all units.")}</p>
+{_national()}
+{_us_gate()}
 </div>
-<div class="step-body-grid">
+</article>
+<div class="step-stage" id="step-stage" hidden>
+<header class="step-bar">
+<button type="button" id="step-exit">Exit</button>
+<strong>{esc(title)}</strong>
+<span data-progress-label>0%</span>
+<span data-step-count></span>
+<div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
+</header>
+<div class="step-workspace">
 <aside class="step-side" id="step-outline"><p><button type="button" class="step-outline-close" id="step-outline-close">Close outline</button></p>{_step_outline(step)}</aside>
 <div class="step-main">
-<p><button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false">Outline</button></p>
+<div class="step-read">
+<p class="step-phone-tools"><button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false">Outline</button></p>
+<div class="guide-row guide-compact">
+<div class="step-avatar"></div>
+<div class="speech"><p class="step-guide-line" aria-live="polite"></p></div>
+</div>
 <div class="step-pane" id="step-pane"></div>
-<div class="step-footer"><button type="button" class="button secondary" id="step-back" hidden>Back</button><button type="button" class="button" id="step-primary">Continue where you left off</button></div>
+</div>
+<footer class="step-footer"><button type="button" class="button secondary" id="step-back">Back</button><button type="button" class="button" id="step-primary">Complete &amp; continue</button></footer>
 </div>
 </div>
+</div>
+<div class="cert-screen" id="cert-screen" hidden>
+<p class="cert-tools"><button type="button" id="cert-exit">Exit</button><button type="button" class="button" id="step-print-cert">Print</button><button type="button" class="button secondary" id="step-download-cert">Download PDF</button></p>
+<label class="step-label" for="step-learner">Your name</label>
+<input id="step-learner" autocomplete="name">
+<div id="cert-sheet"></div>
 </div>
 <script src="/assets/js/step-engine.js"></script>
 <script src="/assets/js/step-player.js"></script>
 """
-    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
     body = body.replace(
-        f'<p class="ms-kicker">{esc(level["mark"])}</p>',
-        f'<p class="ms-kicker" data-ms="{prefix}Mark">{esc(level["mark"])}</p>',
-        1,
-    ).replace(
         f"<h1>{esc(title)}</h1>",
         f'<h1 data-ms-course="{esc(course_id)}">{esc(title)}</h1>',
-        1,
-    ).replace(
-        f"<p>{esc(level['summary'])}</p>",
-        f'<p data-ms="{prefix}Sum">{esc(level["summary"])}</p>',
         1,
     ).replace(
         "<p>This course uses a published textbook. The book text is not on this page.</p>",
         '<p data-ms="textbook">This course uses a published textbook. The book text is not on this page.</p>',
         1,
     )
-    body += _national()
     return _shell(site, f"{title} | {SERIES}", level["summary"], course_path(level["id"], course_id), body)
 
 

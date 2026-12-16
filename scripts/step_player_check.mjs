@@ -24,7 +24,7 @@ check("public course has no sample prompt", !JSON.stringify(course).includes("Bu
 check("page has no sample prompt", !html.includes("Build-check sample"));
 check("page does not embed a video frame", !html.includes("youtube.com/embed") && !html.includes("youtube-nocookie.com/embed"));
 check("page stays noindex", html.includes('content="noindex, follow"'));
-check("page has the outline and the continue button", html.includes("Continue where you left off") && html.includes("Complete all units."));
+check("page has the outline and the continue button", html.includes(">Start<") && html.includes("Complete &amp; continue") && html.includes("Complete all units."));
 check("course code and level", course.code === "E107" && course.level === "Exhorter");
 
 const items = engine.flatten(course);
