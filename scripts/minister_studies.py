@@ -263,7 +263,9 @@ def _head(site, title, description, canonical_path):
 <script>
 (function () {{
   var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{{2}})/);
-  if (match && match[1].toUpperCase() === "US") document.documentElement.setAttribute("data-ms-region", "US");
+  var lang = new URLSearchParams(location.search).get("lang") || "";
+  var nativeMinistry = lang === "nv" || lang === "cro" || lang === "lkt";
+  if (match && match[1].toUpperCase() === "US" && !nativeMinistry) document.documentElement.setAttribute("data-ms-region", "US");
 }})();
 </script>
 </head>
@@ -272,13 +274,20 @@ def _head(site, title, description, canonical_path):
 
 def _picker(canonical_path):
     path = "/" + canonical_path
+    from tribal import feedback
+
     items = []
+    tribal_open = False
     for code in MENU_CODES:
+        if code in ("nv", "cro", "lkt") and not tribal_open:
+            items.append('<span class="ms-lang-group">Native American Ministries</span>')
+            tribal_open = True
         href = path if code == "en" else path + "?lang=" + code
         current = ' aria-current="true"' if code == "en" else ""
         items.append(
             f'<a href="{href}" lang="{code}" hreflang="{code}" data-ms-lang="{code}"{current}>{esc(NAMES[code])}</a>'
         )
+    items.append(f'<p class="ms-tribal-note">{esc(feedback("en"))}</p>')
     nav = '<nav class="ms-langs" aria-label="Language">' + "".join(items) + "</nav>"
     return (
         '<details class="ms-lang-fold">'

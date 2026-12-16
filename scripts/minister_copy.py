@@ -8,11 +8,20 @@ from languages import MENU_CODES, NAMES
 
 CODES = MENU_CODES
 
-# Order matches MENU_CODES.
+# Order matches MENU_CODES. Navajo, Crow, and Lakota are filled from the English line.
 def L(*parts):
-    if len(parts) != len(CODES):
-        raise SystemExit(f"expected {len(CODES)} strings, got {len(parts)}")
-    return dict(zip(CODES, parts))
+    tribal = tuple(code for code in CODES if code in ("nv", "cro", "lkt"))
+    base = tuple(code for code in CODES if code not in tribal)
+    if len(parts) == len(CODES):
+        return dict(zip(CODES, parts))
+    if len(parts) == len(base):
+        from tribal import translate
+
+        out = dict(zip(base, parts))
+        for code in tribal:
+            out[code] = translate(code, parts[0])
+        return out
+    raise SystemExit(f"expected {len(CODES)} strings, got {len(parts)}")
 
 
 NATIONAL = L(
@@ -1092,6 +1101,9 @@ def bundle(lang):
     pack["orSum"] = OR_SUM[lang]
     pack["courses"] = {slug: table[lang] for slug, table in COURSES.items()}
     pack["name"] = NAMES[lang]
+    from tribal import feedback
+
+    pack["tribalNote"] = feedback(lang)
     return pack
 
 

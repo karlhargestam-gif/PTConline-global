@@ -47,6 +47,8 @@
       if (code === lang) el.setAttribute("aria-current", "true");
       else el.removeAttribute("aria-current");
     });
+    var tribalNote = document.querySelector(".ms-tribal-note");
+    if (tribalNote && pack.tribalNote) tribalNote.textContent = pack.tribalNote;
     var nativeName = pack.name || "";
     if (nativeName) {
       document.querySelectorAll(".lang-current,.ms-lang-current").forEach(function (el) {
@@ -364,7 +366,7 @@
       var lang = requested && packs[requested] ? requested : "";
       if (lang) apply(packs[lang], lang);
       if (document.documentElement.getAttribute("data-ms-region") === "US" || document.querySelector("[data-step-player]")) {
-        markReady();
+        loadCatalog(lang || "en");
         return;
       }
       startPlayer(lang ? packs[lang] : null, lang);

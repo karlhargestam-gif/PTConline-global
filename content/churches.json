@@ -153,6 +153,66 @@
       "national": true,
       "hubOnly": true,
       "messenger_url": ""
+    },
+    {
+      "slug": "navajo",
+      "displayName": "Native American Ministries",
+      "place": "",
+      "pastor": "",
+      "initials": "NV",
+      "defaultLang": "nv",
+      "langs": [["nv", "Diné Bizaad"], ["en", "English"]],
+      "player": {"nv": "nv", "en": "en"},
+      "tribal": true,
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "crow",
+      "displayName": "Native American Ministries",
+      "place": "",
+      "pastor": "",
+      "initials": "CR",
+      "defaultLang": "cro",
+      "langs": [["cro", "Apsáalooke"], ["en", "English"]],
+      "player": {"cro": "cro", "en": "en"},
+      "tribal": true,
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "lakota",
+      "displayName": "Native American Ministries",
+      "place": "",
+      "pastor": "",
+      "initials": "LK",
+      "defaultLang": "lkt",
+      "langs": [["lkt", "Lakȟótiyapi"], ["en", "English"]],
+      "player": {"lkt": "lkt", "en": "en"},
+      "tribal": true,
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
+    },
+    {
+      "slug": "native-american",
+      "displayName": "Native American Ministries",
+      "place": "",
+      "pastor": "",
+      "initials": "NA",
+      "defaultLang": "en",
+      "langs": [["en", "English"]],
+      "player": {"en": "en"},
+      "links": [
+        {"href": "/c/navajo/hub/", "label": "Diné Bizaad", "lang": "nv"},
+        {"href": "/c/crow/hub/", "label": "Apsáalooke", "lang": "cro"},
+        {"href": "/c/lakota/hub/", "label": "Lakȟótiyapi", "lang": "lkt"}
+      ],
+      "national": true,
+      "hubOnly": true,
+      "messenger_url": ""
     }
   ]
 }

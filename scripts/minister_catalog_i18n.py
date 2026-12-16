@@ -37,7 +37,19 @@ def _desc_table():
         except Exception:
             part = None
     if part is not None and hasattr(part, "BY_SLUG"):
+        catalog = _load("minister_catalog.json")
+        tribal = tuple(code for code in _OTHER if code in ("nv", "cro", "lkt"))
+        base_codes = tuple(code for code in _OTHER if code not in tribal)
         for slug, rows in part.BY_SLUG.items():
+            if len(rows) == len(base_codes):
+                from tribal import translate
+
+                filled = dict(zip(base_codes, rows))
+                english = (catalog.get(slug) or {}).get("description") or ""
+                for code in tribal:
+                    filled[code] = translate(code, english) if english else rows[0]
+                table[slug] = filled
+                continue
             if len(rows) != len(_OTHER):
                 raise SystemExit(f"{slug} descriptions: expected {len(_OTHER)}, got {len(rows)}")
             table[slug] = dict(zip(_OTHER, rows))
@@ -105,6 +117,10 @@ def translate_line(lang, text):
         return exact
     frame = FRAME.get(lang)
     if not frame:
+        if lang in ("nv", "cro", "lkt"):
+            from tribal import translate
+
+            return translate(lang, text) or ""
         return ""
     unit, chapter, video, article, quiz, reflect, scripture, test, final, intro, extra, podcast, blog, task, topic, part, section, conclusion, course, final_task = frame
     patterns = (
@@ -147,6 +163,12 @@ def translate_line(lang, text):
         if rendered and "@@" not in rendered:
             return rendered
         return ""
+    if lang in ("nv", "cro", "lkt"):
+        from tribal import translate
+
+        rendered = translate(lang, text)
+        if rendered:
+            return rendered
     return ""
 
 
@@ -155,6 +177,12 @@ def _rest(lang, text):
     found = _phrase(lang, text)
     if found:
         return found
+    if lang in ("nv", "cro", "lkt"):
+        from tribal import translate
+
+        rendered = translate(lang, text)
+        if rendered:
+            return rendered
     # Keep a published proper-name tail only when the whole tail is a known name.
     return "@@"
 
@@ -176,6 +204,12 @@ def catalog_packs():
         lines = {}
         for slug, row in catalog.items():
             text = (DESCS.get(slug) or {}).get(lang)
+            if not text and lang in ("nv", "cro", "lkt"):
+                from tribal import translate
+
+                english = row.get("description") or ""
+                if english:
+                    text = translate(lang, english)
             if text:
                 desc[slug] = text
             for lesson in row.get("lessons") or []:
@@ -213,3 +247,33 @@ def missing(lang):
             if row.get("description") and lang not in (DESCS.get(slug) or {}):
                 gaps.append("DESC " + slug)
     return gaps
+
+
+from tribal import translate as _tribal_translate
+
+for _code in ("nv", "cro", "lkt"):
+    FRAME[_code] = tuple(
+        _tribal_translate(_code, word)
+        for word in (
+            "Unit",
+            "Chapter",
+            "Video",
+            "Article",
+            "Quiz",
+            "Reflection",
+            "Scripture reflection",
+            "Test",
+            "Final project",
+            "Introduction",
+            "Supplemental video",
+            "Podcast",
+            "Blog",
+            "Assignment",
+            "Topic",
+            "Part",
+            "Section",
+            "Conclusion",
+            "Course content",
+            "Final assignment",
+        )
+    )

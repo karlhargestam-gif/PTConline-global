@@ -543,3 +543,10 @@ EXTRA = {
         "En kurs i kristen etik för dagens församlingsledare: ramar för etiskt tänkande, fem grundprinciper, etik i Gamla och Nya testamentet och fallstudier. Inspelade lektioner varje vecka, anteckningar, läsning och handledda fall.",
     ),
 }
+
+from tribal import translate as _tribal_translate
+
+for _english, _row in EXTRA.items():
+    if isinstance(_row, dict):
+        for _code in ("nv", "cro", "lkt"):
+            _row.setdefault(_code, _tribal_translate(_code, _english))
