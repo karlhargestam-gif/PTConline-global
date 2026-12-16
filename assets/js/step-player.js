@@ -155,12 +155,15 @@
   }
 
   function renderArticle(part) {
+    var source = part.source
+      ? "<p><a href=\"" + E.esc(part.source) + "\">" + E.esc(copy.source) + "</a></p>"
+      : "";
     return (
       "<article class=\"step-piece\">" +
       "<h3>" + E.esc(part.title) + "</h3>" +
       "<p class=\"step-credit\">" + E.esc(part.credit || part.author || "") + "</p>" +
       paragraphs(part.paragraphs) +
-      "<p><a href=\"" + E.esc(part.source) + "\">" + E.esc(copy.source) + "</a></p>" +
+      source +
       "</article>"
     );
   }
@@ -189,6 +192,15 @@
   }
 
   function renderVideo(body) {
+    if (body.src) {
+      var tracks = (body.tracks || []).map(function (track) {
+        return '<track kind="subtitles" src="' + E.esc(track.src) + '" srclang="' + E.esc(track.srclang) + '" label="' + E.esc(track.label) + '">';
+      }).join("");
+      return (
+        '<div class="step-video"><video controls preload="none" src="' + E.esc(body.src) + '">' +
+        tracks + "</video><p>" + E.esc(body.videoTitle || "") + "</p></div>"
+      );
+    }
     return (
       "<div class=\"step-video\">" +
       "<button type=\"button\" class=\"step-play\" data-yt=\"" + E.esc(body.youtube) + "\">" +
@@ -354,6 +366,7 @@
         level: course.level,
         completionLine: course.completionLine,
         credentialLine: course.credentialLine,
+        oneChanceLine: course.oneChanceLine || "",
         dateLabel: E.displayDate(state.completedOn),
         average: E.averageScore(items, state.quizzes),
         number: state.certificateNumber,
@@ -396,6 +409,7 @@
             record.dateLabel,
             "Average quiz score " + record.average + "%",
             record.number,
+            record.oneChanceLine,
             record.credentialLine
           ];
           function save(image) {
@@ -612,8 +626,9 @@
       else showHome();
     } else showHome();
     document.documentElement.setAttribute("data-step-ready", "1");
-    if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("/minister-studies/sw.js").catch(function () {});
+    var sw = mount.getAttribute("data-sw") || (location.pathname.indexOf("/minister-studies/") === 0 ? "/minister-studies/sw.js" : "");
+    if (sw && "serviceWorker" in navigator) {
+      navigator.serviceWorker.register(sw).catch(function () {});
     }
   }
 

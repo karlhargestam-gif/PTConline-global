@@ -1,0 +1,913 @@
+{
+  "id": "missiology",
+  "code": "missiology",
+  "title": "Missiology of Unreached People Groups",
+  "level": "Open courseware",
+  "series": "Mission One Eleven",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "oneChanceLine": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+  "partners": [
+    {
+      "name": "Mission One Eleven",
+      "logo": "mission-one-eleven"
+    }
+  ],
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Mission school semester",
+      "chapters": [
+        {
+          "title": "Orientation",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Orientation Video",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1",
+                "videoTitle": "Orientation Video",
+                "tracks": [
+                  {
+                    "src": "/assets/orientation_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Missiology of Unreached People Groups Class Syllabus",
+              "body": {
+                "kind": "link",
+                "title": "Missiology of Unreached People Groups Class Syllabus",
+                "source": "/assets/syllabi/missiology-syllabus.pdf",
+                "author": "",
+                "note": "The class syllabus."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 1: The Assignment",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 1 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/stiiuic5omhlo2v/Missiology%20of%20Unreached.Week%201.mp4?raw=1",
+                "videoTitle": "Week 1 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w1_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w1_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w1_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 7–28",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 7–28",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 1–3",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 1–3",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 1–2",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 1–2",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Assignment 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Assignment 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Assignment 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 1 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-1-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. Explore the details of God’s building of the temple in Ezra 1:3. What are the things that you may have disqualified yourself from God’s call on your life. What is (has been) your temptation to not respond to God’s assignment in your life? Do you think that we, as a society, have chosen comfort rather than fulfilling the assignment let to us? What advice have you been given that may seem like wisdom but opposes God’s assignment for your life? Explore the consequences of not finding God’s assignment (Ezra 1-5), what does it mean for society today? Could it be that tribes don’t want to be reached?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w1",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The syllabus lists Week One reading from The Core as which pages?",
+                    "choices": [
+                      "Pages 7–28",
+                      "Pages 29–40",
+                      "Pages 41–50"
+                    ],
+                    "answer": 0,
+                    "explain": "Week One reading in the syllabus is Core pages 7–28, The Assignment chapters 1–3, and workbook chapters 1–2."
+                  },
+                  {
+                    "text": "How long does the syllabus say to plan for reading for each class session?",
+                    "choices": [
+                      "About 60 minutes",
+                      "About 15 minutes",
+                      "About 3 hours"
+                    ],
+                    "answer": 0,
+                    "explain": "Under Readings, the syllabus says you should plan to read about 60 minutes for each class session."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 2: Open Heaven",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 2 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/kz0g45hn9rxwqw8/Missiology%20of%20Unreached.Week%202.mp4?raw=1",
+                "videoTitle": "Week 2 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w2_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w2_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w2_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 29–40",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 29–40",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 4–6",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 4–6",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 3–4",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 3–4",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Open Heaven 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Open Heaven 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Open Heaven 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Gospel Map Talk",
+              "body": {
+                "kind": "link",
+                "title": "Gospel Map Talk",
+                "source": "https://vimeo.com/113801439",
+                "author": "",
+                "note": "The syllabus says to watch this before class."
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 2 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-2-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. What Godly excuses are you using today? Do you feel you have been called to something more, but have yet to follow it? What excuses do we as a society use to not follow God’s assignment? Do we have wrong priorities in our own personal life or in world missions? Are there areas in your life or ministry where you haven’t seen much harvest? Is there a clear connection with building God’s house and our New Testament Assignment?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w2",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Week Two reading from The Core is which pages?",
+                    "choices": [
+                      "Pages 29–40",
+                      "Pages 7–28",
+                      "Pages 51–62"
+                    ],
+                    "answer": 0,
+                    "explain": "Week Two lists Core pages 29–40, The Assignment chapters 4–6, and workbook chapters 3–4."
+                  },
+                  {
+                    "text": "Which video does the syllabus say to watch before class in Week Two?",
+                    "choices": [
+                      "Gospel Map Talk",
+                      "Orientation Video",
+                      "Ee-Taow. The Mouk Story."
+                    ],
+                    "answer": 0,
+                    "explain": "Week Two says to watch Gospel Map Talk before coming to class. Ee-Taow is recommended reading."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 3: Jesus Satisfied",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 3 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/mfoybj0hagyf5p4/Missiology%20of%20Unreached.Week%203.mp4?raw=1",
+                "videoTitle": "Week 3 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w3_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w3_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w3_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 41–50",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 41–50",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 7–9",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 7–9",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 5–6",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 5–6",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "“Unreached People Groups” and Developing an AGWM Strategy for Response",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jesus Satisfied 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jesus Satisfied 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jesus Satisfied 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 3 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-3-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From “Unreached People Groups” and Developing an AGWM Strategy for Response. Read Isaiah 53. If you stood before Jesus right now with the accomplishments of your assignment, would He be satisfied? What is God’s big dream for you? Is there a passion inside of you that’s hard to describe? Have you put your dreams on a shelf for a future time? What has been the strategy to reach people with the Gospel? What is the future strategy? Has the method of reaching unreached people groups worked? Or does there need to be a reevaluation?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w3",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which reading does Week Three add besides The Core, The Assignment, and the workbook?",
+                    "choices": [
+                      "“Unreached People Groups” and Developing an AGWM Strategy for Response",
+                      "Path Unveiled",
+                      "Gospel Stories"
+                    ],
+                    "answer": 0,
+                    "explain": "Week Three adds that reading to Core pages 41–50, The Assignment chapters 7–9, and workbook chapters 5–6. Path Unveiled and Gospel Stories are recommended reading."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 4: Unfinished Assignment",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 4 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/g94rpsu09a2dkvl/Missiology%20of%20Unreached.Week%204.mp4?raw=1",
+                "videoTitle": "Week 4 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w4_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w4_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w4_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 51–62",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 51–62",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 10–12",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 10–12",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 7–8",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 7–8",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Unfinished Assignment 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Unfinished Assignment 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Unfinished Assignment 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 4 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-4-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. What is Jesus’ heart when it comes to the unreached? What did Jesus mean when He said, “Go and make disciples”? Is the prophetic fulfillment important to the believer? (Reference Matthew 24:2, 24:32, 24:24, Revelation 7:9, 5:9). Is it your responsibility to fulfill that assignment or it is the Church’s? Can it happen without the Church? What is their role, what is yours?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Article",
+              "title": "GSEC presentation, 2016",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "UPG/UUPG Review",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 4 Short Answer Assignment",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-4-short-answer-assignment",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "Go to Joshuaproject.net, Finishthetask.org, Calltoall.org and Peoplegroups.org. Using the sources given in class, write an online review. The critical website review, not to exceed 1,000 words, will focus on the various unreached people group sites found online. The components of the critical review include: an abstract or synopsis of the book or section; arguments supporting your abstract; and a critical appraisal and evaluation of the chapter or section.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 4 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w4",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The syllabus limit for the critical website review is:",
+                    "choices": [
+                      "Not to exceed 1,000 words",
+                      "Not to exceed 2,000 words",
+                      "Not to exceed 500 words"
+                    ],
+                    "answer": 0,
+                    "explain": "The Week Four short answer assignment says the website review is not to exceed 1,000 words. The 2,000-word limit belongs to the final paper."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 5: Gospel Basics",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 5 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/bedvs527j1lm704/Missiology%20of%20Unreached.Week%205.mp4?raw=1",
+                "videoTitle": "Week 5 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w5_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w5_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w5_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 63–76",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 63–76",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 13–14",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 13–14",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 9–10",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 9–10",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Gospel Basics 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Gospel Basics 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Gospel Basics 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 5 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-5-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. As you prepare to soul win, is it all about your presentation of the Gospel? If it’s not, then what do you need to prepare for? What does it mean if you pray and by faith dip in and apply the blood of Jesus? What does it mean to pray for protection by the blood of Jesus? Reference Exodus 12:21-23. What does Jesus not simply say, “I am the Son of God”? Is there evidence that Jesus is alive and the Son of God? What does it mean that signs and wonder will follow? Do you believe in signs and wonders today?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Telling My Story",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 5 Short Essay",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-5-short-essay",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "Answer this question using the text, Biblical reference, and at least one other scholarly reference. What happens to the unreached who never got the chance to hear about Jesus before they died? Do they have hope?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w5",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which question does the Week Five short essay ask you to answer?",
+                    "choices": [
+                      "What happens to the unreached who never got the chance to hear about Jesus before they died? Do they have hope?",
+                      "What is (has been) your temptation to not respond to God’s assignment in your life?",
+                      "What does reaching the unreached mean to/for me? What is my part?"
+                    ],
+                    "answer": 0,
+                    "explain": "The Week Five short essay prints that question. It asks you to use the text, a Biblical reference, and at least one other scholarly reference. The other two questions are discussion questions in Week One and Week Six."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 6: He Will Lead",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 6 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/11rwbtto4y3ek3z/Missiology%20of%20Unreached.Week%206.mp4?raw=1",
+                "videoTitle": "Week 6 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w6_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w6_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w6_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 77–88",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 77–88",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapter 15",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapter 15",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 11–12",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 11–12",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "He Will Lead 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "He Will Lead 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "He Will Lead 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 6 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-6-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. Read Matthew 26 and Ezekiel 47:8-10. What does reaching the unreached mean to/for me? What is my part? For the three billion people who have not heard the Gospel, has the Holy Spirit called someone to go to them? Read Ezekiel 47. Where does this river flow? Could this be connect to your assignment? Read Matthew 26. What is it that may be overwhelming to you that you have to pray about and overcome? Did Jesus have to do this? Did He have to pray or did He do this to show us? What does it mean that the spirit is willing, but the flesh is weak? How does a Biblical urgency play into this? Is someone called to reach them or is it not their time to year it? When Paul writes about the “Last Trumpet”, could it be that the trumpet sounds when the last tribe hears?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 6 Final Paper",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-6-final-paper",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "For the final essay, you will need to answer the following questions. If this is true, that we believe that 3 billion people live without the Gospel and the church has the responsibility to reach them, what is my responsibility? Can I say I am not called? Can I live as a believer and not take a part?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 6 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w6",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The syllabus says the final essay is not to exceed:",
+                    "choices": [
+                      "2,000 words",
+                      "1,000 words",
+                      "250 words"
+                    ],
+                    "answer": 0,
+                    "explain": "The syllabus says the final essay is not to exceed 2,000 words. It is worth 250 points. The 1,000-word limit is the website review in Week Four."
+                  },
+                  {
+                    "text": "The final paper starts from this statement in the syllabus. What does it ask next?",
+                    "choices": [
+                      "What is my responsibility?",
+                      "What is the grade scale?",
+                      "What is the attendance rule?"
+                    ],
+                    "answer": 0,
+                    "explain": "The final paper says: if we believe that 3 billion people live without the Gospel and the church has the responsibility to reach them, what is my responsibility?"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

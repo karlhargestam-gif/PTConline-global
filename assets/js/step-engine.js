@@ -237,6 +237,7 @@
       '<header class="cert-logos' + (ids.length === 1? " is-single" : "") + '">' +
       ids.map(markImg).join("") +
       "</header>" +
+      (record.oneChanceLine ? '<p class="cert-offer">' + esc(record.oneChanceLine) + "</p>" : "") +
       "<h2>Certificate of Completion</h2>" +
       "<p class=\"cert-series\">" + esc(record.completionLine) + "</p>" +
       "<p>This certifies that</p>" +
