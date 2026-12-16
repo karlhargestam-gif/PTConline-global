@@ -18,7 +18,7 @@ const fail = engine.scoreQuiz(questions, [0, 1, 2, 0, 1], samples.quiz.passMark)
 check("sample pass is 80", pass.percent === 80 && pass.passed);
 check("sample fail is under 80", fail.percent < 80 && !fail.passed);
 check("best score keeps the higher mark", engine.bestScore(80, 60) === 80);
-check("assignment length", engine.assignmentReady("x".repeat(40), 40) && !engine.assignmentReady("short", 40));
+check("assignment length", engine.assignmentReady("I will go.") && !engine.assignmentReady("   "));
 check("samples are marked sample", samples.status === "sample");
 check("public course has no sample prompt", !JSON.stringify(course).includes("Build-check sample"));
 check("page has no sample prompt", !html.includes("Build-check sample"));

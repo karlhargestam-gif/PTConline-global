@@ -1,4 +1,4 @@
-var CACHE = "ptc-missiology-steps-v1";
+var CACHE = "ptc-missiology-steps-v2";
 var PRECACHE = [
   "/courses/missiology/semester/",
   "/assets/js/cert-marks.js",

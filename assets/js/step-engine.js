@@ -88,9 +88,8 @@
     return a > b ? a : b;
   }
 
-  function assignmentReady(text, minChars) {
-    var min = typeof minChars === "number" ? minChars : 40;
-    return String(text || "").trim().length >= min;
+  function assignmentReady(text) {
+    return String(text || "").trim().length > 0;
   }
 
   function quizActivities(items) {

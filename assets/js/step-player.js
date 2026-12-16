@@ -70,9 +70,48 @@
     E.writeCourse(course.id, state);
   }
 
+  var EN = {
+    welcome: "Welcome. We will take this one step at a time.",
+    welcomeBack: "Welcome back. You left off at {place}.",
+    chapter: "Here's what we'll do in this chapter.",
+    reading: "This step is a reading. Take it slowly.",
+    video: "This step is a video. Press play when you are ready.",
+    article: "This step is an article. Read it, then continue.",
+    assignment: "This step is a reflection. Write what you want to remember.",
+    quiz: "This step is a quiz. Answer, then see how you did.",
+    link: "This step is a link. Open it, then come back.",
+    coming: "This step is not on the page yet.",
+    writeSome: "Write a few words in the box, then continue.",
+    needWords: "Write a few words before this step is complete."
+  };
+
+  function say(key) {
+    if (copy && copy[key]) return copy[key];
+    return EN[key] || EN.coming;
+  }
+
+  function guideKey(item) {
+    if (!item) return "welcome";
+    var assessment = item.assessment;
+    if (assessment && assessment.kind === "assignment") return "assignment";
+    if (assessment && assessment.kind === "quiz") return "quiz";
+    if (item.type === "Reflection Assignment") return "assignment";
+    if (item.type === "Quiz") return "quiz";
+    var kind = (item.body && item.body.kind) || "coming";
+    if (kind === "video") return "video";
+    if (kind === "article" || kind === "stack") return "article";
+    if (kind === "link") return "link";
+    if (kind === "reading") return "reading";
+    return "coming";
+  }
+
   function speak(text) {
-    root.querySelectorAll(".step-guide-line").forEach(function (line) {
-      line.textContent = state.guideClosed ? "" : text;
+    var line = text || EN.coming;
+    root.querySelectorAll(".step-stage .step-guide-line").forEach(function (node) {
+      node.textContent = line;
+    });
+    root.querySelectorAll(".course-landing .step-guide-line, .dmd-hero .step-guide-line").forEach(function (node) {
+      node.textContent = state.guideClosed ? "" : line;
     });
   }
 
@@ -91,24 +130,17 @@
   }
 
   function guideFor(item, freshChapter, extra) {
-    if (state.guideClosed) {
-      speak("");
-      return;
-    }
     var bits = [];
-    if (!state.welcomed && state.done.length === 0 && mode === "home") {
-      bits.push(copy.welcome);
-    } else if (mode === "home" && (state.done.length || state.place)) {
+    if (!item && !state.welcomed && state.done.length === 0 && mode === "home") {
+      bits.push(say("welcome"));
+    } else if (!item && mode === "home" && (state.done.length || state.place)) {
       var place = items[E.currentIndex(E.doneSet(state.done), items.length)];
-      if (place) bits.push(fill(copy.welcomeBack, { place: place.title }));
+      if (place) bits.push(fill(say("welcomeBack"), { place: place.title }));
     }
-    if (freshChapter) bits.push(copy.chapter);
-    if (item) {
-      var kind = (item.body && item.body.kind) || "coming";
-      var typeKey = item.type === "Reflection Assignment" ? "assignment" : item.type === "Quiz" ? "quiz" : kind === "video" ? "video" : kind === "article" || kind === "stack" ? "article" : kind === "link" ? "link" : kind === "reading" ? "reading" : "coming";
-      bits.push(copy[typeKey] || copy.coming);
-    }
+    if (item && freshChapter) bits.push(say("chapter"));
+    if (item) bits.push(say(guideKey(item)));
     if (extra) bits.push(extra);
+    if (!bits.length) bits.push(item ? say(guideKey(item)) : say("welcome"));
     speak(bits.filter(Boolean).join(" "));
   }
 
@@ -247,7 +279,8 @@
         "<p>" + E.esc(item.assessment.prompt) + "</p>" +
         "<label class=\"step-label\" for=\"step-answer\">" + E.esc(copy.yourAnswer) + "</label>" +
         "<textarea id=\"step-answer\" rows=\"6\">" + E.esc(value) + "</textarea>" +
-        "<p class=\"step-note\">" + E.esc(copy.save) + "</p>" +
+        "<p id=\"step-need\" class=\"step-need\" role=\"status\" hidden></p>" +
+        "<p class=\"step-note\">" + E.esc(copy.save || "Your writing is saved on this device.") + "</p>" +
         "<p class=\"step-actions\"><button type=\"button\" class=\"button secondary\" id=\"step-print-answer\">" + E.esc(copy.printAnswer) + "</button>" +
         "<button type=\"button\" class=\"button secondary\" id=\"step-download-answer\">" + E.esc(copy.downloadAnswer) + "</button></p>"
       );
@@ -291,10 +324,18 @@
     }
     var answer = document.getElementById("step-answer");
     if (answer && item.assessment) {
-      answer.addEventListener("input", function () {
+      var keep = function () {
         state.answers[item.assessment.id] = answer.value;
         save();
-      });
+        if (String(answer.value || "").trim()) {
+          var need = document.getElementById("step-need");
+          if (need) need.hidden = true;
+        }
+        var primary = document.getElementById("step-primary");
+        if (primary) primary.disabled = false;
+      };
+      answer.addEventListener("input", keep);
+      answer.addEventListener("change", keep);
     }
     var printBtn = document.getElementById("step-print-answer");
     if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
@@ -489,10 +530,20 @@
     paintOutline();
   }
 
+  function readAnswer(item) {
+    var box = document.getElementById("step-answer");
+    if (box && item.assessment && item.assessment.kind === "assignment") {
+      state.answers[item.assessment.id] = box.value;
+      save();
+      return box.value;
+    }
+    return item.assessment ? state.answers[item.assessment.id] : "";
+  }
+
   function canComplete(item) {
     var assessment = item.assessment;
     if (!assessment || assessment.status !== "live") return true;
-    if (assessment.kind === "assignment") return E.assignmentReady(state.answers[assessment.id], assessment.minChars);
+    if (assessment.kind === "assignment") return E.assignmentReady(readAnswer(item));
     if (assessment.kind === "quiz") return !!(state.quizzes[assessment.id] && state.quizzes[assessment.id].passed);
     return true;
   }
@@ -539,8 +590,8 @@
     var primary = document.getElementById("step-primary");
     var back = document.getElementById("step-back");
     primary.hidden = false;
-    primary.textContent = copy.complete;
-    primary.disabled = !canComplete(item);
+    primary.textContent = copy.complete || "Complete & continue";
+    primary.disabled = item.assessment && item.assessment.kind === "quiz" ? !canComplete(item) : false;
     if (back) back.hidden = false;
     guideFor(item, freshChapter);
     paintProgress();
@@ -551,7 +602,19 @@
 
   function completeCurrent() {
     var item = items[openIndex];
-    if (!item || !canComplete(item)) return;
+    if (!item) return;
+    if (item.assessment && item.assessment.kind === "assignment" && !E.assignmentReady(readAnswer(item))) {
+      var need = document.getElementById("step-need");
+      if (need) {
+        need.hidden = false;
+        need.textContent = say("needWords");
+      }
+      var box = document.getElementById("step-answer");
+      if (box) box.scrollIntoView({ block: "center" });
+      guideFor(item, false, say("writeSome"));
+      return;
+    }
+    if (!canComplete(item)) return;
     if (state.done.indexOf(item.n) === -1) state.done.push(item.n);
     var next = item.n + 1;
     state.place = next < items.length ? next : item.n;
@@ -642,14 +705,15 @@
   function start(data, guidePack) {
     course = data;
     items = E.flatten(course);
-    copy = guidePack.en || guidePack;
+    var params = new URLSearchParams(location.search);
+    var queryLang = params.get("lang") || "";
+    if (PLAYER_LANGS.indexOf(queryLang) !== -1) playerLang = queryLang;
+    var pack = (guidePack && (guidePack[playerLang] || guidePack.en)) || {};
+    copy = Object.assign({}, EN, guidePack && guidePack.en, pack);
     state = E.courseState(E.readStore(), course.id);
     try { localStorage.setItem(cacheKey, JSON.stringify(course)); } catch (err) {}
     bind();
     paintOutline();
-    var params = new URLSearchParams(location.search);
-    var queryLang = params.get("lang") || "";
-    if (PLAYER_LANGS.indexOf(queryLang) !== -1) playerLang = queryLang;
     document.documentElement.lang = playerLang;
     document.documentElement.dir = playerLang === "ur" || playerLang === "ar" ? "rtl" : "ltr";
     var weekParam = Number(params.get("week") || "");
