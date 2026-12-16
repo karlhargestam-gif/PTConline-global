@@ -85,10 +85,10 @@
               },
               "assessment": {
                 "id": "c1-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "God seeks you before you seek him, and he still calls you by name when your plans are already in motion. This week, when one task is interrupted, stop for two minutes and pray “Here I am” before you pick the task up again."
               }
             },
             {
@@ -99,10 +99,64 @@
               },
               "assessment": {
                 "id": "c1-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "What does Tozer teach a minister about the desire to seek God?",
+                    "choices": [
+                      "God gives that desire before we can take credit for it",
+                      "The desire is ours to manufacture by discipline alone",
+                      "Public success is what proves the desire is real",
+                      "A full calendar is itself the pursuit of God"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, “Following Hard after God.” The urge begins with God, and the person still answers."
+                  },
+                  {
+                    "text": "Tozer quotes the Lord: no one comes to him unless what happens?",
+                    "choices": [
+                      "The Father draws him",
+                      "He has first proved himself in ministry",
+                      "The congregation asks him to draw near",
+                      "He has removed every distraction"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, “Following Hard after God.” The drawing does not cancel the person's answer."
+                  },
+                  {
+                    "text": "What does Exodus 3:3–4 teach about an interruption?",
+                    "choices": [
+                      "Moses turned aside, and God called him by name",
+                      "A leader should keep walking so the work does not stop",
+                      "God speaks only after the task is finished",
+                      "The sight was a reason to stay on the road"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Exodus 3:3–4, World English Bible."
+                  },
+                  {
+                    "text": "When God called from the bush, what answer fits the verse?",
+                    "choices": [
+                      "Here I am",
+                      "I will come when the flock is settled",
+                      "I already know what you require",
+                      "Let me finish what is in my hands"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Exodus 3:3–4, World English Bible."
+                  },
+                  {
+                    "text": "A minister who receives Tozer’s teaching will give God the credit for the urge to seek him.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, “Following Hard after God.” The urge begins with God, and the person still answers."
+                  }
+                ]
               }
             }
           ]
@@ -176,10 +230,10 @@
               },
               "assessment": {
                 "id": "c2-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "Jesus was sent into the world, and he sends his people the same way, toward people who still need God to show up. This week, pray by name for one person outside your church and have one real conversation with them."
               }
             },
             {
@@ -190,10 +244,62 @@
               },
               "assessment": {
                 "id": "c2-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "John 17:18 joins Jesus’ sending to ours: as the Father sent him into the world, he sends his followers into the world.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, John 17:18, World English Bible."
+                  },
+                  {
+                    "text": "What does “Into the World” teach about why God came?",
+                    "choices": [
+                      "He came to save the world, not to condemn it",
+                      "He came to leave the world to manage itself",
+                      "He came only for people already inside the church",
+                      "He came to condemn the world and withdraw"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Into the World,” quoting John 3:16–17."
+                  },
+                  {
+                    "text": "What does Ming’s account of Ray teach a minister?",
+                    "choices": [
+                      "One planned, personal conversation can turn a life toward Christ",
+                      "A minister should wait until people enter the building",
+                      "Only a public sermon can reach a friend",
+                      "Winning one person does not matter beside large goals"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Into the World.”"
+                  },
+                  {
+                    "text": "Ming writes that God showed up when people were in crisis, chaos, and confusion.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Into the World.”"
+                  },
+                  {
+                    "text": "How should a minister live the phrase “into the world”?",
+                    "choices": [
+                      "Go to people where they are, as one who has been sent",
+                      "Keep ministry inside the gathered church only",
+                      "Wait until seekers have cleaned up their lives",
+                      "Treat the world as a place to avoid"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, John 17:18, and the article “Into the World.”"
+                  }
+                ]
               }
             }
           ]
@@ -249,10 +355,10 @@
               },
               "assessment": {
                 "id": "c3-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "God resists the proud and gives grace to the humble, and humility belongs to you as a creature, not only after a fall. This week, before you lead a meeting, ask God for the grace he gives the humble, and let someone else receive the credit once."
               }
             },
             {
@@ -263,10 +369,62 @@
               },
               "assessment": {
                 "id": "c3-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "Murray says humility belongs to us as creatures, as sinners, and as saints.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Murray, Humility."
+                  },
+                  {
+                    "text": "What does James 4:6 mean for a minister’s walk?",
+                    "choices": [
+                      "God resists pride and gives grace to the humble",
+                      "God honors the leader who protects his reputation",
+                      "Grace comes to the minister who never admits need",
+                      "Pride is useful if it builds the church"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, James 4:6, World English Bible."
+                  },
+                  {
+                    "text": "Which humility does Murray keep in front of the reader in these meditations?",
+                    "choices": [
+                      "The humility that becomes us as creatures",
+                      "Humility that depends on staying in sin",
+                      "Humility as a public reputation",
+                      "Humility as silence that hides from people"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Murray, Humility."
+                  },
+                  {
+                    "text": "Murray names, and does not teach, the extreme claim that a person must keep sinning in order to stay humble.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Murray, Humility."
+                  },
+                  {
+                    "text": "Where does Murray say creaturely humility is already seen?",
+                    "choices": [
+                      "In the heavenly hosts, in unfallen man, and in Jesus as Son of Man",
+                      "Only after a moral failure",
+                      "Only in people who lead large churches",
+                      "Only in those who withdraw from service"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Murray, Humility."
+                  }
+                ]
               }
             }
           ]
@@ -322,10 +480,10 @@
               },
               "assessment": {
                 "id": "c4-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "A soul that pants after God is thirsty for the living God, and a minister can speak of God and still not know him. This week, set aside twenty minutes on two days to seek God as your Father, with the phone out of reach."
               }
             },
             {
@@ -336,10 +494,62 @@
               },
               "assessment": {
                 "id": "c4-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "What does Psalm 42 teach about a minister’s longing?",
+                    "choices": [
+                      "The soul thirsts for the living God, as a deer thirsts for water",
+                      "The longing is mainly for an easier week of ministry",
+                      "God is known only as an idea we can prove",
+                      "Thirst for God ends once a person is in ministry"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Psalms 42:1–2, World English Bible."
+                  },
+                  {
+                    "text": "Tozer says that for most people God is an inference, not a reality they know.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, “Apprehending God.”"
+                  },
+                  {
+                    "text": "What do many notions about God have in common, in Tozer’s account?",
+                    "choices": [
+                      "The people who hold them do not know God in personal experience",
+                      "The people who hold them have already met God face to face",
+                      "Right ideas are the same thing as acquaintance",
+                      "Ministry titles prove that acquaintance"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, “Apprehending God.”"
+                  },
+                  {
+                    "text": "Why does Tozer say “Our Father, which art in heaven” matters?",
+                    "choices": [
+                      "Fatherhood means God can be known personally",
+                      "The words are only a formal opening for public prayer",
+                      "A minister says them so the congregation will be impressed",
+                      "They replace the need to draw near"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, “Apprehending God.”"
+                  },
+                  {
+                    "text": "A minister can teach about God all week and still need to seek him as someone personally knowable.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, “Apprehending God,” with Psalms 42:1–2."
+                  }
+                ]
               }
             }
           ]
@@ -448,10 +658,10 @@
               },
               "assessment": {
                 "id": "c5-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "Prayer is meant to run through the day, and God works through people of prayer rather than through better machinery. This week, keep one set time each day for Bible reading or prayer, and write one sentence afterward about what you heard."
               }
             },
             {
@@ -462,10 +672,64 @@
               },
               "assessment": {
                 "id": "c5-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "What does “Pray without ceasing” ask of a minister?",
+                    "choices": [
+                      "A life turned toward God, not only a single meeting",
+                      "Prayer reserved for the Sunday service",
+                      "Prayer only when a crisis has already come",
+                      "Prayer as a tool for getting a plan approved"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 1 Thessalonians 5:17, World English Bible."
+                  },
+                  {
+                    "text": "What did the bare winter tree teach Brother Lawrence?",
+                    "choices": [
+                      "God’s providence and power, a view that stayed with him",
+                      "That barren seasons mean God has withdrawn",
+                      "That a minister should wait for easier conditions",
+                      "That nature is closed to the knowledge of God"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Brother Lawrence, first conversation."
+                  },
+                  {
+                    "text": "Bounds teaches that God makes much of the person, and that the Spirit works through people of prayer rather than through methods.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Bounds, Power Through Prayer."
+                  },
+                  {
+                    "text": "What does Bounds say the Church needs more than new machinery?",
+                    "choices": [
+                      "Men of prayer, whom the Holy Ghost can use",
+                      "A better organizational chart",
+                      "Novel methods that replace prayer",
+                      "Plans the Spirit is asked to bless afterward"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Bounds, Power Through Prayer."
+                  },
+                  {
+                    "text": "What do the three practices in “3 Ways to Re-Center in the New Year” do for a minister?",
+                    "choices": [
+                      "Bible reading, prayer, and fasting make room to listen and draw near",
+                      "They replace the need for the Holy Spirit",
+                      "They are public programs for growing a crowd",
+                      "They matter only at the start of a calendar year"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “3 Ways to Re-Center in the New Year.”"
+                  }
+                ]
               }
             }
           ]
@@ -527,10 +791,10 @@
               },
               "assessment": {
                 "id": "c6-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "God calls a servant by name, and the faithful answer is to listen before leading. This week, before you speak in one meeting, pause and pray, “Speak; for your servant hears.”"
               }
             },
             {
@@ -541,10 +805,62 @@
               },
               "assessment": {
                 "id": "c6-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "What does 1 Samuel 3:10 show about how God addresses a servant?",
+                    "choices": [
+                      "Yahweh comes, stands, and calls him by name",
+                      "God sends a plan and does not draw near",
+                      "A leader should assume the message without listening",
+                      "The call is only for people who already hold office"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                  },
+                  {
+                    "text": "The verse says Yahweh called “as at other times,” so a missed call is not the end of his speaking.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                  },
+                  {
+                    "text": "How does Samuel answer, and what does that answer mean for ministry?",
+                    "choices": [
+                      "“Speak; for your servant hears” — listening comes before leading",
+                      "“I will act, then I will listen”",
+                      "“I already know the message”",
+                      "“Let the people tell me what they want”"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                  },
+                  {
+                    "text": "Why does the repeated name “Samuel! Samuel!” matter?",
+                    "choices": [
+                      "God addresses the person, not only the office",
+                      "A public title is what God calls",
+                      "One announcement is all a leader should expect",
+                      "The name is a detail with no bearing on the call"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                  },
+                  {
+                    "text": "A minister can treat hearing God as a technique and miss that Yahweh came and stood.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                  }
+                ]
               }
             }
           ]
@@ -620,10 +936,10 @@
               },
               "assessment": {
                 "id": "c7-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "The Lord’s question “Whom shall I send?” still expects an answer, and fear or age does not cancel the call. This week, pray for one person in your care by name, asking God to raise them up to speak the good news."
               }
             },
             {
@@ -634,10 +950,62 @@
               },
               "assessment": {
                 "id": "c7-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "What does Isaiah 6:8 ask of the one who hears?",
+                    "choices": [
+                      "An answer: “Here I am. Send me”",
+                      "A delay until the person feels qualified",
+                      "A plan written before God is answered",
+                      "Silence, because the call is only for someone else"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Isaiah 6:8, World English Bible."
+                  },
+                  {
+                    "text": "“Who will go for us?” means the call is God’s sending, not only a career the minister designs.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Isaiah 6:8, World English Bible."
+                  },
+                  {
+                    "text": "What does Coleman teach about age and calling?",
+                    "choices": [
+                      "“Too young” and “too old” are limits people set; God does not limit himself to one kind of person",
+                      "God calls only the young",
+                      "God calls only those with long experience",
+                      "A first sermon should wait until fear is gone"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Pursuing Your Call.”"
+                  },
+                  {
+                    "text": "Coleman’s first invitation to preach came with fear as well as excitement, and he still spoke.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Pursuing Your Call.”"
+                  },
+                  {
+                    "text": "How does the article place preaching beside the call of every Christian?",
+                    "choices": [
+                      "All Christians are called to make disciples, and God also sets some apart to preach",
+                      "Preaching replaces the call to make disciples",
+                      "Only those set apart may speak of Christ",
+                      "Making disciples is for preachers alone"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Pursuing Your Call.”"
+                  }
+                ]
               }
             }
           ]
@@ -774,10 +1142,10 @@
               },
               "assessment": {
                 "id": "c8-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "Making disciples is personal and meant to reproduce, and one person reached still changes eternity. This week, pray for one person you can actually meet, and take one step toward them."
               }
             },
             {
@@ -788,10 +1156,62 @@
               },
               "assessment": {
                 "id": "c8-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "What does Matthew 28:19–20 make the minister’s work?",
+                    "choices": [
+                      "Make disciples, baptize, teach them to obey, with Jesus present to the end",
+                      "Gather a crowd and leave the teaching for later",
+                      "Baptize without teaching obedience",
+                      "Work as if Jesus were absent"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Matthew 28:19–20, World English Bible."
+                  },
+                  {
+                    "text": "What does Ming say the harvest numbers are for?",
+                    "choices": [
+                      "To impact eternity, one person at a time",
+                      "To impress other leaders with scale",
+                      "To replace personal conversations",
+                      "To count attendance and stop there"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Every Person a Mission.”"
+                  },
+                  {
+                    "text": "“Every person a mission” means each believer carries the message in ordinary relationships, not only from a platform.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Every Person a Mission.”"
+                  },
+                  {
+                    "text": "What does Lineberry’s picture of multiplication teach a church?",
+                    "choices": [
+                      "Faithful reproducing grows beyond adding members to one congregation",
+                      "Adding attenders is the same as making disciples who reproduce",
+                      "A slow start means the work should be abandoned",
+                      "Methods matter more than people who multiply"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Mission Multiplied.”"
+                  },
+                  {
+                    "text": "Lineberry says mission looks for possibilities and the future, not for excuses and the past.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Article step, “Mission Multiplied.”"
+                  }
+                ]
               }
             }
           ]
@@ -851,10 +1271,10 @@
               },
               "assessment": {
                 "id": "c9-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "You become like the one you behold, and the mind you are given is the mind that was in Christ Jesus. This week, when you notice your attention has wandered, turn it back to Jesus once, on purpose, before you return to the task."
               }
             },
             {
@@ -865,10 +1285,62 @@
               },
               "assessment": {
                 "id": "c9-quiz",
-                "status": "coming",
+                "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
-                "questions": []
+                "questions": [
+                  {
+                    "text": "What does 2 Corinthians 3:18 teach about reflecting Jesus?",
+                    "choices": [
+                      "Beholding the Lord’s glory transforms us into the same image",
+                      "A minister reflects Christ by managing how he appears",
+                      "The change is finished in a single glance",
+                      "The Spirit is not part of the change"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 2 Corinthians 3:18, World English Bible."
+                  },
+                  {
+                    "text": "The verse says the change is “from glory to glory” and “from the Lord, the Spirit.”",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, 2 Corinthians 3:18, World English Bible."
+                  },
+                  {
+                    "text": "What does Philippians 2:5 ask of a minister’s inner life?",
+                    "choices": [
+                      "Have the mind that was also in Christ Jesus",
+                      "Keep a private mind and a public manner that do not meet",
+                      "Imitate Christ’s results without his humility",
+                      "Let the congregation decide what mind you should have"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Philippians 2:5, World English Bible."
+                  },
+                  {
+                    "text": "What does Tozer say believing is?",
+                    "choices": [
+                      "Directing the heart’s attention to Jesus, and not ceasing",
+                      "A conclusion reached once and then left behind",
+                      "Attention given to Jesus only in the Sunday service",
+                      "A gaze that must be strained to be real"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Tozer, “The Gaze of the Soul.”"
+                  },
+                  {
+                    "text": "Tozer says distractions will come, and that after them the committed heart returns to Jesus.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "Reading step, Tozer, “The Gaze of the Soul.”"
+                  }
+                ]
               }
             }
           ]
@@ -918,10 +1390,10 @@
               },
               "assessment": {
                 "id": "c10-reflect",
-                "status": "coming",
+                "status": "live",
                 "kind": "assignment",
                 "minChars": 40,
-                "prompt": ""
+                "prompt": "Finishing the course is a matter of keeping faith while you run, with your eyes on Jesus rather than on the weight you carry. This week, name one weight you will lay aside, and keep one set time to look to Jesus in prayer."
               }
             }
           ]

@@ -528,7 +528,6 @@
       '<article class="certificate" id="certificate">' +
       certLogos() +
       '<p class="cert-offer">' + esc(oneChanceLine()) + "</p>" +
-      lockup() +
       '<p class="kicker">' + esc(t().certificateKicker) + "</p>" +
       "<h2>" + esc(t().certificateTitle) + "</h2>" +
       "<p class=\"cert-name\">" + esc(state.name || t().certificateNamePh) + "</p>" +

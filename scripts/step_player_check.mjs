@@ -35,7 +35,8 @@ items.forEach(function (item) {
 check("coming quizzes do not issue a certificate", engine.quizzesReady(items, quizzes) === false);
 const number = engine.certificateNumber("2026-12-16", "K7M3");
 check("certificate number", number === "20261216-K7M3");
-const pdf = engine.pdfBytes(["Certificate of Completion", course.credentialLine]);
+const pdfBytes = engine.pdfBytes(["Certificate of Completion", course.credentialLine]);
+const pdf = typeof pdfBytes === "string" ? pdfBytes : new TextDecoder("latin1").decode(pdfBytes);
 check("pdf starts with the pdf header", pdf.startsWith("%PDF-1.4"));
 check("pdf names the credential line", pdf.includes("Pentecostal Church of God leadership"));
 
