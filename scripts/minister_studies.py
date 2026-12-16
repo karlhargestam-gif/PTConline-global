@@ -39,7 +39,7 @@ LEVELS = [
         "public_note": (
             "On pcg.org this is Level 1. Ministers, whether in full-time vocational ministry or not, "
             "serve the local church while exploring their gifts and calling. After one year and continued study, "
-            "an exhorter may apply for promotion. The published monthly fee is $30."
+            "an exhorter may apply for promotion."
         ),
         "courses": [
             ("nearer-to-god", "Nearer to God", "open", False),
@@ -63,7 +63,7 @@ LEVELS = [
         ),
         "public_note": (
             "On pcg.org this is Level 2. Licensed ministers pursue vocational ministry and may apply "
-            "for promotion after two years and continued study. The published monthly fee is $30."
+            "for promotion after two years and continued study."
         ),
         "courses": [
             ("spiritual-leadership", "Spiritual Leadership", "open", False),
@@ -86,7 +86,7 @@ LEVELS = [
         "public_note": (
             "On pcg.org this is Level 3, the highest credential. Ordained ministers are commissioned "
             "with the support and authority of the Pentecostal Church of God. Full-time vocational service "
-            "is not required. The published monthly fee is $30."
+            "is not required."
         ),
         "courses": [
             ("21-laws-of-leadership", "21 Laws of Leadership", "open", True),
@@ -321,10 +321,33 @@ def _shell(site, title, description, canonical_path, body):
 <script src="/assets/sandbox/packs-25.js"></script>
 <script src="/assets/sandbox/vi-id.js"></script>
 <script src="/assets/js/minister-studies.js"></script>
+<script src="/assets/js/course-start.js"></script>
 </body>
 </html>
 """
     return site.install_lang_suggest(page if page.endswith("\n") else page + "\n")
+
+
+def _first_open(level):
+    for course_id, _title, status, _textbook in level["courses"]:
+        if status == "open":
+            return course_id
+    return level["courses"][0][0]
+
+
+def _launch(href, progress_key="", course_id=""):
+    extra = ""
+    if progress_key:
+        extra += f' data-progress-key="{esc(progress_key)}"'
+    if course_id:
+        extra += f' data-course-id="{esc(course_id)}"'
+    return (
+        '<div class="course-launch">'
+        '<img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
+        f'<a class="button start-course" href="{esc(href)}"{extra} '
+        'data-ms="startCourse" data-continue="Continue where you left off">Start course</a>'
+        "</div>"
+    )
 
 
 def _crumbs(parts):
@@ -367,6 +390,7 @@ def _landing(site):
 <header class="masthead">
 <p class="ms-kicker">Pentecostal Church of God</p>
 <h1 data-ms="series">PCG Minister's Study Series on PTC</h1>
+<div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""><a class="button start-course" href="/minister-studies/exhorter/nearer-to-god/" data-progress-key="ptc-step-player-v1" data-course-id="nearer-to-god" data-ms="startCourse" data-continue="Continue where you left off">Start course</a></div>
 <p data-ms="intro">Flexible studies according to your own unique schedule. Self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
 <p><a class="ms-go" data-ms="start" href="#start-here">Start here</a></p>
 </header>
@@ -378,15 +402,14 @@ def _landing(site):
 <li data-ms="s3">The guide walks you through Watch, Read, Reflect, Check, Be mentored, and What next.</li>
 <li data-ms="s4">Your place stays on this device.</li>
 </ol>
-<p data-ms="ages">Learners ages 17 and up may begin at any point in the year. The public catalogs are seven courses at each level, in Spiritual Formation, Biblical Studies, Practical Leadership, Doctrine &amp; Theology, and Pentecostal Heritage. The traditional book study series is still available for purchase through PCG Resource Development.</p>
+<p data-ms="ages">Learners ages 17 and up may begin at any point in the year. The public catalogs are seven courses at each level, in Spiritual Formation, Biblical Studies, Practical Leadership, Doctrine &amp; Theology, and Pentecostal Heritage. The traditional book study series is still available through PCG Resource Development.</p>
 <p data-ms="scripture">Ephesians 4:11-14 is the Scripture the credentials page cites: equip the saints for the work of ministry.</p>
 </section>
 {''.join(levels)}
 <section class="ms-panel ms-us">
 <h2>After the coursework</h2>
 <p>Credentials with the Pentecostal Church of God are a separate approval: an application, a background check, and an interview. The district reviews the application. Final approval is at the International Mission Center. Ministers are also to know the current PCG bylaws.</p>
-<p>Published credential fees are separate. Each level lists a monthly fee of $30. The application includes a $25 background check and a $90 advance payment covering the first three months. If an application is denied, $60 is refunded and $55 is kept for processing. Messenger College and Forerunner students are exempt from those application and processing fees for a limited time.</p>
-<p>The Forerunner Experience is a separate 12-week path for ages 17–30, published at $99 plus one book, with Exhorter equivalency. An undergraduate degree at Messenger College or another Spirit-filled Bible college may also count as equivalency.</p>
+<p>The Forerunner Experience is a separate 12-week path for ages 17–30, with Exhorter equivalency. An undergraduate degree at Messenger College or another Spirit-filled Bible college may also count as equivalency.</p>
 <p><a href="{SOURCE_STUDIES}">Minister's studies on pcg.org</a></p>
 </section>
 {_national()}
@@ -401,6 +424,7 @@ def _level_page(site, level):
 {_crumbs([])}
 <p class="ms-kicker">{esc(level["name"])}</p>
 <h1>{esc(level["mark"])}</h1>
+{_launch("/" + course_path(level["id"], _first_open(level)), "ptc-step-player-v1" if _first_open(level) == "nearer-to-god" else "ptc-minister-progress-v1", _first_open(level))}
 <p>{esc(level["summary"])}</p>
 <p>{esc(level["public_note"])}</p>
 </header>
@@ -526,12 +550,12 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 <p class="course-level" data-ms="{prefix}Name">{esc(level["name"])}</p>
 <h1>{esc(title)}</h1>
 <div class="guide-row">
-<div class="step-avatar"></div>
+<div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div>
 <div class="speech"><p class="step-guide-line" aria-live="polite"></p><button type="button" class="step-guide-dismiss">Dismiss</button></div>
 </div>
 <div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
 <p class="step-progress-label"><span data-progress-label>0%</span> <span data-step-count></span></p>
-<p class="course-start-row"><button type="button" class="button" id="step-start">Start</button></p>
+<p class="course-start-row"><button type="button" class="button start-course" id="step-start" data-progress-key="ptc-step-player-v1" data-course-id="{esc(course_id)}" data-continue="Continue where you left off">Start course</button></p>
 <div class="course-facts">
 {desc}
 {book_line}
@@ -554,7 +578,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 <div class="step-main">
 <div class="step-read">
 <div class="guide-row guide-compact">
-<div class="step-avatar"></div>
+<div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div>
 <div class="speech"><p class="step-guide-line" aria-live="polite"></p></div>
 </div>
 <div class="step-pane" id="step-pane"></div>
@@ -605,6 +629,7 @@ def _course_page(site, level, index, course_id, title, status, textbook):
     kicker = '<p class="kicker" data-ms="lesson">Lesson</p>' if lessons else ""
     player = f"""
 <section class="ms-panel" id="lesson" aria-labelledby="lesson-title">
+<div class="guide-row guide-compact"><div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div><p class="ms-guide" id="guide-line"></p></div>
 {kicker}
 <h2 id="lesson-title"{lesson_attr}>{esc(lesson_title)}</h2>
 <div id="slot-body"></div>
@@ -612,7 +637,6 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 <div class="ms-stepper" role="tablist">
 {''.join(f'<button type="button" data-step="{key}">{esc(label)}</button>' for key, label in STEPS)}
 </div>
-<p class="ms-guide" id="guide-line"></p>
 </section>
 """
     payload = {
@@ -636,6 +660,7 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 {_crumbs([("/" + level_path(level["id"]), level["name"])])}
 <p class="ms-kicker">{esc(level["mark"])}</p>
 <h1>{esc(title)}</h1>
+{_launch("#unit-1", "ptc-minister-progress-v1", course_id)}
 <p>{esc(level["summary"])}</p>
 {book}
 </header>

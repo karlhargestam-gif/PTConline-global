@@ -76,6 +76,38 @@
   color: #332D26;
 }
 
+.course-launch {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0 8px;
+}
+
+.course-launch img {
+  width: 72px;
+  height: 88px;
+  flex: none;
+  object-fit: contain;
+}
+
+.course-launch .button,
+a.start-course,
+button.start-course {
+  min-height: 52px;
+  padding: 14px 22px;
+  font-size: 1.15rem;
+}
+
+@media (max-width: 819px) {
+  .course-page .page-figure { display: none; }
+  .course-page .page-copy { display: flex; flex-direction: column; }
+  .course-page .masthead { order: -1; }
+  .course-launch { align-items: stretch; }
+  .course-launch .button,
+  a.start-course,
+  button.start-course { display: flex; width: 100%; align-items: center; justify-content: center; }
+}
+
 .kicker,
 .meta-label {
   margin: 0;

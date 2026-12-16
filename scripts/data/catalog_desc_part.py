@@ -65,7 +65,7 @@ RADICAL = [
 "마음을 열고 다가가면 이 과정은 우리가 복음을 문화적 취향에 맞추어 어떻게 바꿔 왔는지 드러낸다. 예수께서 제자가 되는 일에 대해 실제로 말씀하신 것을 발견하고, 들은 것을 믿고 순종할지 결정하도록 초대받는다.",
 "Jika dihadapi dengan hati terbuka, kursus ini mendedahkan bagaimana kita telah melentur injil agar sesuai dengan citarasa budaya kita. Anda akan menemui apa yang Yesus sebenarnya katakan tentang menjadi murid-Nya, lalu dijemput memutuskan sama ada percaya dan taat kepada apa yang telah didengar.",
 "སེམས་ཕྱེས་ནས་ཉེ་བར་འོངས་ན་སློབ་ཚན་འདིས་ང་ཚོས་འཕྲིན་བཟང་རང་གི་རིག་གཞུང་དགའ་ཕྱོགས་དང་མཐུན་པར་ཇི་ལྟར་བཀྱགས་པ་མངོན། ཡེ་ཤུས་ཁོང་གི་སློབ་མ་ཡིན་པའི་སྐོར་དངོས་སུ་ཅི་གསུངས་པ་རྙེད་རྗེས་ཐོས་པ་ལ་ཡིད་ཆེས་དང་ཉན་མིན་ཐག་གཅོད་དུ་འབོད།",
-"إن قُبل بقلب مفتوح، يكشف هذا المساق كيف طوعنا الإنجيل ليناسب أذواقنا الثقافية. ستكتشف ما قاله يسوع فعلًا عن أن تكون تلميذه، ثم تُدعى لتقرر هل تؤمن وتطيع ما سمعت.",
+"إن قُبل بقلب وح، يكشف هذا المساق كيف طوعنا الإنجيل ليناسب أذواقنا الثقافية. ستكتشف ما قاله يسوع فعلًا عن أن تكون تلميذه، ثم تُدعى لتقرر هل تؤمن وتطيع ما سمعت.",
 "Если приступить с открытым сердцем, этот курс покажет, как мы подогнали евангелие под свои культурные предпочтения. Вы узнаете, что Иисус на самом деле сказал о том, чтобы быть его учеником, и затем вам предстоит решить, верите ли вы услышанному и повинуетесь ли ему.",
 "Dacă este primit cu inima deschisă, acest curs arată cum am potrivit evanghelia după gusturile noastre culturale. Vei descoperi ce a spus Isus de fapt despre a fi ucenicul lui, apoi vei fi chemat să hotărăști dacă crezi și asculți cele auzite.",
 "Nyílt szívvel közelítve ez a kurzus megmutatja, hogyan igazítottuk az evangéliumot a kulturális ízlésünkhöz. Felfedezed, mit mondott Jézus valójában arról, hogy az ő tanítványa légy, majd eldöntöd, hiszel-e és engedelmeskedsz-e annak, amit hallottál.",

@@ -234,7 +234,7 @@
     }
     return (
       '<article class="cert" id="step-record">' +
-      '<header class="cert-logos' + (ids.length === 1 ? " is-single" : "") + '">' +
+      '<header class="cert-logos' + (ids.length === 1? " is-single" : "") + '">' +
       ids.map(markImg).join("") +
       "</header>" +
       "<h2>Certificate of Completion</h2>" +

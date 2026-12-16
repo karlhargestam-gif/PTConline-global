@@ -9,6 +9,9 @@
   display: none;
 }
 
+html[data-ms-region="US"] .course-launch,
+html[data-ms-region="US"] .start-course { display: none !important; }
+
 html[data-ms-region="US"] .ms-us-gate {
   display: block;
 }

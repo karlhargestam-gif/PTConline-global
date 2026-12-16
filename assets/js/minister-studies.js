@@ -36,6 +36,7 @@
       if (key && pack[key]) el.textContent = pack[key];
     });
     if (pack.series) document.title = pack.series;
+    if (window.ptcRefreshStart) window.ptcRefreshStart(pack);
     document.querySelectorAll("a[href]").forEach(function (el) {
       if (el.hasAttribute("data-ms-lang")) return;
       el.href = withLang(el.getAttribute("href"), lang);
@@ -48,7 +49,7 @@
     });
     var nativeName = pack.name || "";
     if (nativeName) {
-      document.querySelectorAll(".lang-current, .ms-lang-current").forEach(function (el) {
+      document.querySelectorAll(".lang-current,.ms-lang-current").forEach(function (el) {
         el.textContent = nativeName;
         el.lang = lang;
       });
@@ -499,6 +500,17 @@
     var hash = location.hash.match(/^#unit-(\d+)$/);
     if (hash) openUnit(Number(hash[1]) - 1);
     else if (lesson) lesson.hidden = true;
+    document.querySelectorAll("a.start-course").forEach(function (link) {
+      if (link.dataset.startBound) return;
+      var href = link.getAttribute("href") || "";
+      if (href !== "#unit-1" && href !== "#lesson") return;
+      link.dataset.startBound = "1";
+      link.addEventListener("click", function (event) {
+        if (document.documentElement.getAttribute("data-ms-region") === "US") return;
+        event.preventDefault();
+        openUnit(0);
+      });
+    });
   }
 
   function applyCatalog(pack) {

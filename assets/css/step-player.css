@@ -67,6 +67,7 @@ body.step-course .footer-langs {
   height: 146px;
 }
 
+.step-avatar img,
 .step-avatar svg {
   width: 100%;
   height: 100%;
@@ -598,6 +599,7 @@ html[data-ms-region="US"] #step-stage {
   background: transparent;
 }
 
+html[data-ms-region="US"] .guide-row,
 html[data-ms-region="US"] .step-bar,
 html[data-ms-region="US"] .step-main,
 html[data-ms-region="US"] #step-start,

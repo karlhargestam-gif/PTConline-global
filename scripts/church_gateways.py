@@ -68,8 +68,8 @@ COPY = {
     },
     "cellsInside": {
         "ceb": "Libre nga self-paced nga mga leksyon ug praktikal nga mga giya sa pagsugod ug pagpadaghan og Mission Cell sa balay o sa komunidad.",
-        "fil": "Libreng self-paced na mga aralin at praktikal na mga gabay para magsimula at magparami ng isang Mission Cell sa bahay o sa komunidad.",
-        "en": "Free self-paced lessons and practical guides to start and multiply a Mission Cell at home or in the community.",
+        "fil": " self-paced na mga aralin at praktikal na mga gabay para magsimula at magparami ng isang Mission Cell sa bahay o sa komunidad.",
+        "en": "Self-paced lessons and practical guides to start and multiply a Mission Cell at home or in the community.",
     },
     "schoolTitle": {
         "ceb": "PTC Mission School",
@@ -140,8 +140,8 @@ COPY = {
 
 LEAD = {
     "ceb": "Libre nga self-paced discipleship, mga giya sa Mission Cell, ug pagbansay sa PTC—giandam alang sa pamilya sa {family}.",
-    "fil": "Libreng self-paced discipleship, mga gabay sa Mission Cell, at pagsasanay sa PTC—inihanda para sa pamilya ng {family}.",
-    "en": "Free self-paced discipleship, Mission Cell guides, and PTC training, prepared for the {family} family.",
+    "fil": " self-paced discipleship, mga gabay sa Mission Cell, at pagsasanay sa PTC—inihanda para sa pamilya ng {family}.",
+    "en": "Self-paced discipleship, Mission Cell guides, and PTC training, prepared for the {family} family.",
 }
 
 

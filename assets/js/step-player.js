@@ -330,7 +330,7 @@
     if (start) {
       start.hidden = false;
       start.disabled = false;
-      start.textContent = state.done.length ? (copy.continue || "Continue where you left off") : "Start";
+      start.textContent = state.done.length ? (copy.continue || "Continue where you left off") : "Start course";
     }
     guideFor(null);
     paintProgress();
@@ -409,7 +409,7 @@
             link.remove();
             URL.revokeObjectURL(url);
           }
-          var box = document.querySelector("#cert-sheet .cert-logos");
+          var box = document.querySelector("#cert-sheet.cert-logos");
           var imgs = box ? Array.prototype.slice.call(box.querySelectorAll("img")) : [];
           if (!imgs.length || imgs.some(function (img) { return !img.complete || !img.naturalWidth; })) {
             save(null);

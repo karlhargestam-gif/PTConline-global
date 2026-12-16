@@ -31,7 +31,7 @@ TITLES["Introduction"] = R(
 "介绍","介紹","紹介","소개","Pengenalan","ངོ་སྤྲོད","مقدمة","Введение",
 "Introducere","Bevezetés","Вовед","Einführung","Inledning")
 TITLES["Welcome!"] = R(
-"Maligayang pagdating!","Maayong pag-abot!","Chào mừng!","Selamat datang!","Bienvenue !","Karibu!","እንኳን ደህና መጡ!","Byenveni!",
+"Maligayang pagdating!","Maayong pag-abot!","Chào mừng!","Selamat datang!","Bienvenue!","Karibu!","እንኳን ደህና መጡ!","Byenveni!",
 "स्वागत है!","স্বাগতম!","स्वागत छ!","خوش آمدید!","ကြိုဆိုပါသည်!","សូមស្វាគមន៍!","ຍິນດີຕ້ອນຮັບ!","ยินดีต้อนรับ!",
 "欢迎！","歡迎！","ようこそ！","환영합니다!","Selamat datang!","དགའ་བསུ་ཞུ།","أهلاً وسهلاً!","Добро пожаловать!",
 "Bine ați venit!","Isten hozta!","Добре дојдовте!","Willkommen!","Välkommen!")
@@ -72,7 +72,7 @@ TITLES["Acts of the Holy Spirit"] = R(
 "圣灵行传","聖靈行傳","聖霊の働き","성령의 사도행전","Kisah Roh Kudus","དམ་པའི་ཐུགས་ཉིད་ཀྱི་མཛད་པ","أعمال الروح القدس","Деяния Святого Духа",
 "Faptele Duhului Sfânt","A Szentlélek cselekedetei","Дела на Светиот Дух","Taten des Heiligen Geistes","Den helige Andes gärningar")
 TITLES["Are people groups the same as language groups?"] = R(
-"Pareho ba ang mga pangkat ng tao at ang mga pangkat ng wika?","Pareho ba ang mga grupo sa tawo ug ang mga grupo sa pinulongan?","Các nhóm dân có phải là các nhóm ngôn ngữ không?","Apakah kelompok suku sama dengan kelompok bahasa?","Les groupes de peuples sont-ils les mêmes que les groupes de langues ?","Je, makundi ya watu ni sawa na makundi ya lugha?","የሕዝብ ቡድኖች ከቋንቋ ቡድኖች ጋር አንድ ናቸው?","Èske gwoup moun se menm ak gwoup lang?",
+"Pareho ba ang mga pangkat ng tao at ang mga pangkat ng wika?","Pareho ba ang mga grupo sa tawo ug ang mga grupo sa pinulongan?","Các nhóm dân có phải là các nhóm ngôn ngữ không?","Apakah kelompok suku sama dengan kelompok bahasa?","Les groupes de peuples sont-ils les mêmes que les groupes de langues?","Je, makundi ya watu ni sawa na makundi ya lugha?","የሕዝብ ቡድኖች ከቋንቋ ቡድኖች ጋር አንድ ናቸው?","Èske gwoup moun se menm ak gwoup lang?",
 "क्या जनसमूह भाषा समूह के समान हैं?","জনগোষ্ঠী কি ভাষাগোষ্ঠীর সমান?","जनसमूह भाषा समूह जस्तै हुन्?","کیا لوگوں کے گروہ زبان کے گروہوں جیسے ہیں؟","လူမျိုးစုများသည် ဘာသာစကားအုပ်စုများနှင့် တူသလား။","ក្រុមប្រជាជនដូចគ្នានឹងក្រុមភាសាទេ?","ກຸ່ມຊົນເຜົ່າຄືກັນກັບກຸ່ມພາສາບໍ?","กลุ่มชนเหมือนกลุ่มภาษาหรือไม่",
 "族群和语言群体是一回事吗？","族群和語言群體是一回事嗎？","民族集団は言語集団と同じですか。","종족 집단은 언어 집단과 같습니까?","Adakah kumpulan suku sama dengan kumpulan bahasa?","མི་ཚོགས་དང་སྐད་ཡིག་ཚོགས་གཅིག་པ་ཡིན་ནམ།","هل مجموعات الشعوب هي مجموعات اللغات؟","Народы и языковые группы — это одно и то же?",
 "Grupurile de oameni sunt aceleași cu grupurile de limbi?","A népcsoportok ugyanazok, mint a nyelvcsoportok?","Дали народните групи се исти со јазичните групи?","Sind Volksgruppen dasselbe wie Sprachgruppen?","Är folkgrupper samma sak som språkgrupper?")
@@ -463,7 +463,7 @@ APPLY["Language"] = R(
 "语言","語言","言語","언어","Bahasa","སྐད་ཡིག","اللغة","Язык",
 "Limbă","Nyelv","Јазик","Sprache","Språk")
 APPLY["How did you hear about PTC?"] = R(
-"Paano ninyo nalaman ang PTC?","Giunsa ninyo pagkahibalo sa PTC?","Bạn biết PTC bằng cách nào?","Bagaimana Anda mendengar tentang PTC?","Comment avez-vous connu PTC ?","Ulisikiaje kuhusu PTC?","ስለ PTC እንዴት ሰሙ?","Kijan ou te tande pale de PTC?",
+"Paano ninyo nalaman ang PTC?","Giunsa ninyo pagkahibalo sa PTC?","Bạn biết PTC bằng cách nào?","Bagaimana Anda mendengar tentang PTC?","Comment avez-vous connu PTC?","Ulisikiaje kuhusu PTC?","ስለ PTC እንዴት ሰሙ?","Kijan ou te tande pale de PTC?",
 "आपको PTC के बारे में कैसे पता चला?","আপনি PTC-এর কথা কীভাবে শুনলেন?","तपाईंले PTC बारे कसरी सुन्नुभयो?","آپ نے PTC کے بارے میں کیسے سنا؟","PTC အကြောင်း ဘယ်လိုကြားသိပါသလဲ။","តើអ្នកឮអំពី PTC យ៉ាងដូចម្តេច?","ເຈົ້າໄດ້ຍິນກ່ຽວກັບ PTC ແນວໃດ?","คุณได้ยินเกี่ยวกับ PTC อย่างไร",
 "你如何得知 PTC？","你如何得知 PTC？","PTC をどのように知りましたか。","PTC를 어떻게 알게 되셨습니까?","Bagaimana anda mendengar tentang PTC?","PTC སྐོར་ཇི་ལྟར་ཐོས།","كيف سمعتم عن PTC؟","Как вы узнали о PTC?",
 "Cum ați auzit de PTC?","Hogyan hallott a PTC-ről?","Како слушнавте за PTC?","Wie haben Sie von PTC gehört?","Hur hörde du om PTC?")
@@ -489,7 +489,7 @@ APPLY["Other"] = R(
 "Altceva","Egyéb","Друго","Sonstiges","Annat")
 
 APPLY["What training do you want?"] = R(
-"Anong pagsasanay ang gusto ninyo?","Unsa nga pagbansay ang gusto ninyo?","Bạn muốn đào tạo nào?","Pelatihan apa yang Anda inginkan?","Quelle formation voulez-vous ?","Unataka mafunzo gani?","ምን ሥልጠና ይፈልጋሉ?","Ki fòmasyon ou vle?",
+"Anong pagsasanay ang gusto ninyo?","Unsa nga pagbansay ang gusto ninyo?","Bạn muốn đào tạo nào?","Pelatihan apa yang Anda inginkan?","Quelle formation voulez-vous?","Unataka mafunzo gani?","ምን ሥልጠና ይፈልጋሉ?","Ki fòmasyon ou vle?",
 "आप कौन सी प्रशिक्षण चाहते हैं?","আপনি কোন প্রশিক্ষণ চান?","तपाईं कुन तालिम चाहनुहुन्छ?","آپ کون سی تربیت چاہتے ہیں؟","ဘယ်လေ့ကျင့်မှုကို လိုချင်ပါသလဲ။","តើអ្នកចង់បានការបណ្តុះបណ្តាលអ្វី?","ເຈົ້າຕ້ອງການການຝຶກອົບຮົມໃດ?","คุณต้องการการฝึกอบรมใด",
 "你想要什么培训？","你想要什麼培訓？","どの訓練を望みますか。","어떤 훈련을 원하십니까?","Latihan apa yang anda mahu?","སྦྱོང་བརྡར་གང་འདོད།","أي تدريب تريدون؟","Какую подготовку вы хотите?",
 "Ce pregătire doriți?","Milyen képzést szeretne?","Каква обука сакате?","Welche Ausbildung möchten Sie?","Vilken utbildning vill du ha?")
