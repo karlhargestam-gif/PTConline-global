@@ -18,6 +18,60 @@ html.ms-lang .ms-us {
   display: none;
 }
 
+#sandbox-app .timeline,
+.ms-outline.timeline {
+  padding-left: 48px;
+  max-width: 100%;
+}
+
+.ms-desc,
+.ms-book,
+.ms-outline,
+.ms-activities,
+#lesson-title {
+  overflow-wrap: anywhere;
+}
+
+.ms-desc,
+#lesson .guide-card {
+  scroll-margin-top: 168px;
+}
+
+.ms-unit {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ms-unit[aria-current="true"] {
+  color: #d42a1b;
+}
+
+.ms-activities {
+  margin: 8px 0 0;
+  padding-left: 1.2rem;
+}
+
+.ms-book-title,
+.ms-book-author {
+  font-weight: 700;
+}
+
+#sandbox-app .map-card a.ms-card {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
 .ms-lang-fold {
   max-width: 40rem;
   margin: 0 auto;

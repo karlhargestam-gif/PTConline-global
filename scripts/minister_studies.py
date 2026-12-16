@@ -6,6 +6,7 @@ pcg.org/about/credentials. Course lessons stay empty until PCG supplies them.
 
 import html
 import json
+import os
 
 from languages import FONT, MENU_CODES, NAMES, RTL_CODES
 from minister_copy import all_packs
@@ -104,6 +105,50 @@ def esc(value):
     return html.escape(str(value), quote=True)
 
 
+def _catalog():
+    path = os.path.join(os.path.dirname(__file__), "data", "minister_catalog.json")
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+CATALOG = _catalog()
+
+
+def _outline(course_id):
+    row = CATALOG.get(course_id) or {}
+    parts = []
+    if row.get("description"):
+        parts.append(
+            f'<p class="ms-desc" data-cat-desc="{esc(course_id)}">{esc(row["description"])}</p>'
+        )
+    if row.get("book"):
+        author = ""
+        if row.get("author"):
+            author = f', <span class="ms-book-author">{esc(row["author"])}</span>'
+        parts.append(
+            '<p class="ms-book"><span data-ms="requiredBook">Required book</span>: '
+            f'<span class="ms-book-title">{esc(row["book"])}</span>{author}</p>'
+        )
+    lessons = row.get("lessons") or []
+    if lessons:
+        items = []
+        for index, lesson in enumerate(lessons):
+            activities = "".join(
+                f'<li data-ol data-en="{esc(activity)}">{esc(activity)}</li>'
+                for activity in lesson["activities"]
+            )
+            items.append(
+                '<li class="map-card">'
+                f'<span class="node" aria-hidden="true">{index + 1}</span>'
+                f'<button type="button" class="ms-unit" data-lesson="{index}" data-ol data-en="{esc(lesson["title"])}">'
+                f'{esc(lesson["title"])}</button>'
+                f'<ol class="ms-activities">{activities}</ol>'
+                "</li>"
+            )
+        parts.append('<ol class="timeline ms-outline">' + "".join(items) + "</ol>")
+    return "\n".join(parts), lessons
+
+
 def course_path(level_id, course_id):
     return f"minister-studies/{level_id}/{course_id}/"
 
@@ -135,9 +180,15 @@ def render(site):
                 _course_page(site, level, index, course_id, title, status, textbook),
             )
     site.emit("minister-studies/index.html", _landing(site))
+    from minister_catalog_i18n import catalog_packs
+
     site.emit(
         "assets/data/minister-studies-i18n.json",
         json.dumps(all_packs(), ensure_ascii=False, separators=(",", ":")) + "\n",
+    )
+    site.emit(
+        "assets/data/minister-catalog-i18n.json",
+        json.dumps(catalog_packs(), ensure_ascii=False, separators=(",", ":")) + "\n",
     )
     site.emit(
         "assets/data/minister-studies.json",
@@ -194,6 +245,7 @@ def _head(site, title, description, canonical_path):
 <link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
 <link rel="stylesheet" href="/assets/css/rtl.css">
+<link rel="stylesheet" href="/assets/sandbox/sandbox.css">
 <link rel="stylesheet" href="/assets/css/minister-studies.css">
 <script>
 (function () {{
@@ -249,6 +301,9 @@ def _shell(site, title, description, canonical_path, body):
 </main>
 {site.footer("en", route=route)}
 <script type="application/json" id="ms-strings">{json.dumps({"lang": "en"})}</script>
+<script src="/assets/sandbox/i18n.js"></script>
+<script src="/assets/sandbox/packs-25.js"></script>
+<script src="/assets/sandbox/vi-id.js"></script>
 <script src="/assets/js/minister-studies.js"></script>
 </body>
 </html>
@@ -378,17 +433,29 @@ def _next_course(level, index):
 
 
 def _course_page(site, level, index, course_id, title, status, textbook):
+    outline, lessons = _outline(course_id)
     book = ""
-    if textbook:
+    if textbook or (CATALOG.get(course_id) or {}).get("book"):
         book = "<p>This course uses a published textbook. The book text is not on this page.</p>"
+    lesson_title = lessons[0]["title"] if lessons else "Lesson"
+    lesson_attr = ' data-ol data-en="' + esc(lesson_title) + '"' if lessons else ' data-ms="lesson"'
+    first_acts = ""
+    if lessons:
+        first_acts = "".join(
+            f'<li data-ol data-en="{esc(activity)}">{esc(activity)}</li>'
+            for activity in lessons[0]["activities"]
+        )
     main = ""
+    kicker = '<p class="kicker" data-ms="lesson">Lesson</p>' if lessons else ""
     player = f"""
 <section class="ms-panel" id="lesson" aria-labelledby="lesson-title">
-<h2 id="lesson-title">Lesson</h2>
+{kicker}
+<h2 id="lesson-title"{lesson_attr}>{esc(lesson_title)}</h2>
+<div id="slot-body"></div>
+<ol class="ms-activities" id="lesson-activities">{first_acts}</ol>
 <div class="ms-stepper" role="tablist">
 {''.join(f'<button type="button" data-step="{key}">{esc(label)}</button>' for key, label in STEPS)}
 </div>
-<div id="slot-body"></div>
 <p class="ms-guide" id="guide-line"></p>
 </section>
 """
@@ -417,7 +484,7 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 {book}
 <p>Study on this site is free.</p>
 </header>
-{main}
+{outline}
 {player}
 <script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
 """
@@ -441,10 +508,6 @@ def _course_page(site, level, index, course_id, title, status, textbook):
     ).replace(
         "<p>Study on this site is free.</p>",
         '<p data-ms="freeLine">Study on this site is free.</p>',
-        1,
-    ).replace(
-        '<h2 id="lesson-title">Lesson</h2>',
-        '<h2 id="lesson-title" data-ms="lesson">Lesson</h2>',
         1,
     )
     body += _national()
