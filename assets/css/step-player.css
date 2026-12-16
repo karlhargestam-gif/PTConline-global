@@ -518,15 +518,16 @@ body.step-course .footer-langs {
   display: flex;
   align-items: center;
   justify-content: space-evenly;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
   width: 100%;
   margin: 0 auto 8px;
 }
 
 .cert-logos img {
-  height: 42px;
+  height: 36px;
   width: auto;
-  max-width: 23%;
+  max-width: calc(25% - 8px);
   object-fit: contain;
 }
 

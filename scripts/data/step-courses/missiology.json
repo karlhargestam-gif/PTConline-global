@@ -1,0 +1,1219 @@
+{
+  "id": "missiology",
+  "code": "missiology",
+  "title": "Missiology of Unreached People Groups",
+  "level": "Open courseware",
+  "series": "Mission One Eleven",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "oneChanceLine": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+  "partners": [
+    {
+      "name": "Mission One Eleven",
+      "logo": "mission-one-eleven"
+    }
+  ],
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Mission school semester",
+      "chapters": [
+        {
+          "title": "Orientation",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Orientation Video",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1",
+                "videoTitle": "Orientation Video",
+                "tracks": [
+                  {
+                    "src": "/assets/orientation_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Missiology of Unreached People Groups Class Syllabus",
+              "body": {
+                "kind": "link",
+                "title": "Missiology of Unreached People Groups Class Syllabus",
+                "source": "/assets/syllabi/missiology-syllabus.pdf",
+                "author": "",
+                "note": "The class syllabus."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 1: The Assignment",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 1 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/stiiuic5omhlo2v/Missiology%20of%20Unreached.Week%201.mp4?raw=1",
+                "videoTitle": "Week 1 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w1_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w1_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w1_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 7–28",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 7–28",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 1–3",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 1–3",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 1–2",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 1–2",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Assignment 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Assignment 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Assignment 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 1 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-1-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. Explore the details of God’s building of the temple in Ezra 1:3. What are the things that you may have disqualified yourself from God’s call on your life. What is (has been) your temptation to not respond to God’s assignment in your life? Do you think that we, as a society, have chosen comfort rather than fulfilling the assignment let to us? What advice have you been given that may seem like wisdom but opposes God’s assignment for your life? Explore the consequences of not finding God’s assignment (Ezra 1-5), what does it mean for society today? Could it be that tribes don’t want to be reached?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w1",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Core says a person is qualified for God's assignment on what basis?",
+                    "choices": [
+                      "Being washed in the blood of Jesus, a child of God",
+                      "Having the skills of a trained builder",
+                      "Being chosen only if a congregation votes",
+                      "Waiting until every fear is gone"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 1. Ezra 1:3 calls anyone who belongs to the Lord. The book says salvation by the blood is the qualification, and the person still answers."
+                  },
+                  {
+                    "text": "In the new covenant, what does The Core say the assignment is?",
+                    "choices": [
+                      "Living stones fitted together, every tribe and language, with Jesus the cornerstone",
+                      "A brick temple rebuilt to Solomon's measurements",
+                      "A school that replaces the local church",
+                      "A journey only for people who already feel able"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 1. It cites the call to make disciples of all nations and says that house is not finished. Matthew 28:19."
+                  },
+                  {
+                    "text": "Ezra 2:64, as The Core reads it, shows what about the call?",
+                    "choices": [
+                      "Many were called, and 42,360 said yes",
+                      "Every person in captivity went to Jerusalem",
+                      "Only masons were allowed to go",
+                      "No one left Babylon"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 2. The call came to all who belonged to the Lord. The book says 42,360 answered. The person still chooses."
+                  },
+                  {
+                    "text": "What does The Core name as the pull to stay comfortable instead of obeying the call?",
+                    "choices": [
+                      "Favor in captivity",
+                      "A lack of any blessing from God",
+                      "The absence of a written assignment",
+                      "A command to abandon the Lord"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 2. God's favor can be present in a settled life, and that comfort can be the rival of the assignment. Ezra 2:64."
+                  },
+                  {
+                    "text": "After a person says yes, what does lesson 3 say often stands in the way?",
+                    "choices": [
+                      "Fear, discouragement, and counsel that sounds wise",
+                      "A promise that the work will have no opposition",
+                      "A rule that only loud enemies count",
+                      "A claim that the heart was never moved"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, People Who Change History, lesson 3. Ezra 1:5 says the responders were those whose spirits God stirred. Ezra 4 shows the builders were discouraged. The person who said yes still has to keep going."
+                  }
+                ]
+              }
+            }
+          ],
+          "titles": {
+            "en": "The Assignment",
+            "fil": "Ang Takdang-Aralin",
+            "ceb": "Ang Buluhaton",
+            "vi": "Phần việc",
+            "id": "Penugasan",
+            "pt": "A tarefa",
+            "es": "La asignación",
+            "ne": "जिम्मा",
+            "ur": "The Assignment"
+          }
+        },
+        {
+          "title": "Week 2: Open Heaven",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 2 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/kz0g45hn9rxwqw8/Missiology%20of%20Unreached.Week%202.mp4?raw=1",
+                "videoTitle": "Week 2 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w2_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w2_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w2_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 29–40",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 29–40",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 4–6",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 4–6",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 3–4",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 3–4",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Open Heaven 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Open Heaven 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Open Heaven 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Gospel Map Talk",
+              "body": {
+                "kind": "link",
+                "title": "Gospel Map Talk",
+                "source": "https://vimeo.com/113801439",
+                "author": "",
+                "note": "The syllabus says to watch this before class."
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 2 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-2-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. What Godly excuses are you using today? Do you feel you have been called to something more, but have yet to follow it? What excuses do we as a society use to not follow God’s assignment? Do we have wrong priorities in our own personal life or in world missions? Are there areas in your life or ministry where you haven’t seen much harvest? Is there a clear connection with building God’s house and our New Testament Assignment?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w2",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Haggai 1, as The Core reads it, describes God's people as what?",
+                    "choices": [
+                      "Planting much and harvesting little, and not lazy",
+                      "Refusing to work at all",
+                      "Already finished with the Lord's house",
+                      "Without any desire for a harvest"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 1. Haggai 1 says they sowed much and brought in little. The book says they wanted a harvest and still worked."
+                  },
+                  {
+                    "text": "What excuse does The Core quote from Haggai 1:2?",
+                    "choices": [
+                      "The time has not yet come to build the Lord's house",
+                      "We have no King who ever spoke",
+                      "The temple was already finished",
+                      "Only priests may touch a stone"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 1. The book calls that a godly-sounding excuse for not obeying the assignment, and it tells the reader to read Haggai 1."
+                  },
+                  {
+                    "text": "In Haggai 1:9, who does The Core say blew away what the people brought home?",
+                    "choices": [
+                      "The Lord, because his house still lay in ruins",
+                      "A foreign army, with no word from the Lord",
+                      "The harvest itself, apart from any cause",
+                      "The people, because they had stopped working"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 2. The Lord says he blew it away because his house remained in ruins while they were busy with their own. Haggai 1:9."
+                  },
+                  {
+                    "text": "What unfinished house does The Core connect to that word?",
+                    "choices": [
+                      "The church still sent to make disciples of every nation, Jesus the cornerstone",
+                      "A second brick temple required in every city",
+                      "A school that ends the need for a congregation",
+                      "A house that was finished in the apostles' lifetime"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 2. It sets Haggai's ruined house next to the charge to make disciples of every nation. The assignment is not described as already finished."
+                  },
+                  {
+                    "text": "What does Open Heaven, lesson 3, say the people did when they listened to Haggai?",
+                    "choices": [
+                      "They repented and began to build God's house again",
+                      "They left the assignment and returned to Babylon",
+                      "They decided the drought had no connection to the house",
+                      "They waited for a different prophet"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Open Heaven, lesson 3. It says that as they listened they repented and built again, and it points to Haggai 2:8-9. The person still turns and obeys."
+                  }
+                ]
+              }
+            }
+          ],
+          "titles": {
+            "en": "Open Heaven",
+            "fil": "Bukas na Langit",
+            "ceb": "Abli nga Langit",
+            "vi": "Trời Mở",
+            "id": "Langit Terbuka",
+            "pt": "Céu aberto",
+            "es": "Cielo abierto",
+            "ne": "खुला स्वर्ग",
+            "ur": "کھلا آسمان"
+          }
+        },
+        {
+          "title": "Week 3: Jesus Satisfied",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 3 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/mfoybj0hagyf5p4/Missiology%20of%20Unreached.Week%203.mp4?raw=1",
+                "videoTitle": "Week 3 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w3_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w3_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w3_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 41–50",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 41–50",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 7–9",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 7–9",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 5–6",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 5–6",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "“Unreached People Groups” and Developing an AGWM Strategy for Response",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jesus Satisfied 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jesus Satisfied 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jesus Satisfied 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 3 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-3-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From “Unreached People Groups” and Developing an AGWM Strategy for Response. Read Isaiah 53. If you stood before Jesus right now with the accomplishments of your assignment, would He be satisfied? What is God’s big dream for you? Is there a passion inside of you that’s hard to describe? Have you put your dreams on a shelf for a future time? What has been the strategy to reach people with the Gospel? What is the future strategy? Has the method of reaching unreached people groups worked? Or does there need to be a reevaluation?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w3",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Isaiah 53:10-11, as The Core reads it, says the suffering servant will what?",
+                    "choices": [
+                      "See the fruit of his labor and be satisfied",
+                      "See no result from the cross",
+                      "Be satisfied only with one city",
+                      "Leave the nations outside his work"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lesson 1. It reads Isaiah 53:10-11 as the Lord seeing the fruit of his suffering and being satisfied. The reader is told to read Isaiah 53."
+                  },
+                  {
+                    "text": "What multitude does The Core set next to that satisfaction?",
+                    "choices": [
+                      "People from every tribe, language, people, and nation, washed in the blood of the Lamb",
+                      "Only the tribe that already had a church",
+                      "A count small enough for one person to number",
+                      "Those who never heard the name of Jesus"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lessons 1 and 2. Revelation 7:9 and Revelation 5:9. The book says he bought people from every tribe with his blood."
+                  },
+                  {
+                    "text": "What question does The Core press about a small percent of a city?",
+                    "choices": [
+                      "Whether that small percent is the fruit Jesus saw, or whether he saw every tribe",
+                      "Whether a city with no church already satisfies the cross",
+                      "Whether the assignment ends when ten people believe",
+                      "Whether Revelation 7:9 names only one nation"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lesson 1. It asks if he is satisfied with 10 or 20 percent, then points to the multitude from every tribe. Revelation 7:9."
+                  },
+                  {
+                    "text": "In Genesis 12, as The Core tells it, what did God promise Abraham?",
+                    "choices": [
+                      "I will bless you and make you into a great nation",
+                      "I will keep you in one city with no journey",
+                      "I will give the promise to someone else first",
+                      "I will not speak until you feel able"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lesson 2. Genesis 12. The book says Abraham was called, blessed, and sent, and that God's plan is larger than what Abraham could see."
+                  },
+                  {
+                    "text": "When the promise had no child yet, what backup does The Core say Abraham considered?",
+                    "choices": [
+                      "A child by the maid",
+                      "Returning the promise to God as refused",
+                      "A decision that God had no plan",
+                      "A wait with no word from God at all"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Jesus Satisfied, lesson 3. Genesis 15 and the following story. The book says he was discouraged and reached for his own plan. God's promise still stood, and the person still answered."
+                  }
+                ]
+              }
+            }
+          ],
+          "titles": {
+            "en": "Jesus Satisfied",
+            "fil": "Nasapatan si Jesus",
+            "ceb": "Natagbaw si Jesus",
+            "vi": "Chúa Jêsus được thỏa lòng",
+            "id": "Yesus Dipuaskan",
+            "pt": "Jesus satisfeito",
+            "es": "Jesús satisfecho",
+            "ne": "येशू सन्तुष्ट",
+            "ur": "یسوع نے پورا کیا"
+          }
+        },
+        {
+          "title": "Week 4: Unfinished Assignment",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 4 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/g94rpsu09a2dkvl/Missiology%20of%20Unreached.Week%204.mp4?raw=1",
+                "videoTitle": "Week 4 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w4_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w4_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w4_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 51–62",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 51–62",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 10–12",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 10–12",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 7–8",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 7–8",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Unfinished Assignment 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Unfinished Assignment 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Unfinished Assignment 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 4 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-4-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. What is Jesus’ heart when it comes to the unreached? What did Jesus mean when He said, “Go and make disciples”? Is the prophetic fulfillment important to the believer? (Reference Matthew 24:2, 24:32, 24:24, Revelation 7:9, 5:9). Is it your responsibility to fulfill that assignment or it is the Church’s? Can it happen without the Church? What is their role, what is yours?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Article",
+              "title": "GSEC presentation, 2016",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "UPG/UUPG Review",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 4 Short Answer Assignment",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-4-short-answer-assignment",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "Go to Joshuaproject.net, Finishthetask.org, Calltoall.org and Peoplegroups.org. Using the sources given in class, write an online review. The critical website review, not to exceed 1,000 words, will focus on the various unreached people group sites found online. The components of the critical review include: an abstract or synopsis of the book or section; arguments supporting your abstract; and a critical appraisal and evaluation of the chapter or section.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 4 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w4",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What does The Core say should be true for every person?",
+                    "choices": [
+                      "A chance to hear the gospel at least once",
+                      "A church already present in every tribe",
+                      "No further messengers, because the work is done",
+                      "Hearing only if they already belong to a reached city"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 1, and the vision 'One Chance for Every Person.' It cites Matthew 28:18-20 and says people remain who have not heard."
+                  },
+                  {
+                    "text": "What does the book say Jesus' blood was shed for?",
+                    "choices": [
+                      "Every tribe, language, people, and nation",
+                      "Only the nation of the preacher",
+                      "Only people who already had Scripture in their language",
+                      "A house made of brick"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 1, and Revelation 5:9. The book says he bought people from every tribe with his blood."
+                  },
+                  {
+                    "text": "How does The Core distinguish an unengaged unreached people?",
+                    "choices": [
+                      "A people with no church, no messenger, and no gospel witness among them",
+                      "Any neighbor who has not visited church this week",
+                      "A city that already has many congregations",
+                      "A people who have heard and refused"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 2. Unreached neighbors are not the same as a people who have never had a gospel witness. Revelation 7:9."
+                  },
+                  {
+                    "text": "What does the book say Jesus meant by 'Go and make disciples'?",
+                    "choices": [
+                      "The assignment he gave the church, still the heart of his blood for the nations",
+                      "A command only for the twelve who walked with him",
+                      "A call to stay in one city until it is perfect",
+                      "A word that ended when the temple fell"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 1. Matthew 28:18-20. The book ties that command to his heart for every tribe."
+                  },
+                  {
+                    "text": "What does The Core say about the size of the unfinished task compared with the day Jesus died?",
+                    "choices": [
+                      "More people are now unreached than were alive when he died",
+                      "Fewer people are unreached than in the first century",
+                      "The number has not changed",
+                      "Every people group is already engaged"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Unfinished Assignment, lesson 2. It says about three billion are unreached, more than the living population when Jesus died, and that unengaged peoples are the sharper edge of that task."
+                  }
+                ]
+              }
+            }
+          ],
+          "titles": {
+            "en": "Unfinished Assignment",
+            "fil": "Hindi Tapos na Takdang-Aralin",
+            "ceb": "Wala pa mahuman nga buluhaton",
+            "vi": "Phần việc chưa xong",
+            "id": "Penugasan yang belum selesai",
+            "pt": "A tarefa inacabada",
+            "es": "La asignación inconclusa",
+            "ne": "अधुरो जिम्मा",
+            "ur": "ادھورا کام"
+          }
+        },
+        {
+          "title": "Week 5: Gospel Basics",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 5 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/bedvs527j1lm704/Missiology%20of%20Unreached.Week%205.mp4?raw=1",
+                "videoTitle": "Week 5 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w5_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w5_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w5_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 63–76",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 63–76",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapters 13–14",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapters 13–14",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 9–10",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 9–10",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Gospel Basics 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Gospel Basics 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Gospel Basics 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 5 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-5-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. As you prepare to soul win, is it all about your presentation of the Gospel? If it’s not, then what do you need to prepare for? What does it mean if you pray and by faith dip in and apply the blood of Jesus? What does it mean to pray for protection by the blood of Jesus? Reference Exodus 12:21-23. What does Jesus not simply say, “I am the Son of God”? Is there evidence that Jesus is alive and the Son of God? What does it mean that signs and wonder will follow? Do you believe in signs and wonders today?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Telling My Story",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 5 Short Essay",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-5-short-essay",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "Answer this question using the text, Biblical reference, and at least one other scholarly reference. What happens to the unreached who never got the chance to hear about Jesus before they died? Do they have hope?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w5",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What four parts of the gospel does The Core name?",
+                    "choices": [
+                      "God created a perfect world, sin destroyed it, Jesus made it right, and a person can receive him",
+                      "A person earns life, sin is small, Jesus is one teacher, and the church decides",
+                      "God hid from man, man found God first, the cross was an accident, and no one can answer",
+                      "Creation, a second chance with no cross, a ritual, and a closed door"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 1. Those four parts are the book's gospel outline. The person still receives him."
+                  },
+                  {
+                    "text": "After Adam's fall, what does The Core say God did?",
+                    "choices": [
+                      "He called out to Adam and asked what he had done, looking for the man to come",
+                      "He refused to speak until Adam found the right words",
+                      "He canceled the chance to answer",
+                      "He asked because he did not know the garden"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 1. Genesis 3. God sought the man and still wanted Adam to own what he had done. The person still answers."
+                  },
+                  {
+                    "text": "What does Gospel Basics, lesson 2, say saves?",
+                    "choices": [
+                      "The blood of Jesus",
+                      "The size of a sacrifice a person brings",
+                      "A mark of water apart from the blood",
+                      "The skill of the preacher"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 2. It points to Exodus 12:21-23, the blood on the door, and to Ephesians 1:7. The book says it is the blood of Jesus that saves."
+                  },
+                  {
+                    "text": "When a believer tells the gospel, what does lesson 1 say is already true?",
+                    "choices": [
+                      "God is at work in the hearer's heart; the result is not the speaker's polish",
+                      "The hearer cannot answer until the talk is perfect",
+                      "God waits outside the conversation",
+                      "The speaker's method replaces the cross"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 1. God loves people and is already calling them. The person still answers. The four-part gospel is the message, not a performance."
+                  },
+                  {
+                    "text": "In the Passover, as The Core reads Exodus 12, what marked the house?",
+                    "choices": [
+                      "The blood on the door, a sign to God and to the destroyer",
+                      "The name of the family written on the wall",
+                      "A lock on the door",
+                      "The wealth of the household"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Gospel Basics, lesson 2. Exodus 12:21-23. The book says the marked blood is the sign, and it reads that sign as the blood of Jesus."
+                  }
+                ]
+              }
+            }
+          ],
+          "titles": {
+            "en": "Gospel Basics",
+            "fil": "Mga Batayan ng Ebanghelyo",
+            "ceb": "Mga Sukaranan sa Ebanghelyo",
+            "vi": "Những điều căn bản của Phúc Âm",
+            "id": "Dasar-dasar Injil",
+            "pt": "Fundamentos do evangelho",
+            "es": "Fundamentos del evangelio",
+            "ne": "सुसमाचारका आधार",
+            "ur": "انجیل کی بنیادیں"
+          }
+        },
+        {
+          "title": "Week 6: He Will Lead",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 6 Class Recording",
+              "body": {
+                "kind": "video",
+                "src": "https://www.dropbox.com/s/11rwbtto4y3ek3z/Missiology%20of%20Unreached.Week%206.mp4?raw=1",
+                "videoTitle": "Week 6 Class Recording",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/missiology_w6_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w6_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/missiology_w6_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Core, pages 77–88",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Core, pages 77–88",
+                "source": "/assets/resources/the-core.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment, chapter 15",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment, chapter 15",
+                "source": "/assets/resources/the-assignment.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Read: The Assignment Workbook, chapters 11–12",
+              "body": {
+                "kind": "link",
+                "title": "Read: The Assignment Workbook, chapters 11–12",
+                "source": "/assets/resources/the-assignment-workbook.pdf",
+                "author": "",
+                "note": "The syllabus names this reading."
+              }
+            },
+            {
+              "type": "Video",
+              "title": "He Will Lead 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "He Will Lead 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "He Will Lead 3",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 6 Discussion Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-6-discussion-questions",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "From Mission One Eleven: The Core. Read Matthew 26 and Ezekiel 47:8-10. What does reaching the unreached mean to/for me? What is my part? For the three billion people who have not heard the Gospel, has the Holy Spirit called someone to go to them? Read Ezekiel 47. Where does this river flow? Could this be connect to your assignment? Read Matthew 26. What is it that may be overwhelming to you that you have to pray about and overcome? Did Jesus have to do this? Did He have to pray or did He do this to show us? What does it mean that the spirit is willing, but the flesh is weak? How does a Biblical urgency play into this? Is someone called to reach them or is it not their time to year it? When Paul writes about the “Last Trumpet”, could it be that the trumpet sounds when the last tribe hears?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 6 Final Paper",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "week-6-final-paper",
+                "kind": "assignment",
+                "status": "live",
+                "prompt": "For the final essay, you will need to answer the following questions. If this is true, that we believe that 3 billion people live without the Gospel and the church has the responsibility to reach them, what is my responsibility? Can I say I am not called? Can I live as a believer and not take a part?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 6 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missiology-w6",
+                "kind": "quiz",
+                "status": "live",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "John 7:37-38, as The Core reads it, promises what to the person who believes?",
+                    "choices": [
+                      "Streams of living water flowing from within",
+                      "A map that removes the need to be led",
+                      "A river with no destination",
+                      "A life that never has to choose"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 1. Jesus said the one who believes would have streams of living water. The book connects John 7:37-38 with Ezekiel 47."
+                  },
+                  {
+                    "text": "What does The Core say about the river Ezekiel saw?",
+                    "choices": [
+                      "It has a destination and a force; it is not aimless",
+                      "It stays in one pool and never moves",
+                      "It flows only when a person feels lost",
+                      "It has no direction a believer can discern"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 1. Ezekiel 47. A river goes somewhere. The book says being led is not wandering without a direction."
+                  },
+                  {
+                    "text": "In the picture of the rising water, when does The Core say the Spirit, not the walker, sets the direction?",
+                    "choices": [
+                      "When the water is deep enough to swim",
+                      "At the first step, before any choice",
+                      "Only at the ankle, where the person is most in charge",
+                      "Never; the walker always steers"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 3. Ezekiel 47. Ankle, knee, and hip still leave the person in control. Surrender is the step into the depth. The person still chooses to step in."
+                  },
+                  {
+                    "text": "What does the book say about the apostles before the Holy Spirit sent them out?",
+                    "choices": [
+                      "They were afraid and not the most able, and the Spirit still sent them",
+                      "They were already strong enough that they did not need the Spirit",
+                      "They stayed in Jerusalem for the rest of their lives",
+                      "They refused the room where the Spirit was poured out"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 3. The book says they had fled and Peter had denied Jesus, yet the Holy Spirit propelled them outward. They still went."
+                  },
+                  {
+                    "text": "What battle does The Core name from Matthew 26?",
+                    "choices": [
+                      "The spirit is willing, but the flesh is weak",
+                      "The flesh is willing, and the spirit has no say",
+                      "Neither spirit nor flesh is in the struggle",
+                      "The struggle ends before a person prays"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, He Will Lead, lesson 3. Matthew 26. Jesus prayed, and the book says the way through the overwhelming hour is surrender. The person still answers."
+                  }
+                ]
+              }
+            }
+          ],
+          "titles": {
+            "en": "He Will Lead",
+            "fil": "Siya ang Gagabay",
+            "ceb": "Siya ang Mogiya",
+            "vi": "Ngài sẽ dẫn dắt",
+            "id": "Ia akan memimpin",
+            "pt": "Ele guiará",
+            "es": "Él guiará",
+            "ne": "उहाँले डोर्‍याउनुहुनेछ",
+            "ur": "وہ رہنمائی کرے گا"
+          }
+        }
+      ]
+    }
+  ]
+}

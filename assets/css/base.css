@@ -665,6 +665,12 @@ a.button:focus-visible {
     align-items: center;
     min-height: 44px;
   }
+  .official-bar a[aria-current="page"],
+  a.banner-brand {
+    min-width: 48px;
+    min-height: 48px;
+    justify-content: center;
+  }
   .nav-toggle { min-height: 44px; align-items: center; }
 }
 
