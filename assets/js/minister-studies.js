@@ -80,25 +80,43 @@
       label.className = "ms-slot";
       label.textContent = (pack && pack.coming) || data.slot;
       slot.appendChild(label);
-      if (step === "next" && data.nextHref) {
-        var link = document.createElement("a");
-        link.className = "ms-go";
-        link.href = withLang(data.nextHref, lang);
-        var nextTitle = pack && pack.courses && data.nextLabel;
-        link.textContent = data.nextLabel || "Next";
-        if (pack && pack.courses) {
-          var match = Object.keys(pack.courses).filter(function (slug) {
-            return data.nextHref.indexOf("/" + slug + "/") !== -1;
-          })[0];
-          if (match) link.textContent = pack.courses[match];
+      if (guide) guide.textContent = "";
+      paintActivities(step);
+      if (step === "mentor") {
+        label.textContent = (data.guide && data.guide.mentor) || "Be mentored.";
+      } else if (step === "next") {
+        label.textContent = "";
+        var cards = document.querySelectorAll(".ms-outline > li");
+        var here = window.MS_UNIT || 0;
+        if (here + 1 < cards.length) {
+          var nextTitle = cards[here + 1].querySelector("[data-lesson]");
+          var go = document.createElement("button");
+          go.type = "button";
+          go.className = "button";
+          go.textContent = nextTitle ? nextTitle.textContent : "Next unit";
+          go.addEventListener("click", function () { openUnit(here + 1); });
+          slot.appendChild(go);
+        } else if (data.nextHref) {
+          var link = document.createElement("a");
+          link.className = "ms-go";
+          link.href = withLang(data.nextHref, lang);
+          link.textContent = data.nextLabel || "Next";
+          if (pack && pack.courses) {
+            var match = Object.keys(pack.courses).filter(function (slug) {
+              return data.nextHref.indexOf("/" + slug + "/") !== -1;
+            })[0];
+            if (match) link.textContent = pack.courses[match];
+          }
+          slot.appendChild(link);
         }
-        slot.appendChild(link);
+      } else {
+        label.textContent = (data.guide && data.guide[step]) || data.slot || "Content coming";
       }
-      if (guide) guide.textContent = guideText(pack, step) || (data.guide && data.guide[step]) || "";
       paintHint(step);
       paintMark(step);
       try { localStorage.setItem(key, step); } catch (err) {}
     }
+    window.MS_SHOW = show;
 
     buttons.forEach(function (button) {
       button.addEventListener("click", function () {
@@ -255,15 +273,25 @@
     if (lesson && !lesson.querySelector(".guide-card")) {
       var aside = document.createElement("aside");
       aside.className = "guide-card";
-      aside.innerHTML = '<div class="guide-step">' + avatar("guide-still") + '</div><p id="guide-hint"><strong>' + (copy.guideLabel || "") + ".</strong> <span></span></p>";
-      var stepper = lesson.querySelector(".ms-stepper");
-      if (stepper) stepper.classList.add("stepper");
+      var tour = (copy.tour || []).map(function (line) {
+        return "<li>" + line.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</li>";
+      }).join("");
+      aside.innerHTML = '<div class="guide-step">' + avatar("guide-still") + "</div>" +
+        '<p class="kicker">' + (copy.orientKicker || "") + "</p>" +
+        '<p id="guide-hint"><strong>' + (copy.guideLabel || "") + ".</strong> <span></span></p>" +
+        '<p><button type="button" class="button secondary" data-tour="unit">' + (copy.takeTour || "") + "</button></p>" +
+        '<ol class="tour-list" hidden>' + tour + "</ol>";
+      var tourButton = aside.querySelector("[data-tour]");
+      var tourList = aside.querySelector(".tour-list");
+      if (tourButton && tourList) {
+        tourButton.addEventListener("click", function () {
+          var open = tourList.hasAttribute("hidden");
+          if (open) tourList.removeAttribute("hidden");
+          else tourList.setAttribute("hidden", "");
+          tourButton.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      }
       lesson.insertBefore(aside, lesson.firstChild);
-      var names = { watch: copy.stepsWatch, read: copy.stepsRead, reflect: copy.stepsReflect, check: copy.stepsCheck, mentor: copy.stepsMentor, next: copy.stepsNext };
-      lesson.querySelectorAll("[data-step]").forEach(function (el) {
-        var label = names[el.getAttribute("data-step")];
-        if (label) el.textContent = label;
-      });
       var id = courseIdFromPath(location.pathname);
       var meter = document.createElement("div");
       meter.id = "ms-progress";
@@ -306,12 +334,9 @@
         var current = document.querySelector("[data-step][aria-current]");
         var name = current ? current.getAttribute("data-step") : "";
         if (TRACK.indexOf(name) === -1) return;
-        markStep(courseIdFromPath(location.pathname), name);
+        markStep(unitId(window.MS_UNIT || 0), name);
         paintMark(name);
-        var meter = document.getElementById("ms-progress");
-        if (meter) meter.innerHTML = ring(pct(courseIdFromPath(location.pathname)));
-        var hero = document.querySelector("#sandbox-app .progress-head");
-        if (hero) hero.outerHTML = ring(pct(courseIdFromPath(location.pathname)));
+        paintUnitStatus();
       });
       var note = document.createElement("span");
       note.className = "marked";
@@ -326,7 +351,7 @@
       return;
     }
     row.hidden = false;
-    var done = doneList(courseIdFromPath(location.pathname)).indexOf(step) !== -1;
+    var done = doneList(unitId(window.MS_UNIT || 0)).indexOf(step) !== -1;
     button.hidden = done;
     button.textContent = copy.markDone || "";
     note.textContent = done ? (copy.marked || "") : "";
@@ -347,11 +372,48 @@
       loadCatalog("en");
     });
 
+  function kindOf(title) {
+    var text = String(title || "").toLowerCase();
+    if (/\bquiz\b|\btest\b/.test(text)) return "check";
+    if (/reflect/.test(text)) return "reflect";
+    if (/^video\b|^supplemental video|^podcast\b/.test(text)) return "watch";
+    return "read";
+  }
+
+  function unitId(index) {
+    return courseIdFromPath(location.pathname) + "#" + index;
+  }
+
+  function paintActivities(step) {
+    var items = document.querySelectorAll("#lesson-activities li");
+    var any = false;
+    items.forEach(function (li) {
+      var show = li.getAttribute("data-kind") === step;
+      li.hidden = !show;
+      if (show) any = true;
+    });
+    var list = document.getElementById("lesson-activities");
+    if (list) list.hidden = !any;
+  }
+
+  function paintUnitStatus() {
+    var copy = window.MS_GUIDE;
+    document.querySelectorAll(".ms-outline > li").forEach(function (card, index) {
+      var pill = card.querySelector(".status-pill");
+      if (!pill || !copy) return;
+      var value = pct(unitId(index));
+      pill.textContent = value === 100 ? copy.statusDone : value > 0 ? copy.statusDoing : copy.statusTodo;
+    });
+    var meter = document.getElementById("ms-progress");
+    if (meter && window.MS_UNIT != null) meter.innerHTML = ring(pct(unitId(window.MS_UNIT)));
+  }
+
   function showLesson(index) {
     var cards = document.querySelectorAll(".ms-outline > li");
     if (!cards.length) return;
     var card = cards[index];
     if (!card) return;
+    window.MS_UNIT = index;
     cards.forEach(function (el, item) {
       var button = el.querySelector("[data-lesson]");
       if (!button) return;
@@ -361,25 +423,74 @@
     var title = card.querySelector("[data-lesson]");
     var heading = document.getElementById("lesson-title");
     if (heading && title) {
-      heading.textContent = title.textContent;
-      if (title.getAttribute("data-en")) heading.setAttribute("data-en", title.getAttribute("data-en"));
+      heading.textContent = title.getAttribute("data-en") || title.textContent;
     }
     var from = card.querySelector(".ms-activities");
     var to = document.getElementById("lesson-activities");
-    if (from && to) to.innerHTML = from.innerHTML;
+    if (from && to) {
+      to.innerHTML = "";
+      from.querySelectorAll("li").forEach(function (li) {
+        var item = li.cloneNode(true);
+        item.hidden = false;
+        item.setAttribute("data-kind", kindOf(item.getAttribute("data-en") || item.textContent));
+        to.appendChild(item);
+      });
+    }
+    paintUnitStatus();
+    if (window.MS_SHOW) window.MS_SHOW("watch");
+  }
+
+  function openUnit(index) {
+    var lesson = document.getElementById("lesson");
+    showLesson(index);
+    if (lesson) {
+      lesson.hidden = false;
+      lesson.scrollIntoView({ block: "start" });
+    }
+    if (history.replaceState) history.replaceState(null, "", "#unit-" + (index + 1));
   }
 
   function bindLessons() {
+    var lesson = document.getElementById("lesson");
+    if (lesson && !lesson.querySelector("[data-back-map]")) {
+      var back = document.createElement("p");
+      back.innerHTML = '<button type="button" class="button secondary" data-back-map="1">Course map</button>';
+      lesson.insertBefore(back, lesson.firstChild);
+      back.querySelector("button").addEventListener("click", function () {
+        lesson.hidden = true;
+        var map = document.querySelector(".ms-outline");
+        if (map) map.scrollIntoView({ block: "start" });
+        if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+      });
+    }
+    document.querySelectorAll(".ms-outline > li").forEach(function (card, index) {
+      if (!card.querySelector(".status-pill")) {
+        var pill = document.createElement("span");
+        pill.className = "status-pill";
+        var button = card.querySelector("[data-lesson]");
+        if (button) button.appendChild(pill);
+      }
+    });
+    paintUnitStatus();
     document.querySelectorAll(".ms-outline [data-lesson]").forEach(function (button) {
       if (button.dataset.bound) return;
       button.dataset.bound = "1";
       button.addEventListener("click", function () {
-        showLesson(Number(button.getAttribute("data-lesson")));
-        var lesson = document.getElementById("lesson");
-        if (lesson) lesson.scrollIntoView({ block: "start" });
+        openUnit(Number(button.getAttribute("data-lesson")));
       });
     });
-    showLesson(0);
+    var heading = document.getElementById("lesson-title");
+    var stepper = lesson && lesson.querySelector(".ms-stepper");
+    var acts = document.getElementById("lesson-activities");
+    var slot = document.getElementById("slot-body");
+    if (heading && stepper && acts && slot) {
+      heading.after(stepper);
+      stepper.after(acts);
+      acts.after(slot);
+    }
+    var hash = location.hash.match(/^#unit-(\d+)$/);
+    if (hash) openUnit(Number(hash[1]) - 1);
+    else if (lesson) lesson.hidden = true;
   }
 
   function applyCatalog(pack) {
