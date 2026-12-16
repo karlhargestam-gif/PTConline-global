@@ -803,7 +803,29 @@
               "title": "Chapter 9 - Reflect Your Inner Jesus",
               "body": {
                 "kind": "reading",
-                "bookLine": "Chapter 9, Reflect Your Inner Jesus. Nearer to God. Dr. Wayman Ming Jr. Chosen."
+                "bookLine": "Chapter 9, Reflect Your Inner Jesus. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
+                "scripture": [
+                  {
+                    "ref": "2 Corinthians 3:18",
+                    "translation": "World English Bible",
+                    "text": "But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit."
+                  },
+                  {
+                    "ref": "Philippians 2:5",
+                    "translation": "World English Bible",
+                    "text": "Have this in your mind, which was also in Christ Jesus,"
+                  }
+                ],
+                "excerpts": [
+                  {
+                    "credit": "A. W. Tozer, The Pursuit of God, The Gaze of the Soul. Public domain. Project Gutenberg eBook 25141.",
+                    "heading": "The Gaze of the Soul",
+                    "paragraphs": [
+                      "Believing, then, is directing the heart's attention to Jesus. It is lifting the mind to \"behold the Lamb of God,\" and never ceasing that beholding for the rest of our lives. At first this may be difficult, but it becomes easier as we look steadily at His wondrous Person, quietly and without strain. Distractions may hinder, but once the heart is committed to Him, after each brief excursion away from Him the attention will return again and rest upon Him like a wandering bird coming back to its window.",
+                      "I would emphasize this one committal, this one great volitional act which establishes the heart's intention to gaze forever upon Jesus. God takes this intention for our choice and makes what allowances He must for the thousand distractions which beset us in this evil world."
+                    ]
+                  }
+                ]
               }
             },
             {
@@ -858,7 +880,19 @@
               "title": "Chapter 10 - Cheering You On to the End",
               "body": {
                 "kind": "reading",
-                "bookLine": "Chapter 10, Cheering you on to the End. Nearer to God. Dr. Wayman Ming Jr. Chosen."
+                "bookLine": "Chapter 10, Cheering you on to the End. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
+                "scripture": [
+                  {
+                    "ref": "2 Timothy 4:7",
+                    "translation": "World English Bible",
+                    "text": "I have fought the good fight. I have finished the course. I have kept the faith."
+                  },
+                  {
+                    "ref": "Hebrews 12:1–2",
+                    "translation": "World English Bible",
+                    "text": "Therefore let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God."
+                  }
+                ]
               }
             },
             {
