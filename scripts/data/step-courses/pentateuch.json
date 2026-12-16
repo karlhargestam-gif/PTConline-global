@@ -1,0 +1,803 @@
+{
+  "id": "pentateuch",
+  "code": "pentateuch",
+  "title": "Pentateuch",
+  "level": "Ordained",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Introduction to the Old Testament Pentateuch",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Pentateuch",
+      "chapters": [
+        {
+          "title": "Unit 1 - Introduction",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Introduction to the Pentateuch",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - \"What is the Pentateuch?\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - The Torah, a Quick Overview",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Biblical Covenants of God",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 1 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 - Authorship",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \".....From the Days of Moses\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Did Moses Produce the Torah?\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Did Moses Write the Torah?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Did Moses Write the Torah? (Part 2)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 2 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 - Genesis",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Bible Project Video- Genesis 1-11",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Bible Project Video - Genesis 12-50",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - \"Do Creationists Reject Science?\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - Understanding the Creation Account in Genesis",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - Was there a Worldwide Flood?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Surprising Cultural Insights from the Tower of Babel",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - \"The Abrahamic Covenant - What is it?\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - \"Who Were the Biblical Patriarchs\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 3 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Genesis 12:1–3. What promise are you trusting, and what step will you take?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Genesis 1:1. In the beginning God did what?",
+                    "choices": [
+                      "Created the heavens and the earth",
+                      "Discovered them",
+                      "Asked the deep to create him",
+                      "Rested with nothing made"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 1:1, World English Bible."
+                  },
+                  {
+                    "text": "Genesis 12:1–3. God called Abram to go, and promised what?",
+                    "choices": [
+                      "To make him a blessing to all the families of the earth",
+                      "That he would stay in Ur",
+                      "A blessing with no nations in view",
+                      "That Abram would bless himself"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 12:1–3, World English Bible. Abram still went."
+                  },
+                  {
+                    "text": "Genesis 15:6. Abraham did what, and God counted it as righteousness?",
+                    "choices": [
+                      "Believed",
+                      "Paid for the promise",
+                      "Offered Isaac in that same chapter",
+                      "Refused the word"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 15:6, World English Bible."
+                  },
+                  {
+                    "text": "Genesis 22. What did God provide in place of Isaac?",
+                    "choices": [
+                      "A ram",
+                      "Nothing",
+                      "A second son already born",
+                      "Abraham's own plan"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 22:13–14, World English Bible."
+                  },
+                  {
+                    "text": "Genesis 3:15. God promised whose seed would crush the serpent?",
+                    "choices": [
+                      "The woman's",
+                      "The serpent's own seed with no foe",
+                      "No one's",
+                      "Cain's anger"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 3:15, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 - Exodus",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Bible Project VIdeo - Exodus 1-18",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Bible Project Video - Exodus 19-40",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - \"Moses Bible Study 1st Video Session\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Date and Pharoah of the Exodus",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - \"Evidence of the Exodus?\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - \"Ten Commandments Bible Study\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - \"What was the Purpose of the Tabernacle?\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 4 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Exodus 12:21–23. What does the blood on the door show you about Jesus?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Exodus 3:14. God tells Moses his name is what?",
+                    "choices": [
+                      "I AM WHO I AM",
+                      "A name Moses invented",
+                      "The name of Pharaoh",
+                      "Unknown"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 3:14, World English Bible."
+                  },
+                  {
+                    "text": "Exodus 12:23. The destroyer passed over the house marked by what?",
+                    "choices": [
+                      "The blood",
+                      "The wealth of the family",
+                      "A lock",
+                      "The firstborn's strength"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 12:21–23, World English Bible."
+                  },
+                  {
+                    "text": "Exodus 20. The ten words begin with God saying he did what?",
+                    "choices": [
+                      "Brought them out of Egypt",
+                      "Left them in slavery",
+                      "Asked them to save themselves first",
+                      "Refused to speak"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 20:1–2, World English Bible."
+                  },
+                  {
+                    "text": "Exodus 14:13–14. Moses tells the people to do what at the sea?",
+                    "choices": [
+                      "Stand still and see the Lord's salvation",
+                      "Return to Egypt",
+                      "Trust Pharaoh",
+                      "Save themselves with no word from God"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 14:13–14, World English Bible. They still had to go forward when the sea opened."
+                  },
+                  {
+                    "text": "Exodus 19:5–6. If they obey, they will be what?",
+                    "choices": [
+                      "A kingdom of priests and a holy nation",
+                      "A nation with no God",
+                      "Slaves again by his design",
+                      "Forgotten"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 19:5–6, World English Bible. The person still obeys."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 - Leviticus",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Bible Project Video - Leviticus",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - \"The Bible Explained - Leviticus\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Sermon - \"Learning to Love Leviticus\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - \"Sacrifice and Atonement\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - \"The Five Offerings of Leviticus 1-7\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 5 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Leviticus 17:11. Why does life depend on the blood, and how does that point you to Christ?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Leviticus 17:11 says the life of the flesh is where?",
+                    "choices": [
+                      "In the blood",
+                      "In the offerer's effort",
+                      "Nowhere",
+                      "In the altar stones"
+                    ],
+                    "answer": 0,
+                    "explain": "Leviticus 17:11, World English Bible. It is the blood that makes atonement."
+                  },
+                  {
+                    "text": "Leviticus 19:2 says the people shall be holy because of what?",
+                    "choices": [
+                      "The Lord their God is holy",
+                      "They have earned holiness",
+                      "Holiness is a human invention",
+                      "The nations commanded it"
+                    ],
+                    "answer": 0,
+                    "explain": "Leviticus 19:2, World English Bible."
+                  },
+                  {
+                    "text": "Leviticus 16 describes atonement made how?",
+                    "choices": [
+                      "By blood brought before the Lord",
+                      "By a speech with no sacrifice",
+                      "By the people's pride",
+                      "By forgetting sin"
+                    ],
+                    "answer": 0,
+                    "explain": "Leviticus 16:15–16, World English Bible."
+                  },
+                  {
+                    "text": "The sacrifices in Leviticus point past themselves to whom?",
+                    "choices": [
+                      "Christ, whose blood finishes what animals could not",
+                      "A never-ending animal system",
+                      "The priest's own goodness",
+                      "No one"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrews 10:4 and 10:11–12, World English Bible. Animal blood could not take away sins. Christ offered one sacrifice."
+                  },
+                  {
+                    "text": "Leviticus 19:18 commands the people to do what?",
+                    "choices": [
+                      "Love your neighbor as yourself",
+                      "Love only the powerful",
+                      "Ignore the neighbor",
+                      "Love in word and refuse the deed"
+                    ],
+                    "answer": 0,
+                    "explain": "Leviticus 19:18, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 - Numbers",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Bible Project Video - Numbers",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video: Book of Numbers Discussion: What is Manna?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Book of Numbers Overview",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 6 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Numbers 21:8–9. What did the people have to do to live, and how is that like faith?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Numbers 13–14. The people refused to enter the land because of what?",
+                    "choices": [
+                      "Unbelief, after they saw the obstacles",
+                      "A command never to go",
+                      "Moses forbidding the land",
+                      "The absence of a promise"
+                    ],
+                    "answer": 0,
+                    "explain": "Numbers 14:11, World English Bible. They still refused to believe."
+                  },
+                  {
+                    "text": "Numbers 21:8–9. Whoever looked at the bronze serpent did what?",
+                    "choices": [
+                      "Lived",
+                      "Died because looking was useless",
+                      "Was saved by making the serpent",
+                      "Ignored Moses and lived anyway"
+                    ],
+                    "answer": 0,
+                    "explain": "Numbers 21:8–9, World English Bible. Jesus uses this picture in John 3:14–15."
+                  },
+                  {
+                    "text": "Numbers 6:24–26 is what?",
+                    "choices": [
+                      "The priestly blessing",
+                      "A curse on the camp",
+                      "A census",
+                      "A war cry with no God"
+                    ],
+                    "answer": 0,
+                    "explain": "Numbers 6:24–26, World English Bible."
+                  },
+                  {
+                    "text": "John 3:14–15. The Son of Man must be lifted up so that whoever believes may have what?",
+                    "choices": [
+                      "Eternal life",
+                      "A longer journey in the desert only",
+                      "No life",
+                      "Life without belief"
+                    ],
+                    "answer": 0,
+                    "explain": "John 3:14–15, World English Bible."
+                  },
+                  {
+                    "text": "Numbers 20:12. Moses was kept from the land because he did what?",
+                    "choices": [
+                      "Did not trust God and did not treat God as holy",
+                      "Obeyed perfectly",
+                      "Refused to speak to the rock when God had said to speak",
+                      "Never led the people"
+                    ],
+                    "answer": 0,
+                    "explain": "Numbers 20:7–12, World English Bible. God told him to speak to the rock. Moses struck it."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 - Deuteronomy",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Bible Project Video - Deuteronomy",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - What is the book of Deuteronomy all About?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Covenant in Deuteronomy\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article:\"Deuteronomy: A Theological Manifesto\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 7 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Deuteronomy 6:4–5 and 30:19–20. What choice is in front of you?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Deuteronomy 6:4–5 commands Israel to love God how?",
+                    "choices": [
+                      "With all the heart, soul, and might",
+                      "With half the heart",
+                      "Only in public",
+                      "Not at all, because love is automatic"
+                    ],
+                    "answer": 0,
+                    "explain": "Deuteronomy 6:4–5, World English Bible."
+                  },
+                  {
+                    "text": "Deuteronomy 30:19. Moses sets before them life and death and tells them to do what?",
+                    "choices": [
+                      "Choose life",
+                      "Wait with no choice",
+                      "Choose death",
+                      "Let someone else choose"
+                    ],
+                    "answer": 0,
+                    "explain": "Deuteronomy 30:19, World English Bible. The person still chooses."
+                  },
+                  {
+                    "text": "Deuteronomy 18:15 promises a prophet like whom?",
+                    "choices": [
+                      "Moses",
+                      "Pharaoh",
+                      "No one",
+                      "The serpent"
+                    ],
+                    "answer": 0,
+                    "explain": "Deuteronomy 18:15, World English Bible. Peter applies this to Jesus in Acts 3:22."
+                  },
+                  {
+                    "text": "Deuteronomy 8:3. People do not live by bread alone, but by what?",
+                    "choices": [
+                      "Every word that comes from the Lord's mouth",
+                      "Bread only",
+                      "Their own plans",
+                      "Silence"
+                    ],
+                    "answer": 0,
+                    "explain": "Deuteronomy 8:3, World English Bible. Jesus quotes this in Matthew 4:4."
+                  },
+                  {
+                    "text": "Deuteronomy 31:6 tells the people the Lord will do what?",
+                    "choices": [
+                      "Go with them and not forsake them",
+                      "Leave them at the Jordan",
+                      "Forget the oath",
+                      "Send them back to Egypt"
+                    ],
+                    "answer": 0,
+                    "explain": "Deuteronomy 31:6, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Final Project",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

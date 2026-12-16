@@ -1,0 +1,337 @@
+{
+  "id": "christian-worldview",
+  "code": "christian-worldview",
+  "title": "Christian Worldview",
+  "level": "Ordained",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Hidden Worldviews",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Christian Worldview",
+      "chapters": [
+        {
+          "title": "Unit 1",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 1 | Worldviews Over Coffee at Starbucks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "How Our Worldview Impacts Our Reading of Scripture",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 1 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "UNIT 2",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 2 | Individualism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Truth about Expressive Individualism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 2 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 3 | Consumerism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "I Don't Like That Style of Worship",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 3 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "UNIT 4",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 4 | Nationalism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Rachel Mikva Blames Christian Nationalism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 4 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 5",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 5 | Moral Relativism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No One Is Really A Relativist",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 5 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 6",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 6 | Scientific Naturalism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Is Determinism the True Nature of Reality?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 6 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 7",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 7 | The New Age",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "New Age Obsession Takes a Dark Turn",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 7 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 8",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 8 | Postmodern Tribalism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "What Is Postmodernism and How Does It Affect Our Culture Today?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 8 | Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 9",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 9 | Salvation by Therapy",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Impact of Dallas Willard on Counseling and Psychotherapy",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 10",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 10 | Developing Your Worldview",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Final Project - Write an essay on your worldview",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,907 @@
+{
+  "id": "bible-holy-spirit",
+  "code": "bible-holy-spirit",
+  "title": "The Bible Says & the Holy Spirit",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "What the Bible Says About the Holy Spirit",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "The Bible Says & the Holy Spirit",
+      "chapters": [
+        {
+          "title": "Introduction",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1 - The Spirit in the World Today",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Is the Holy Spirit God?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Is the Holy Spirit God?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Holy Spirit is a Person",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - How do we Know the Holy Spirit is a Person?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 1 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 1 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the Pentateuch",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2 - The Spirit in the Pentateuch",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Reasons to Walk in the Spirit (Mystery of Ruach)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What was the Role of the Holy Spirit in the Old Testament?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - How Was the Holy Spirit Involved in Creation?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Audio - The Spirit in the OT & the Spirit in Christianity (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What is the Breath of Life?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 2 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 2 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Genesis 1:2. Where do you see the Spirit at work in the first books, and how will you honor him?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-c1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Genesis 1:2 says the Spirit of God was doing what?",
+                    "choices": [
+                      "Hovering over the face of the waters",
+                      "Absent from creation",
+                      "Created by the deep",
+                      "Resting with no part in the work"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 1:2, World English Bible."
+                  },
+                  {
+                    "text": "Exodus 31:3. Bezalel is filled with what for the work of the tabernacle?",
+                    "choices": [
+                      "The Spirit of God",
+                      "Skill he stole",
+                      "Nothing",
+                      "Fear only"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 31:1–5, World English Bible."
+                  },
+                  {
+                    "text": "Numbers 11:25. The Lord took of the Spirit on Moses and did what?",
+                    "choices": [
+                      "Put it on the seventy elders, and they prophesied",
+                      "Removed the Spirit from Israel",
+                      "Gave the Spirit to Pharaoh",
+                      "Kept the elders silent"
+                    ],
+                    "answer": 0,
+                    "explain": "Numbers 11:25, World English Bible."
+                  },
+                  {
+                    "text": "The Spirit in these texts is treated as what?",
+                    "choices": [
+                      "God present and at work",
+                      "A mood of the writer",
+                      "A created servant equal to the deep",
+                      "Absent"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 1:2 and Exodus 31:3, World English Bible."
+                  },
+                  {
+                    "text": "The people who receive the Spirit still do what?",
+                    "choices": [
+                      "The work God gives them",
+                      "Nothing, because the Spirit replaces the person",
+                      "Whatever they please against the word",
+                      "The work before God speaks"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 31:3–5, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the History of Israel",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3 - The Spirit in the History of Israel",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Ministry of the Spirit in the Days of the Judges",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - How do 1 and 2 Samuel Help Us Understand the Role of the Holy Spirit?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - David's Anointing",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Power of Yielding to God's Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Rebuilding the Real You (Nehemiah)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 3 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 3 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the Writing Prophets",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4 - The Spirit in the Writing Prophets",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Holy Spirit in the Book of Isaiah",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Promise of the Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What Does God Mean When He Says Not by Might...?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 4 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 4 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the Life and Ministry of Jesus",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5 - The Spirit in the Life and Ministry of Jesus",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Jesus and the Spirit (D.A. Carson)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Why Jesus Needed the Holy Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Jesus Depended on the Holy Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 5 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 5 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Luke 4:18–19. How did the Spirit rest on Jesus, and what does that mean for his mission?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Matthew 3:16. At Jesus' baptism the Spirit descended like what?",
+                    "choices": [
+                      "A dove",
+                      "A storm that rejected him",
+                      "Nothing",
+                      "Fire on the crowd only"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 3:16, World English Bible. This is the Spirit coming on the Son. It is not the water that makes him the Son."
+                  },
+                  {
+                    "text": "Luke 4:1 says Jesus was led by the Spirit into the wilderness and then what?",
+                    "choices": [
+                      "Tempted, and he answered with Scripture",
+                      "Defeated",
+                      "Silent with no word",
+                      "Willing to worship the tempter"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 4:1–4, World English Bible."
+                  },
+                  {
+                    "text": "Luke 4:18. The Spirit anointed Jesus to proclaim what?",
+                    "choices": [
+                      "Good news to the poor",
+                      "Judgment with no mercy",
+                      "A closed year",
+                      "Silence"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 4:18, World English Bible."
+                  },
+                  {
+                    "text": "John 3:34 says God gives the Spirit to the Son how?",
+                    "choices": [
+                      "Without measure",
+                      "Sparingly, as an afterthought",
+                      "Not at all",
+                      "Only after the resurrection"
+                    ],
+                    "answer": 0,
+                    "explain": "John 3:34, World English Bible."
+                  },
+                  {
+                    "text": "The Spirit on Jesus does not replace what?",
+                    "choices": [
+                      "The Son's obedience",
+                      "The Father",
+                      "The Scriptures he quotes",
+                      "The mission"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 4:1–12, World English Bible. Jesus still obeys."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the Teaching of Jesus",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6 - The Spirit in the Teaching of Jesus",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Worshipping in Spirit and in Truth (Jeremy Riddle)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What Does Born of Water and the Spirit Mean?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Receive the Holy Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Promise of the Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 6 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 6 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the Book of Acts",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7 - The Spirit in the Book of Acts",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Holy Spirit in Luke/Acts",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Baptism in the Holy Spirit (PCG Resources)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Baptism in the Holy Spirit (Influence Podcast)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Immersed in the Holy Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 7 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 7 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 1:8 and 2:1–4. What did the Spirit do, and what did the disciples still do?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Acts 1:8. Power from the Spirit is for what?",
+                    "choices": [
+                      "Witness to the ends of the earth",
+                      "Silence",
+                      "A private experience with no witness",
+                      "Replacing the gospel"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 1:8, World English Bible."
+                  },
+                  {
+                    "text": "Acts 2:4. They were all filled and spoke as what gave them utterance?",
+                    "choices": [
+                      "The Spirit",
+                      "Their own rehearsal only",
+                      "The crowd",
+                      "The temple choir"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 2:4, World English Bible."
+                  },
+                  {
+                    "text": "Acts 2:38–39. The promise is for whom?",
+                    "choices": [
+                      "Those who repent, and their children, and all who are far off",
+                      "The apostles only",
+                      "One nation only",
+                      "No one after that day"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 2:38–39, World English Bible. Repentance is still the person's answer. Water baptism follows. The promise is the Spirit."
+                  },
+                  {
+                    "text": "Acts 10:44–46. The Spirit fell on Gentiles and they did what?",
+                    "choices": [
+                      "Spoke with other languages",
+                      "Were refused the gift",
+                      "Received the Spirit only after years of proving themselves",
+                      "Stayed unchanged and silent"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 10:44–46, World English Bible."
+                  },
+                  {
+                    "text": "The book of Acts shows the Spirit as what?",
+                    "choices": [
+                      "A divine Person who fills and sends",
+                      "A memory of Jesus with no presence",
+                      "An impersonal wind only",
+                      "A gift that cancels obedience"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 13:2, World English Bible. The Spirit speaks and the church still sends."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in Everyday Living",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8 - The Spirit in Everyday Living",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - What is the Fruit of the Holy Spirit?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What Does it Mean to be Led by the Spirit? (Craig Keener)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Walk in a New Spiritual Dimension (Wayman Ming)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 8 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 8 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the Ministry of Believers",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9 - The Spirit in the Ministry of Believers",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Spiritual Gifts - What are they and how do they Work?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Gifts of the Holy Spirit (PCG Resources)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - 6 Ways Spiritual Gifts Help Outside of Services",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 9 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 9 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in the Ministry of the Church",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10 - The Spirit in the Ministry of the Church",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - In Step With the Spirit",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Gifts of the Holy Spirit (Rick Renner)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - How is the Holy Spirit Connected to Church Growth",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 10 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 10 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Spirit in Supernatural Demonstrations",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11 - The Spirit in Supernatural Demonstrations",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - A Demonstration of the Power of God",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Demonstration of the Holy Spirit Power",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 11 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 11 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Final Project",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -521,11 +521,24 @@ def _step_outline(course):
 
 def _publish_step_files(site):
     base = os.path.join(os.path.dirname(__file__), "data")
-    for name in ("step-courses/nearer-to-god.json", "step-guide.json"):
+    folder = os.path.join(base, "step-courses")
+    names = ["step-guide.json"]
+    for name in sorted(os.listdir(folder)):
+        if name.endswith(".json") and "samples" not in name:
+            names.append("step-courses/" + name)
+    for name in names:
         with open(os.path.join(base, name), encoding="utf-8") as handle:
             payload = json.load(handle)
         payload.pop("samples", None)
         site.emit("assets/data/" + name, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+
+
+def _step_count(step):
+    total = 0
+    for unit in step.get("units") or []:
+        for chapter in unit.get("chapters") or []:
+            total += len(chapter.get("activities") or [])
+    return total
 
 
 def _step_course_page(site, level, course_id, title, textbook, step):
@@ -556,6 +569,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 <div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
 <p class="step-progress-label"><span data-progress-label>0%</span> <span data-step-count></span></p>
 <p class="course-start-row"><button type="button" class="button start-course" id="step-start" data-progress-key="ptc-step-player-v1" data-course-id="{esc(course_id)}" data-continue="Continue where you left off">Start course</button></p>
+<a href="#unit-1" hidden></a>
 <div class="course-facts">
 {desc}
 {book_line}
@@ -570,7 +584,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 <button type="button" id="step-exit">Exit</button>
 <button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false"><svg class="step-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Outline</span></button>
 <strong>{esc(title)}</strong>
-<span class="step-countline"><span data-progress-label>0%</span><span data-step-count>0/59</span></span>
+<span class="step-countline"><span data-progress-label>0%</span><span data-step-count>0/{_step_count(step)}</span></span>
 <div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
 </header>
 <div class="step-workspace">

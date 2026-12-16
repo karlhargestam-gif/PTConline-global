@@ -1,0 +1,40 @@
+{
+  "id": "this-we-believe",
+  "code": "this-we-believe",
+  "title": "This We Believe",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "This We Believe",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "This We Believe",
+      "chapters": [
+        {
+          "title": "Content coming",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "level": "Open courseware",
+  "series": "Mission One Eleven",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "oneChanceLine": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+  "partners": [
+    {
+      "name": "Mission One Eleven",
+      "logo": "mission-one-eleven"
+    }
+  ],
+  "coming": "Content coming",
+  "id": "orality",
+  "code": "orality",
+  "title": "Methods of Orality",
+  "units": [
+    {
+      "title": "Methods of Orality",
+      "chapters": [
+        {
+          "title": "Week 1: Firm Foundations, stories 1–6",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: Read Acts 16. How does that chapter relate to you in reaching unreached tribes, and what does it mean to tell the gospel chronologically?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1: Firm Foundations, stories 1–6 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Core says God's story should be told as what kind of story?",
+                    "choices": [
+                      "One story, with a beginning and an end",
+                      "A verse with no setting",
+                      "A list of behaviors to copy first",
+                      "A story that can start at the end"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Firm Foundation, lesson 1, page 89. God's story is one story, with a beginning and an end. The syllabus tells the class to read Acts 16 beside it.",
+                    "source": "The Core, pages 89–95. Orality syllabus, week 1."
+                  },
+                  {
+                    "text": "In the account of Alta Bekila among the Tala people, what does The Core say Jesus did with the story?",
+                    "choices": [
+                      "He confirmed it. Lightning struck the place where the opposing worship was carried on",
+                      "He left the story unconfirmed",
+                      "He told Alta to leave before he spoke",
+                      "He said another story was greater"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Firm Foundation, lesson 1. Alta prayed that God would give a sign that his story was the true story. The Core says lightning struck the witch doctors' house, and the prince and the king came to Jesus.",
+                    "source": "The Core, pages 89–91."
+                  },
+                  {
+                    "text": "Gospel Stories, story 1. Before heaven and earth, who was there?",
+                    "choices": [
+                      "God, who was never created and will never die",
+                      "Lucifer, who made God",
+                      "No one",
+                      "The spirits, who existed before God"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 1, 'God and the Spirits.' God existed before everything else. He has no beginning.",
+                    "source": "Gospel Stories, story 1. Scripture line in the booklet: Nehemiah 9:6; Colossians 1:16."
+                  },
+                  {
+                    "text": "Gospel Stories, story 1. What did Lucifer choose?",
+                    "choices": [
+                      "To rebel and to seek worship that belongs to God",
+                      "To lead the angels in worship, as he was placed to do",
+                      "To ask God for mercy at once",
+                      "To stay silent in heaven"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 1. Lucifer was placed as worship leader and chose to want God's place. God cast him and the angels who followed him out of heaven. The person, and the angel, still chose.",
+                    "source": "Gospel Stories, story 1. The booklet cites Luke 10:18 and Revelation 12:7–9."
+                  },
+                  {
+                    "text": "Gospel Stories, story 6. Why does the booklet say God sent the flood?",
+                    "choices": [
+                      "To destroy those who would not repent and trust him, because the punishment of sin is death",
+                      "Because Noah refused to listen",
+                      "Because the earth had no sin",
+                      "To save people who would not trust him"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 6, 'Noah's Ark.' Noah listened and trusted God. The flood is judgment on those who would not repent. The person still trusts.",
+                    "source": "Gospel Stories, story 6. Genesis 6–9."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 2: Firm Foundations, stories 7–12",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: Do we sometimes expect behavior to change before we introduce a person to Jesus? What can happen if we do?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 2: Firm Foundations, stories 7–12 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Core's picture of the horse and the cart means what?",
+                    "choices": [
+                      "Faith in Jesus is the horse. Changed behavior is the cart and follows",
+                      "Changed clothing is what saves",
+                      "The cart should be pushed ahead of faith",
+                      "Behavior is the gospel"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Firm Foundation, lesson 3, pages 96–97. Missions goes wrong when it asks for the cart first: dress, songs, and habits, before Jesus.",
+                    "source": "The Core, pages 96–100. Orality syllabus, week 2."
+                  },
+                  {
+                    "text": "In the account of the choir robes and the blank books, what question does The Core say the worker must ask?",
+                    "choices": [
+                      "Are they trusting the blood of Jesus, or a change of clothes and songs?",
+                      "Did the robes make them believers?",
+                      "Is a beautiful service the gospel?",
+                      "Should the books stay empty?"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, page 97. Karl writes that the pages were blank, and he asks whether their faith is in the changed behavior or in the blood of Jesus.",
+                    "source": "The Core, pages 96–97."
+                  },
+                  {
+                    "text": "Gospel Stories, story 9. What saved the Israelite house on the night of the Passover?",
+                    "choices": [
+                      "The blood of the lamb on the door",
+                      "Pharaoh's kindness",
+                      "The size of the family",
+                      "A mark with no blood"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 9, 'The Passover,' and story 28, which looks back at it. The blood on the door is the sign. The booklet says Jesus' blood pays for sin.",
+                    "source": "Gospel Stories, stories 9 and 28. Exodus 12."
+                  },
+                  {
+                    "text": "Gospel Stories, story 8. What did God ask Abraham to offer, and what did Abraham do?",
+                    "choices": [
+                      "His son Isaac. Abraham obeyed, and God provided the sacrifice",
+                      "A plan Abraham preferred",
+                      "Nothing, because the promise needed no trust",
+                      "Isaac, and Abraham refused to go"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 8, 'Abraham's Sacrifice.' God asked for Isaac. Abraham went. The story points to a substitute. Genesis 22.",
+                    "source": "Gospel Stories, story 8. Genesis 22."
+                  },
+                  {
+                    "text": "What does The Core say can happen if behavior is demanded before Jesus is introduced?",
+                    "choices": [
+                      "Faith can be placed on the wrong thing",
+                      "Faith grows stronger because the rules came first",
+                      "The blood of Jesus becomes clearer",
+                      "Nothing is lost"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, page 97, and the week 2 discussion. If the cart comes first, faith can rest on the behavior instead of on Jesus.",
+                    "source": "The Core, pages 96–97. Orality syllabus, week 2 discussion."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 3: Basis for Faith, stories 13–18",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: In our culture, what could be a key that helps us tell God's story so that it connects, and still stays the gospel?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 3: Basis for Faith, stories 13–18 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Core says a cultural key is for what purpose?",
+                    "choices": [
+                      "To tell God's story in a way the hearer can connect with, without replacing the gospel",
+                      "To hide the gospel inside local habits",
+                      "To skip the beginning of the story",
+                      "To make behavior the message"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core's week 3 discussion, assigned by the orality syllabus, asks what cultural key could help tell the gospel so that it is relevant and still the gospel.",
+                    "source": "Orality syllabus, week 3 discussion, pointing at The Core. Stories 13–18."
+                  },
+                  {
+                    "text": "Gospel Stories, story 17. What did John tell the people they had to admit?",
+                    "choices": [
+                      "That they were sinners and needed a savior",
+                      "That they were already righteous",
+                      "That dipping in water was itself the savior",
+                      "That the Deliverer would not come"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 17, 'The Lamb of God, Jesus.' John told the people to admit they were sinners and that they needed a savior from the punishment they deserved. The person still admits it.",
+                    "source": "Gospel Stories, story 17."
+                  },
+                  {
+                    "text": "Gospel Stories, story 16. Whom did God send Gabriel to, and what did she do?",
+                    "choices": [
+                      "Mary, a virgin who trusted God, to be the mother of the Deliverer",
+                      "A king who had earned the promise",
+                      "No one, because the promise was forgotten",
+                      "Mary, who refused the word"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 16, 'Jesus' Birth.' Mary believed God and trusted the promise of the Deliverer. Luke 1.",
+                    "source": "Gospel Stories, story 16. Luke 1."
+                  },
+                  {
+                    "text": "Gospel Stories, story 18. After the temptation, what does Jesus tell the people they have to do?",
+                    "choices": [
+                      "Repent and realize they are sinners who need a Savior",
+                      "Wait for a kingdom with no repentance",
+                      "Trust their teacher more than the Scriptures",
+                      "Earn the kingdom"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 18, 'The Kingdom of God.' Jesus tells them to repent and to see that they need a Savior.",
+                    "source": "Gospel Stories, story 18."
+                  },
+                  {
+                    "text": "The short essay in week 3 asks a question this quiz will not answer for you. What is the question?",
+                    "choices": [
+                      "Does a changed life come before trusting Jesus, or after?",
+                      "How many words must the essay be, as the main point?",
+                      "Which page of the syllabus is due?",
+                      "What grade is an A?"
+                    ],
+                    "answer": 0,
+                    "explain": "Orality syllabus, week 3 short essay. The question is whether behavior must change before a person receives Jesus, or after. The Core's answer, in the next lessons, is that faith comes first and the change follows. This item only asks what the essay is asking.",
+                    "source": "Orality syllabus, week 3, short essay prompt."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 4: Basis for Faith, stories 19–24",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks you to think about biblical marriage, and about whether a changed life comes before faith or after it. Write your answer from Scripture, not from a rule you invented.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 4: Basis for Faith, stories 19–24 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Core asks whether salvation depends on changing behavior first. What answer does the lesson review give?",
+                    "choices": [
+                      "Salvation is based on faith, and the change of life follows",
+                      "Salvation waits until every habit is corrected",
+                      "Water baptism is what saves, apart from faith",
+                      "Behavior is the basis, and faith is optional"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Basis for Faith, lesson 2 review, page 106. It asks whether salvation or water baptism depends on behavior change, and it answers that salvation is based on faith and the change follows. Water is not named as what saves.",
+                    "source": "The Core, pages 104–106. Orality syllabus, week 4."
+                  },
+                  {
+                    "text": "2 Corinthians 3:18, as The Core uses it. How does the change happen?",
+                    "choices": [
+                      "As a person beholds the Lord, that person is changed into his image",
+                      "By copying habits before meeting Jesus",
+                      "By leaving the gospel and keeping the culture's worst values",
+                      "By a rule that faith is not needed"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Basis for Faith, lesson 3, page 107, reading 2 Corinthians 3:18. Change comes from beholding the Lord, from glory to glory. The person still comes.",
+                    "source": "The Core, page 107. 2 Corinthians 3:18, World English Bible."
+                  },
+                  {
+                    "text": "Gospel Stories, story 20. Besides forgiving and healing, what else did Jesus want?",
+                    "choices": [
+                      "That people follow him, know him, and become like him",
+                      "That they be healed and then leave",
+                      "That they keep their sin and still follow",
+                      "That only a crowd would listen, with no one sent"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 20, 'The Good Shepherd.' Jesus forgave and healed, and he called people to follow him and become like him.",
+                    "source": "Gospel Stories, story 20."
+                  },
+                  {
+                    "text": "Gospel Stories, story 24. In Gethsemane, what did Jesus do when he knew what was ahead?",
+                    "choices": [
+                      "He prayed",
+                      "He ran from the garden and left the cross",
+                      "He asked Judas to decide for him",
+                      "He refused the cup with no prayer"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 24, 'Jesus Arrested and Crucified.' He was distressed, and he prayed. He then rose to meet the ones who came to arrest him. Matthew 26.",
+                    "source": "Gospel Stories, story 24. Matthew 26."
+                  },
+                  {
+                    "text": "The Core's polygamy account is told to warn against what?",
+                    "choices": [
+                      "Demanding a behavior change, even baptism, before the people have the gospel",
+                      "Praying with the people",
+                      "Telling them about Jesus",
+                      "Treating every life as precious"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, pages 105–107. An evangelist required men to send other wives away before baptism. The other wives said they would kill themselves. The Core says their lives mattered, and that the workers turned to prayer and to the gospel.",
+                    "source": "The Core, pages 105–107."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 5: Storytelling, stories 25–30",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: Are there people around you who would hold the gospel better if they heard it as a story? Name one setting and why.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5: Storytelling, stories 25–30 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Core says oral communicators retain a story better than what?",
+                    "choices": [
+                      "Facts and figures with no story",
+                      "Nothing, because stories are forgotten",
+                      "The gospel itself",
+                      "A story told in order"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Storytelling, lesson 2, page 114. In an illiterate society a story is remembered and retold. Orality is how tradition is passed on.",
+                    "source": "The Core, pages 111–114. Orality syllabus, week 5."
+                  },
+                  {
+                    "text": "Why does The Core say the gospel is told in order?",
+                    "choices": [
+                      "If Jesus is introduced before the hearer knows the Father, the beginning, and the cost of sin, Jesus does not yet make sense",
+                      "The order does not matter",
+                      "The end should be told first",
+                      "A single verse is enough for a people who have never heard"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, page 114. Chronology gives the frame: a perfect world, sin, the price of death, the promise, then Jesus the Lamb of God.",
+                    "source": "The Core, pages 114–115."
+                  },
+                  {
+                    "text": "Gospel Stories, story 25. Why did Jesus stay on the cross when he had the power to come down?",
+                    "choices": [
+                      "He was doing something greater: paying for sin",
+                      "He had no power",
+                      "The crowd's insult changed his mind",
+                      "The cross was an accident"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 25, 'Jesus' Death.' He could have stepped down. He did not, because a greater work was in front of him.",
+                    "source": "Gospel Stories, story 25."
+                  },
+                  {
+                    "text": "Gospel Stories, story 29. How does a person come into salvation, according to that story?",
+                    "choices": [
+                      "Admit you are a sinner, believe Jesus died for your sins, and decide in this life",
+                      "Wait until after death to decide",
+                      "Trust the blood of animals",
+                      "Let someone else decide for you"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 29, 'Your Decision.' The booklet says each person must decide in this life to believe in Jesus as Deliverer. It cites Romans 3:23–26 and Romans 10:9–13. The person still decides.",
+                    "source": "Gospel Stories, story 29. Romans 3:23–26; Romans 10:9–13."
+                  },
+                  {
+                    "text": "Gospel Stories, story 28, looking back at the Passover. What does it say Jesus' blood did?",
+                    "choices": [
+                      "It flowed out to pay for our sins and to save us from death",
+                      "It was a picture with no effect",
+                      "It saved people who put no trust in it",
+                      "It replaced the need to believe"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 28. The lamb's blood on the door is set next to Jesus' blood. The people had to trust the blood, not only see it.",
+                    "source": "Gospel Stories, story 28. Exodus 12."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 6: Storytelling, stories 31–34 and the shorthand gospel",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: Does the order in which you present the gospel matter? Do you tell it before or after you bring aid? Answer from the story, not from a rule of your own.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 6: Storytelling, stories 31–34 and the shorthand gospel Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "orality-w6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What does The Core say happens if the stories start at the end?",
+                    "choices": [
+                      "The hearer has no frame for who Jesus is",
+                      "The gospel becomes clearer",
+                      "The beginning is unnecessary",
+                      "Any order is the same"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, Storytelling, lesson 2, pages 114–115, and the week 6 discussion. Starting at the end leaves no frame of reference. The stories are not told in just any order.",
+                    "source": "The Core, pages 114–118. Orality syllabus, week 6."
+                  },
+                  {
+                    "text": "The Core says every story in this line points to the price of sin. What is that price, and who pays it?",
+                    "choices": [
+                      "Death, and the Son pays it. Animal blood could not finish the payment",
+                      "A fine the hearer pays",
+                      "No price",
+                      "The hearer's improved behavior"
+                    ],
+                    "answer": 0,
+                    "explain": "The Core, page 114. The stories say the price of sin is death, and blood is shed, until the Son comes and under his death they are forgiven.",
+                    "source": "The Core, page 114. Hebrews 9:12."
+                  },
+                  {
+                    "text": "Gospel Stories, story 31. At the temple gate, Peter tells the lame man to look at them and then speaks in whose name?",
+                    "choices": [
+                      "Jesus Christ of Nazareth",
+                      "His own name",
+                      "The temple",
+                      "The money the man asked for"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 31, 'The Church as a Seedling.' Peter has no silver or gold. He speaks in the name of Jesus Christ of Nazareth. Acts 3:6.",
+                    "source": "Gospel Stories, story 31. Acts 3:1–10."
+                  },
+                  {
+                    "text": "Gospel Stories, story 32. Some of the scattered believers began to tell the good news to whom, at Antioch?",
+                    "choices": [
+                      "Greeks as well as Jews",
+                      "No one outside Jerusalem",
+                      "Only people who already had a church",
+                      "Only their own families"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 32, 'The Church Grows.' Men from Cyprus and Cyrene spoke to Greeks also, and a great number believed. Acts 11:19–21.",
+                    "source": "Gospel Stories, story 32. Acts 11:19–21."
+                  },
+                  {
+                    "text": "Gospel Stories, story 33. Why did Paul and Barnabas separate?",
+                    "choices": [
+                      "They disagreed about taking John Mark, who had left them on an earlier journey",
+                      "They disagreed about whether Jesus had risen",
+                      "They refused to visit the believers",
+                      "The church told them to stop"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospel Stories 33, 'The Church Bears Fruit.' Paul wanted to visit the believers. Barnabas wanted John Mark. They disagreed, and both went on telling the word. Acts 15:36–41.",
+                    "source": "Gospel Stories, story 33. Acts 15:36–41."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

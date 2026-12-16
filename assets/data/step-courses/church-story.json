@@ -1,0 +1,40 @@
+{
+  "id": "church-story",
+  "code": "church-story",
+  "title": "Church Story",
+  "level": "Ordained",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Church Story",
+      "chapters": [
+        {
+          "title": "Content coming",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

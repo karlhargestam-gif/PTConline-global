@@ -1514,12 +1514,95 @@ class Site:
         }
         return self.jsonld("course", lang, route, course["title"][lang], course["description"][lang], data)
 
+    def with_step_player(self, page, course_id, title, start_label="", continue_label=""):
+        path = ROOT / "scripts" / "data" / "step-courses" / f"{course_id}.json"
+        if not path.is_file():
+            return page
+        course = json.loads(path.read_text(encoding="utf-8"))
+        total = 0
+        units = []
+        for unit in course.get("units") or []:
+            chapters = []
+            for chapter in unit.get("chapters") or []:
+                buttons = []
+                for activity in chapter.get("activities") or []:
+                    disabled = "" if total == 0 else " disabled"
+                    buttons.append(
+                        f'<li><button type="button" data-step="{total}"{disabled}>'
+                        f'<span class="step-name">{esc(activity.get("title") or "")}</span>'
+                        f'<span class="step-state"><span class="step-sr"></span></span></button></li>'
+                    )
+                    total += 1
+                chapters.append(
+                    f'<li><h3>{esc(chapter.get("title") or "")}</h3><ol>{"".join(buttons)}</ol></li>'
+                )
+            units.append(f'<li><h2>{esc(unit.get("title") or "")}</h2><ol>{"".join(chapters)}</ol></li>')
+        outline = '<ol class="step-units">' + "".join(units) + "</ol>"
+        launch = ""
+        if start_label:
+            launch = (
+                '<div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
+                f'<button type="button" class="button start-course" id="step-start" data-progress-key="ptc-step-player-v1" '
+                f'data-course-id="{esc(course_id)}" data-continue="{esc(continue_label)}">{esc(start_label)}</button></div>'
+            )
+        shell = f'''
+<div data-step-player data-course="{esc(course_id)}" data-src="/assets/data/step-courses/{esc(course_id)}.json" data-guide="/assets/data/step-guide.json">
+{launch}
+<div class="step-stage" id="step-stage" hidden>
+<header class="step-bar">
+<button type="button" id="step-exit">Exit</button>
+<button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false"><span>Outline</span></button>
+<strong>{esc(title)}</strong>
+<span class="step-countline"><span data-progress-label>0%</span><span data-step-count>0/{total}</span></span>
+<div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
+</header>
+<div class="step-workspace">
+<aside class="step-side" id="step-outline"><p><button type="button" class="step-outline-close" id="step-outline-close">Close outline</button></p>{outline}</aside>
+<div class="step-main">
+<div class="step-read">
+<div class="guide-row guide-compact">
+<div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div>
+<div class="speech"><p class="step-guide-line" aria-live="polite"></p></div>
+</div>
+<div class="step-pane" id="step-pane"></div>
+</div>
+<footer class="step-footer"><button type="button" class="button secondary" id="step-back">Back</button><button type="button" class="button" id="step-primary">Complete &amp; continue</button></footer>
+</div>
+</div>
+</div>
+<div class="cert-screen" id="cert-screen" hidden>
+<p class="cert-tools"><button type="button" id="cert-exit">Exit</button><button type="button" class="button" id="step-print-cert">Print</button><button type="button" class="button secondary" id="step-download-cert">Download PDF</button></p>
+<label class="step-label" for="step-learner">Your name</label>
+<input id="step-learner" autocomplete="name">
+<div id="cert-sheet"></div>
+</div>
+</div>
+<script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/step-engine.js"></script>
+<script src="/assets/js/step-player.js"></script>
+'''
+        if 'href="/assets/css/step-player.css"' not in page:
+            page = page.replace(
+                "</head>",
+                '<link rel="stylesheet" href="/assets/css/step-player.css">\n</head>',
+                1,
+            )
+        if 'src="/assets/js/course-start.js"' not in page:
+            shell = '<script src="/assets/js/course-start.js"></script>\n' + shell
+        if start_label and "</h1>" in page:
+            page = page.replace("</h1>", "</h1>\n" + launch, 1)
+            shell = shell.replace(launch, "", 1)
+        return page.replace("</main>", shell + "\n</main>", 1)
+
     def course_launch(self, course, lang):
         if course.get("locked"):
             return ""
         if course["id"] == "missiology":
             href = self.semester_href(lang, query=lang not in ("en",))
             key = "ptc-sandbox-missiology-v1"
+        elif course["id"] in {"acts", "formation", "orality"}:
+            href = "#section-0"
+            key = "ptc-step-player-v1"
         else:
             href = "#section-0"
             key = ""
@@ -1529,6 +1612,7 @@ class Site:
             '<div class="course-launch">'
             '<img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
             f'<a class="button start-course" href="{esc(href)}" data-progress-key="{esc(key)}" '
+            f'data-course-id="{esc(course["id"])}" '
             f'data-continue="{esc(cont)}">{esc(start)}</a>'
             "</div>"
         )
@@ -1618,6 +1702,8 @@ class Site:
             '<script src="/assets/js/course-start.js"></script>\n<script src="/assets/js/lang-hold.js"></script>',
             1,
         )
+        if course["id"] in {"acts", "formation", "orality"}:
+            page = self.with_step_player(page, course["id"], title)
         self.emit(self.out_path(lang, route), page)
 
     def credit_meta(self, course, lang):
@@ -2746,6 +2832,7 @@ class Site:
                 og_alt=self.tx(data["ogAlt"], lang),
                 extra_css="/assets/css/disciples.css",
             )
+            page = self.with_step_player(page, "trip-path", title, start_label=self.ui["startCourseBtn"][lang], continue_label=self.ui["continueCourse"][lang])
             self.emit(self.out_path(lang, route), page)
 
     def render_start_school(self):

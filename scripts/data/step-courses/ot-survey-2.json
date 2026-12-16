@@ -1,0 +1,1169 @@
+{
+  "id": "ot-survey-2",
+  "code": "ot-survey-2",
+  "title": "Old Testament Survey Pt 2",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Old Testament Survey 2",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Old Testament Survey Pt 2",
+      "chapters": [
+        {
+          "title": "Introduction",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1 - Psalms of Lament and Praise",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1 - Psalms of Lament and Praise",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Bible Explained (Psalms)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Way of Lament",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Psalms (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What are the Psalms of Praise?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 1 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Psalm 51 and Psalm 23. What do lament and praise each tell you about God?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Psalm 51:1. David asks for mercy according to what?",
+                    "choices": [
+                      "God's loving kindness",
+                      "David's perfect record",
+                      "The size of the sacrifice alone",
+                      "Silence"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalm 51:1, World English Bible."
+                  },
+                  {
+                    "text": "Psalm 51:4. David says his sin is against whom?",
+                    "choices": [
+                      "God",
+                      "No one",
+                      "Only the public",
+                      "The sheep"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalm 51:4, World English Bible."
+                  },
+                  {
+                    "text": "Psalm 23:1. The Lord is David's what?",
+                    "choices": [
+                      "Shepherd",
+                      "Enemy",
+                      "Absent king",
+                      "Hired hand"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalm 23:1, World English Bible."
+                  },
+                  {
+                    "text": "Psalm 150:6 says who should praise the Lord?",
+                    "choices": [
+                      "Everything that has breath",
+                      "No one",
+                      "Only the temple singers",
+                      "Only the righteous who never sinned"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalm 150:6, World English Bible."
+                  },
+                  {
+                    "text": "A lament in the Psalms still does what?",
+                    "choices": [
+                      "Turns to God",
+                      "Refuses to pray",
+                      "Denies that God hears",
+                      "Ends without a person speaking"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalm 13:1 and 13:5–6, World English Bible. The singer complains and still trusts."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2 - Special Themes in the Psalms",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2 - Special Themes in the Psalms",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Art of Biblical Poetry (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Book of Psalms (Biblical Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What are the Pentitential Psalms?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What Psalms Predict the Coming of Jesus Christ?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 2 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapters 1 & 2 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3 - Wisdom",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3 - Wisdom (Job, Ecclesiastes)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Job (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Ecclesiastes (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Bible Explained (Ecclesiastes)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of the Book of Ecclesiastes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Book of Job (Insight for Living)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 3 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Proverbs 1:7. Where do you need to stop being wise in your own eyes?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Proverbs 1:7 says the fear of the Lord is what?",
+                    "choices": [
+                      "The beginning of knowledge",
+                      "The end of wisdom",
+                      "Optional for fools",
+                      "Hatred of instruction"
+                    ],
+                    "answer": 0,
+                    "explain": "Proverbs 1:7, World English Bible."
+                  },
+                  {
+                    "text": "Proverbs 3:5–6 says trust in the Lord and do not lean on what?",
+                    "choices": [
+                      "Your own understanding",
+                      "His word",
+                      "Any path",
+                      "Prayer"
+                    ],
+                    "answer": 0,
+                    "explain": "Proverbs 3:5–6, World English Bible."
+                  },
+                  {
+                    "text": "Proverbs 9:10 repeats that the fear of the Lord is what?",
+                    "choices": [
+                      "The beginning of wisdom",
+                      "A small matter",
+                      "The same as mocking",
+                      "Unnecessary"
+                    ],
+                    "answer": 0,
+                    "explain": "Proverbs 9:10, World English Bible."
+                  },
+                  {
+                    "text": "Job 28:28 says the fear of the Lord is wisdom, and to depart from evil is what?",
+                    "choices": [
+                      "Understanding",
+                      "Foolishness",
+                      "Optional",
+                      "Impossible"
+                    ],
+                    "answer": 0,
+                    "explain": "Job 28:28, World English Bible."
+                  },
+                  {
+                    "text": "Wisdom in these texts begins with whom?",
+                    "choices": [
+                      "The Lord",
+                      "The reader's pride",
+                      "A technique with no God",
+                      "Silence"
+                    ],
+                    "answer": 0,
+                    "explain": "Proverbs 1:7, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4 - Instructional Wisdom",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4 - Instructional Wisdom (Proverbs, Song of Solomon)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Proverbs (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Proverbs in Their Place (Gospel Coalition)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Song of Songs (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Song of Solomon Overview (Insight for Living)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 4 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapters 3 & 4 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5 - Understanding and Interpreting the Prophets",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5 - Understanding and Interpreting the Prophets",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Old Testament Prophecy Explained in Detail",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - How the Minor Prophets Help Us Enjoy Jesus",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - How to Read the Major Prophets Devotionally",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 5 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 5 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6 - Early Prophets from Israel",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6 - Early Prophets from Israel (Hosea, Amos, Jonah)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Hosea (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of the Book of Hosea",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Amos (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Minor Prophets in the Bible (Amos)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Jonah (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Was Jonah Truly Swallowed By a Whale?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 6 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 6 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7 - Early Prophets from Judah",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7 - Early Prophets from Judah (Isaiah, Micah)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Isaiah 1-39 (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Isaiah 40-66 (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of Isaiah",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Micah (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of Micah",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 7 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 7 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8 - Late Pre-Exilic Prophets",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8 - Late Pre-Exilic Prophets (Joel, Nahum, Habbakkuk, Zephaniah)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Joel (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - This is that Spoken by the Prophet Joel",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Nahum (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Nahum Overview (Insight for Living)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Habbakkuk (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Habakkuk (Insight For Living)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Zephaniah (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of the Book of Zephaniah",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 8 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 8 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9 - Late Pre-Exilic Prophets",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9 - Late Pre-Exilic Prophets (Jeremiah, Lamentations, Obadiah)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Jeremiah (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - the Bible Explained (Jeremiah)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Lamentations (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of Lamentations",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Obadiah (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Book of Obadiah Overview (Insight For Living)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 9 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 9 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 10 - Exilic Prophet (Ezekiel)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10 - Exilic Prophet (Ezekiel)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Ezekiel 1-33 (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Ezekiel 34-48 (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - the Bible Explained (Ezekiel)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Why Study the Book of Ezekiel?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of the Book of Ezekiel",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 10 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Ezekiel 36:26–27. What does God promise to give, and what will you still do?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c10",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Ezekiel 36:26. God promises a new heart and what else?",
+                    "choices": [
+                      "A new spirit",
+                      "The old heart made proud",
+                      "No change",
+                      "A heart of stone"
+                    ],
+                    "answer": 0,
+                    "explain": "Ezekiel 36:26, World English Bible."
+                  },
+                  {
+                    "text": "Ezekiel 36:27. God will put his Spirit within them so that they do what?",
+                    "choices": [
+                      "Walk in his statutes",
+                      "Ignore his statutes",
+                      "Need no Spirit",
+                      "Walk without choosing"
+                    ],
+                    "answer": 0,
+                    "explain": "Ezekiel 36:27, World English Bible. The Spirit is given, and they still walk."
+                  },
+                  {
+                    "text": "Ezekiel 37:5. To the dry bones God says he will cause what to enter them?",
+                    "choices": [
+                      "Breath",
+                      "Silence",
+                      "Despair",
+                      "Nothing"
+                    ],
+                    "answer": 0,
+                    "explain": "Ezekiel 37:5, World English Bible."
+                  },
+                  {
+                    "text": "Ezekiel 34:11. God says he himself will do what?",
+                    "choices": [
+                      "Search for his sheep",
+                      "Abandon the flock",
+                      "Hire only shepherds who replace him",
+                      "Forget the scattered"
+                    ],
+                    "answer": 0,
+                    "explain": "Ezekiel 34:11–12, World English Bible."
+                  },
+                  {
+                    "text": "The new heart is whose work?",
+                    "choices": [
+                      "God's",
+                      "The exile's achievement before God speaks",
+                      "Babylon's",
+                      "No one's"
+                    ],
+                    "answer": 0,
+                    "explain": "Ezekiel 36:26, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 11 - Exilic Prophet (Daniel)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11 - Exilic Prophet (Daniel)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Daniel (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Bible Explained (Daniel)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Daniel in the Critics Den",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Book of Daniel Overview (Insight for Living)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 11 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapters 10 and 11 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Daniel 2 and 7 only as far as the text you have in Scripture. Who rules the kingdoms?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c11",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Daniel 2:21 says God does what with kings?",
+                    "choices": [
+                      "Removes and sets up",
+                      "Never touches a throne",
+                      "Serves the statue",
+                      "Forgets the kingdoms"
+                    ],
+                    "answer": 0,
+                    "explain": "Daniel 2:20–21, World English Bible."
+                  },
+                  {
+                    "text": "Daniel 2:44. The God of heaven will set up a kingdom that does what?",
+                    "choices": [
+                      "Stands forever",
+                      "Falls with the other kingdoms",
+                      "Belongs to Nebuchadnezzar",
+                      "Is only a dream"
+                    ],
+                    "answer": 0,
+                    "explain": "Daniel 2:44, World English Bible."
+                  },
+                  {
+                    "text": "Daniel 6:10. When prayer was forbidden, Daniel did what?",
+                    "choices": [
+                      "Prayed as before",
+                      "Stopped forever",
+                      "Had no choice and could not pray",
+                      "Prayed to the king"
+                    ],
+                    "answer": 0,
+                    "explain": "Daniel 6:10, World English Bible. He still chose to pray."
+                  },
+                  {
+                    "text": "Daniel 3:18. The three men say that even if God does not deliver them, they will not do what?",
+                    "choices": [
+                      "Serve the image",
+                      "Trust God",
+                      "Stand",
+                      "Speak"
+                    ],
+                    "answer": 0,
+                    "explain": "Daniel 3:16–18, World English Bible."
+                  },
+                  {
+                    "text": "These chapters show the kingdoms of the earth under whom?",
+                    "choices": [
+                      "The God of heaven",
+                      "The statue",
+                      "No one",
+                      "Daniel himself"
+                    ],
+                    "answer": 0,
+                    "explain": "Daniel 2:44 and 4:34–35, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 12 - Post-Exilic Prophets",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12 - Post-Exilic Prophets (Haggai, Zechariah, Malachi)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Destruction and Reconstruction of the Temple",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Haggai (BIble Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of the Book of Haggai",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Zechariah (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Book of Zechariah Overview (Insight for Living)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Malachi (Bible Project)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Summary of the Book of Malachi",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Post-Exilic Prophets - The Unfolding of Biblical Eschatology",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 12 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Final Project",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
