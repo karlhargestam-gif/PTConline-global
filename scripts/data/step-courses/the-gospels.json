@@ -1,0 +1,630 @@
+{
+  "id": "the-gospels",
+  "code": "the-gospels",
+  "title": "The Gospels",
+  "level": "Licensed",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Four Portraits, One Jesus",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "The Gospels",
+      "chapters": [
+        {
+          "title": "Topic 1 An Introduction to the Gospels",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 1 Tasks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Lecture notes for topic 1",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Introduction to the Gospels",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Quiz 1 Introduction to the Gospels",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 2 The Historical Setting of the Gospels",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 2 Objectives",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 2 Tasks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Introduction to the Gospels Notes Topic 2",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Jewish Groups.pptx",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 2 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 3 Mark: The Gospel of the Suffering Son of God",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 3 Objectives",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 3 Tasks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 3 Lecture notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 3 Quiz (Quiz 3)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Mark 10:45. What did the Son of Man come to do, and how will you follow?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Mark 1:15. Jesus proclaims that the kingdom is at hand and tells the people to do what?",
+                    "choices": [
+                      "Repent and believe the good news",
+                      "Wait without repentance",
+                      "Earn the kingdom",
+                      "Ignore the time"
+                    ],
+                    "answer": 0,
+                    "explain": "Mark 1:14–15, World English Bible."
+                  },
+                  {
+                    "text": "Mark 10:45. The Son of Man came to serve and to give his life as what?",
+                    "choices": [
+                      "A ransom for many",
+                      "An example with no death",
+                      "A ransom for no one",
+                      "A payment the disciple must match"
+                    ],
+                    "answer": 0,
+                    "explain": "Mark 10:45, World English Bible."
+                  },
+                  {
+                    "text": "Mark 8:34. Whoever would follow Jesus must do what?",
+                    "choices": [
+                      "Deny self, take up the cross, and follow",
+                      "Keep self at the center",
+                      "Avoid the cross",
+                      "Follow without a decision"
+                    ],
+                    "answer": 0,
+                    "explain": "Mark 8:34, World English Bible. The person still chooses to follow."
+                  },
+                  {
+                    "text": "Mark 15:39. The centurion at the cross says Jesus is what?",
+                    "choices": [
+                      "The Son of God",
+                      "Only a failed teacher",
+                      "A criminal and nothing more",
+                      "Unknown"
+                    ],
+                    "answer": 0,
+                    "explain": "Mark 15:39, World English Bible."
+                  },
+                  {
+                    "text": "Mark 16:6. The young man at the tomb says Jesus is what?",
+                    "choices": [
+                      "Risen",
+                      "Still dead",
+                      "Moved by the disciples",
+                      "Never buried"
+                    ],
+                    "answer": 0,
+                    "explain": "Mark 16:6, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 4 Matthew: The Gospel of the Messiah",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 4 Objectives",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 4 Tasks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 4 Lecture Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 4 Quiz (Quiz 4)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Matthew 28:18–20. What authority sends you, and whom will you disciple?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Matthew 1:23 says Jesus' name means what?",
+                    "choices": [
+                      "God with us",
+                      "God far off",
+                      "A man only",
+                      "A title with no promise"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 1:23, World English Bible."
+                  },
+                  {
+                    "text": "Matthew 5:17. Jesus came to do what with the law and the prophets?",
+                    "choices": [
+                      "Fulfill them",
+                      "Abolish the Scriptures",
+                      "Ignore them",
+                      "Replace them with silence"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 5:17, World English Bible."
+                  },
+                  {
+                    "text": "Matthew 16:16. Peter confesses that Jesus is what?",
+                    "choices": [
+                      "The Christ, the Son of the living God",
+                      "John the Baptist",
+                      "A prophet and no more",
+                      "A king with no cross"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 16:16, World English Bible."
+                  },
+                  {
+                    "text": "Matthew 28:18–20. All authority belongs to Jesus, and the church is told to do what?",
+                    "choices": [
+                      "Make disciples of all nations",
+                      "Stay on the mountain",
+                      "Baptize so that the water saves",
+                      "Teach nothing"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:18–20, World English Bible. Baptism is a command in the name of the Father, the Son, and the Holy Spirit."
+                  },
+                  {
+                    "text": "Matthew 26:28. The cup is the covenant in his blood, poured out for what?",
+                    "choices": [
+                      "The forgiveness of sins",
+                      "A symbol with no forgiveness",
+                      "The righteous only",
+                      "A new law that saves by works"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 26:28, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 5 Luke: The Gospel of the Savior for All People",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 5 Objectives",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 5 Tasks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 5 Lecture Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 5 Quiz (Quiz 5)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Luke 19:10. Whom did the Son of Man come to seek, and who around you is lost?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Luke 2:10–11. The angel announces a Savior who is what?",
+                    "choices": [
+                      "Christ the Lord",
+                      "A local teacher only",
+                      "A secret",
+                      "Caesar"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 2:10–11, World English Bible."
+                  },
+                  {
+                    "text": "Luke 4:18–19. Jesus says the Spirit has anointed him to do what?",
+                    "choices": [
+                      "Proclaim good news to the poor and liberty to the captives",
+                      "Keep the scroll closed",
+                      "Speak only to the comfortable",
+                      "Refuse the prophecy"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 4:18–19, World English Bible."
+                  },
+                  {
+                    "text": "Luke 15:7. There is joy in heaven over what?",
+                    "choices": [
+                      "One sinner who repents",
+                      "A sinner who will not turn",
+                      "No one",
+                      "A crowd that never repents"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 15:7, World English Bible. The person still repents."
+                  },
+                  {
+                    "text": "Luke 19:10. The Son of Man came to do what?",
+                    "choices": [
+                      "Seek and save the lost",
+                      "Avoid the lost",
+                      "Save those who were never lost",
+                      "Seek and then refuse"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 19:10, World English Bible."
+                  },
+                  {
+                    "text": "Luke 24:46–47. Repentance and forgiveness are to be preached to whom?",
+                    "choices": [
+                      "All nations",
+                      "One city",
+                      "No one",
+                      "Only those who already believe"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 24:46–47, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 6 John: The Gospel of the Son Who Reveals the Father",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 6 Objectives",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 6 Tasks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Gospel of John",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 6 Lecture Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 6 Quiz (Quiz 6)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read John 20:31. Why was this Gospel written, and do you believe?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-c5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "John 1:1 says the Word was what?",
+                    "choices": [
+                      "God",
+                      "A creature",
+                      "A metaphor with no person",
+                      "Less than God"
+                    ],
+                    "answer": 0,
+                    "explain": "John 1:1, World English Bible."
+                  },
+                  {
+                    "text": "John 3:16. God loved the world by doing what?",
+                    "choices": [
+                      "Giving his only Son, so that whoever believes has eternal life",
+                      "Leaving the world",
+                      "Saving the world with no Son",
+                      "Giving life to those who do not believe"
+                    ],
+                    "answer": 0,
+                    "explain": "John 3:16, World English Bible."
+                  },
+                  {
+                    "text": "John 14:6. Jesus is the way to whom?",
+                    "choices": [
+                      "The Father",
+                      "Many gods",
+                      "No one",
+                      "A path that avoids the Father"
+                    ],
+                    "answer": 0,
+                    "explain": "John 14:6, World English Bible."
+                  },
+                  {
+                    "text": "John 19:30. On the cross Jesus said what?",
+                    "choices": [
+                      "It is finished",
+                      "It has not begun",
+                      "Someone else must finish the payment",
+                      "The cross was a mistake"
+                    ],
+                    "answer": 0,
+                    "explain": "John 19:30, World English Bible."
+                  },
+                  {
+                    "text": "John 20:31. These things were written so that you may believe and have what?",
+                    "choices": [
+                      "Life in his name",
+                      "Life in your own name",
+                      "Doubt as the goal",
+                      "A story with no life"
+                    ],
+                    "answer": 0,
+                    "explain": "John 20:31, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 7 The Historical Jesus",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 7 Objectives",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 7 Tasks",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Theological Liberalism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 7 Lecture notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Topic 7 Quiz (Quiz 7)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

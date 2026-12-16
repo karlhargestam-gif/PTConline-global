@@ -601,15 +601,19 @@
         if (label) label.textContent = open ? (copy.closeOutline || "Close outline") : (copy.outline || "Outline");
       });
     }
-    var start = document.getElementById("step-start");
-    if (start) {
-      start.addEventListener("click", function () {
-        var set = E.doneSet(state.done);
-        var current = E.currentIndex(set, items.length);
-        if (current < 0) showFinish();
-        else showStep(current);
-      });
+    function openPlayer(event) {
+      if (event) event.preventDefault();
+      var set = E.doneSet(state.done);
+      var current = E.currentIndex(set, items.length);
+      if (current < 0) showFinish();
+      else showStep(current);
     }
+    var start = document.getElementById("step-start");
+    if (start) start.addEventListener("click", openPlayer);
+    root.querySelectorAll(".course-launch .start-course, .dmd-actions .start-course").forEach(function (link) {
+      if (link === start) return;
+      link.addEventListener("click", openPlayer);
+    });
     var exit = document.getElementById("step-exit");
     if (exit) exit.addEventListener("click", showHome);
     var certExit = document.getElementById("cert-exit");

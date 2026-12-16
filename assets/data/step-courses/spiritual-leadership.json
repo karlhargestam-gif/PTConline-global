@@ -1,0 +1,651 @@
+{
+  "id": "spiritual-leadership",
+  "code": "spiritual-leadership",
+  "title": "Spiritual Leadership",
+  "level": "Licensed",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Spiritual Leadership",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Spiritual Leadership",
+      "chapters": [
+        {
+          "title": "Unit 1 - The Leader's Challenge",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 1 - The Leader's Challenge",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Podcast - \"What is Spiritual Leadership\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - How Christians Should Lead in the Workplace (Gabe Lyons)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 1 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 1 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 - The Leader's Role",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 2 - The Leader's Role - What Leaders Do",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Spiritual Hearing\" (One Mission/One Movement Podcast)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"How Does a Leader Know God's Will?\" (Peter Scazerro)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 2 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 2 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 - The Leader's Preparation",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 3 - The Leader's Preparation - How God Develops Leaders",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Blog - How God Develops Leaders",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 3 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 3 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 - The Leader's Vision",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 4 - The Leader's Vision",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"A Compelling Vision\" - Brian Houston",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Grander Vision\" (Liz Bohannon)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Blog - \"8 Signs Your Vision Isn't Going to Catch On\" (Carey Nieuwhof)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 4 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 4 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 - The Leader's Goal",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 5 - The Leader's Goal",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"3 Essentials in Developing Leaders\" (Rich Wilkerson Jr)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 5 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 5 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 - The Leader's Character",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 6 - The Leader's Character",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Blog - \"Does Anyone Keep Their Word?\" - Russell Hylton",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - Minute With Maxwell - Character (John Maxwell)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - How Important is Character in Leadership? (Bobby Conway)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 6 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 6 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 - The Leader's Influence",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 7 - The Leader's Influence",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Podcast - How to Multiply Leaders in Your Church",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Becoming an Influencer\" (Craig Groeschel)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 7 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 7 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 - The Leader's Decision Making",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 8 - The Leader's Decision Making",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - 5 Secrets of Superior Decision Makers (Craig Groeschel)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 8 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 8 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 - The Leader's Schedule",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 9 - The Leader's Schedule",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"5 Keys to Faithful Time Management\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 9 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 9 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 - Leadership and Change",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 10 - Leadership and Change",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - 90 Second Leadership (An 8 Stage Process...)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"The Reason You Don't Make Changes\" (Sam Chand)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Change Requires a Leader\" (John Maxwell)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 10 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 10 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 11 - Building Effective Teams",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 11 - Building Effective Teams",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Becoming an Ideal Team Player\" (Patrick Lencioni)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Blog - \"5 Core Components of Great Church Teams\" (Dan Reiland)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 11 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 11 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 12 - The Leader's Pitfalls",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 12 - The Leader's Pitfalls - What disqualifies a leader?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Christian Leaders & Pride\" (Ravi Zacharias)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Balancing Home Life, Job and Ministry\" (Don Moen)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - Q&A With Beth Moore",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 12 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 12 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 13 - The Leader's Rewards",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 13 - The Leader's Rewards",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Elijah Was a Man\" (Jack Hayford)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"Get God and Don't Let Go\" (Wayman Ming Jr)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 13 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 13 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Book Review",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

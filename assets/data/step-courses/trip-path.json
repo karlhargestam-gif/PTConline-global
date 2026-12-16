@@ -1,0 +1,127 @@
+{
+  "level": "Open courseware",
+  "series": "Mission One Eleven",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "oneChanceLine": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+  "partners": [
+    {
+      "name": "Mission One Eleven",
+      "logo": "mission-one-eleven"
+    }
+  ],
+  "coming": "Content coming",
+  "id": "trip-path",
+  "code": "trip-path",
+  "title": "Mission trip path",
+  "units": [
+    {
+      "title": "Mission trip path",
+      "chapters": [
+        {
+          "title": "The path: adopt, prepare, go, debrief",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "trip-path-w1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "When your cell adopts one group from Operation 326, write what you will pray for that people as you do the survey.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "The path: adopt, prepare, go, debrief Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "trip-path-w1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What does the cell adopt?",
+                    "choices": [
+                      "One unreached people group from Operation 326",
+                      "Every people group at once",
+                      "A group that already has a church in its language",
+                      "A city the cell has not prayed for"
+                    ],
+                    "answer": 0,
+                    "explain": "Mission disciples path: 'The cell adopts one unreached people group from Operation 326.'",
+                    "source": "content/mission-disciples.json, adopt step."
+                  },
+                  {
+                    "text": "What does the same page say the cell does in the survey?",
+                    "choices": [
+                      "Find the group, pray for it, and fill in the field report",
+                      "Skip prayer and go",
+                      "Choose a people and never report",
+                      "Wait until someone else adopts the group"
+                    ],
+                    "answer": 0,
+                    "explain": "The adopt section says: do the Operation 326 survey, find the group, pray for it, and fill in the field report.",
+                    "source": "content/mission-disciples.json, survey step."
+                  },
+                  {
+                    "text": "On Pastor Ian's map, what is Build?",
+                    "choices": [
+                      "The preparation, weeks 1–6",
+                      "The debrief",
+                      "The field report after the return",
+                      "The new cells only"
+                    ],
+                    "answer": 0,
+                    "explain": "The page says: Build is the preparation. Multiply is the trip. Scatter is the debrief and the new cells. Weeks 1–6 are the preparation.",
+                    "source": "content/mission-disciples.json, map.steps Build."
+                  },
+                  {
+                    "text": "What does the page say the cell shares on the field?",
+                    "choices": [
+                      "God's Story: the 29 Gospel Stories, then stories 30–33",
+                      "A summary with no story",
+                      "Only story 33",
+                      "A message that skips the church stories"
+                    ],
+                    "answer": 0,
+                    "explain": "Multiply, weeks 7–12: on the field, share God's Story, the 29 Gospel Stories, one a week, then stories 30–33. The page states both the six trip weeks and the story list. This question asks only what it says they share.",
+                    "source": "content/mission-disciples.json, map.steps Multiply."
+                  },
+                  {
+                    "text": "Stories 30–33 are named as what?",
+                    "choices": [
+                      "The First Church, The Church as a Seedling, The Church Grows, and The Church Bears Fruit",
+                      "Four extra creation stories",
+                      "Stories the cell may skip",
+                      "A different gospel"
+                    ],
+                    "answer": 0,
+                    "explain": "The adopt section names those four church stories after the 29, and it says local leaders lead the group. It calls this a discipleship-making movement (DMM).",
+                    "source": "content/mission-disciples.json, 'Tell God's Story.' Gospel Stories 30–33."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

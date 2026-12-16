@@ -1,0 +1,224 @@
+{
+  "id": "our-story",
+  "code": "our-story",
+  "title": "Our Story",
+  "level": "Licensed",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Our Story",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "Our Story",
+      "chapters": [
+        {
+          "title": "Intro - Where we Are Now",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Intro - 100 Years and Counting",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Centennial Recap Video",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 - Early Pentecostal History",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 1 - The Birth of Pentcostalism",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"The Azusa St. Revival (Documentary)\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit One Test (Chapters 1-4)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 - The Early Years of the PCG",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 2 - The Early Years",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"PCG Documentary (5 Eras)\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 2 Quiz (Chapters 5-8)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 - Growth and Development",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 3 - Growth and Development",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - Our Story (Centennial Event Opener)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 3 Quiz (Chapters 9-11)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 - Missions and Ministries",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 4 - Missions and Ministries",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video: \"Influential Women\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Unit 4 Quiz (Chapters 12-17)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Conclusion - Where We Are Going",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 5 - In Conclusion.....",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Supplemental Video - \"2nd Century PCG\"",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Book Review",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1299 @@
+{
+  "id": "nt-survey",
+  "code": "nt-survey",
+  "title": "New Testament Survey",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "New Testament Survey",
+  "coming": "Content coming",
+  "units": [
+    {
+      "title": "New Testament Survey",
+      "chapters": [
+        {
+          "title": "Intro and Background of the New Testament",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1 - Intro and Background to the New Testament",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview: The New Testament",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - New Testament Introduction",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "New Testament Introduction Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Intertestamental Period",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Intertestamental Period Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 1 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 1 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Gospels",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Matthew 28:18–20 and John 20:21. What is the church sent to do?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The four Gospels tell the story of whom?",
+                    "choices": [
+                      "Jesus",
+                      "Four different saviors",
+                      "Rome",
+                      "No one in particular"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 1:1, Mark 1:1, Luke 1:1–4, and John 20:31, World English Bible."
+                  },
+                  {
+                    "text": "Mark 1:1 calls the book the gospel of whom?",
+                    "choices": [
+                      "Jesus Christ, the Son of God",
+                      "John the Baptist",
+                      "The emperor",
+                      "An unnamed teacher"
+                    ],
+                    "answer": 0,
+                    "explain": "Mark 1:1, World English Bible."
+                  },
+                  {
+                    "text": "John 20:31 says the Gospel was written so that the reader may do what?",
+                    "choices": [
+                      "Believe that Jesus is the Christ and have life",
+                      "Doubt",
+                      "Stop at the signs",
+                      "Believe in the writer"
+                    ],
+                    "answer": 0,
+                    "explain": "John 20:31, World English Bible."
+                  },
+                  {
+                    "text": "Luke 24:44. Jesus says the Law, the Prophets, and the Psalms wrote about whom?",
+                    "choices": [
+                      "Him",
+                      "A messiah still entirely future with no arrival",
+                      "Moses only",
+                      "No one"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 24:44, World English Bible."
+                  },
+                  {
+                    "text": "Matthew 28:19. Disciples are baptized in the name of the Father, the Son, and the Holy Spirit after they are what?",
+                    "choices": [
+                      "Made disciples, people who are taught to follow",
+                      "Saved by the water itself",
+                      "Left without a command",
+                      "Infants with no household in view in this verse"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:19, World English Bible. The command is to make disciples and baptize. The water is not called the saving act."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2 - The Synoptic Gospels",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - What Are the Synoptic Gospels?",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview of Matthew 1-13",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview of Matthew 14-28",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Mark",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Luke 1-9",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview Luke 10-24",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 2 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 2 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3 - The Gospel of John",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - The Gospel in John",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - John 1-12",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview John 13-21",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - Jesus' I Am Statements: 7 Life Changing Truths",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 3 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 3 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Acts of the Apostles",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 1:8. Where does the witness go, and what is your part?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Acts 1:8 names the path of witness as what?",
+                    "choices": [
+                      "Jerusalem, Judea, Samaria, and the ends of the earth",
+                      "Jerusalem only",
+                      "Rome first",
+                      "Nowhere"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 1:8, World English Bible."
+                  },
+                  {
+                    "text": "Acts 2:41. Those who received the word were what?",
+                    "choices": [
+                      "Baptized, and added",
+                      "Saved by the water before they received the word",
+                      "Sent away",
+                      "Unable to answer"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 2:41, World English Bible. They received the word. Baptism followed."
+                  },
+                  {
+                    "text": "Acts 4:12. Salvation is in whose name?",
+                    "choices": [
+                      "Jesus",
+                      "The apostles",
+                      "The temple",
+                      "No name"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 4:12, World English Bible."
+                  },
+                  {
+                    "text": "Acts 13:2–3. The Spirit called Barnabas and Saul, and the church did what?",
+                    "choices": [
+                      "Sent them",
+                      "Kept them",
+                      "Refused to pray",
+                      "Replaced the Spirit's word"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 13:2–3, World English Bible."
+                  },
+                  {
+                    "text": "Acts 28:30–31. At the end of the book Paul is still doing what?",
+                    "choices": [
+                      "Proclaiming the kingdom and teaching about the Lord Jesus",
+                      "Silent in Rome",
+                      "Done with the nations",
+                      "Denying the resurrection"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 28:30–31, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4 - The Acts of the Apostles",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview of Acts",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Overview of Acts Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Acts 1-12",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Acts 13-28",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Mission of the Church",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 4 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 4 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Letters of Paul",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Romans 1:16–17. Why is Paul not ashamed of the gospel?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c7",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Romans 1:16. The gospel is the power of God for salvation to whom?",
+                    "choices": [
+                      "Everyone who believes",
+                      "Those who never hear",
+                      "Those who earn it",
+                      "No one"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 1:16, World English Bible."
+                  },
+                  {
+                    "text": "Romans 3:23–24. Sinners are justified how?",
+                    "choices": [
+                      "By grace, through the redemption in Christ Jesus",
+                      "By works of the law",
+                      "By comparing themselves with worse sinners",
+                      "Not at all"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 3:23–24, World English Bible."
+                  },
+                  {
+                    "text": "Galatians 2:16. A person is not justified by works of the law but through what?",
+                    "choices": [
+                      "Faith in Jesus Christ",
+                      "The law as a savior",
+                      "Circumcision",
+                      "Pride"
+                    ],
+                    "answer": 0,
+                    "explain": "Galatians 2:16, World English Bible."
+                  },
+                  {
+                    "text": "1 Corinthians 15:3–4. Paul passed on that Christ died, was buried, and what?",
+                    "choices": [
+                      "Rose",
+                      "Remained dead",
+                      "Was only a symbol",
+                      "Left the tomb a secret"
+                    ],
+                    "answer": 0,
+                    "explain": "1 Corinthians 15:3–4, World English Bible."
+                  },
+                  {
+                    "text": "The person who believes still does what?",
+                    "choices": [
+                      "Believes",
+                      "Is saved with no response",
+                      "Earns the righteousness",
+                      "Waits for the gospel to skip them"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 10:9–10, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5 - Pauline Epistles (1 & 2 Thessalonians)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Paul and His Letters",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Paul and His Letters Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 1 Thessalonians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 2 Thessalonians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 5 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 5 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6 - Pauline Epistles (1 & 2 Corinthians)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 1 Corinthians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 2 Corinthians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 6 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 6 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7 - Pauline Epistles (Galatians and Romans)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Galatians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Romans 1-4",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Romans 5-16",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 7 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 7 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8 - Pauline Epistles (Prison Letters)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Prison Letters",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Prison Letters Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Ephesians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Philippians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Colossians",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Philemon",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 8 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 8 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9 - Pauline Epistles (Pastoral Letters)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - The Pastoral Letters",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "The Pastoral Letters Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 1 Timothy",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 2 Timothy",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Titus",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 9 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 9 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The General Letters",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c13-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read James 1:22 and 1 Peter 1:15. What will you do with the word you hear?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c13",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "James 1:22 says be doers of the word and not what?",
+                    "choices": [
+                      "Hearers only",
+                      "Doers",
+                      "Believers",
+                      "Anyone who prays"
+                    ],
+                    "answer": 0,
+                    "explain": "James 1:22, World English Bible."
+                  },
+                  {
+                    "text": "James 2:17. Faith by itself, if it has no works, is what?",
+                    "choices": [
+                      "Dead",
+                      "The definition of saving faith with no fruit",
+                      "Greater",
+                      "Unnecessary to discuss"
+                    ],
+                    "answer": 0,
+                    "explain": "James 2:17, World English Bible. Works do not replace faith. Faith that is alive acts."
+                  },
+                  {
+                    "text": "1 Peter 1:3 says God caused us to be born again to what?",
+                    "choices": [
+                      "A living hope through the resurrection of Jesus",
+                      "A hope with no resurrection",
+                      "Our own merit",
+                      "Despair"
+                    ],
+                    "answer": 0,
+                    "explain": "1 Peter 1:3, World English Bible."
+                  },
+                  {
+                    "text": "1 John 4:9–10. Love is shown in what?",
+                    "choices": [
+                      "God sending his Son as the atoning sacrifice",
+                      "Our love inventing God",
+                      "No sacrifice",
+                      "A love that ignores sin"
+                    ],
+                    "answer": 0,
+                    "explain": "1 John 4:9–10, World English Bible."
+                  },
+                  {
+                    "text": "Hebrews 1:1–2. In these last days God has spoken by whom?",
+                    "choices": [
+                      "His Son",
+                      "No one",
+                      "Angels only",
+                      "The prophets and never the Son"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrews 1:1–2, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 10",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10 - The Church and Suffering (James, Hebrews, 1 Peter)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Article - General Epistles",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Hebrews",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - James",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 1 Peter",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 10 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 10 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 11",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11 - The Church & False Teaching (2 Peter, Jude, 1, 2, & 3 John)",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 2 Peter",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - 1-3 John",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Jude",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "7 Traits of False Teachers",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 11 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 11 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Revelation of Jesus Christ",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Content coming",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c16-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Revelation 1:17–18. Who is speaking, and why does that steady you?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c16",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Revelation 1:17–18. The one like a son of man says he is what?",
+                    "choices": [
+                      "The first and the last, the living one who was dead and is alive",
+                      "An angel only",
+                      "John himself",
+                      "A symbol with no person"
+                    ],
+                    "answer": 0,
+                    "explain": "Revelation 1:17–18, World English Bible."
+                  },
+                  {
+                    "text": "Revelation 5:9. The Lamb was slain and purchased people from where?",
+                    "choices": [
+                      "Every tribe, language, people, and nation",
+                      "One nation",
+                      "Heaven only",
+                      "No one"
+                    ],
+                    "answer": 0,
+                    "explain": "Revelation 5:9, World English Bible."
+                  },
+                  {
+                    "text": "Revelation 21:3–4. God will dwell with his people and do what?",
+                    "choices": [
+                      "Wipe away every tear",
+                      "Leave death in charge",
+                      "Forget the city",
+                      "Stay distant"
+                    ],
+                    "answer": 0,
+                    "explain": "Revelation 21:3–4, World English Bible."
+                  },
+                  {
+                    "text": "Revelation 22:17. The Spirit and the bride say what?",
+                    "choices": [
+                      "Come",
+                      "Stay away",
+                      "It is too late for every person",
+                      "Come only if you have never been invited"
+                    ],
+                    "answer": 0,
+                    "explain": "Revelation 22:17, World English Bible. The hearer still comes."
+                  },
+                  {
+                    "text": "Revelation 22:20. Jesus says he is coming, and John answers how?",
+                    "choices": [
+                      "Amen. Come, Lord Jesus.",
+                      "Do not come",
+                      "The promise is empty",
+                      "Come later with no prayer"
+                    ],
+                    "answer": 0,
+                    "explain": "Revelation 22:20, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 12",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12 - Book of the Revelation",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Revelation 1-11",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Overview - Revelation 12-22",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Video - Revelation - Background and Application",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Revelation Background and Application Notes",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 12 Reflection Assignment",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 12 Quiz",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Final Project",
+              "body": {
+                "kind": "coming"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "No quiz yet",
+              "body": {
+                "kind": "coming"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

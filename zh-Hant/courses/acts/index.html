@@ -66,6 +66,7 @@
 
 <link rel="stylesheet" href="/assets/css/fonts-cjk-tc.css">
 <link rel="stylesheet" href="/assets/css/lang-suggest.css">
+<link rel="stylesheet" href="/assets/css/step-player.css">
 </head>
 <body>
 <a class="skip-link" href="#main" data-chrome="skip">跳到正文</a>
@@ -139,7 +140,7 @@
 <header class="masthead">
   <p class="kicker">Mission One Eleven</p>
   <h1>Acts 這部書</h1>
-  <div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""><a class="button start-course" href="#section-0" data-progress-key="" data-continue="從上次停下的地方繼續">開始課程</a></div>
+  <div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""><a class="button start-course" href="#section-0" data-progress-key="ptc-step-player-v1" data-course-id="acts" data-continue="從上次停下的地方繼續">開始課程</a></div>
   <p class="lead">每週影片課，有閱讀和分章測驗。順著課本走過使徒行傳。</p>
   <p class="one-chance-line">由 PCG Global Missions 的 One Chance 倡議提供，並與 Mission One Eleven 合作。</p>
   <dl class="course-meta">
@@ -324,6 +325,42 @@
 </section>
 
 </div></div></div>
+
+<div data-step-player data-course="acts" data-src="/assets/data/step-courses/acts.json" data-guide="/assets/data/step-guide.json">
+
+<div class="step-stage" id="step-stage" hidden>
+<header class="step-bar">
+<button type="button" id="step-exit">Exit</button>
+<button type="button" class="step-outline-toggle" id="step-outline-toggle" aria-expanded="false"><span>Outline</span></button>
+<strong>Acts 這部書</strong>
+<span class="step-countline"><span data-progress-label>0%</span><span data-step-count>0/18</span></span>
+<div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
+</header>
+<div class="step-workspace">
+<aside class="step-side" id="step-outline"><p><button type="button" class="step-outline-close" id="step-outline-close">Close outline</button></p><ol class="step-units"><li><h2>Book of Acts</h2><ol><li><h3>Week 1: Acts 1–2</h3><ol><li><button type="button" data-step="0"><span class="step-name">The reading for this week is named in the course. The book text is not pasted on this page.</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="1" disabled><span class="step-name">Reflection</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="2" disabled><span class="step-name">Week 1: Acts 1–2 Quiz</span><span class="step-state"><span class="step-sr"></span></span></button></li></ol></li><li><h3>Week 2: Acts 3–4</h3><ol><li><button type="button" data-step="3" disabled><span class="step-name">The reading for this week is named in the course. The book text is not pasted on this page.</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="4" disabled><span class="step-name">Reflection</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="5" disabled><span class="step-name">Week 2: Acts 3–4 Quiz</span><span class="step-state"><span class="step-sr"></span></span></button></li></ol></li><li><h3>Week 3: Acts 5–7</h3><ol><li><button type="button" data-step="6" disabled><span class="step-name">The reading for this week is named in the course. The book text is not pasted on this page.</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="7" disabled><span class="step-name">Reflection</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="8" disabled><span class="step-name">Week 3: Acts 5–7 Quiz</span><span class="step-state"><span class="step-sr"></span></span></button></li></ol></li><li><h3>Week 4: Acts 8–9</h3><ol><li><button type="button" data-step="9" disabled><span class="step-name">The reading for this week is named in the course. The book text is not pasted on this page.</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="10" disabled><span class="step-name">Reflection</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="11" disabled><span class="step-name">Week 4: Acts 8–9 Quiz</span><span class="step-state"><span class="step-sr"></span></span></button></li></ol></li><li><h3>Week 5: Acts 10–11</h3><ol><li><button type="button" data-step="12" disabled><span class="step-name">The reading for this week is named in the course. The book text is not pasted on this page.</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="13" disabled><span class="step-name">Reflection</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="14" disabled><span class="step-name">Week 5: Acts 10–11 Quiz</span><span class="step-state"><span class="step-sr"></span></span></button></li></ol></li><li><h3>Week 6: Acts 12–13</h3><ol><li><button type="button" data-step="15" disabled><span class="step-name">The reading for this week is named in the course. The book text is not pasted on this page.</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="16" disabled><span class="step-name">Reflection</span><span class="step-state"><span class="step-sr"></span></span></button></li><li><button type="button" data-step="17" disabled><span class="step-name">Week 6: Acts 12–13 Quiz</span><span class="step-state"><span class="step-sr"></span></span></button></li></ol></li></ol></li></ol></aside>
+<div class="step-main">
+<div class="step-read">
+<div class="guide-row guide-compact">
+<div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div>
+<div class="speech"><p class="step-guide-line" aria-live="polite"></p></div>
+</div>
+<div class="step-pane" id="step-pane"></div>
+</div>
+<footer class="step-footer"><button type="button" class="button secondary" id="step-back">Back</button><button type="button" class="button" id="step-primary">Complete &amp; continue</button></footer>
+</div>
+</div>
+</div>
+<div class="cert-screen" id="cert-screen" hidden>
+<p class="cert-tools"><button type="button" id="cert-exit">Exit</button><button type="button" class="button" id="step-print-cert">Print</button><button type="button" class="button secondary" id="step-download-cert">Download PDF</button></p>
+<label class="step-label" for="step-learner">Your name</label>
+<input id="step-learner" autocomplete="name">
+<div id="cert-sheet"></div>
+</div>
+</div>
+<script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/step-engine.js"></script>
+<script src="/assets/js/step-player.js"></script>
+
 </main>
     <footer class="site-footer">
       <p data-chrome="footerNote">Pentecostal Theological Consortium (PTC) 是 PCG Global Missions、Pentecostal Church of God 的一項舉措。</p>
