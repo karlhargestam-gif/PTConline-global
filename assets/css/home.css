@@ -182,8 +182,8 @@
         align-items: center;
         justify-content: center;
         flex: 0 0 auto;
-        min-height: 40px;
-        padding: 8px 17px;
+        min-height: 36px;
+        padding: 6px 14px;
         border: 1px solid var(--brand);
         border-radius: 8px;
         background: var(--brand);
@@ -1809,7 +1809,7 @@
   .banner-nav { gap: 10px; }
   .banner-nav a { font-size: 12px; }
   .lang-switch { gap: 8px; }
-  .give-button { padding: 8px 12px; font-size: 13px; }
+  .give-button { padding: 6px 12px; font-size: 13px; }
 }
 
 @media (max-width: 599px) {
@@ -1845,8 +1845,7 @@
   }
   .official-bar a,
   .banner-nav a,
-  .lang-switch a,
-  .give-button {
+  .lang-switch a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -1856,8 +1855,7 @@
 
 @media (max-width: 1400px) {
   .banner-nav a,
-  .lang-switch a,
-  .give-button {
+  .lang-switch a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -2132,5 +2130,67 @@
 
 @media (min-width: 820px) {
   .leader-cards { grid-template-columns: 1fr; max-width: 40rem; }
+}
+
+/* Desktop type, about 11–14% tighter. Viewports at 768px and below keep the sizes above. */
+@media (min-width: 769px) {
+  .wordmark { font-size: clamp(18px, 1.92vw, 26px); }
+  .hero h1 { font-size: clamp(28px, 3.75vw, 44px); }
+
+  .hero-path {
+    gap: 6px;
+    padding: 16px 15px 15px;
+  }
+
+  .hero-path-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero-path-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero-path-title { font-size: 1.3rem; }
+
+  .hero-path-text,
+  .hero-path-pioneer,
+  .hero-path-go { font-size: 0.9rem; }
+
+  .hero-path-links a {
+    min-height: 36px;
+    padding: 6px 11px;
+    font-size: 0.84rem;
+  }
+
+  .gospel-band h2,
+  .cq-band h2,
+  .vision-copy h2,
+  .worldwide-copy h3,
+  .section-heading h2,
+  .entity-heading h3,
+  .collaboration-copy h2,
+  .leader-training h2 {
+    font-size: clamp(26px, 2.7vw, 32px);
+  }
+
+  .gospel-band-subtitle { font-size: clamp(1.18rem, 2.63vw, 1.53rem); }
+
+  .gospel-band-actions a,
+  .cq-band-action {
+    min-height: 48px;
+    padding: 12px 18px;
+    font-size: 1rem;
+  }
+
+  .nam-band h2 { font-size: 1.18rem; }
+  .nam-band p { font-size: 0.9rem; }
+  .leader-card span { font-size: 0.84rem; }
+}
+
+@media (min-width: 1100px) {
+  .banner-name { font-size: 1.28rem; }
+  .site-banner.is-shrunk .banner-name { font-size: 1.05rem; }
 }
 

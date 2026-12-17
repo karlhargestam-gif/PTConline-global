@@ -684,6 +684,12 @@ html[data-ms-region="US"] .step-side {
   }
 }
 
+@media (min-width: 820px) {
+  .course-landing h1 {
+    font-size: clamp(26px, 2.6vw, 32px);
+  }
+}
+
 @media print {
   body.step-printing .site-banner,
   body.step-printing .official-bar,

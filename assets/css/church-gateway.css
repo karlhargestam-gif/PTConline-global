@@ -216,3 +216,9 @@ a.button.secondary[data-messenger-share] {
     flex-basis: 240px;
   }
 }
+
+@media (min-width: 769px) {
+  header.masthead h1 {
+    font-size: clamp(26px, 2.6vw, 32px);
+  }
+}

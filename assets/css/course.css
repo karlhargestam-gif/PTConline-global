@@ -719,3 +719,11 @@ a.button.secondary,
     align-items: stretch;
   }
 }
+
+@media (min-width: 769px) {
+  .masthead h1,
+  .prose h1,
+  .catalog h1 {
+    font-size: clamp(26px, 2.6vw, 32px);
+  }
+}
