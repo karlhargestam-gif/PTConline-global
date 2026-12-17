@@ -229,7 +229,10 @@
             "pt": "A tarefa",
             "es": "La asignación",
             "ne": "जिम्मा",
-            "ur": "The Assignment"
+            "ur": "The Assignment",
+            "nv": "Naʼnitin",
+            "cro": "Baailáau",
+            "lkt": "Wóuŋspe"
           }
         },
         {
@@ -420,7 +423,10 @@
             "pt": "Céu aberto",
             "es": "Cielo abierto",
             "ne": "खुला स्वर्ग",
-            "ur": "کھلا آسمان"
+            "ur": "کھلا آسمان",
+            "nv": "Yáʼąąsh ńdiiʼná",
+            "cro": "Yáʼąąsh ńdiiʼná",
+            "lkt": "Maȟpíya yuğáŋ"
           }
         },
         {
@@ -607,7 +613,10 @@
             "pt": "Jesus satisfeito",
             "es": "Jesús satisfecho",
             "ne": "येशू सन्तुष्ट",
-            "ur": "یسوع نے پورا کیا"
+            "ur": "یسوع نے پورا کیا",
+            "nv": "Jísós bił hózhǫ́",
+            "cro": "Jesus bił hózhǫ́",
+            "lkt": "Jesus wašté"
           }
         },
         {
@@ -815,7 +824,10 @@
             "pt": "A tarefa inacabada",
             "es": "La asignación inconclusa",
             "ne": "अधुरो जिम्मा",
-            "ur": "ادھورا کام"
+            "ur": "ادھورا کام",
+            "nv": "Naʼnitin doo ałtso da",
+            "cro": "Baailáau doo koó da",
+            "lkt": "Wóuŋspe ožúla šni"
           }
         },
         {
@@ -1016,7 +1028,10 @@
             "pt": "Fundamentos do evangelho",
             "es": "Fundamentos del evangelio",
             "ne": "सुसमाचारका आधार",
-            "ur": "انجیل کی بنیادیں"
+            "ur": "انجیل کی بنیادیں",
+            "nv": "Haneʼ yáʼátʼééhígíí áłtsé",
+            "cro": "Baailáau yáʼátʼééhígíí shée",
+            "lkt": "Wóyakapi tókhe"
           }
         },
         {
@@ -1210,7 +1225,10 @@
             "pt": "Ele guiará",
             "es": "Él guiará",
             "ne": "उहाँले डोर्‍याउनुहुनेछ",
-            "ur": "وہ رہنمائی کرے گا"
+            "ur": "وہ رہنمائی کرے گا",
+            "nv": "Bí naatʼáanii dooleeł",
+            "cro": "Bí naatʼáanii dooleeł",
+            "lkt": "Wawókiya kte"
           }
         }
       ]

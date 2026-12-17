@@ -698,6 +698,20 @@ def _render_national(site, church):
     else:
         mark = f'<span class="hub-badge">{esc(church.get("initials") or "")}</span>'
     own_label = pairs[0][1]
+    extra = ""
+    if church.get("tribal") or church.get("links"):
+        from tribal import feedback
+
+        bits = []
+        if church.get("tribal"):
+            bits.append(f'<p class="hub-note">{esc(feedback(code))}</p>')
+        if church.get("links"):
+            anchors = "".join(
+                f'<a class="hub-tool" href="{esc(item["href"])}" lang="{esc(item.get("lang") or "")}">{esc(item["label"])}</a>'
+                for item in church["links"]
+            )
+            bits.append(f'<p class="hub-links">{anchors}</p>')
+        extra = "".join(bits)
     parts = f"""<!doctype html>
 <html lang="{esc(code)}"{' dir="rtl"' if code == "ur" else ""}>
 <head>
@@ -731,7 +745,7 @@ def _render_national(site, church):
 <p class="hub-pill"><span class="hub-dot-gold" aria-hidden="true"></span><span data-i18n="umbrella">{esc(_t("umbrella", code))}</span></p>
 <h1>{esc(title)}</h1>
 <p class="hub-sub"><span data-i18n="{esc(sub_key)}">{esc(sub)}</span>{place_html}</p>
-<p class="hub-welcome" data-i18n="welcome">{esc(welcome)}</p>
+<p class="hub-welcome" data-i18n="welcome">{esc(welcome)}</p>{extra}
 <a class="hub-red" data-player="1" href="{lesson_href}" data-i18n="lessonBtn">{esc(_t("lessonBtn", code))}</a>
 <p class="hub-note" data-i18n="startLine">{esc(_t("startLine", code))}</p>
 </section>

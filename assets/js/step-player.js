@@ -5,6 +5,11 @@
   var mount = document.querySelector("[data-step-player]");
   if (!mount || !E) return;
   var root = document.getElementById("main") || mount;
+  var nativeLang = "";
+  try { nativeLang = new URLSearchParams(location.search).get("lang") || ""; } catch (err) {}
+  if (nativeLang === "nv" || nativeLang === "cro" || nativeLang === "lkt") {
+    document.documentElement.removeAttribute("data-ms-region");
+  }
   if (document.documentElement.getAttribute("data-ms-region") === "US") {
     document.documentElement.setAttribute("data-step-ready", "1");
     return;
@@ -28,9 +33,12 @@
     vi: "Tuần",
     id: "Minggu",
     ne: "हप्ता",
-    ur: "ہفتہ"
+    ur: "ہفتہ",
+    nv: "Damóo",
+    cro: "Baapé",
+    lkt: "Okó"
   };
-  var PLAYER_LANGS = ["en", "es", "pt", "fil", "ceb", "vi", "id", "ne", "ur"];
+  var PLAYER_LANGS = ["en", "es", "pt", "fil", "ceb", "vi", "id", "ne", "ur", "nv", "cro", "lkt"];
 
   function fill(template, map) {
     return String(template || "").replace(/\{(\w+)\}/g, function (_, key) {
@@ -397,7 +405,7 @@
     if (start) {
       start.hidden = false;
       start.disabled = false;
-      start.textContent = state.done.length ? (copy.continue || "Continue where you left off") : "Start course";
+      start.textContent = state.done.length ? (copy.continue || "Continue where you left off") : (copy.startCourse || "Start course");
     }
     guideFor(null);
     paintProgress();
@@ -428,6 +436,16 @@
         scores: E.chapterScores(items, state.quizzes),
         partners: course.partners || []
       };
+      var nativeTrack = playerLang === "nv" || playerLang === "cro" || playerLang === "lkt";
+      var ministerCourse = location.pathname.indexOf("/minister-studies/") === 0
+        || /Minister/.test(course.completionLine || "");
+      if (nativeTrack && ministerCourse) {
+        record.logoIds = ["pcg-global-missions", "ptc"];
+        record.partners = [];
+        record.oneChanceLine = "";
+        record.completionLine = "Course completed – PCG Minister's Study Series on PTC";
+        record.credentialLine = "Submit this printed certificate to Brother David Alvarez, Native American Ministries Director, to apply for Exhorter, Licensed, or Ordained ministerial credentials. This certificate records that the course is complete and is for that submission.";
+      }
       if (sheet) sheet.innerHTML = E.certificateHtml(record);
       if (screen) screen.hidden = false;
       var learner = document.getElementById("step-learner");

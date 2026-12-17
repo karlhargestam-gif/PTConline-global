@@ -1440,6 +1440,7 @@ def site_name_problems(root):
 PLAYER_CODES = (
     "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th",
     "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv",
+    "nv", "cro", "lkt",
 )
 PACK_SAME_OK = {
     "The Core",

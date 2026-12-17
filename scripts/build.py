@@ -623,7 +623,13 @@ class Site:
         )
         items = []
         semester = route == "courses/missiology/semester"
+        tribal_open = False
         for code in MENU_LANGS:
+            if code in ("nv", "cro", "lkt") and not tribal_open:
+                items.append(
+                    '<li class="lang-group" role="presentation"><span>Native American Ministries</span></li>'
+                )
+                tribal_open = True
             current = ' aria-current="true"' if code == lang else ""
             if semester:
                 href = self.semester_href(code, query=True)
@@ -642,6 +648,8 @@ class Site:
             )
         word = MENU_WORD.get(lang) or LANG_LIST.get(lang, "Language")
         help_text = MENU_HELP.get(lang) or LANG_LIST.get(lang, "Languages")
+        from tribal import feedback
+
         return (
             '<div class="lang-picker">'
             '<button type="button" class="lang-picker-button" aria-expanded="false" aria-controls="lang-menu">'
@@ -653,6 +661,7 @@ class Site:
             f'<p class="lang-menu-help" id="lang-menu-help">{esc(help_text)}</p>'
             f'<input class="lang-search" type="search" autocomplete="off" aria-label="{esc(SEARCH.get(lang, "Search languages"))}">'
             f'<ul aria-labelledby="lang-menu-help">{"".join(items)}</ul>'
+            f'<p class="lang-tribal-note">{esc(feedback(lang))}</p>'
             "</div></div>"
         )
 
@@ -3978,7 +3987,8 @@ class Site:
                 hrefs.append(href)
         packs = {}
         missing = []
-        for lang in CATALOG_CODES:
+        catalog_langs = list(CATALOG_CODES) + [code for code in ("nv", "cro", "lkt") if code not in CATALOG_CODES]
+        for lang in catalog_langs:
             text = {}
             for line in lines:
                 translated = self.catalog_phrase(lang, line)

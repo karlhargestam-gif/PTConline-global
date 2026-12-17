@@ -226,9 +226,11 @@
     var rows = "";
     var i;
     var partners = record.partners || [];
-    var ids = partners.length
-      ? ["pcg-global-missions", "ptc", "one-chance"].concat(partners.map(function (partner) { return partner.logo; }))
-      : ["ptc"];
+    var ids = record.logoIds && record.logoIds.length
+      ? record.logoIds
+      : partners.length
+        ? ["pcg-global-missions", "ptc", "one-chance"].concat(partners.map(function (partner) { return partner.logo; }))
+        : ["ptc"];
     for (i = 0; i < scores.length; i += 2) {
       rows += "<tr>" + scoreCell(scores[i]) + scoreCell(scores[i + 1]) + "</tr>";
     }

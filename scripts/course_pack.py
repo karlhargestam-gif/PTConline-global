@@ -391,6 +391,10 @@ def _one(lang, table):
 
 def overview_strings(lang):
     """English source -> translation for one edition language."""
+    if lang in ("nv", "cro", "lkt"):
+        from tribal import translate
+
+        return {english: translate(lang, english) for english in overview_strings("sv")}
     out, discussion = _numbered(lang)
     for topic, table in _TOPIC.items():
         out[f"Discussion: {topic}"] = f"{discussion}: {_one(lang, table)}"

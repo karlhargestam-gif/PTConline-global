@@ -4,6 +4,7 @@ MENU_CODES = (
     "en", "es", "pt", "fil", "ceb", "vi", "id",
     "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th",
     "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv",
+    "nv", "cro", "lkt",
 )
 SEMESTER_CODES = ("en", "es", "pt", "fil", "ceb", "vi", "id")
 NEW_CODES = tuple(code for code in MENU_CODES if code not in ("en", "es", "pt", "fil", "ceb", "vi", "id"))
@@ -298,3 +299,25 @@ LESSON_BACK = {
     "de": "Zurück zur Kursseite",
     "sv": "Tillbaka till kurssidan",
 }
+
+# Native American Ministries. Native names only. Added after the earlier languages.
+from tribal import CODES as TRIBAL_CODES, NATIVE_NAME, translate
+
+_HOME_EN = (
+    "Pentecostal Theological Consortium (PTC) on ptconline.global trains harvest workers "
+    "with open courses, at their own pace, from Mission One Eleven and Messenger College."
+)
+_NOTE_EN = "The lessons on this page are in English for now."
+_PATH_EN = "See the mission path on PCG Global Missions"
+_BACK_EN = "Back to the course page"
+for _code in TRIBAL_CODES:
+    NAMES[_code] = NATIVE_NAME[_code]
+    LOCALES[_code] = _code
+    CHURCH[_code] = "Pentecostal Church of God"
+    SEARCH[_code] = translate(_code, "Search languages")
+    LANG_LIST[_code] = translate(_code, "Languages")
+    PATH_LABEL[_code] = translate(_code, _PATH_EN)
+    HOME_DESC[_code] = translate(_code, _HOME_EN)
+    LESSON_NOTE[_code] = translate(_code, _NOTE_EN)
+    OPEN_COURSE[_code] = translate(_code, "Open the published Missiology course")
+    LESSON_BACK[_code] = translate(_code, _BACK_EN)

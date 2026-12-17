@@ -111,6 +111,32 @@
   outline-offset: 2px;
 }
 
+.lang-group {
+  margin: 8px 8px 0;
+  padding-top: 8px;
+  border-top: 1px solid #e4dbd0;
+  color: #59554F;
+  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+.lang-group span {
+  display: block;
+  padding: 4px 6px 2px;
+}
+
+.lang-tribal-note {
+  margin: 8px 8px 2px;
+  color: #332D26;
+  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
 .lang-menu-help {
   margin: 2px 8px 8px;
   color: #59554F;
