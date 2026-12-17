@@ -898,8 +898,8 @@ def scale_problems(root, pages):
             expected_body = 18 if width < 720 else 19
             if body_size is None or abs(body_size - expected_body) > 0.2:
                 problems.append(f"{where}: body text is not the {expected_body:g}px scale")
-            if leading is None or abs(leading - 1.65) > 0.01:
-                problems.append(f"{where}: body line-height is not 1.65")
+            if leading is None or abs(leading - 1.58) > 0.01:
+                problems.append(f"{where}: body line-height is not 1.58")
             if home:
                 heading = _paint("h1", set(), [], rules, width)
                 section = _paint("section", {"vision-section"}, [], rules, width)

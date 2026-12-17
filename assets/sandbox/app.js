@@ -151,7 +151,7 @@
   function celebrate() {
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     var layer = document.createElement("div");
-    var colors = ["#d42a1b", "#f0b429", "#1f7a3a", "#332D26", "#fff"];
+    var colors = ["#d42a1b", "#f0b429", "#1f7a3a", "#1D1D1F", "#fff"];
     var i;
     layer.className = "confetti";
     layer.setAttribute("aria-hidden", "true");
@@ -197,14 +197,14 @@
       '<div class="guide ' + extra + '" aria-hidden="true">' +
       '<svg class="guide-svg" viewBox="0 0 280 340">' +
       '<circle cx="140" cy="168" r="124" fill="#fff"/>' +
-      '<ellipse cx="140" cy="322" rx="86" ry="12" fill="#e7dfd4"/>' +
+      '<ellipse cx="140" cy="322" rx="86" ry="12" fill="#C7C7CC"/>' +
       '<path d="M78 196c-18 18-22 58-16 92h36l8-64 14 64h40l-16-70 18 70h36c8-36 2-76-18-96-16 22-40 34-62 34s-28-8-40-30z" fill="#fff"/>' +
       '<path d="M118 168h46c10 22 8 44-2 62h-44c-8-18-10-40 0-62z" fill="#d42a1b"/>' +
       '<path d="M186 188c28 6 42 34 46 62" fill="none" stroke="#c4896a" stroke-width="18" stroke-linecap="round"/>' +
       '<g transform="translate(196,214)">' +
       '<rect width="58" height="44" rx="5" fill="#243044"/>' +
-      '<rect x="5" y="5" width="48" height="34" rx="3" fill="#fbf8f4"/>' +
-      '<path d="M12 16h34M12 24h34M12 32h22" stroke="#c9bfb2" stroke-width="2" stroke-linecap="round"/>' +
+      '<rect x="5" y="5" width="48" height="34" rx="3" fill="#F5F5F7"/>' +
+      '<path d="M12 16h34M12 24h34M12 32h22" stroke="#C7C7CC" stroke-width="2" stroke-linecap="round"/>' +
       "</g>" +
       '<rect x="122" y="150" width="36" height="22" rx="10" fill="#c4896a"/>' +
       '<circle cx="140" cy="118" r="58" fill="#c4896a"/>' +
@@ -212,8 +212,8 @@
       '<ellipse cx="194" cy="122" rx="9" ry="13" fill="#b87b5e"/>' +
       '<path d="M90 112c6-46 94-50 108 2-12-28-36-40-54-40s-46 12-54 38z" fill="#3a2a22"/>' +
       '<g class="guide-eyes">' +
-      '<ellipse class="guide-eye" cx="120" cy="122" rx="7" ry="8" fill="#332D26"/>' +
-      '<ellipse class="guide-eye" cx="162" cy="122" rx="7" ry="8" fill="#332D26"/>' +
+      '<ellipse class="guide-eye" cx="120" cy="122" rx="7" ry="8" fill="#111111"/>' +
+      '<ellipse class="guide-eye" cx="162" cy="122" rx="7" ry="8" fill="#111111"/>' +
       '<circle cx="122" cy="120" r="2.2" fill="#fff"/>' +
       '<circle cx="164" cy="120" r="2.2" fill="#fff"/>' +
       "</g>" +
