@@ -1223,6 +1223,33 @@ _MORE = {
 for _code, _rows in _MORE.items():
     EXACT[_code].update(_rows)
 
+# Native American Ministries callout. Speakers are asked to review these lines.
+_NAM = {
+    "nv": {
+        "Training in three tribal languages": "Íhooʼaah tááʼ saad biyiʼ.",
+        "Courses and self-guided minister training are here in Diné Bizaad, Apsáalooke, and Lakȟótiyapi.": "Óhooʼaah dóó ohaláanii íhooʼaah tʼáá ni kweʼé, Diné Bizaad, Apsáalooke, dóó Lakȟótiyapi.",
+        "Self-guided study for Exhorter, Licensed Minister, and Ordained Minister credentials.": "Óhooʼaah tʼáá ni, Exhorter, Licensed Minister, dóó Ordained Minister naaltsoos bá.",
+        "Graduates earn a printable completion certificate to submit to Brother David Alvarez, mission director for PCG Native American Ministries.": "Ałtso naaltsoos, Brother David Alvarez bichʼįʼ, PCG Native American Ministries naʼnitin naatʼáanii.",
+        "Native American Ministries on PCG Global Missions": "Native American Ministries, PCG Global Missions bikááʼ.",
+    },
+    "cro": {
+        "Training in three tribal languages": "Baailáau dáawii Apsáalooke.",
+        "Courses and self-guided minister training are here in Diné Bizaad, Apsáalooke, and Lakȟótiyapi.": "Baailáau na bacheé baailáau diiláak hílee, Diné Bizaad, Apsáalooke, na Lakȟótiyapi.",
+        "Self-guided study for Exhorter, Licensed Minister, and Ordained Minister credentials.": "Diiláak baailáau, Exhorter, Licensed Minister, na Ordained Minister.",
+        "Graduates earn a printable completion certificate to submit to Brother David Alvarez, mission director for PCG Native American Ministries.": "Koó baleí, Brother David Alvarez kussée, PCG Native American Ministries bacheé.",
+        "Native American Ministries on PCG Global Missions": "Native American Ministries, PCG Global Missions.",
+    },
+    "lkt": {
+        "Training in three tribal languages": "Wóuŋspe yámni iyápi.",
+        "Courses and self-guided minister training are here in Diné Bizaad, Apsáalooke, and Lakȟótiyapi.": "Wóuŋspe na nitȟáwa wóuŋspe lél, Diné Bizaad, Apsáalooke, na Lakȟótiyapi.",
+        "Self-guided study for Exhorter, Licensed Minister, and Ordained Minister credentials.": "Nitȟáwa wóuŋspe, Exhorter, Licensed Minister, na Ordained Minister.",
+        "Graduates earn a printable completion certificate to submit to Brother David Alvarez, mission director for PCG Native American Ministries.": "Ožúla wówapi, Brother David Alvarez ektá, PCG Native American Ministries wawókiya.",
+        "Native American Ministries on PCG Global Missions": "Native American Ministries, PCG Global Missions akáŋ.",
+    },
+}
+for _code, _rows in _NAM.items():
+    EXACT[_code].update(_rows)
+
 _UI = {
     "nv": {
         "Completion rules. Complete all units.": "Ałtso beehazʼą́ąnii. Ałhą́ą́ʼ tʼáá ałtso níʼį́.",

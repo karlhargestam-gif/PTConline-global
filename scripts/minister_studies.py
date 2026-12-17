@@ -276,17 +276,25 @@ def _picker(canonical_path):
     path = "/" + canonical_path
     from tribal import feedback
 
+    tribal = ("nv", "cro", "lkt")
     items = []
-    tribal_open = False
-    for code in MENU_CODES:
-        if code in ("nv", "cro", "lkt") and not tribal_open:
-            items.append('<span class="ms-lang-group">Native American Ministries</span>')
-            tribal_open = True
+
+    def add(code):
         href = path if code == "en" else path + "?lang=" + code
         current = ' aria-current="true"' if code == "en" else ""
         items.append(
             f'<a href="{href}" lang="{code}" hreflang="{code}" data-ms-lang="{code}"{current}>{esc(NAMES[code])}</a>'
         )
+
+    add("en")
+    items.append('<span class="ms-lang-group">Native American Ministries</span>')
+    for code in tribal:
+        add(code)
+    items.append('<span class="ms-lang-break" aria-hidden="true"></span>')
+    for code in MENU_CODES:
+        if code in ("en",) + tribal:
+            continue
+        add(code)
     items.append(f'<p class="ms-tribal-note">{esc(feedback("en"))}</p>')
     nav = '<nav class="ms-langs" aria-label="Language">' + "".join(items) + "</nav>"
     return (
@@ -405,6 +413,17 @@ def _landing(site):
 <div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""><a class="button start-course" href="/minister-studies/exhorter/nearer-to-god/" data-progress-key="ptc-step-player-v1" data-course-id="nearer-to-god" data-ms="startCourse" data-continue="Continue where you left off">Start course</a></div>
 <p data-ms="intro">Flexible studies according to your own unique schedule. Self-guided study for the three credential levels. Walk each course on your phone, at your own pace.</p>
 <p><a class="ms-go" data-ms="start" href="#start-here">Start here</a></p>
+<aside class="nam-callout" aria-labelledby="nam-callout-title">
+<p class="nam-kicker">Native American Ministries</p>
+<h2 id="nam-callout-title" data-ms="namTitle">Training in three tribal languages</h2>
+<p data-ms="namLead">Courses and self-guided minister training are here in Diné Bizaad, Apsáalooke, and Lakȟótiyapi.</p>
+<div class="nam-langs"><a href="/nv/" lang="nv" hreflang="nv">Diné Bizaad</a><a href="/cro/" lang="cro" hreflang="cro">Apsáalooke</a><a href="/lkt/" lang="lkt" hreflang="lkt">Lakȟótiyapi</a></div>
+<p><a data-ms="series" href="/minister-studies/">PCG Minister's Study Series</a></p>
+<p data-ms="namCred">Self-guided study for Exhorter, Licensed Minister, and Ordained Minister credentials.</p>
+<div class="nam-levels"><a href="/minister-studies/exhorter/"><span data-ms="exName">Exhorter</span></a><a href="/minister-studies/licensed/"><span data-ms="liName">Licensed</span></a><a href="/minister-studies/ordained/"><span data-ms="orName">Ordained</span></a></div>
+<p class="nam-note" data-ms="namCert">Graduates earn a printable completion certificate to submit to Brother David Alvarez, mission director for PCG Native American Ministries.</p>
+<p><a class="nam-mission" data-ms="namMission" href="https://www.pcgmission.org/native-american/" target="_blank" rel="noopener noreferrer">Native American Ministries on PCG Global Missions</a></p>
+</aside>
 </header>
 <section id="start-here" class="ms-panel">
 <h2 data-ms="start">Start here</h2>

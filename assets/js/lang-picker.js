@@ -24,13 +24,33 @@
       });
     }
 
+    function fold(value) {
+      return String(value || "")
+        .toLowerCase()
+        .replace(/[ȟḥ]/g, "h")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    }
+
     function filter() {
       if (!search) return;
-      var query = search.value.trim().toLowerCase();
+      var query = fold(search.value.trim());
+      var group = menu.querySelector(".lang-group");
+      var groupHit = !!(group && query && fold(group.textContent).indexOf(query) !== -1);
       links.forEach(function (link) {
-        var name = link.textContent.trim().toLowerCase();
-        link.parentElement.hidden = query !== "" && name.indexOf(query) === -1;
+        var blob = fold(link.textContent + " " + (link.getAttribute("data-search") || ""));
+        var tribal = link.getAttribute("data-tribal") === "true";
+        var show = query === "" || blob.indexOf(query) !== -1 || (tribal && groupHit);
+        link.parentElement.hidden = !show;
       });
+      if (group) {
+        var anyTribal = links.some(function (link) {
+          return link.getAttribute("data-tribal") === "true" && !link.parentElement.hidden;
+        });
+        group.hidden = query !== "" && !anyTribal;
+      }
+      var note = menu.querySelector(".lang-tribal-note");
+      if (note) note.hidden = query !== "";
       var list = visible();
       highlight(list.indexOf(highlighted) === -1 ? list[0] || null : highlighted);
     }
@@ -40,12 +60,30 @@
       window.location.href = link.href;
     }
 
+    function placeMenu() {
+      menu.style.transform = "";
+      menu.style.maxWidth = "";
+      var pad = 8;
+      var limit = Math.min(280, Math.max(160, window.innerWidth - pad * 2));
+      menu.style.maxWidth = limit + "px";
+      var rect = menu.getBoundingClientRect();
+      var dx = 0;
+      if (rect.left < pad) dx = pad - rect.left;
+      var right = rect.right + dx;
+      if (right > window.innerWidth - pad) dx -= right - (window.innerWidth - pad);
+      menu.style.transform = dx ? "translateX(" + Math.round(dx) + "px)" : "";
+    }
+
     function setOpen(open) {
       button.setAttribute("aria-expanded", open ? "true" : "false");
-      if (open) menu.removeAttribute("hidden");
-      else {
+      if (open) {
+        menu.removeAttribute("hidden");
+        placeMenu();
+      } else {
         menu.setAttribute("hidden", "");
         menu.dataset.holding = "";
+        menu.style.transform = "";
+        menu.style.maxWidth = "";
         highlight(null);
       }
     }
@@ -153,6 +191,10 @@
 
     document.addEventListener("click", function (event) {
       if (!picker.contains(event.target)) setOpen(false);
+    });
+
+    window.addEventListener("resize", function () {
+      if (button.getAttribute("aria-expanded") === "true") placeMenu();
     });
 
     picker.addEventListener("focusout", function () {
