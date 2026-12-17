@@ -3647,6 +3647,7 @@ class Site:
         rel = "ecq/index.html"
         text = (ROOT / rel).read_text(encoding="utf-8")
         text = self.install_banner(text, "en", "ecq", english_only=True)
+        text = self.install_official_bar(text, "en", r'^([ \t]*)<header class="site-banner">', rel)
         self.emit(rel, self.install_lang_suggest(self.ensure_identity(text)))
 
     def patch_submit(self, lang):
