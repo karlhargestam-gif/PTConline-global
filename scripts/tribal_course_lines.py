@@ -119,9 +119,9 @@ _NV = {
 # Shorter key above is replaced below if the build still mixes the long form.
 
 _CRO = {
-    "Required book": "Bálashtee tʼáá ííłʼį́",
-    "Published textbook": "Bálashtee bikʼi ályaaígíí",
-    "This course uses a published textbook. The book text is not on this page.": "Hileen baailáau bálashtee bikʼi ályaaígíí yee naalnish. Bálashtee biyiʼ saad hileen bálashtee bikááʼ ádin.",
+    "Required book": "Hawáte baleí",
+    "Published textbook": "Baleí itchik",
+    "This course uses a published textbook. The book text is not on this page.": "Hinne baailáau hawáte baleí itchik kuúk. Baleí ii hinne áxxaashe kussáa.",
     "The reading for this week is named in the course. The book text is not pasted on this page.": "Hileen baapé biawaa baailáau biyiʼ bizhiʼ. Bálashtee biyiʼ saad hileen bálashtee bikááʼ ádin.",
     "About PCG credentials": "PCG bálashtee baa haneʼ",
     "Coming soon": "Tʼáadoo łeh",
@@ -223,7 +223,7 @@ _CRO = {
 }
 
 _LKT = {
-    "Required book": "Wówapi tʼáá ííłʼį́",
+    "Required book": "Wówapi wóikhoyake",
     "Published textbook": "Wówapi waúŋspe",
     "This course uses a published textbook. The book text is not on this page.": "Lé wóuŋspe wówapi waúŋspe waŋží yuha. Wówapi wóiyakapi lé wówapi akáŋ šni.",
     "The reading for this week is named in the course. The book text is not pasted on this page.": "Lé okó yawá wóuŋspe él čháže. Wówapi wóiyakapi lé wówapi akáŋ šni.",

@@ -55,7 +55,7 @@ _KEEP_SORTED = tuple(sorted(KEEP, key=len, reverse=True))
 
 FEEDBACK = {
     "nv": "Saad yee yáłtiʼígíí dóó kin, díí saad baa ntsídííkééz dóó nihá haneʼ, haʼátʼíí yáʼátʼééh dooleeł.",
-    "cro": "Apsáalooke baailáau dóó ammaawaashé, hileen baleeissáau díssee, dóok alasshúak díilook haa baailáau.",
+    "cro": "Apsáalooke iichíilaa na ammaawaashé, hinne baailáau díssee na alasshúak diiláak.",
     "lkt": "Iyápi wičháša na tȟiyóšpaye kiŋ, lé wóiyakapi yawá po, na tókhel wašté yúha unkáyutapi kiŋ oyáka po.",
 }
 
@@ -947,11 +947,75 @@ _LAKOTA = {
     "beginning": "tokáhe", "finish": "ožúla", "unfinished": "ožúla šni",
     "basics": "tókhe", "satisfied": "wašté", "coming": "lé", "place": "makȟóčhe",
 }
-WORDS["cro"] = dict(WORDS["nv"])
-WORDS["cro"].update(_CROW)
-WORDS["lkt"] = dict(WORDS["nv"])
-WORDS["lkt"].update(_LAKOTA)
+# Crow and Lakota do not inherit the Navajo word list.
+WORDS["cro"] = dict(_CROW)
+WORDS["lkt"] = dict(_LAKOTA)
 
+# Marks that belong to Diné Bizaad. They must not appear in Crow or Lakota.
+_NAVAJO = re.compile(
+    r"ł|díí|dóó|doodaii|góó|saad|naaltsoos|sodizin|óhoo|tʼáá|tʼááłáʼí|"
+    r"bił|bikáá|biyiʼ|ádin|yáʼát|hooghan|naʼnitin|ohalá|damóo|ńdii|"
+    r"ałtso|nááná|kweʼé|haneʼ|ółta|íhoo|yínííł|ashdla|hastą|naaki|"
+    r"tááʼ|bizhi|ałah|naatʼá|bálashtee|bikʼi ályaa|yee naalnish|bilagáana",
+    re.I,
+)
+# Drop any Crow or Lakota gloss that is still Diné Bizaad.
+for _code in ("cro", "lkt"):
+    WORDS[_code] = {
+        _key: _value
+        for _key, _value in WORDS[_code].items()
+        if not (isinstance(_value, str) and _NAVAJO.search(_value))
+    }
+WORDS["cro"].update({
+    "open": "yužáŋ",
+    "pastor": "akbaatatdía bacheé",
+    "pastors": "akbaatatdía bacheé",
+    "or": "naíŋš",
+    "and": "na",
+    "bible": "Akbaatatdía baleí",
+    "scripture": "Akbaatatdía baleí",
+    "prayer": "akbaatatdía iichíile",
+    "leader": "bacheé",
+    "leaders": "bacheé",
+    "leadership": "bacheé",
+    "chapter": "baleí",
+    "chapters": "baleí",
+    "book": "baleí",
+    "page": "baleí",
+    "pages": "baleí",
+    "certificate": "baleí koó",
+    "print": "baleí",
+    "name": "čháže",
+    "guide": "kuk baailáau",
+    "outline": "baleí",
+    "article": "baleí",
+    "paper": "baleí",
+    "read": "biawaú",
+    "reading": "biawaú",
+    "with": "kuk",
+    "your": "diiláak",
+    "this": "hinne",
+    "here": "hílee",
+    "not": "báalee",
+    "week": "baapé",
+    "weeks": "baapé",
+    "course": "baailáau",
+    "courses": "baailáau",
+    "god": "Akbaatatdía",
+    "people": "ammaawaashé",
+    "church": "ashé",
+    "churches": "ashé",
+    "story": "baailáau",
+    "stories": "baailáau",
+    "welcome": "kahée",
+    "start": "shée",
+    "home": "ashé",
+    "one": "hawáte",
+    "two": "dúupe",
+    "three": "dáawii",
+    "language": "Apsáalooke",
+    "languages": "Apsáalooke",
+})
 _TOKEN = re.compile(r"(\{[a-zA-Z0-9_]+\}|⟦\d+⟧)")
 _WORD = re.compile(r"[A-Za-z][A-Za-z']*|self-paced")
 _BANNED = re.compile(
@@ -1005,6 +1069,71 @@ def _apply_words(lang, text):
     return _WORD.sub(repl, text)
 
 
+_CRO_SEAL = (
+    (re.compile(r"tʼááłáʼí", re.I), "hawáte"),
+    (re.compile(r"bichʼįʼ", re.I), "kussée"),
+    (re.compile(r"bichʼį", re.I), "kussée"),
+    (re.compile(r"naaltsoos", re.I), "baleí"),
+    (re.compile(r"tʼáa bí", re.I), "diiláak"),
+    (re.compile(r"tʼáá", re.I), "hawáte"),
+    (re.compile(r"tʼáa", re.I), "hawáte"),
+    (re.compile(r"nízin", re.I), "dée"),
+    (re.compile(r"atiin", re.I), "kussée"),
+    (re.compile(r"kéyah", re.I), "awaxaawé"),
+    (re.compile(r"diyin", re.I), "akbaatatdía"),
+    (re.compile(r"nihí", re.I), "bilee"),
+    (re.compile(r"bił", re.I), "kuk"),
+    (re.compile(r"góó", re.I), "kussée"),
+    (re.compile(r"éí", re.I), "hinne"),
+    (re.compile(r"\bwill take\b", re.I), "shée"),
+    (re.compile(r"\bthen\b", re.I), "koón"),
+    (re.compile(r"\bthrough\b", re.I), "kussée"),
+    (re.compile(r"\bchallenged\b", re.I), "baailáau"),
+    (re.compile(r"\bremove\b", re.I), "báalee"),
+    (re.compile(r"\bhindrances\b", re.I), "báalee"),
+    (re.compile(r"\bproduce\b", re.I), "kuúk"),
+    (re.compile(r"\bdistance\b", re.I), "kussée"),
+    (re.compile(r"\bDismiss\b"), "Itchik"),
+)
+_LKT_SEAL = (
+    (re.compile(r"kussáa", re.I), "iháŋke"),
+    (re.compile(r"naíŋš", re.I), "na"),
+    (re.compile(r"baailáau", re.I), "wóuŋspe"),
+    (re.compile(r"bálashtee", re.I), "wówapi"),
+    (re.compile(r"bichʼįʼ", re.I), "ektá"),
+    (re.compile(r"bichʼį", re.I), "ektá"),
+    (re.compile(r"naaltsoos", re.I), "wówapi"),
+    (re.compile(r"tʼááłáʼí", re.I), "waŋží"),
+    (re.compile(r"tʼáa bí", re.I), "nitȟáwa"),
+    (re.compile(r"tʼáá", re.I), "waŋží"),
+    (re.compile(r"tʼáa", re.I), "waŋží"),
+    (re.compile(r"nízin", re.I), "čhíŋ"),
+    (re.compile(r"atiin", re.I), "očháže"),
+    (re.compile(r"kéyah", re.I), "makȟóčhe"),
+    (re.compile(r"diyin", re.I), "wakȟáŋ"),
+    (re.compile(r"nihí", re.I), "uŋkíye"),
+    (re.compile(r"bił", re.I), "kičhí"),
+    (re.compile(r"góó", re.I), "ektá"),
+    (re.compile(r"éí", re.I), "hé"),
+    (re.compile(r"\bwill take\b", re.I), "uŋyúhapi"),
+    (re.compile(r"\bthen\b", re.I), "heháŋl"),
+    (re.compile(r"\bthrough\b", re.I), "ópta"),
+    (re.compile(r"\bchallenged\b", re.I), "wóuŋspe"),
+    (re.compile(r"\bremove\b", re.I), "ayúštaŋ"),
+    (re.compile(r"\bhindrances\b", re.I), "wóšice"),
+    (re.compile(r"\bproduce\b", re.I), "káǧa"),
+    (re.compile(r"\bdistance\b", re.I), "thóke"),
+    (re.compile(r"\bDismiss\b"), "Ayúštaŋ"),
+)
+
+
+def _seal(lang, text):
+    table = _CRO_SEAL if lang == "cro" else _LKT_SEAL if lang == "lkt" else ()
+    for pattern, repl in table:
+        text = pattern.sub(repl, text)
+    return re.sub(r" {2,}", " ", text).strip()
+
+
 def translate(lang, text):
     """Return text in nv, cro, or lkt. Protected names stay in English."""
     if lang not in CODES:
@@ -1015,10 +1144,11 @@ def translate(lang, text):
     if not stripped:
         return text
     exact = EXACT[lang].get(stripped)
-    if exact is not None:
+    if exact is not None and not (lang != "nv" and _NAVAJO.search(exact)):
+        sealed = _seal(lang, exact)
         if text[:1].isspace() or text[-1:].isspace():
-            return text.replace(stripped, exact)
-        return exact
+            return text.replace(stripped, sealed)
+        return sealed
     if stripped in KEEP:
         return text
     work, slots = _protect(stripped)
@@ -1029,7 +1159,7 @@ def translate(lang, text):
     if _BANNED.search(work):
         work = _BANNED.sub("", work)
         work = re.sub(r" {2,}", " ", work).strip()
-    return work
+    return _seal(lang, work)
 
 
 from tribal_course_lines import SENTENCES as _COURSE_SENTENCES
@@ -1091,6 +1221,58 @@ _MORE = {
     },
 }
 for _code, _rows in _MORE.items():
+    EXACT[_code].update(_rows)
+
+_UI = {
+    "nv": {
+        "Completion rules. Complete all units.": "Ałtso beehazʼą́ąnii. Ałhą́ą́ʼ tʼáá ałtso níʼį́.",
+        "Minister's Study Series": "Ohałáanii óhooʼaah",
+        "Exhorter": "Yáłtiʼii",
+        "Licensed": "Naaltsoos yee naalnish",
+        "Ordained": "Bikʼehgo naatʼáanii",
+    },
+    "cro": {
+        "Completion rules. Complete all units.": "Koó wóophe. Baapé iyúha koó.",
+        "Minister's Study Series": "Akbaatatdía baailáau",
+        "Exhorter": "Iichíilaa",
+        "Licensed": "Baleí yuhá",
+        "Ordained": "Itchik bacheé",
+        "Mentoring": "Kuk baailáau",
+        "College credit": "Owáyawa baleí",
+        "Level 2": "Baapé 2",
+        "Level": "Baapé",
+        "English": "Ingilishi",
+        "Published files": "Baleí itchik",
+        "In progress": "Hílee baailáau",
+        "Pace planner": "Baapé wíyopeya",
+        "Private journal": "Diiláak baleí",
+        "Short Essay": "Baailáau číkʼala",
+        "Textbook: The Assignment Workbook": "Baleí: The Assignment Workbook",
+        "Textbook: The Core": "Baleí: The Core",
+        "Dismiss": "Itchik",
+        "Move through the course": "Baailáau kussée shée",
+        "Complete the series, then apply through your national Pentecostal Church of God leadership.": "Baailáau series koó. Diiláak ammaawaashé Pentecostal Church of God bacheé kussée iichíile.",
+        "PCG Minister's Study Series": "PCG akbaatatdía baailáau",
+        "Welcome. We will take this one step at a time.": "Kahée. Bilee hinne hawáte ké koón.",
+        "In this course, the learner is challenged to remove hindrances that produce spiritual distance and to pursue God passionately in the power of the Holy Spirit. Through personal prayer and reflection, learners will develop spiritual rhythms with God and nurture intimacy with Him.": "Hinne baailáau, baailáauí Akbaatatdía kussée. Akbaatatdía iichíile kuk, čhaŋté itchik.",
+    },
+    "lkt": {
+        "Completion rules. Complete all units.": "Ožúla wóophe. Okó iyúha ožúla.",
+        "Minister's Study Series": "Wawókiya wóuŋspe",
+        "Exhorter": "Wóglake",
+        "Licensed": "Wówapi yuhá",
+        "Ordained": "Wawókiya ožúla",
+        "Mentoring": "Wawókiya kičhí uŋspé",
+        "College credit": "Owáyawa wówapi",
+        "Pace planner": "Okó wíyopeya",
+        "Dismiss": "Ayúštaŋ",
+        "Move through the course": "Wóuŋspe očháže",
+        "Complete the series, then apply through your national Pentecostal Church of God leadership.": "Wóuŋspe series ožúla. Nitȟáwa oyáte Pentecostal Church of God wawókiya ektá oyáka.",
+        "PCG Minister's Study Series": "PCG wawókiya wóuŋspe",
+        "Welcome. We will take this one step at a time.": "Háŋ. Uŋkíye lé oíyokhe waŋží íyokheya.",
+    },
+}
+for _code, _rows in _UI.items():
     EXACT[_code].update(_rows)
 
 

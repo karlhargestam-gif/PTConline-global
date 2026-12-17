@@ -701,16 +701,17 @@ for _key, _text in _UR.items():
 
 from tribal import CODES as _TRIBAL
 from tribal import translate as _tribal_translate
+from tribal_hub import HUB
 
 for _key, _table in COPY.items():
     _en = _table.get("en")
     if isinstance(_en, str):
         for _code in _TRIBAL:
-            _table[_code] = _tribal_translate(_code, _en)
+            _table[_code] = HUB[_code].get(_key) or _tribal_translate(_code, _en)
+
+from tribal_hub import PASTOR as _PASTOR
+from tribal_hub import WEEKS as _WEEKS
 
 for _code in _TRIBAL:
-    WEEK_TITLES[_code] = [_tribal_translate(_code, _title) for _title in WEEK_TITLES["en"]]
-    PASTOR_STEPS[_code] = [
-        {"t": _tribal_translate(_code, _step["t"]), "d": _tribal_translate(_code, _step["d"])}
-        for _step in PASTOR_STEPS["en"]
-    ]
+    WEEK_TITLES[_code] = list(_WEEKS[_code])
+    PASTOR_STEPS[_code] = list(_PASTOR[_code])

@@ -1087,6 +1087,10 @@ UI = {
 }
 
 
+UI["completionRules"] = L(*(["Completion rules. Complete all units."] * 32))
+UI["seriesCrumb"] = L(*(["Minister's Study Series"] * 32))
+
+
 def bundle(lang):
     """One language pack for the study pages and the hubs."""
     pack = {key: table[lang] for key, table in UI.items()}
