@@ -52,7 +52,7 @@
   "worldMissionsUrl": "https://www.pcgmission.org/world-missions/",
   "usHomeUrl": "https://www.pcg.org/",
   "globalMissionsUrl": "https://pcgmission.org/",
-  "portalSignInUrl": "https://www.pcgmission.org/login",
+  "portalSignInUrl": "https://dashboard.pcgmission.org/login",
   "moeUrl": "https://missiononeeleven.com/",
   "messengerUrl": "https://www.messengercollege.edu/",
   "ui": {
