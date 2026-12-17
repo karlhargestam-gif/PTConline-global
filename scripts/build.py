@@ -720,7 +720,11 @@ class Site:
         return "\n".join(indent + line if line else line for line in block.split("\n"))
 
     def official_bar(self, lang, indent=""):
-        """Shared PCG bar. This site is PTC, so that link is current."""
+        """Shared PCG bar. PTC is the current link.
+
+        Portal sign-in stays off the public bar until pcgmission.org/login is
+        real auth. The URL remains in content/site.json for that later step.
+        """
         block = fill(
             self.official_bar_t,
             {
@@ -728,11 +732,8 @@ class Site:
                 "us_home_url": esc(self.site["usHomeUrl"]),
                 "global_missions_url": esc(self.site["globalMissionsUrl"]),
                 "ptc_url": href_for(lang, ""),
-                "portal_sign_in_url": esc(self.site["portalSignInUrl"]),
                 "missions_full": esc(self.phrase(lang, "Global Missions", "globalMissions")),
                 "missions_short": esc(self.phrase(lang, "Missions")),
-                "sign_in_full": esc(self.phrase(lang, "Portal sign-in", "portalSignIn")),
-                "sign_in_short": esc(self.phrase(lang, "Sign in")),
                 "official_label": esc(self.catalog_phrase(lang, "Official PCG sites")),
             },
         ).rstrip("\n")
@@ -3647,6 +3648,7 @@ class Site:
         rel = "ecq/index.html"
         text = (ROOT / rel).read_text(encoding="utf-8")
         text = self.install_banner(text, "en", "ecq", english_only=True)
+        text = self.install_official_bar(text, "en", r'^([ \t]*)<header class="site-banner">', rel)
         self.emit(rel, self.install_lang_suggest(self.ensure_identity(text)))
 
     def patch_submit(self, lang):

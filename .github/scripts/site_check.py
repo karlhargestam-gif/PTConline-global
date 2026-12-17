@@ -10,7 +10,7 @@ Fails the build when a change would ship:
   - a robots.txt or sitemap.xml that is missing, invalid, or points off-host
   - a .button whose text color matches its background, or whose visible text is empty
   - a top-bar logo taller than 24.8px, or touching the bar edges, at phone, 820px, and desktop widths
-  - a top bar whose height leaves the live size, or a Portal pill shorter on clearance than 6px
+  - a top bar whose height leaves the live size, or a public Portal sign-in link
   - body text, headings, or section spacing off the shared type scale
   - visible text that does not match the baseline, aside from whitespace
   - an application page that claims the office received mail for a dry-run or test
@@ -502,9 +502,11 @@ def lockup_problems(root, pages):
     return problems
 
 
-# Live https://ptconline.global bar heights. The Portal control is content-sized
-# inside that bar: at least 6px of black above it and above the 2px coral line,
-# and at least 16px between the control and the right edge.
+# Live https://ptconline.global bar heights. The public Portal sign-in control
+# is omitted until login is real auth. While a page still includes it, the pill
+# stays content-sized: at least 6px of black above it and above the 2px coral
+# line, and at least 16px between the control and the right edge. The bar keeps
+# that right gap either way.
 BAR_WIDTHS = (390, 720, 820, 1024, 1180, 1280)
 BAR_HEIGHT = {
     390: 48.0,
@@ -578,7 +580,7 @@ def _variables_at(rules, width):
 
 
 def bar_problems(root, pages):
-    """Fail when the top bar grows or the Portal control loses its clearance."""
+    """Fail when the top bar grows. Measure the Portal pill only while a page still shows it."""
     problems = []
     cache = {}
     ancestors = [("nav", {"official-bar"})]
@@ -588,6 +590,7 @@ def bar_problems(root, pages):
             html = fh.read()
         if 'class="official-bar"' not in html and "class='official-bar'" not in html:
             continue
+        has_sign_in = "official-bar-sign-in" in html
         hrefs = re.findall(r'<link[^>]+href="([^"]+\.css)"', html)
         key = tuple(hrefs)
         if key not in cache:
@@ -600,41 +603,47 @@ def bar_problems(root, pages):
         for width in BAR_WIDTHS:
             variables = _variables_at(rules, width)
             bar = _paint("nav", {"official-bar"}, [], rules, width)
-            pill = _paint("a", {"official-bar-sign-in"}, ancestors, rules, width)
-            font = pill.get("font-size", "")
-            if font.strip() == "inherit":
-                font_px = _px(bar.get("font-size"))
-            else:
-                font_px = _px(font)
-            content = (font_px or 0) + _vertical_padding(pill)
             bar_h = _used_height(bar, None)
-            pill_h = _used_height(pill, content)
-            border = _px(bar.get("border-bottom")) or _px(bar.get("border-bottom-width")) or 0
             where = f"{rel} at {width}px"
-            if bar_h is None or pill_h is None:
-                problems.append(f"{where}: top-bar or Portal sign-in size is unset")
+            if bar_h is None:
+                problems.append(f"{where}: top-bar size is unset")
                 continue
-            clearance = (bar_h - border - pill_h) / 2
             expected_bar = BAR_HEIGHT[width]
-            expected_pill = PILL_HEIGHT[width]
             if abs(bar_h - expected_bar) > 0.6:
                 problems.append(
                     f"{where}: top bar is {bar_h:.0f}px; live height is {expected_bar:.0f}px"
                 )
-            if abs(pill_h - expected_pill) > 0.6:
-                problems.append(
-                    f"{where}: Portal sign-in is {pill_h:.0f}px; expected {expected_pill:.0f}px"
-                )
-            if clearance < PILL_CLEARANCE_MIN - 0.05:
-                problems.append(
-                    f"{where}: Portal sign-in clearance is {clearance:.1f}px, below {PILL_CLEARANCE_MIN:.0f}px"
-                )
+            margin_right = 0
+            if has_sign_in:
+                pill = _paint("a", {"official-bar-sign-in"}, ancestors, rules, width)
+                font = pill.get("font-size", "")
+                if font.strip() == "inherit":
+                    font_px = _px(bar.get("font-size"))
+                else:
+                    font_px = _px(font)
+                content = (font_px or 0) + _vertical_padding(pill)
+                pill_h = _used_height(pill, content)
+                border = _px(bar.get("border-bottom")) or _px(bar.get("border-bottom-width")) or 0
+                if pill_h is None:
+                    problems.append(f"{where}: Portal sign-in size is unset")
+                    continue
+                clearance = (bar_h - border - pill_h) / 2
+                expected_pill = PILL_HEIGHT[width]
+                if abs(pill_h - expected_pill) > 0.6:
+                    problems.append(
+                        f"{where}: Portal sign-in is {pill_h:.0f}px; expected {expected_pill:.0f}px"
+                    )
+                if clearance < PILL_CLEARANCE_MIN - 0.05:
+                    problems.append(
+                        f"{where}: Portal sign-in clearance is {clearance:.1f}px, below {PILL_CLEARANCE_MIN:.0f}px"
+                    )
+                margin_right = _px(pill.get("margin-right")) or 0
             right = _padding_right(bar, variables)
-            margin_right = _px(pill.get("margin-right")) or 0
             if right is None or right - margin_right < PILL_RIGHT_MIN - 0.05:
                 got = None if right is None else right - margin_right
+                gap = "Portal sign-in right gap" if has_sign_in else "top bar right gap"
                 problems.append(
-                    f"{where}: Portal sign-in right gap is {got}px, below {PILL_RIGHT_MIN:.0f}px"
+                    f"{where}: {gap} is {got}px, below {PILL_RIGHT_MIN:.0f}px"
                 )
     return problems
 
@@ -790,10 +799,11 @@ def layout_problems(root, pages):
             link_color = _color(link.get("color"), variables)
             if link_color and _contrast(link_color, "#ffffff") < 4.5:
                 problems.append(f"{rel} at {width}px: article link contrast {_contrast(link_color, '#ffffff'):.2f} is below 4.5")
-            sign_in = _paint("a", {"official-bar-sign-in"}, [("nav", {"official-bar"})], rules, width)
-            wrap = (sign_in.get("white-space") or "").lower()
-            if wrap != "nowrap":
-                problems.append(f"{rel} at {width}px: Portal sign-in can wrap")
+            if "official-bar-sign-in" in html:
+                sign_in = _paint("a", {"official-bar-sign-in"}, [("nav", {"official-bar"})], rules, width)
+                wrap = (sign_in.get("white-space") or "").lower()
+                if wrap != "nowrap":
+                    problems.append(f"{rel} at {width}px: Portal sign-in can wrap")
             if width >= 820:
                 banner = _paint("header", {"site-banner"}, [], rules, width)
                 nav = _paint("nav", {"banner-nav"}, [("header", {"site-banner"})], rules, width)
@@ -1361,6 +1371,7 @@ def check(root, host, max_page_kb):
     errors.extend(hreflang_problems(root, host))
     errors.extend(suggest_problems(root))
     errors.extend(label_problems(root))
+    errors.extend(portal_signin_problems(root, pages))
     errors.extend(church_name_problems(root))
     errors.extend(site_name_problems(root))
     errors.extend(catalog_problems(root))
@@ -1555,16 +1566,28 @@ def lesson_pack_problems(root):
     return problems
 
 
+def portal_signin_problems(root, pages):
+    """Public Portal sign-in stays off every page until pcgmission.org login is real auth."""
+    problems = []
+    for page in pages:
+        rel = os.path.relpath(page, root)
+        with open(page, encoding="utf-8", errors="replace") as fh:
+            html = fh.read()
+        if "official-bar-sign-in" in html or "pcgmission.org/login" in html:
+            problems.append(f"{rel}: public Portal sign-in link is still on the page")
+    return problems
+
+
 def label_problems(root):
     """Shared chrome on translated pages, and the catalog language list."""
     problems = []
     samples = [
-        ("sv/index.html", "Utforska", "Mission", "Logga in"),
-        ("sv/start-a-mission-school/index.html", "Utforska", "Mission", "Logga in"),
-        ("sv/courses/missiology/index.html", "Utforska", "Mission", "Logga in"),
-        ("fr/courses/missiology/index.html", "Explorer", "Missions", "Connexion"),
+        ("sv/index.html", "Utforska", "Mission"),
+        ("sv/start-a-mission-school/index.html", "Utforska", "Mission"),
+        ("sv/courses/missiology/index.html", "Utforska", "Mission"),
+        ("fr/courses/missiology/index.html", "Explorer", "Missions"),
     ]
-    for rel, explore, missions, sign_in in samples:
+    for rel, explore, missions in samples:
         path = os.path.join(root, rel)
         if not os.path.isfile(path):
             problems.append(f"{rel}: missing")
@@ -1575,8 +1598,6 @@ def label_problems(root):
             problems.append(f"{rel}: Explore button is not {explore}")
         if f'data-chrome="missionsShort">{missions}</span>' not in html:
             problems.append(f"{rel}: top bar Missions is not {missions}")
-        if f'data-chrome="signInShort">{sign_in}</span>' not in html:
-            problems.append(f"{rel}: top bar Sign in is not {sign_in}")
         if ">GIVE</a>" not in html:
             problems.append(f"{rel}: GIVE button changed")
     sv = os.path.join(root, "sv", "courses", "missiology", "index.html")
