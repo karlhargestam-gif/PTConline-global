@@ -40,9 +40,10 @@ header.masthead h1 {
   margin: 14px 0 8px;
   max-width: 20em;
   font-family: var(--heading);
-  font-size: var(--size-h1);
-  font-weight: 400;
-  line-height: var(--leading-heading);
+  font-size: clamp(30px, 3vw, 36px);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
 }
 
 .church-brand {

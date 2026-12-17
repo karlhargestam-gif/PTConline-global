@@ -64,9 +64,10 @@
 .prose h1,
 .catalog h1 {
   margin: 8px 0 0;
-  font-size: var(--size-h1);
-  line-height: var(--leading-heading);
-  letter-spacing: -0.028em;
+  font-size: clamp(30px, 3vw, 36px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
   max-width: 40rem;
   text-wrap: balance;
 }
@@ -113,7 +114,7 @@ button.start-course {
 .kicker,
 .meta-label {
   margin: 0;
-  color: #55555A;
+  color: #6E6E73;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 1.5px;
@@ -130,7 +131,7 @@ button.start-course {
 
 .teachers {
   margin: 12px 0 0;
-  color: #55555A;
+  color: #6E6E73;
   font-weight: 700;
 }
 
@@ -145,7 +146,7 @@ button.start-course {
 .course-meta div { min-width: 8rem; }
 .course-meta dt {
   margin: 0;
-  color: #55555A;
+  color: #6E6E73;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 1.2px;
@@ -257,11 +258,11 @@ button.start-course {
 .where,
 .unavailable,
 .hint {
-  color: #55555A;
+  color: #6E6E73;
   font-weight: 600;
 }
 
-.file-size { color: #55555A; font-weight: 600; }
+.file-size { color: #6E6E73; font-weight: 600; }
 
 .note-text {
   margin-top: 8px;
@@ -338,7 +339,7 @@ video {
   gap: 4px;
   margin-top: auto;
   padding-top: 14px;
-  color: #55555A;
+  color: #6E6E73;
   font-size: 14px;
   font-weight: 700;
   line-height: 1.35;
@@ -418,7 +419,7 @@ a.button.secondary,
   font: inherit;
 }
 .submit-form textarea { min-height: 140px; resize: vertical; }
-.hint { margin: 6px 0 0; color: #55555A; font-size: 0.92rem; }
+.hint { margin: 6px 0 0; color: #6E6E73; font-size: 0.92rem; }
 .checks { margin: 8px 0 0; padding: 0; list-style: none; }
 .checks li { margin: 12px 0; }
 .checks label { display: flex; gap: 10px; align-items: flex-start; margin: 0; font-weight: 400; }
@@ -546,7 +547,7 @@ a.button.secondary,
 }
 .gospel-publisher {
   margin: var(--space-section) 0 0;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
 }
 
@@ -558,6 +559,7 @@ a.button.secondary,
   max-width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  border-radius: 8px;
 }
 .page-figure.is-placeholder {
   display: block;

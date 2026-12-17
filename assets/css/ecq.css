@@ -17,7 +17,7 @@ main.prose-page > header.masthead {
 
 .ecq-sources {
   margin-top: var(--space-block);
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
   line-height: var(--leading-body);
 }
@@ -28,7 +28,7 @@ main.prose-page > header.masthead {
   font-size: var(--size-small);
   font-weight: 700;
   line-height: var(--leading-body);
-  color: #55555A;
+  color: #6E6E73;
 }
 
 .ecq-sources ul { margin: 0; padding-left: 1.2rem; }
@@ -72,7 +72,7 @@ main.prose-page > header.masthead {
   min-height: 44px;
   padding: 6px 10px;
   border-bottom: 3px solid transparent;
-  color: #55555A;
+  color: #6E6E73;
   font-size: 0.95rem;
   font-weight: 700;
   text-decoration: none;
@@ -138,7 +138,7 @@ main.prose-page > header.masthead {
 
 .ecq-disclaimer {
   margin: 0 0 8px;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
   font-weight: 700;
 }
@@ -149,7 +149,7 @@ main.prose-page > header.masthead {
 
 .ecq-scale-hint {
   margin: 0 0 8px;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
   font-weight: 700;
 }
@@ -180,7 +180,7 @@ main.prose-page > header.masthead {
   font-weight: 700;
 }
 
-.ecq-n { color: #55555A; }
+.ecq-n { color: #6E6E73; }
 
 .ecq-choices {
   display: grid;
@@ -288,7 +288,7 @@ main.prose-page > header.masthead {
 .ecq-score p { margin: 0; max-width: none; }
 
 .ecq-score-name {
-  color: #55555A;
+  color: #6E6E73;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -304,7 +304,7 @@ main.prose-page > header.masthead {
 
 .ecq-score-num span {
   display: block;
-  color: #55555A;
+  color: #6E6E73;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
@@ -325,7 +325,7 @@ main.prose-page > header.masthead {
 
 .ecq-nexts h3 { margin-top: 0; }
 
-.ecq-meaning { color: #55555A; }
+.ecq-meaning { color: #6E6E73; }
 
 .ecq-practice-summary ul { padding-left: 1.2rem; }
 
@@ -346,7 +346,7 @@ main.prose-page > header.masthead {
   display: block;
   max-width: 66ch;
   margin-top: 8px;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
   font-weight: 700;
 }

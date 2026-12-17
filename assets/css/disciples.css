@@ -51,7 +51,7 @@
 
 .dmd-hero .dmd-stats {
   background: #E5E5EA;
-  border-radius: 12px;
+  border-radius: 8px;
   border-top: 4px solid var(--brand);
   overflow: hidden;
 }
@@ -99,7 +99,7 @@
   padding: 0;
   background: #F5F5F7;
   color: #1D1D1F;
-  border-radius: 12px;
+  border-radius: 8px;
   border-top: 4px solid var(--brand);
   overflow: hidden;
 }
@@ -148,14 +148,14 @@
 }
 .dmd-slide figcaption {
   margin: 8px 0 0;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
   font-weight: 700;
 }
 
 .dmd-lang-note {
   margin-top: -8px;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
 }
 
@@ -382,7 +382,7 @@
 .dmd-file-meta {
   display: block;
   margin: 0 0 6px;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -504,7 +504,7 @@
 .dmd-quote cite {
   display: block;
   margin-top: 8px;
-  color: #55555A;
+  color: #6E6E73;
   font-style: normal;
   font-weight: 700;
 }
@@ -688,7 +688,7 @@
   flex-wrap: wrap;
   gap: 8px 18px;
   margin: 0 0 16px;
-  color: #55555A;
+  color: #6E6E73;
   font-size: var(--size-small);
   font-weight: 700;
 }

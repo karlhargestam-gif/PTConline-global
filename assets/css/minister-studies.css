@@ -34,7 +34,10 @@ header.masthead {
 }
 
 header.masthead h1 {
-  font-size: var(--size-h1);
+  font-size: clamp(30px, 3vw, 36px);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
 }
 
 html.ms-lang .ms-us {
@@ -97,7 +100,7 @@ html.ms-lang .ms-us {
 #lesson .guide-card {
   margin: 0 0 8px;
   padding: 8px 14px 0;
-  border-radius: 18px;
+  border-radius: 10px;
   background: #fff;
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
 }
@@ -157,7 +160,7 @@ html.ms-lang .ms-us {
   min-height: 44px;
   padding: 8px 14px;
   border: 1px solid #E5E5EA;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
   color: #1D1D1F;
   font-weight: 700;
@@ -200,7 +203,7 @@ html.ms-lang .ms-us {
 .ms-lang-break {
   flex: 1 0 100%;
   margin: 4px 0 0;
-  color: #55555A;
+  color: #6E6E73;
   font-size: 0.85rem;
   font-weight: 700;
   line-height: 1.4;
@@ -234,7 +237,7 @@ html.ms-lang .ms-us {
   min-width: 44px;
   padding: 8px 12px;
   border: 1px solid #E5E5EA;
-  border-radius: 12px;
+  border-radius: 8px;
   color: #1D1D1F;
   text-decoration: none;
 }
@@ -365,14 +368,14 @@ header.masthead .nam-callout a.nam-mission {
   margin: 0 0 8px;
   padding: 12px 14px;
   border: 1px solid #E5E5EA;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
   color: #1D1D1F;
   text-decoration: none;
 }
 
 .ms-card small {
-  color: #55555A;
+  color: #6E6E73;
   font-size: 0.85rem;
 }
 
@@ -384,7 +387,7 @@ header.masthead .nam-callout a.nam-mission {
   min-height: 44px;
   min-width: 44px;
   padding: 10px 16px;
-  border-radius: 12px;
+  border-radius: 8px;
   font: inherit;
   font-weight: 700;
   text-decoration: none;
@@ -417,12 +420,12 @@ header.masthead .nam-callout a.nam-mission {
 #slot-body {
   margin: 0 0 0.6rem;
   padding: 14px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
 }
 
 .ms-guide {
-  color: #55555A;
+  color: #6E6E73;
 }
 
 .ms-go:focus-visible,
