@@ -264,7 +264,7 @@
 }
 
 .dmd-questions li {
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: var(--size-h3);
   line-height: var(--leading-heading);
 }
@@ -287,10 +287,11 @@
   display: block;
   margin: 0 0 6px;
   color: #1D1D1F;
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: var(--size-h3);
-  font-weight: 400;
+  font-weight: 600;
   line-height: var(--leading-heading);
+  letter-spacing: -0.018em;
 }
 
 .dmd-stats {
@@ -367,10 +368,11 @@
 .dmd-h3 {
   margin: var(--space-block) 0 8px;
   color: #1D1D1F;
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: var(--size-h2);
-  font-weight: 400;
+  font-weight: 600;
   line-height: var(--leading-heading);
+  letter-spacing: -0.018em;
 }
 
 .dmd-list { margin: 0 0 var(--space-block); padding-left: 1.2rem; }
@@ -411,7 +413,7 @@
 .dmd-quote p {
   margin: 0;
   max-width: 22em;
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: var(--size-h3);
   line-height: 1.35;
 }
@@ -572,10 +574,11 @@
   display: block;
   margin: 0 0 8px;
   color: #1D1D1F;
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: var(--size-h3);
-  font-weight: 400;
+  font-weight: 600;
   line-height: var(--leading-heading);
+  letter-spacing: -0.018em;
 }
 
 .dmd-credit {
@@ -669,9 +672,10 @@
 .dmd-path-card h3 {
   margin: 0 0 8px;
   color: #1D1D1F;
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
-  font-weight: 400;
+  font-family: var(--font-heading);
+  font-weight: 600;
   line-height: var(--leading-heading);
+  letter-spacing: -0.018em;
 }
 .dmd-path-card h2 { font-size: var(--size-h2); }
 .dmd-path-card h3 { font-size: var(--size-h3); }
@@ -729,10 +733,11 @@
 .mdmd-band h3 {
   margin: 0 0 8px;
   color: #1D1D1F;
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: var(--size-h3);
-  font-weight: 400;
+  font-weight: 600;
   line-height: var(--leading-heading);
+  letter-spacing: -0.018em;
 }
 .prose .mdmd-band p { margin: 0 0 12px; max-width: none; }
 .prose aside.dmd-note.mdmd-stretch { max-width: none; }

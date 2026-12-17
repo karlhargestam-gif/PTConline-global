@@ -150,10 +150,10 @@
       }
 
       .banner-name {
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: 1.45rem;
-        font-weight: 400;
-        letter-spacing: 0;
+        font-weight: 600;
+        letter-spacing: -0.02em;
         line-height: 1;
         text-transform: none;
       }
@@ -258,15 +258,18 @@
         color: #ffffff;
         font-family: var(--font-heading);
         font-size: clamp(2.4rem, 7vw, 3.6rem);
-        font-weight: 400;
-        line-height: 1.05;
+        font-weight: 600;
+        line-height: 1.08;
+        letter-spacing: -0.028em;
       }
       .gospel-band-subtitle {
         margin: 12px 0 0;
         color: #ffffff;
         font-family: var(--font-heading);
         font-size: clamp(1.35rem, 3vw, 1.75rem);
-        line-height: 1.25;
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.018em;
       }
       .gospel-band-line {
         margin: 14px 0 0;
@@ -322,9 +325,10 @@
         color: var(--ink);
         font-family: var(--font-heading);
         font-size: clamp(1.75rem, 4vw, 2.5rem);
-        font-weight: 400;
+        font-weight: 600;
         line-height: 1.15;
-      }
+  letter-spacing: -0.028em;
+}
       .cq-band p {
         margin: 14px 0 0;
         max-width: 40rem;
@@ -463,11 +467,11 @@
       .wordmark {
         margin: 0 0 8px;
         color: var(--hero-ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h1);
-        font-weight: 400;
-        line-height: 1;
-        letter-spacing: 0.04em;
+        font-weight: 600;
+        line-height: 1.08;
+        letter-spacing: -0.028em;
         text-shadow: 0 2px 18px rgba(0, 0, 0, 0.24);
       }
 
@@ -500,9 +504,9 @@
         color: var(--hero-ink);
         font-family: var(--font-heading);
         font-size: clamp(38px, 5.2vw, 60px);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-        letter-spacing: -0.022em;
+        letter-spacing: -0.028em;
         text-wrap: balance;
         text-shadow: 0 2px 18px rgba(0, 0, 0, 0.22);
       }
@@ -511,7 +515,7 @@
         max-width: 66ch;
         margin: 14px 0 0;
         color: var(--hero-body);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-body);
         font-weight: 400;
         line-height: var(--leading-body);
@@ -548,7 +552,7 @@
         max-width: 66ch;
         margin: 10px 0 0;
         color: var(--hero-ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-body);
         font-weight: 400;
         line-height: var(--leading-body);
@@ -650,8 +654,8 @@
         z-index: 2;
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 14px;
-        margin: 18px 0 4px;
+        gap: 18px;
+        margin: 22px 0 8px;
       }
 
       .hero-path {
@@ -661,7 +665,7 @@
         gap: 8px;
         min-width: 0;
         margin: 0;
-        padding: 16px 16px 14px;
+        padding: 20px 18px 18px;
         border-radius: 18px;
         background: #ffffff;
         color: #1D1D1F;
@@ -686,11 +690,12 @@
       .hero-path-title {
         margin: 0;
         color: #1D1D1F;
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: 1.55rem;
-        font-weight: 400;
+        font-weight: 600;
         line-height: 1.15;
-      }
+  letter-spacing: -0.018em;
+}
 
       .hero-path-title a {
         color: inherit;
@@ -831,11 +836,11 @@
         max-width: 700px;
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h1);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-        letter-spacing: -0.02em;
+        letter-spacing: -0.028em;
         text-wrap: balance;
       }
 
@@ -862,11 +867,12 @@
       .pillar h3 {
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h3);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-      }
+  letter-spacing: -0.018em;
+}
 
       .pillar p {
         margin: 14px 0 0;
@@ -888,11 +894,11 @@
         max-width: 700px;
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h1);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-        letter-spacing: -0.018em;
+        letter-spacing: -0.028em;
         text-wrap: balance;
       }
 
@@ -921,11 +927,11 @@
         max-width: 720px;
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h1);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-        letter-spacing: -0.02em;
+        letter-spacing: -0.028em;
         text-wrap: balance;
       }
 
@@ -986,11 +992,12 @@
       .consortium-roster h3 {
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h2);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-      }
+  letter-spacing: -0.018em;
+}
 
       .roster-note {
         max-width: 760px;
@@ -1041,11 +1048,12 @@
       .member-roster h4 {
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h3);
-        font-weight: 400;
+        font-weight: 600;
         line-height: 1.15;
-      }
+  letter-spacing: -0.018em;
+}
 
       .member-role {
         margin: 12px 0 18px;
@@ -1109,11 +1117,12 @@
       .partner-card h3 {
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h2);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-      }
+  letter-spacing: -0.018em;
+}
 
       .partner-card p:not(.partner-role) {
         margin: 20px 0 30px;
@@ -1234,11 +1243,12 @@
       .entity-heading h3 {
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h1);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-      }
+  letter-spacing: -0.028em;
+}
 
       .entity-heading p:not(.entity-name) {
         max-width: 680px;
@@ -1260,7 +1270,7 @@
         display: flex;
         min-height: 0;
         flex-direction: column;
-        padding: 16px 18px;
+        padding: 22px 22px;
         background: var(--quiet);
         border-top: 3px solid var(--red);
       }
@@ -1283,11 +1293,12 @@
       .course-card h3 {
         margin: 0;
         color: var(--ink);
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h2);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-      }
+  letter-spacing: -0.018em;
+}
 
       .course-description {
         margin: 17px 0 24px;
@@ -1398,11 +1409,11 @@
         max-width: 730px;
         margin: 0;
         color: #ffffff;
-        font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+        font-family: var(--font-heading);
         font-size: var(--size-h1);
-        font-weight: 400;
+        font-weight: 600;
         line-height: var(--leading-heading);
-        letter-spacing: -0.02em;
+        letter-spacing: -0.028em;
         text-wrap: balance;
       }
 
@@ -1929,9 +1940,9 @@
 
   .hero .vision,
   .hero .global-vision {
-    margin-top: 8px;
+    margin-top: 10px;
     font-size: 1rem;
-    line-height: 1.4;
+    line-height: 1.55;
   }
 
   .hero .hero-affiliation {
@@ -1950,7 +1961,8 @@
     grid-row: 2;
     position: relative;
     z-index: 2;
-    margin: 14px 0 4px;
+    gap: 16px;
+    margin: 20px 0 12px;
   }
 }
 
@@ -1960,12 +1972,16 @@
 }
 
 .leader-training h2 {
-  margin: 0.2rem 0 0.6rem;
+  margin: 0.2rem 0 0.85rem;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.018em;
 }
 
 .leader-cards {
   display: grid;
-  gap: 10px;
+  gap: 14px;
   margin: 1rem 0;
 }
 
@@ -1975,7 +1991,7 @@
   justify-content: space-between;
   gap: 12px;
   min-height: 44px;
-  padding: 12px 14px;
+  padding: 16px 18px;
   border: 1px solid #E5E5EA;
   border-radius: 14px;
   color: #1D1D1F;

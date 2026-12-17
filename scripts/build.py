@@ -230,7 +230,7 @@ article.gospel { max-width: 860px; }
   border: 0;
 }
 .gospel-card-title {
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: var(--size-h3);
   line-height: var(--leading-heading);
   color: #1D1D1F;

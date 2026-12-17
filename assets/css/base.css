@@ -12,8 +12,8 @@
   --sand: #E5E5EA;
   --white: #ffffff;
   --ink: #1D1D1F;
-  --heading: "Crimson Text", Georgia, "Times New Roman", serif;
-  --body: "Open Sans", Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  --heading: var(--font-heading);
+  --body: var(--font-body);
 }
 
 * { box-sizing: border-box; }
@@ -280,10 +280,10 @@ body {
 .banner-brand img { width: 30px; height: 30px; object-fit: contain; }
 
 .banner-name {
-  font-family: "Crimson Text", Georgia, "Times New Roman", serif;
+  font-family: var(--font-heading);
   font-size: 1.45rem;
-  font-weight: 400;
-  letter-spacing: 0;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   line-height: 1;
   text-transform: none;
 }

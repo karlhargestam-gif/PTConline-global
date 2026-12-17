@@ -83,7 +83,7 @@ To add a course, add `content/courses/<id>.json` and run the build. The catalog,
 
 ## Brand
 
-This preview uses a minimal white, black, and gray palette. The page is `#FFFFFF`. Secondary surfaces are `#F5F5F7`. Type is `#1D1D1F`, with muted text `#55555A`. Hairlines are `#E5E5EA`. The PCG bar is `#000000` and other dark bands are `#111111`. The accent is the existing GIVE red `#d42a1b` (`--brand` in `assets/css/tokens.css`). Headings stay Crimson Text and text stays Open Sans. The white wordmark is `assets/moe/MOE_logo_white_official.png` and is used only on the dark banner. The red wordmark is `assets/moe/MOE_logo_red_official.png` and is used on light catalog surfaces. Do not recolor either file.
+This preview uses a minimal white, black, and gray palette. The page is `#FFFFFF`. Secondary surfaces are `#F5F5F7`. Type is `#1D1D1F`, with muted text `#55555A`. Hairlines are `#E5E5EA`. The PCG bar is `#000000` and other dark bands are `#111111`. The accent is the existing GIVE red `#d42a1b` (`--brand` in `assets/css/tokens.css`). Headings and text use the system sans stack (SF Pro when the device has it, then self-hosted Open Sans). No font is loaded from a CDN. The white wordmark is `assets/moe/MOE_logo_white_official.png` and is used only on the dark banner. The red wordmark is `assets/moe/MOE_logo_red_official.png` and is used on light catalog surfaces. Do not recolor either file.
 
 Lato, Open Sans and Crimson Text are under the SIL Open Font License. See `assets/fonts/OFL.txt`.
 

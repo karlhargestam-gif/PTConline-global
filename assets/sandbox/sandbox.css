@@ -382,7 +382,7 @@ main:has(#sandbox-app) {
 .certificate h2,
 .certificate label,
 .certificate input { text-align: center; }
-.cert-name { font-family: "Crimson Text", Georgia, serif; font-size: 2.6rem; line-height: 1.15; margin: 8px 0; }
+.cert-name { font-family: var(--font-heading); font-size: 2.6rem; line-height: 1.15; margin: 8px 0; }
 .file-list { padding-left: 1.1rem; }
 .file-size { color: #55555A; }
 .plan-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }

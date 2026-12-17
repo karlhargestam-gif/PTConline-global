@@ -560,9 +560,11 @@ body.step-course .footer-langs {
 
 .cert-name,
 .cert-course {
-  font-family: "Crimson Text", Georgia, serif;
+  font-family: var(--font-heading);
   font-size: 1.6rem;
-  line-height: 1.2;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.018em;
   margin: 2px 0;
 }
 
