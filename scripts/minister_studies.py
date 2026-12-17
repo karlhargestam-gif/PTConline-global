@@ -360,9 +360,12 @@ def _launch(href, progress_key="", course_id=""):
 
 
 def _crumbs(parts):
-    html_parts = ['<p class="ms-crumbs"><a href="/minister-studies/">Minister\'s Study Series</a>']
+    html_parts = ['<p class="ms-crumbs"><a href="/minister-studies/" data-ms="seriesCrumb">Minister\'s Study Series</a>']
+    level_key = {"Exhorter": "exName", "Licensed": "liName", "Ordained": "orName"}
     for href, label in parts:
-        html_parts.append(f' · <a href="{esc(href)}">{esc(label)}</a>')
+        key = level_key.get(label, "")
+        attr = f' data-ms="{key}"' if key else ""
+        html_parts.append(f' · <a href="{esc(href)}"{attr}>{esc(label)}</a>')
     html_parts.append("</p>")
     return "".join(html_parts)
 
@@ -583,7 +586,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 {desc}
 {book_line}
 {book}
-<p>Completion rules. {esc(step.get("rule") or "Complete all units.")}</p>
+<p data-ms="completionRules">Completion rules. {esc(step.get("rule") or "Complete all units.")}</p>
 {_national()}
 {_us_gate()}
 </div>

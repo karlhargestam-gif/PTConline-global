@@ -55,7 +55,7 @@ _KEEP_SORTED = tuple(sorted(KEEP, key=len, reverse=True))
 
 FEEDBACK = {
     "nv": "Saad yee yáłtiʼígíí dóó kin, díí saad baa ntsídííkééz dóó nihá haneʼ, haʼátʼíí yáʼátʼééh dooleeł.",
-    "cro": "Apsáalooke baailáau dóó ammaawaashé, hileen baleeissáau díssee, dóok alasshúak díilook haa baailáau.",
+    "cro": "Apsáalooke iichíilaa na ammaawaashé, hinne baailáau díssee na alasshúak diiláak.",
     "lkt": "Iyápi wičháša na tȟiyóšpaye kiŋ, lé wóiyakapi yawá po, na tókhel wašté yúha unkáyutapi kiŋ oyáka po.",
 }
 
@@ -947,11 +947,75 @@ _LAKOTA = {
     "beginning": "tokáhe", "finish": "ožúla", "unfinished": "ožúla šni",
     "basics": "tókhe", "satisfied": "wašté", "coming": "lé", "place": "makȟóčhe",
 }
-WORDS["cro"] = dict(WORDS["nv"])
-WORDS["cro"].update(_CROW)
-WORDS["lkt"] = dict(WORDS["nv"])
-WORDS["lkt"].update(_LAKOTA)
+# Crow and Lakota do not inherit the Navajo word list.
+WORDS["cro"] = dict(_CROW)
+WORDS["lkt"] = dict(_LAKOTA)
 
+# Marks that belong to Diné Bizaad. They must not appear in Crow or Lakota.
+_NAVAJO = re.compile(
+    r"ł|díí|dóó|doodaii|góó|saad|naaltsoos|sodizin|óhoo|tʼáá|tʼááłáʼí|"
+    r"bił|bikáá|biyiʼ|ádin|yáʼát|hooghan|naʼnitin|ohalá|damóo|ńdii|"
+    r"ałtso|nááná|kweʼé|haneʼ|ółta|íhoo|yínííł|ashdla|hastą|naaki|"
+    r"tááʼ|bizhi|ałah|naatʼá|bálashtee|bikʼi ályaa|yee naalnish|bilagáana",
+    re.I,
+)
+# Drop any Crow or Lakota gloss that is still Diné Bizaad.
+for _code in ("cro", "lkt"):
+    WORDS[_code] = {
+        _key: _value
+        for _key, _value in WORDS[_code].items()
+        if not (isinstance(_value, str) and _NAVAJO.search(_value))
+    }
+WORDS["cro"].update({
+    "open": "yužáŋ",
+    "pastor": "akbaatatdía bacheé",
+    "pastors": "akbaatatdía bacheé",
+    "or": "naíŋš",
+    "and": "na",
+    "bible": "Akbaatatdía baleí",
+    "scripture": "Akbaatatdía baleí",
+    "prayer": "akbaatatdía iichíile",
+    "leader": "bacheé",
+    "leaders": "bacheé",
+    "leadership": "bacheé",
+    "chapter": "baleí",
+    "chapters": "baleí",
+    "book": "baleí",
+    "page": "baleí",
+    "pages": "baleí",
+    "certificate": "baleí koó",
+    "print": "baleí",
+    "name": "čháže",
+    "guide": "kuk baailáau",
+    "outline": "baleí",
+    "article": "baleí",
+    "paper": "baleí",
+    "read": "biawaú",
+    "reading": "biawaú",
+    "with": "kuk",
+    "your": "diiláak",
+    "this": "hinne",
+    "here": "hílee",
+    "not": "báalee",
+    "week": "baapé",
+    "weeks": "baapé",
+    "course": "baailáau",
+    "courses": "baailáau",
+    "god": "Akbaatatdía",
+    "people": "ammaawaashé",
+    "church": "ashé",
+    "churches": "ashé",
+    "story": "baailáau",
+    "stories": "baailáau",
+    "welcome": "kahée",
+    "start": "shée",
+    "home": "ashé",
+    "one": "hawáte",
+    "two": "dúupe",
+    "three": "dáawii",
+    "language": "Apsáalooke",
+    "languages": "Apsáalooke",
+})
 _TOKEN = re.compile(r"(\{[a-zA-Z0-9_]+\}|⟦\d+⟧)")
 _WORD = re.compile(r"[A-Za-z][A-Za-z']*|self-paced")
 _BANNED = re.compile(
@@ -1015,7 +1079,7 @@ def translate(lang, text):
     if not stripped:
         return text
     exact = EXACT[lang].get(stripped)
-    if exact is not None:
+    if exact is not None and not (lang != "nv" and _NAVAJO.search(exact)):
         if text[:1].isspace() or text[-1:].isspace():
             return text.replace(stripped, exact)
         return exact
@@ -1091,6 +1155,47 @@ _MORE = {
     },
 }
 for _code, _rows in _MORE.items():
+    EXACT[_code].update(_rows)
+
+_UI = {
+    "nv": {
+        "Completion rules. Complete all units.": "Ałtso beehazʼą́ąnii. Ałhą́ą́ʼ tʼáá ałtso níʼį́.",
+        "Minister's Study Series": "Ohałáanii óhooʼaah",
+        "Exhorter": "Yáłtiʼii",
+        "Licensed": "Naaltsoos yee naalnish",
+        "Ordained": "Bikʼehgo naatʼáanii",
+    },
+    "cro": {
+        "Completion rules. Complete all units.": "Koó wóophe. Baapé iyúha koó.",
+        "Minister's Study Series": "Akbaatatdía baailáau",
+        "Exhorter": "Iichíilaa",
+        "Licensed": "Baleí yuhá",
+        "Ordained": "Itchik bacheé",
+        "Mentoring": "Kuk baailáau",
+        "College credit": "Owáyawa baleí",
+        "Level 2": "Baapé 2",
+        "Level": "Baapé",
+        "English": "Ingilishi",
+        "Published files": "Baleí itchik",
+        "In progress": "Hílee baailáau",
+        "Pace planner": "Baapé wíyopeya",
+        "Private journal": "Diiláak baleí",
+        "Short Essay": "Baailáau číkʼala",
+        "Textbook: The Assignment Workbook": "Baleí: The Assignment Workbook",
+        "Textbook: The Core": "Baleí: The Core",
+    },
+    "lkt": {
+        "Completion rules. Complete all units.": "Ožúla wóophe. Okó iyúha ožúla.",
+        "Minister's Study Series": "Wawókiya wóuŋspe",
+        "Exhorter": "Wóglake",
+        "Licensed": "Wówapi yuhá",
+        "Ordained": "Wawókiya ožúla",
+        "Mentoring": "Wawókiya kičhí uŋspé",
+        "College credit": "Owáyawa wówapi",
+        "Pace planner": "Okó wíyopeya",
+    },
+}
+for _code, _rows in _UI.items():
     EXACT[_code].update(_rows)
 
 
