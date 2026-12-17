@@ -19,6 +19,24 @@ check("sample pass is 80", pass.percent === 80 && pass.passed);
 check("sample fail is under 80", fail.percent < 80 && !fail.passed);
 check("best score keeps the higher mark", engine.bestScore(80, 60) === 80);
 check("assignment length", engine.assignmentReady("I will go.") && !engine.assignmentReady("   "));
+check("assignment minimum", engine.assignmentReady("I will go.", 40) === false && engine.assignmentReady("x".repeat(40), 40));
+check("folder language wins", engine.languageFromLocation("/es/courses/acts/", "?lang=pt") === "es");
+check("query language is next", engine.languageFromLocation("/courses/acts/", "?lang=fr") === "fr");
+check("english is the fallback", engine.languageFromLocation("/courses/acts/", "") === "en");
+check("menu codes", engine.MENU_CODES.length === 35 && engine.languageFromLocation("/zh-Hans/courses/acts/", "?lang=en") === "zh-Hans");
+check("native folder", engine.languageFromLocation("/nv/minister-studies/", "") === "nv");
+const shell = { units: [{ title: "U", chapters: [{ title: "C", activities: [
+  { type: "Reading", title: "Soon", body: { kind: "coming" } },
+  { type: "Video", title: "Watch", body: { kind: "video", src: "https://example.com/a.mp4" } }
+]}]}]};
+const shellItems = engine.flatten(shell);
+check("placeholder is outside progress", engine.isPlaceholder(shellItems[0]) && engine.progressPair([1], shellItems).percent === 100);
+check("empty shell does not certify", engine.certificateReady(engine.flatten({ units: [{ chapters: [{ activities: [{ title: "Soon", body: { kind: "coming" } }] }] }] }), { done: [0], quizzes: {} }) === false);
+check("a course with no quiz certifies", engine.certificateReady(shellItems, { done: [1], quizzes: {} }));
+const missed = engine.missedQuestions([{ text: "One", choices: ["a", "b"], answer: 1, explain: "b" }], [0]);
+check("missed review names the question", missed.length === 1 && missed[0].picked === "a" && missed[0].correct === "b");
+const code = engine.exportCode({ courses: { acts: { done: [0], title: "café" } } });
+check("progress code round trip", engine.importCode(code).courses.acts.title === "café");
 check("samples are marked sample", samples.status === "sample");
 check("public course has no sample prompt", !JSON.stringify(course).includes("Build-check sample"));
 check("page has no sample prompt", !html.includes("Build-check sample"));

@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from church_gateways import render_church_gateways  # noqa: E402
 from minister_studies import render as render_minister_studies  # noqa: E402
 from minister_studies import study_routes as minister_study_routes  # noqa: E402
+from minister_studies import _step_count, _step_outline  # noqa: E402
 from minister_copy import bundle as minister_bundle  # noqa: E402
 from course_pack import overview_strings  # noqa: E402
 from catalog_extra import (  # noqa: E402
@@ -3679,6 +3680,21 @@ class Site:
     def patch_semester(self):
         rel = "courses/missiology/semester/index.html"
         text = (ROOT / rel).read_text(encoding="utf-8")
+        course = json.loads((ROOT / "scripts" / "data" / "step-courses" / "missiology.json").read_text(encoding="utf-8"))
+        outline = _step_outline(course)
+        total = _step_count(course)
+        start = text.find('<ol class="step-units">')
+        end = text.find("</aside>", start)
+        if start < 0 or end < 0:
+            raise SystemExit("semester outline missing")
+        text = text[:start] + outline + text[end:]
+        text = re.sub(r"(data-step-count>)0/\d+", rf"\g<1>0/{total}", text)
+        if 'src="/assets/js/course-start.js"' not in text:
+            text = text.replace(
+                '<script src="/assets/js/cert-marks.js"></script>',
+                '<script src="/assets/js/course-start.js"></script>\n<script src="/assets/js/cert-marks.js"></script>',
+                1,
+            )
         text = re.sub(
             r'(?:[ \t]*<link rel="alternate" hreflang="[^"]+" href="[^"]+">\s*)+',
             self.semester_hreflang() + "\n",

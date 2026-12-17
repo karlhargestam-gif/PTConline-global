@@ -46,10 +46,77 @@
     return set;
   }
 
-  function isOpen(set, n) {
+  var MENU_CODES = [
+    "en", "es", "pt", "fil", "ceb", "vi", "id",
+    "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th",
+    "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv",
+    "nv", "cro", "lkt"
+  ];
+
+  function isLiveAssessment(item) {
+    var assessment = item && item.assessment;
+    if (!assessment || assessment.status !== "live") return false;
+    if (assessment.kind === "quiz") return !!(assessment.questions && assessment.questions.length);
+    if (assessment.kind === "assignment") return !!assessment.prompt;
+    return false;
+  }
+
+  function isPlaceholder(item) {
+    if (!item) return true;
+    if (isLiveAssessment(item)) return false;
+    var body = item.body || { kind: "coming" };
+    var kind = body.kind || "coming";
+    if (kind === "coming" || kind === "placeholder") return true;
+    if (kind === "video") return !(body.src || body.youtube || body.vimeo);
+    if (kind === "resource" || kind === "file" || kind === "slide" || kind === "chart" || kind === "download") {
+      return !(body.href || body.src);
+    }
+    if (kind === "link") return !(body.source || body.href);
+    return false;
+  }
+
+  function isOpen(set, n, items) {
     var i;
-    for (i = 0; i < n; i += 1) if (!set[i]) return false;
+    for (i = 0; i < n; i += 1) {
+      if (items && isPlaceholder(items[i])) continue;
+      if (!set[i]) return false;
+    }
     return true;
+  }
+
+  function currentLiveIndex(set, items) {
+    var i;
+    var list = items || [];
+    for (i = 0; i < list.length; i += 1) {
+      if (isPlaceholder(list[i])) continue;
+      if (!set[i]) return i;
+    }
+    return -1;
+  }
+
+  function progressPair(doneList, items) {
+    var set = doneSet(doneList);
+    var total = 0;
+    var done = 0;
+    (items || []).forEach(function (item) {
+      if (isPlaceholder(item)) return;
+      total += 1;
+      if (set[item.n]) done += 1;
+    });
+    return { done: done, total: total, percent: percent(done, total) };
+  }
+
+  function chapterProgress(doneList, items) {
+    var set = doneSet(doneList);
+    var map = {};
+    (items || []).forEach(function (item) {
+      var key = item.unitIndex + ":" + item.chapterIndex;
+      if (!map[key]) map[key] = { done: 0, total: 0 };
+      if (isPlaceholder(item)) return;
+      map[key].total += 1;
+      if (set[item.n]) map[key].done += 1;
+    });
+    return map;
   }
 
   function currentIndex(set, total) {
@@ -88,8 +155,170 @@
     return a > b ? a : b;
   }
 
-  function assignmentReady(text) {
-    return String(text || "").trim().length > 0;
+  function assignmentReady(text, minChars) {
+    var value = String(text || "").trim();
+    var min = typeof minChars === "number" && minChars > 0 ? minChars : 1;
+    return value.length >= min;
+  }
+
+  function liveQuizzes(items) {
+    return (items || []).filter(function (item) {
+      var assessment = item.assessment;
+      return assessment && assessment.kind === "quiz" && assessment.status === "live"
+        && assessment.questions && assessment.questions.length;
+    });
+  }
+
+  function certificateReady(items, state) {
+    var pair = progressPair((state && state.done) || [], items || []);
+    if (!pair.total || pair.done < pair.total) return false;
+    var quizzes = liveQuizzes(items);
+    if (!quizzes.length) return true;
+    var bag = (state && state.quizzes) || {};
+    return quizzes.every(function (item) {
+      var row = bag[item.assessment.id];
+      return !!(row && row.passed === true);
+    });
+  }
+
+  function missedQuestions(questions, picks) {
+    var rows = [];
+    (questions || []).forEach(function (question, index) {
+      if (Number(picks[index]) === Number(question.answer)) return;
+      var choices = question.choices || [];
+      rows.push({
+        index: index,
+        text: question.text || "",
+        picked: choices[picks[index]] || "",
+        correct: choices[question.answer] || "",
+        explain: question.explain || ""
+      });
+    });
+    return rows;
+  }
+
+  function journalEntries(items, answers) {
+    var rows = [];
+    (items || []).forEach(function (item) {
+      if (!item.assessment || item.assessment.kind !== "assignment" || item.assessment.status !== "live") return;
+      var text = answers && answers[item.assessment.id];
+      if (!String(text || "").trim()) return;
+      rows.push({
+        id: item.assessment.id,
+        chapter: item.chapterTitle || "",
+        title: item.title || "",
+        prompt: item.assessment.prompt || "",
+        text: String(text)
+      });
+    });
+    return rows;
+  }
+
+  function languageFromLocation(pathname, search) {
+    var parts = String(pathname || "").split("/").filter(Boolean);
+    var folder = parts[0] || "";
+    if (MENU_CODES.indexOf(folder) !== -1) return folder;
+    var query = "";
+    try { query = new URLSearchParams(String(search || "")).get("lang") || ""; } catch (err) { query = ""; }
+    if (MENU_CODES.indexOf(query) !== -1) return query;
+    return "en";
+  }
+
+  function utf8ToB64(text) {
+    var bytes = new TextEncoder().encode(String(text || ""));
+    var bin = "";
+    var i;
+    for (i = 0; i < bytes.length; i += 1) bin += String.fromCharCode(bytes[i]);
+    if (typeof btoa === "function") return btoa(bin);
+    return Buffer.from(bytes).toString("base64");
+  }
+
+  function b64ToUtf8(b64) {
+    var bin = typeof atob === "function" ? atob(b64) : Buffer.from(b64, "base64").toString("binary");
+    var bytes = new Uint8Array(bin.length);
+    var i;
+    for (i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+
+  function exportCode(store) {
+    var payload = { v: 1, courses: (store && store.courses) || {} };
+    return "PTC1." + utf8ToB64(JSON.stringify(payload)).replace(/=+$/, "");
+  }
+
+  function importCode(code) {
+    var raw = String(code || "").trim();
+    if (raw.indexOf("PTC1.") === 0) raw = raw.slice(5);
+    raw = raw.replace(/\s+/g, "");
+    if (!raw) throw new Error("empty");
+    while (raw.length % 4) raw += "=";
+    var data = JSON.parse(b64ToUtf8(raw));
+    if (!data || typeof data !== "object") throw new Error("bad");
+    if (!data.courses || typeof data.courses !== "object") data = { v: 1, courses: data };
+    return data;
+  }
+
+  function mergeQuizzes(prev, next) {
+    var out = {};
+    prev = prev || {};
+    next = next || {};
+    Object.keys(prev).concat(Object.keys(next)).forEach(function (key) {
+      if (out[key]) return;
+      var a = prev[key] || {};
+      var b = next[key] || {};
+      out[key] = {
+        best: bestScore(a.best, b.best),
+        attempts: (Number(a.attempts) || 0) + (Number(b.attempts) || 0),
+        passed: !!(a.passed || b.passed)
+      };
+    });
+    return out;
+  }
+
+  function mergeStore(current, incoming) {
+    var store = current && typeof current === "object" ? current : { courses: {} };
+    if (!store.courses) store.courses = {};
+    var courses = (incoming && incoming.courses) || {};
+    Object.keys(courses).forEach(function (id) {
+      var next = courses[id] || {};
+      var prev = store.courses[id] || {};
+      var done = {};
+      (prev.done || []).concat(next.done || []).forEach(function (n) {
+        if (typeof n === "number") done[n] = true;
+      });
+      store.courses[id] = {
+        done: Object.keys(done).map(function (n) { return Number(n); }),
+        answers: Object.assign({}, prev.answers || {}, next.answers || {}),
+        quizzes: mergeQuizzes(prev.quizzes, next.quizzes),
+        place: Math.max(Number(prev.place) || 0, Number(next.place) || 0),
+        name: next.name || prev.name || "",
+        guideClosed: !!(prev.guideClosed || next.guideClosed),
+        seenChapters: Object.assign({}, prev.seenChapters || {}, next.seenChapters || {}),
+        welcomed: !!(prev.welcomed || next.welcomed),
+        completedOn: prev.completedOn || next.completedOn || "",
+        certificateNumber: prev.certificateNumber || next.certificateNumber || "",
+        title: next.title || prev.title || "",
+        href: next.href || prev.href || "",
+        complete: !!(prev.complete || next.complete)
+      };
+    });
+    return store;
+  }
+
+  function courseList(store) {
+    var courses = (store && store.courses) || {};
+    return Object.keys(courses).map(function (id) {
+      var row = courses[id] || {};
+      var done = Array.isArray(row.done) ? row.done.length : 0;
+      return {
+        id: id,
+        title: row.title || id,
+        href: row.href || "",
+        done: done,
+        complete: !!row.complete,
+        started: !!(done || row.place || row.welcomed)
+      };
+    });
   }
 
   function quizActivities(items) {
@@ -191,7 +420,10 @@
       seenChapters: row.seenChapters || {},
       welcomed: !!row.welcomed,
       completedOn: row.completedOn || "",
-      certificateNumber: row.certificateNumber || ""
+      certificateNumber: row.certificateNumber || "",
+      title: row.title || "",
+      href: row.href || "",
+      complete: !!row.complete
     };
   }
 
@@ -248,7 +480,7 @@
       "<p class=\"cert-course\">" + esc(record.title) + " · " + esc(record.code) + "</p>" +
       "<p>" + esc(record.level) + "</p>" +
       "<p>Date · " + esc(record.dateLabel) + "</p>" +
-      "<p>Average quiz score · " + esc(String(record.average)) + "%</p>" +
+      (record.hasQuizzes === false ? "" : "<p>Average quiz score · " + esc(String(record.average)) + "%</p>") +
       "<p>Certificate number · " + esc(record.number) + "</p>" +
       "<table class=\"cert-scores\"><tbody>" + rows + "</tbody></table>" +
       "<p class=\"cert-sign\">Pentecostal Theological Consortium</p>" +
@@ -377,7 +609,24 @@
     readStore: readStore,
     courseState: courseState,
     writeCourse: writeCourse,
+    writeStore: function (store) {
+      try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (err) {}
+    },
     esc: esc,
+    MENU_CODES: MENU_CODES,
+    isPlaceholder: isPlaceholder,
+    currentLiveIndex: currentLiveIndex,
+    progressPair: progressPair,
+    chapterProgress: chapterProgress,
+    liveQuizzes: liveQuizzes,
+    certificateReady: certificateReady,
+    missedQuestions: missedQuestions,
+    journalEntries: journalEntries,
+    languageFromLocation: languageFromLocation,
+    exportCode: exportCode,
+    importCode: importCode,
+    mergeStore: mergeStore,
+    courseList: courseList,
     certificateHtml: certificateHtml,
     pdfBytes: pdfBytes
   };

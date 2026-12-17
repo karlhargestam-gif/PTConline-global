@@ -25,11 +25,20 @@
 
 .banner .provider-logo {
   width: auto;
+  max-width: 100%;
+  min-width: 0;
   display: block;
-  flex: none;
+  flex: 0 1 auto;
   margin: 0;
   border: 0;
   background: transparent;
+  object-fit: contain;
+}
+
+@media (max-width: 400px) {
+  .banner {
+    flex-wrap: wrap;
+  }
 }
 
 @media (min-width: 768px) {
@@ -718,4 +727,50 @@ a.button.secondary,
     grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: stretch;
   }
+}
+
+.step-share,
+.step-port {
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 16px 0;
+}
+
+.step-share-row,
+.step-port-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 100%;
+  margin: 8px 0 0;
+}
+
+.step-share-row .button,
+.step-port-row .button {
+  min-height: 44px;
+  min-width: 44px;
+  box-sizing: border-box;
+}
+
+.step-port textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 88px;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px solid #E5E5EA;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.step-port ul {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-port li {
+  margin: 0 0 8px;
 }
