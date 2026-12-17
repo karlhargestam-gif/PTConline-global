@@ -1032,6 +1032,68 @@ def translate(lang, text):
     return work
 
 
+from tribal_course_lines import SENTENCES as _COURSE_SENTENCES
+
+for _code in CODES:
+    EXACT[_code].update(_COURSE_SENTENCES.get(_code) or {})
+# The published sentence has no comma before "and a certificate".
+_CANVAS = "These courses are open courseware. Mission One Eleven handles its certificate and enrollment pathway separately. Start each course on this site, self-paced, with no login. Canvas is an optional live, teacher-led class on Zoom or online, with discussion, assignments, and a certificate."
+_CANVAS_LIVE = "These courses are open courseware. Mission One Eleven handles its certificate and enrollment pathway separately. Start each course on this site, self-paced, with no login. Canvas is an optional live, teacher-led class on Zoom or online, with discussion, assignments and a certificate."
+for _code in CODES:
+    if _CANVAS in EXACT[_code]:
+        EXACT[_code][_CANVAS_LIVE] = EXACT[_code][_CANVAS]
+_LEADS = {
+    "nv": {
+        "Weekly video classes with readings and chapter tests. A textbook journey through Acts.": "Damóo tʼááłáʼí bee haneʼ, ółtaʼ, dóó naʼídíkid. Naaltsoos atiin Book of Acts biyiʼ.",
+        "Weekly classes and discussions including Counting the Cost. Textbook: Following Jesus. World religions overview.": "Damóo tʼááłáʼí ółtaʼ dóó yáłtiʼ, Counting the Cost ałdóʼ. Naaltsoos: Following Jesus. Nahasdzáán oodlą́ yínííłʼį́.",
+        "Weekly video classes. Textbooks: Building on Firm Foundations, The Core. Gospel stories and personality assessments.": "Damóo tʼááłáʼí bee haneʼ. Naaltsoos: Building on Firm Foundations, The Core. Haneʼ yáʼátʼééhígíí dóó diné baa naʼídíkid.",
+    },
+    "cro": {
+        "Weekly video classes with readings and chapter tests. A textbook journey through Acts.": "Baapé tʼááłáʼí bee haneʼ, biawaa, dóó naʼídíkid. Bálashtee atiin Book of Acts biyiʼ.",
+        "Weekly classes and discussions including Counting the Cost. Textbook: Following Jesus. World religions overview.": "Baapé tʼááłáʼí baailáau dóó yáłtiʼ, Counting the Cost ałdóʼ. Bálashtee: Following Jesus. Ammaawaashé oodlą́ díssee.",
+        "Weekly video classes. Textbooks: Building on Firm Foundations, The Core. Gospel stories and personality assessments.": "Baapé tʼááłáʼí bee haneʼ. Bálashtee: Building on Firm Foundations, The Core. Haneʼ yáʼátʼééhígíí dóó diné baa naʼídíkid.",
+    },
+    "lkt": {
+        "Weekly video classes with readings and chapter tests. A textbook journey through Acts.": "Okó waŋží wíčhoiye, yawá, na wóyake. Wówapi očháže Book of Acts él.",
+        "Weekly classes and discussions including Counting the Cost. Textbook: Following Jesus. World religions overview.": "Okó waŋží owáyawa na wóglak, Counting the Cost nakúŋ. Wówapi: Following Jesus. Makȟóčhe wóčhekiye wanyáŋg.",
+        "Weekly video classes. Textbooks: Building on Firm Foundations, The Core. Gospel stories and personality assessments.": "Okó waŋží wíčhoiye. Wówapi: Building on Firm Foundations, The Core. Wóyakapi wašté na wičháša wóyake.",
+    },
+}
+for _code, _rows in _LEADS.items():
+    EXACT[_code].update(_rows)
+_MORE = {
+    "nv": {
+        "Building on Firm Foundations": "Building on Firm Foundations",
+        "Textbook: Building on Firm Foundations": "Naaltsoos: Building on Firm Foundations",
+        "Personality Tests": "Diné baa naʼídíkid",
+        "Personality assessments": "Diné baa naʼídíkid",
+        "The syllabus names these readings: {readings}. What do you want to talk through?": "Óhooʼaah naaltsoos díí ółtaʼ yínííłʼį́: {readings}. Haʼátʼíí baa yáłtiʼ?",
+        "An open Christian ethics course from Messenger College educators, presented here for study and ministry formation.": "Messenger College íhooʼaahii Christian ethics óhooʼaah kweʼé, óhooʼaah dóó ohaláanii bá.",
+        "A Christian ethics course for contemporary church leaders: ethical reasoning frameworks, five core principles, Old and New Testament ethics, and case-study analysis. Teaching notes, readings and guided case work.": "Díí jį́ kin naatʼáanii bá Christian ethics óhooʼaah. Ałhą́ą́ʼ ashdlaʼ, Diyin God bizaad áltsé dóó ániid, dóó naʼídíkid. Íhooʼaah saad, ółtaʼ, dóó naʼídíkid naanish.",
+    },
+    "cro": {
+        "Building on Firm Foundations": "Building on Firm Foundations",
+        "Textbook: Building on Firm Foundations": "Bálashtee: Building on Firm Foundations",
+        "Personality Tests": "Diné baa naʼídíkid",
+        "Personality assessments": "Diné baa naʼídíkid",
+        "The syllabus names these readings: {readings}. What do you want to talk through?": "Baailáau bálashtee hileen biawaa yínííłʼį́: {readings}. Haʼátʼíí baa yáłtiʼ?",
+        "An open Christian ethics course from Messenger College educators, presented here for study and ministry formation.": "Messenger College íhooʼaahii Christian ethics baailáau hileen, baailáau dóó ohaláanii bá.",
+        "A Christian ethics course for contemporary church leaders: ethical reasoning frameworks, five core principles, Old and New Testament ethics, and case-study analysis. Teaching notes, readings and guided case work.": "Díí jį́ ammaawaashé naatʼáanii bá Christian ethics baailáau. Ałhą́ą́ʼ ashdlaʼ, Akbaatatdía bálashtee áltsé dóó ániid, dóó naʼídíkid. Baailáau saad, biawaa, dóó naʼídíkid naanish.",
+    },
+    "lkt": {
+        "Building on Firm Foundations": "Building on Firm Foundations",
+        "Textbook: Building on Firm Foundations": "Wówapi: Building on Firm Foundations",
+        "Personality Tests": "Wičháša wóyake",
+        "Personality assessments": "Wičháša wóyake",
+        "The syllabus names these readings: {readings}. What do you want to talk through?": "Wóuŋspe wówapi lena yawá oyáke: {readings}. Táku wóglak he?",
+        "An open Christian ethics course from Messenger College educators, presented here for study and ministry formation.": "Messenger College wawókiya Christian ethics wóuŋspe lél, wóuŋspe na wawókiya tȟáwa.",
+        "A Christian ethics course for contemporary church leaders: ethical reasoning frameworks, five core principles, Old and New Testament ethics, and case-study analysis. Teaching notes, readings and guided case work.": "Léčala tȟiyóšpaye wawókiya tȟáwa Christian ethics wóuŋspe. Záptaŋ atiin, Wakȟáŋ Tȟáŋka wówapi eháŋni na tȟéča, na wóyake. Wóuŋspe wóiyakapi, yawá, na wóyake wówaši.",
+    },
+}
+for _code, _rows in _MORE.items():
+    EXACT[_code].update(_rows)
+
+
 def walk(lang, node):
     if isinstance(node, str):
         return translate(lang, node)
