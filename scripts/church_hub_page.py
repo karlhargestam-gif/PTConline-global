@@ -689,9 +689,23 @@ def _render_national(site, church):
             "</a>"
         )
     pills = "".join(f'<button type="button" data-read="{n}">{n}</button>' for n in range(1, 30))
-    how_items = "".join(f"<li>{esc(step)}</li>" for step in (gospel.get("howTo") or {}).get("steps") or [])
+    how_steps = (gospel.get("howTo") or {}).get("steps") or []
+    rhythm_rows = stories["rhythm"]
+    rhythm_title = stories["rhythmTitle"]
+    rhythm_intro = stories["rhythmIntro"]
+    learn_title = _t("learn", code)
+    if code in ("nv", "cro", "lkt"):
+        from tribal_hub import LEARN
+
+        lesson = LEARN[code]
+        how_steps = lesson["steps"]
+        rhythm_title = lesson["rhythmTitle"]
+        rhythm_intro = lesson["rhythmIntro"]
+        rhythm_rows = [{"title": title, "text": text} for title, text in lesson["rhythm"]]
+        learn_title = lesson["title"]
+    how_items = "".join(f"<li>{esc(step)}</li>" for step in how_steps)
     rhythm_items = "".join(
-        f'<li><strong>{esc(item["title"])}.</strong> {esc(item["text"])}</li>' for item in stories["rhythm"]
+        f'<li><strong>{esc(item["title"])}.</strong> {esc(item["text"])}</li>' for item in rhythm_rows
     )
     if church.get("logo"):
         mark = f'<img class="hub-logo" src="{esc(church["logo"])}" alt="">'
@@ -800,10 +814,10 @@ def _render_national(site, church):
 </section>
 {_study_section(code)}
 <section class="hub-card" id="learn">
-<h2 data-i18n="learn">{esc(_t("learn", code))}</h2>
+<h2 data-i18n="learn">{esc(learn_title)}</h2>
 <ol class="hub-guide">{how_items}</ol>
-<h3>{esc(stories["rhythmTitle"])}</h3>
-<p>{esc(stories["rhythmIntro"])}</p>
+<h3>{esc(rhythm_title)}</h3>
+<p>{esc(rhythm_intro)}</p>
 <ol class="hub-guide">{rhythm_items}</ol>
 </section>
 <section class="hub-card" id="path">

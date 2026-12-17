@@ -16,10 +16,10 @@
     "tourReplay": "Replay tour",
     "tour": [
       "Lé wóuŋspe yours ektá máni él nitȟáwa pace. Ožúla okó, pause, na pick hé up tóhaŋ niyé hí glí.",
-      "Waŋží okó uses same očháže: wanyáŋg owáyawa, yawá wówapi wówapi names, owá táku niyé want ektá kiksúya, wanyáŋg yourself, heháŋl talk kičhí nitȟáwa mentor naíŋš wawókiya.",
+      "Waŋží okó uses same očháže: wanyáŋg owáyawa, yawá wówapi wówapi names, owá táku niyé want ektá kiksúya, wanyáŋg yourself, heháŋl talk kičhí nitȟáwa mentor na wawókiya.",
       "wówapi asks tȟáwa wó 60 okó tȟáwa yawá eháŋni owáyawa. wíčhoiye length akáŋ okó čhaŋké niyé okíhi plan sitting.",
       "checks ask táku wówapi na hé okó’s yawá actually say. missed wayáŋke shows line etáŋhaŋ wówapi čhaŋké niyé okíhi wanyáŋg ožíb.",
-      "Mentoring wóglak. Bring yámni wóyake ektá nitȟáwa mentor naíŋš wawókiya.",
+      "Mentoring wóglak. Bring yámni wóyake ektá nitȟáwa mentor na wawókiya.",
       "Tóhaŋ šákpe okó ožúla, wówapi nitȟáwa okó ožúla wóiyakapi. Hé records očháže niyé ožúla."
     ],
     "durationLine": "Wíčhoiye {time}",
@@ -52,9 +52,9 @@
     "hints": {
       "watch": "Ówaŋyaŋke owáyawa wíčhoiye. Captions included tukté wóuŋspe wówapi publishes iyé.",
       "read": "wówapi names lena wówapi na wówapi tȟáwa lé okó. Yuğáŋ PDF íyokheya ektá waŋží line.",
-      "reflect": "Owá táku niyé want ektá kiksúya. wóiyakapi stays akáŋ lé mázaska. Niyé okíhi wówapi hé naíŋš yuha wóiyakapi file.",
+      "reflect": "Owá táku niyé want ektá kiksúya. wóiyakapi stays akáŋ lé mázaska. Niyé okíhi wówapi hé na yuha wóiyakapi file.",
       "check": "Lena checks use wówapi tȟáwa lé okó. missed wayáŋke shows line etáŋhaŋ wówapi.",
-      "mentor": "Lena wóyake tȟáwa wóglak kičhí nitȟáwa mentor naíŋš wawókiya. Nitȟáwa answers stay akáŋ lé mázaska.",
+      "mentor": "Lena wóyake tȟáwa wóglak kičhí nitȟáwa mentor na wawókiya. Nitȟáwa answers stay akáŋ lé mázaska.",
       "next": "Tóhaŋ oíyokhe above marked ožúla, yá ektá íyokheya okó. Nitȟáwa makȟóčhe yuha lél."
     },
     "markDone": "Mark lé oíyokhe ožúla",
@@ -67,12 +67,12 @@
     "quizWrong": "wówapi says something else.",
     "quizPromptTitle": "Tukté title wóuŋspe publish tȟáwa lé okó?",
     "quizPromptDiscussion": "Tukté wóglak wóuŋspe publish tȟáwa lé okó?",
-    "mentorIntro": "Talk ópta lena kičhí nitȟáwa mentor naíŋš wawókiya. Nothing lél submitted.",
+    "mentorIntro": "Talk ópta lena kičhí nitȟáwa mentor na wawókiya. Nothing lél submitted.",
     "mentorNote": "Wóiyakapi etáŋhaŋ wóglak (optional, akáŋ lé mázaska)",
     "mentorQs": [
       "Táku {recording} say wó wó él {discussion}?",
       "Tukté okó tȟáwa named readings niyé want ektá talk ópta?",
-      "Táku kte niyé eháŋni niyé meet nitȟáwa mentor naíŋš wawókiya?"
+      "Táku kte niyé eháŋni niyé meet nitȟáwa mentor na wawókiya?"
     ],
     "nextLocked": "Mark Wanyáŋg, Yawá, Reflect, Wanyáŋg yourself, na Mentor wóglak ožúla ektá yuğáŋ íyokheya okó.",
     "nextReady": "Lé okó marked ožúla akáŋ lé mázaska.",
