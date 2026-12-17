@@ -611,8 +611,39 @@ class Site:
             key = "messengerName"
         return self.ui[key][lang]
 
+    def menu_href(self, code, route):
+        """A page without that language goes to its homepage, never a 404."""
+        if route == "courses/missiology/semester":
+            return self.semester_href(code, query=True), f' data-header-lang="{code}"'
+        if route == "courses":
+            return self.catalog_href(code), ""
+        if code in self.langs_for(route):
+            return href_for(code, route), ""
+        return href_for(code, ""), ""
+
+    def menu_item(self, code, lang, route):
+        href, extra = self.menu_href(code, route)
+        current = ' aria-current="true"' if code == lang else ""
+        tribal = code in ("nv", "cro", "lkt")
+        tribal_attr = ' data-tribal="true"' if tribal else ""
+        alias = {
+            "nv": "dine bizaad navajo",
+            "cro": "apsaalooke crow",
+            "lkt": "lakhotiyapi lakota",
+        }.get(code, "")
+        alias_attr = f' data-search="{alias}"' if alias else ""
+        return (
+            f'<li><a href="{href}" hreflang="{code}" lang="{code}"{extra}{tribal_attr}{alias_attr}{current}>'
+            f"{esc(MENU_NAMES[code])}</a></li>"
+        )
+
+    def menu_codes(self):
+        """English, then Native American Ministries, then the other languages."""
+        tribal = ("nv", "cro", "lkt")
+        return ("en",) + tribal + tuple(code for code in MENU_LANGS if code not in ("en",) + tribal)
+
     def lang_links(self, lang, route, english_only=False):
-        """Seven language names. A page without that language goes to its homepage, never a 404."""
+        """Language names. A page without that language goes to its homepage, never a 404."""
         del english_only  # the menu follows langs_for, including the semester query pages
         globe = (
             '<svg class="lang-globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">'
@@ -622,30 +653,12 @@ class Site:
             "</svg>"
         )
         items = []
-        semester = route == "courses/missiology/semester"
-        tribal_open = False
-        for code in MENU_LANGS:
-            if code in ("nv", "cro", "lkt") and not tribal_open:
+        for code in self.menu_codes():
+            if code == "nv":
                 items.append(
                     '<li class="lang-group" role="presentation"><span>Native American Ministries</span></li>'
                 )
-                tribal_open = True
-            current = ' aria-current="true"' if code == lang else ""
-            if semester:
-                href = self.semester_href(code, query=True)
-                extra = f' data-header-lang="{code}"'
-            elif route == "courses":
-                href = self.catalog_href(code)
-                extra = ""
-            elif code in self.langs_for(route):
-                href = href_for(code, route)
-                extra = ""
-            else:
-                href = href_for(code, "")
-                extra = ""
-            items.append(
-                f'<li><a href="{href}" hreflang="{code}" lang="{code}"{extra}{current}>{esc(MENU_NAMES[code])}</a></li>'
-            )
+            items.append(self.menu_item(code, lang, route))
         word = MENU_WORD.get(lang) or LANG_LIST.get(lang, "Language")
         help_text = MENU_HELP.get(lang) or LANG_LIST.get(lang, "Languages")
         from tribal import feedback
@@ -771,24 +784,26 @@ class Site:
         line = match.group(1) + self.hero_affiliation(lang)
         return text[: match.end()] + "\n" + line + text[match.end() :]
 
+    def footer_lang_link(self, code, route):
+        href, _extra = self.menu_href(code, route)
+        return f'<a href="{esc(href)}" hreflang="{code}" lang="{code}">{esc(MENU_NAMES[code])}</a>'
+
     def footer_langs(self, lang, route):
-        links = []
-        for code in MENU_LANGS:
-            if route == "courses/missiology/semester":
-                href = self.semester_href(code, query=True)
-            elif route == "courses":
-                href = self.catalog_href(code)
-            elif code in self.langs_for(route):
-                href = href_for(code, route)
-            else:
-                href = href_for(code, "")
-            links.append(
-                f'<a href="{esc(href)}" hreflang="{code}" lang="{code}">{esc(MENU_NAMES[code])}</a>'
-            )
+        tribal = ("nv", "cro", "lkt")
+        english = self.footer_lang_link("en", route)
+        native = "".join(self.footer_lang_link(code, route) for code in tribal)
+        rest = "".join(
+            self.footer_lang_link(code, route)
+            for code in MENU_LANGS
+            if code not in ("en",) + tribal
+        )
         label = LANG_LIST.get(lang, "Languages")
         return (
             f'<nav class="footer-langs" aria-label="{esc(label)}" data-chrome-aria="langsLabel">'
-            f'{"".join(links)}</nav>'
+            f"{english}"
+            '<div class="footer-lang-set">'
+            '<p class="footer-lang-group">Native American Ministries</p>'
+            f"{native}</div>{rest}</nav>"
         )
 
     def footer(self, lang, home=False, route=""):
@@ -3444,6 +3459,68 @@ class Site:
             text = text.replace(old, new)
         return self.translate_markup(text, self.edition_tables[lang]["strings"])
 
+    def native_ministries_block(self, lang, indent):
+        """A quiet band under the hero. It does not sit inside the hero."""
+        pack = minister_bundle(lang)
+        query = "" if lang == "en" else f"?lang={lang}"
+
+        def chip(code, href):
+            current = ' aria-current="true"' if code == lang else ""
+            return (
+                f'<a href="{href}" lang="{code}" hreflang="{code}"{current}>'
+                f"{esc(MENU_NAMES[code])}</a>"
+            )
+
+        langs = (
+            chip("nv", "/nv/")
+            + chip("cro", "/cro/")
+            + chip("lkt", "/lkt/")
+        )
+        levels = (
+            f'<a href="/minister-studies/exhorter/{query}">{esc(pack["exName"])}</a>'
+            f'<a href="/minister-studies/licensed/{query}">{esc(pack["liName"])}</a>'
+            f'<a href="/minister-studies/ordained/{query}">{esc(pack["orName"])}</a>'
+        )
+        inner = indent + "  "
+        lines = [
+            f'{indent}<section class="nam-band" aria-labelledby="nam-heading">',
+            f'{inner}<div class="nam-band-inner">',
+            f'{inner}  <p class="nam-kicker">Native American Ministries</p>',
+            f'{inner}  <h2 id="nam-heading">{esc(pack["namTitle"])}</h2>',
+            f'{inner}  <p>{esc(pack["namLead"])}</p>',
+            f'{inner}  <div class="nam-langs">{langs}</div>',
+            f'{inner}  <p><a href="/minister-studies/{query}">{esc(pack["series"])}</a></p>',
+            f'{inner}  <p>{esc(pack["namCred"])}</p>',
+            f'{inner}  <div class="nam-levels">{levels}</div>',
+            f'{inner}  <p class="nam-note">{esc(pack["namCert"])}</p>',
+            (
+                f'{inner}  <p><a class="nam-mission" href="https://www.pcgmission.org/native-american/" '
+                f'target="_blank" rel="noopener noreferrer">{esc(pack["namMission"])}</a></p>'
+            ),
+            f'{inner}</div>',
+            f'{indent}</section>',
+        ]
+        return "\n".join(lines) + "\n"
+
+    def install_native_ministries(self, text, lang):
+        text = re.sub(
+            r"[ \t]*<section class=\"nam-band\"[\s\S]*?</section>[ \t]*\n",
+            "",
+            text,
+            count=1,
+        )
+        text = re.sub(
+            r"\n[ \t]*\n([ \t]*<section class=\"leader-training\")",
+            r"\n\1",
+            text,
+            count=1,
+        )
+        match = re.search(r"^([ \t]*)<section class=\"leader-training\"", text, re.M)
+        if not match:
+            raise SystemExit(f"home {lang}: leader training missing")
+        block = self.native_ministries_block(lang, match.group(1))
+        return text[: match.start()] + block + text[match.start() :]
+
     def install_leader_training(self, text, lang):
         """A short leader-training block on every home page. The hero stays as it is."""
         pack = minister_bundle(lang)
@@ -3523,6 +3600,7 @@ class Site:
         if 'id="content"' not in text:
             text = text.replace('<div class="content"', '<div class="content" id="content"', 1)
         text = self.install_leader_training(text, lang)
+        text = self.install_native_ministries(text, lang)
         banner = self.banner(lang, "", home=True)
         if not re.search(r'<header class="site-banner">', text):
             raise SystemExit(f"{rel}: site banner missing")

@@ -196,13 +196,29 @@ html.ms-lang .ms-us {
 }
 
 .ms-lang-group,
-.ms-tribal-note {
+.ms-tribal-note,
+.ms-lang-break {
   flex: 1 0 100%;
   margin: 4px 0 0;
   color: #55555A;
   font-size: 0.85rem;
   font-weight: 700;
   line-height: 1.4;
+}
+
+.ms-lang-group {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 8px 0 0;
+  color: #1D1D1F;
+  font-weight: 500;
+}
+
+.ms-lang-break {
+  height: 0;
+  margin: 6px 0 2px;
+  border-top: 1px solid #D2D2D7;
 }
 
 .ms-tribal-note {
@@ -248,6 +264,77 @@ header.masthead a,
   align-items: center;
   min-height: 44px;
   min-width: 44px;
+}
+
+.nam-callout {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  margin: 1.25rem 0 0;
+  padding: 16px;
+  background: #F5F5F7;
+  border: 1px solid #E5E5EA;
+  border-radius: 10px;
+}
+
+.nam-callout h2 {
+  margin: 0.15rem 0 0.5rem;
+  color: #1D1D1F;
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.018em;
+  line-height: 1.2;
+}
+
+.nam-callout .nam-kicker {
+  margin: 0;
+  color: #6E6E73;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.nam-callout p {
+  margin: 0.55rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.nam-callout .nam-note { color: #6E6E73; }
+
+.nam-callout .nam-langs,
+.nam-callout .nam-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0.75rem 0 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+header.masthead .nam-callout a {
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid #D2D2D7;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #1D1D1F;
+  font-weight: 500;
+  padding: 8px 14px;
+  text-decoration: none;
+  white-space: normal;
+}
+
+header.masthead .nam-callout a.nam-mission {
+  border: 0;
+  background: transparent;
+  color: #d42a1b;
+  padding: 8px 0;
+}
+
+.nam-callout a:focus-visible {
+  outline: 3px solid #1D1D1F;
+  outline-offset: 2px;
 }
 
 .ms-panel {

@@ -99,6 +99,27 @@
   margin-top: 14px;
 }
 
+.footer-lang-set {
+  display: flex;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  min-width: 0;
+  max-width: 100%;
+  margin: 2px 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #D2D2D7;
+}
+
+.footer-lang-group {
+  flex: 1 0 100%;
+  margin: 0;
+  color: #1D1D1F;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
 .footer-langs a {
   font-size: 0.85rem;
   line-height: 1.4;
@@ -112,16 +133,21 @@
 }
 
 .lang-group {
-  margin: 8px 8px 0;
-  padding-top: 8px;
-  border-top: 1px solid #E5E5EA;
-  color: #55555A;
+  margin: 4px 0 2px;
+  padding: 8px 10px 6px;
+  border-bottom: 1px solid #D2D2D7;
+  border-radius: 10px;
+  background: #F5F5F7;
+  color: #1D1D1F;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
   line-height: 1.3;
 }
+
+.lang-group[hidden],
+.lang-tribal-note[hidden] { display: none !important; }
 
 .lang-group span {
   display: block;
