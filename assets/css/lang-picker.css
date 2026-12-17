@@ -12,10 +12,10 @@
   gap: 8px;
   min-height: 44px;
   padding: 6px 14px;
-  border: 1.5px solid #cfc6ba;
+  border: 1.5px solid #E5E5EA;
   border-radius: 999px;
   background: #fff;
-  color: #332D26;
+  color: #1D1D1F;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 13px;
   font-weight: 700;
@@ -26,13 +26,13 @@
 
 .lang-picker-button:hover,
 .lang-picker-button[aria-expanded="true"] {
-  border-color: #332D26;
-  background: #332D26;
+  border-color: #111111;
+  background: #111111;
   color: #fff;
 }
 
 .lang-picker-button:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 2px;
 }
 
@@ -64,11 +64,11 @@
   overflow: auto;
   margin: 0;
   padding: 10px;
-  border: 1.5px solid #e4dbd0;
+  border: 1.5px solid #E5E5EA;
   border-radius: 16px;
   background: #fff;
-  color: #332D26;
-  box-shadow: 0 16px 36px rgba(51, 45, 38, 0.16);
+  color: #1D1D1F;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.16);
 }
 
 .lang-search {
@@ -77,17 +77,17 @@
   min-height: 44px;
   margin: 0 0 8px;
   padding: 8px 14px;
-  border: 1.5px solid #cfc6ba;
+  border: 1.5px solid #E5E5EA;
   border-radius: 999px;
   background: #fff;
-  color: #332D26;
+  color: #1D1D1F;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 15px;
   font-weight: 600;
 }
 
 .lang-search:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 2px;
 }
 
@@ -114,8 +114,8 @@
 .lang-group {
   margin: 8px 8px 0;
   padding-top: 8px;
-  border-top: 1px solid #e4dbd0;
-  color: #59554F;
+  border-top: 1px solid #E5E5EA;
+  color: #55555A;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 12px;
   font-weight: 700;
@@ -130,7 +130,7 @@
 
 .lang-tribal-note {
   margin: 8px 8px 2px;
-  color: #332D26;
+  color: #1D1D1F;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 13px;
   font-weight: 600;
@@ -139,7 +139,7 @@
 
 .lang-menu-help {
   margin: 2px 8px 8px;
-  color: #59554F;
+  color: #55555A;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 13px;
   font-weight: 600;
@@ -160,7 +160,7 @@
   min-height: 44px;
   padding: 8px 14px;
   border-radius: 999px;
-  color: #332D26;
+  color: #1D1D1F;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 15px;
   font-weight: 700;
@@ -172,15 +172,15 @@
 }
 
 .lang-menu a:hover,
-.lang-menu a.is-highlight { background: #f6f3ee; text-decoration: none; }
+.lang-menu a.is-highlight { background: #F5F5F7; text-decoration: none; }
 
 .lesson-lang-note {
   margin: 0 0 16px;
   padding: 12px 14px;
   background: #fff;
-  border: 1px solid #e6e0d6;
+  border: 1px solid #E5E5EA;
   border-top: 4px solid #d42a1b;
-  color: #332d26;
+  color: #1D1D1F;
   font-size: 1rem;
   line-height: 1.45;
 }
@@ -188,12 +188,12 @@
 
 .lang-menu a[aria-current="true"],
 .lang-menu a[aria-current="true"]:hover {
-  background: #332D26;
+  background: #111111;
   color: #fff;
 }
 
 .lang-menu a:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 2px;
 }
 

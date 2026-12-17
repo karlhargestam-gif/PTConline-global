@@ -197,7 +197,7 @@ a.button.secondary[data-messenger-share] {
 .church-ask:focus-visible,
 .church-switch a:focus-visible,
 .church-gate a:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 3px;
 }
 

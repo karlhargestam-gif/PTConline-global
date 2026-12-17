@@ -17,7 +17,7 @@ main.prose-page > header.masthead {
 
 .ecq-sources {
   margin-top: var(--space-block);
-  color: #59554f;
+  color: #55555A;
   font-size: var(--size-small);
   line-height: var(--leading-body);
 }
@@ -28,7 +28,7 @@ main.prose-page > header.masthead {
   font-size: var(--size-small);
   font-weight: 700;
   line-height: var(--leading-body);
-  color: #59554f;
+  color: #55555A;
 }
 
 .ecq-sources ul { margin: 0; padding-left: 1.2rem; }
@@ -36,14 +36,14 @@ main.prose-page > header.masthead {
 
 .ecq-count {
   margin: 0 0 8px;
-  color: #332d26;
+  color: #1D1D1F;
   font-size: var(--size-small);
   font-weight: 700;
 }
 
 .ecq-bar {
   height: 4px;
-  background: #e6e0d6;
+  background: #E5E5EA;
   border-radius: 999px;
   overflow: hidden;
 }
@@ -72,7 +72,7 @@ main.prose-page > header.masthead {
   min-height: 44px;
   padding: 6px 10px;
   border-bottom: 3px solid transparent;
-  color: #59554f;
+  color: #55555A;
   font-size: 0.95rem;
   font-weight: 700;
   text-decoration: none;
@@ -81,13 +81,13 @@ main.prose-page > header.masthead {
 
 .ecq .ecq-steps .is-current a {
   border-bottom-color: var(--brand);
-  color: #332d26;
+  color: #1D1D1F;
 }
 
 .ecq .ecq-steps a:hover { color: var(--brand-text); }
 
 .ecq .ecq-steps a:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 2px;
 }
 
@@ -100,15 +100,15 @@ main.prose-page > header.masthead {
   font-weight: 400;
   line-height: var(--leading-heading);
   margin: var(--space-block) 0 8px;
-  color: #332d26;
+  color: #1D1D1F;
 }
 
 .ecq-notice {
   margin: 0 0 var(--space-block);
   padding: 14px 16px;
-  border: 2px solid #332d26;
+  border: 2px solid #111111;
   background: #ffffff;
-  color: #332d26;
+  color: #1D1D1F;
   font-weight: 700;
 }
 
@@ -129,7 +129,7 @@ main.prose-page > header.masthead {
 .ecq-story {
   margin: var(--space-block) 0;
   padding: 14px 16px;
-  border: 1px solid #e6e0d6;
+  border: 1px solid #E5E5EA;
 }
 
 .ecq-practice,
@@ -137,7 +137,7 @@ main.prose-page > header.masthead {
 
 .ecq-disclaimer {
   margin: 0 0 8px;
-  color: #59554f;
+  color: #55555A;
   font-size: var(--size-small);
   font-weight: 700;
 }
@@ -148,7 +148,7 @@ main.prose-page > header.masthead {
 
 .ecq-scale-hint {
   margin: 0 0 8px;
-  color: #59554f;
+  color: #55555A;
   font-size: var(--size-small);
   font-weight: 700;
 }
@@ -179,7 +179,7 @@ main.prose-page > header.masthead {
   font-weight: 700;
 }
 
-.ecq-n { color: #59554f; }
+.ecq-n { color: #55555A; }
 
 .ecq-choices {
   display: grid;
@@ -208,10 +208,10 @@ main.prose-page > header.masthead {
   width: 100%;
   min-height: 48px;
   padding: 6px 2px;
-  border: 1px solid #d8d0c4;
+  border: 1px solid #E5E5EA;
   border-radius: 6px;
   background: #ffffff;
-  color: #332d26;
+  color: #1D1D1F;
   font-weight: 700;
   text-align: center;
 }
@@ -229,7 +229,7 @@ main.prose-page > header.masthead {
 }
 
 .ecq-choice input:focus-visible + .ecq-choice-face {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 2px;
 }
 
@@ -243,16 +243,16 @@ main.prose-page > header.masthead {
   width: 100%;
   min-height: 8rem;
   padding: 12px;
-  border: 1px solid #d8d0c4;
+  border: 1px solid #E5E5EA;
   border-radius: 6px;
   background: #ffffff;
-  color: #332d26;
+  color: #1D1D1F;
   font: inherit;
   line-height: var(--leading-body);
 }
 
 .ecq-reflection textarea:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 2px;
 }
 
@@ -280,14 +280,14 @@ main.prose-page > header.masthead {
 .ecq-score {
   margin: 0;
   padding: 12px 10px;
-  border: 1px solid #e6e0d6;
-  border-top: 3px solid #332d26;
+  border: 1px solid #E5E5EA;
+  border-top: 3px solid #111111;
 }
 
 .ecq-score p { margin: 0; max-width: none; }
 
 .ecq-score-name {
-  color: #59554f;
+  color: #55555A;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -303,7 +303,7 @@ main.prose-page > header.masthead {
 
 .ecq-score-num span {
   display: block;
-  color: #59554f;
+  color: #55555A;
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
@@ -319,12 +319,12 @@ main.prose-page > header.masthead {
 
 .ecq-nexts section {
   padding: 14px 16px;
-  border: 1px solid #e6e0d6;
+  border: 1px solid #E5E5EA;
 }
 
 .ecq-nexts h3 { margin-top: 0; }
 
-.ecq-meaning { color: #59554f; }
+.ecq-meaning { color: #55555A; }
 
 .ecq-practice-summary ul { padding-left: 1.2rem; }
 
@@ -335,9 +335,9 @@ main.prose-page > header.masthead {
 .ecq button.ecq-invite:disabled,
 .ecq button.ecq-invite:disabled:hover {
   opacity: 1;
-  border-color: #d8d0c4;
-  background: #d8d0c4;
-  color: #332d26;
+  border-color: #E5E5EA;
+  background: #E5E5EA;
+  color: #1D1D1F;
   cursor: not-allowed;
 }
 
@@ -345,7 +345,7 @@ main.prose-page > header.masthead {
   display: block;
   max-width: 66ch;
   margin-top: 8px;
-  color: #59554f;
+  color: #55555A;
   font-size: var(--size-small);
   font-weight: 700;
 }
@@ -356,7 +356,7 @@ main.prose-page > header.masthead {
   gap: 8px;
   margin-top: var(--space-block);
   padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
-  border-top: 1px solid #d8d0c4;
+  border-top: 1px solid #E5E5EA;
 }
 
 .ecq a.ecq-back,
@@ -370,10 +370,10 @@ main.prose-page > header.masthead {
   justify-content: center;
   min-height: 44px;
   padding: 12px 18px;
-  border: 1px solid #332d26;
+  border: 1px solid #111111;
   border-radius: 6px;
   background: #ffffff;
-  color: #332d26;
+  color: #1D1D1F;
   font-weight: 700;
   text-align: center;
   text-decoration: none;
@@ -383,7 +383,7 @@ main.prose-page > header.masthead {
 
 .ecq a.ecq-back:focus-visible,
 .ecq button.ecq-invite:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 3px;
 }
 

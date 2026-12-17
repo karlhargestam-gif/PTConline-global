@@ -213,10 +213,10 @@ article.gospel { max-width: 860px; }
   min-height: 100%;
   margin: 0;
   padding: 16px;
-  border: 2px solid #d9d3c8;
+  border: 2px solid #E5E5EA;
   border-radius: 6px;
   background: #ffffff;
-  color: #332D26;
+  color: #1D1D1F;
   cursor: pointer;
 }
 .gospel-card input {
@@ -233,17 +233,17 @@ article.gospel { max-width: 860px; }
   font-family: "Crimson Text", Georgia, "Times New Roman", serif;
   font-size: var(--size-h3);
   line-height: var(--leading-heading);
-  color: #332D26;
+  color: #1D1D1F;
 }
-.gospel-card-line { color: #59554F; font-size: var(--size-body); line-height: var(--leading-body); }
+.gospel-card-line { color: #55555A; font-size: var(--size-body); line-height: var(--leading-body); }
 .gospel-card:has(input:checked) {
   border-color: var(--brand);
-  background: #f7f4ee;
+  background: #F5F5F7;
   box-shadow: inset 4px 0 0 var(--brand);
 }
 .gospel-card:has(input:checked) .gospel-card-title { color: var(--brand-text); }
 .gospel-card:focus-within {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 3px;
 }
 .gospel-path-guide { display: none; }
@@ -253,7 +253,7 @@ article.gospel { max-width: 860px; }
   margin: 0 0 16px;
   padding: 16px 16px 4px;
   background: #ffffff;
-  border: 1px solid #e6e0d6;
+  border: 1px solid #E5E5EA;
   border-top: 4px solid var(--brand);
   border-radius: 6px;
 }
@@ -262,10 +262,10 @@ article.gospel { max-width: 860px; }
 .gospel-steps { display: grid; gap: 10px; }
 .gospel-step {
   min-width: 0;
-  border: 1px solid #e6e0d6;
+  border: 1px solid #E5E5EA;
   border-radius: 6px;
   background: #ffffff;
-  color: #332D26;
+  color: #1D1D1F;
   scroll-margin-top: 120px;
 }
 .gospel-step[open] { border-color: var(--brand); }
@@ -291,7 +291,7 @@ article.gospel { max-width: 860px; }
   font-size: var(--size-body);
   font-weight: 700;
   line-height: 1.35;
-  color: #332D26;
+  color: #1D1D1F;
 }
 .gospel-name { min-width: 0; }
 .gospel-num {
@@ -317,10 +317,10 @@ article.gospel { max-width: 860px; }
   border-bottom: 2px solid currentColor;
   transform: translateY(-2px) rotate(45deg);
 }
-.gospel-step[open] > summary { border-bottom: 1px solid #e6e0d6; }
+.gospel-step[open] > summary { border-bottom: 1px solid #E5E5EA; }
 .gospel-step[open] > summary::after { transform: translateY(2px) rotate(225deg); }
 .gospel-step > summary:focus-visible {
-  outline: 3px solid #111827;
+  outline: 3px solid #1D1D1F;
   outline-offset: 3px;
 }
 .gospel-step-body { padding: 4px 16px 16px; }
@@ -330,7 +330,7 @@ article.gospel { max-width: 860px; }
 .gospel-note {
   margin: 12px 0 0;
   padding: 12px 14px;
-  background: #f7f4ee;
+  background: #F5F5F7;
   border-left: 4px solid var(--brand-text);
 }
 .gospel .gospel-note p { margin: 0; }
@@ -2236,14 +2236,14 @@ class Site:
         you = (
             '<svg class="dmd-mark" viewBox="0 0 140 140" aria-hidden="true">'
             + "".join(dots)
-            + '<circle cx="70" cy="70" r="20" fill="#332D26"/>'
-            + '<text x="70" y="75" text-anchor="middle" fill="#F6F3EE" font-size="14" font-family="Open Sans, sans-serif">12</text>'
+            + '<circle cx="70" cy="70" r="20" fill="#111111"/>'
+            + '<text x="70" y="75" text-anchor="middle" fill="#F5F5F7" font-size="14" font-family="Open Sans, sans-serif">12</text>'
             + "</svg>"
         )
         field = []
         for row in range(12):
             for col in range(12):
-                field.append(f'<rect x="{4+col*8}" y="{4+row*8}" width="4.5" height="4.5" rx="1" fill="#332D26"/>')
+                field.append(f'<rect x="{4+col*8}" y="{4+row*8}" width="4.5" height="4.5" rx="1" fill="#111111"/>')
         many = (
             '<svg class="dmd-mark dmd-mark-grid" viewBox="0 0 104 104" aria-hidden="true">'
             + "".join(field)
@@ -2252,7 +2252,7 @@ class Site:
         again = (
             '<svg class="dmd-mark" viewBox="0 0 140 72" aria-hidden="true">'
             '<path d="M6 40c14-18 22-18 36 0s22 18 36 0 22-18 36 0" fill="none" stroke="#d42a1b" stroke-width="4" stroke-linecap="round"/>'
-            '<circle cx="118" cy="22" r="12" fill="#332D26"/>'
+            '<circle cx="118" cy="22" r="12" fill="#111111"/>'
             "</svg>"
         )
         marks = (you, many, again)

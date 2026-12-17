@@ -111,13 +111,13 @@ function langOf(application) {
 function shell(inner) {
   return `<!doctype html>
 <html>
-<body style="margin:0;background:#f7f4ee;">
+<body style="margin:0;background:#F5F5F7;">
   <div style="max-width:560px;margin:0 auto;background:#ffffff;">
     <div style="background:#000000;color:#ffffff;padding:16px 20px;border-bottom:2px solid #ee3626;font-family:Arial,Helvetica,sans-serif;">
       <div style="font-size:12px;letter-spacing:0.08em;">PENTECOSTAL CHURCH OF GOD</div>
       <div style="font-family:Georgia,serif;font-size:22px;margin-top:4px;">Pentecostal Theological Consortium</div>
     </div>
-    <div style="padding:20px;color:#1c1917;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;">
+    <div style="padding:20px;color:#1D1D1F;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;">
       ${inner}
     </div>
   </div>
@@ -211,7 +211,7 @@ function renderNotice(application, options = {}) {
     <p>New PTC application. This message is from PCG / PTC.</p>
     <table style="border-collapse:collapse;">${table}</table>
     <h2 style="font-size:16px;">JSON record</h2>
-    <pre style="white-space:pre-wrap;font-size:13px;background:#f7f4ee;padding:12px;">${escapeHtml(JSON.stringify(application, null, 2))}</pre>
+    <pre style="white-space:pre-wrap;font-size:13px;background:#F5F5F7;padding:12px;">${escapeHtml(JSON.stringify(application, null, 2))}</pre>
   `);
   const text = [
     test ? "[TEST] This notification was sent only to the test inbox.\n" : "",
