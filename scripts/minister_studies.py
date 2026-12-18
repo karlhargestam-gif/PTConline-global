@@ -100,7 +100,28 @@ LEVELS = [
             ("church-story", "Church Story", "coming", False),
         ],
     },
+    {
+        "id": "world-missions",
+        "name": "World Missions",
+        "mark": "Missionary Development Path",
+        "summary": (
+            "An introduction to missionary life with PCG Global Missions: cultural assimilation, "
+            "spiritual formation, and a field practicum."
+        ),
+        "public_note": (
+            "Enrollment requires an interview and approval by Global Missions. "
+            "Vaccination, travel guidelines, and a background check are required. "
+            "Coursework is followed by a 7 to 10 day on-site missions field experience."
+        ),
+        "courses": [
+            ("missionary-development-path", "Missionary Development Path", "open", False),
+        ],
+    },
 ]
+
+
+def _ms_prefix(level_id):
+    return {"exhorter": "ex", "licensed": "li", "ordained": "or", "world-missions": "wm"}[level_id]
 
 
 def esc(value):
@@ -372,7 +393,12 @@ def _launch(href, progress_key="", course_id=""):
 
 def _crumbs(parts):
     html_parts = ['<p class="ms-crumbs"><a href="/minister-studies/" data-ms="seriesCrumb">Minister\'s Study Series</a>']
-    level_key = {"Exhorter": "exName", "Licensed": "liName", "Ordained": "orName"}
+    level_key = {
+        "Exhorter": "exName",
+        "Licensed": "liName",
+        "Ordained": "orName",
+        "World Missions": "wmName",
+    }
     for href, label in parts:
         key = level_key.get(label, "")
         attr = f' data-ms="{key}"' if key else ""
@@ -400,7 +426,7 @@ def _course_list(level):
 def _landing(site):
     levels = []
     for level in LEVELS:
-        prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+        prefix = _ms_prefix(level["id"])
         levels.append(
             f'<section class="ms-panel">'
             f'<p class="ms-kicker" data-ms="{prefix}Name">{esc(level["name"])}</p>'
@@ -467,7 +493,7 @@ def _level_page(site, level):
 {_course_list(level)}
 </section>
 """
-    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    prefix = _ms_prefix(level["id"])
     body = body.replace(
         f'<p class="ms-kicker">{esc(level["name"])}</p>',
         f'<p class="ms-kicker" data-ms="{prefix}Name">{esc(level["name"])}</p>',
@@ -595,7 +621,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
             '<p class="ms-book"><span data-ms="requiredBook">Required book</span>: '
             f'<span class="ms-book-title">{esc(row["book"])}</span>{author}</p>'
         )
-    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    prefix = _ms_prefix(level["id"])
     body = f"""
 <article class="course-landing" id="course-landing" data-step-player data-course="{esc(course_id)}" data-src="/assets/data/step-courses/{esc(course_id)}.json" data-guide="/assets/data/step-guide.json">
 {_crumbs([("/" + level_path(level["id"]), level["name"])])}
@@ -726,7 +752,7 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 {player}
 <script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
 """
-    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    prefix = _ms_prefix(level["id"])
     body = body.replace(
         f'<p class="ms-kicker">{esc(level["mark"])}</p>',
         f'<p class="ms-kicker" data-ms="{prefix}Mark">{esc(level["mark"])}</p>',

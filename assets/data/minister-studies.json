@@ -161,6 +161,20 @@
           "textbook": false
         }
       ]
+    },
+    {
+      "id": "world-missions",
+      "name": "World Missions",
+      "mark": "Missionary Development Path",
+      "summary": "An introduction to missionary life with PCG Global Missions: cultural assimilation, spiritual formation, and a field practicum.",
+      "courses": [
+        {
+          "id": "missionary-development-path",
+          "title": "Missionary Development Path",
+          "status": "open",
+          "textbook": false
+        }
+      ]
     }
   ],
   "strings": {

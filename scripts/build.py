@@ -519,10 +519,11 @@ class Site:
         extra = CATALOG_EXTRA.get(english, {}).get(lang)
         if extra:
             return extra
-        if english == "6 weeks":
+        if english in ("6 weeks", "16 weeks"):
             eleven = self.phrase(lang, "11 weeks")
+            number = "6" if english == "6 weeks" else "16"
             if eleven and "11" in eleven:
-                return eleven.replace("11", "6", 1)
+                return eleven.replace("11", number, 1)
         return self.phrase(lang, english)
 
     def course_link(self, lang, href):
@@ -1777,6 +1778,9 @@ class Site:
             semester_href = self.semester_href(lang, query=lang in ("es", "pt"))
             semester_line = f'\n    <p><a href="{semester_href}">{esc(semester["semesterLink"][lang])}</a></p>'
         messenger_cards = "\n".join(self.card(course, lang) for course in messenger)
+        missions_href = "/minister-studies/world-missions/missionary-development-path/"
+        if lang != "en":
+            missions_href += "?lang=" + lang
         ptc = [course for course in self.courses if course["provider"] == "ptc"]
         ptc_block = ""
         if ptc:
@@ -1807,6 +1811,16 @@ class Site:
       <a class="button secondary" href="{esc(self.site["moeEnrollUrl"])}" target="_blank" rel="noopener noreferrer">{esc(self.ui["applyMoe"][lang])}</a>
     </div>
     <p class="hint">{esc(self.ui["moePanel"][lang])}</p>
+  </section>
+  <section class="provider-block" aria-labelledby="world-missions-heading">
+    <h2 id="world-missions-heading">World Missions</h2>
+    <div class="catalog-grid">
+      <a class="catalog-card" href="{esc(missions_href)}">
+        <h3>Missionary Development Path</h3>
+        <ul class="card-meta"><li>PCG Global Missions</li><li>MDP101</li><li>16 {esc(self.ui["weeks"][lang])}</li><li>English</li></ul>
+        <p class="card-open">{esc(self.ui["cardOpen"][lang])}</p>
+      </a>
+    </div>
   </section>
   <section class="provider-block" aria-labelledby="messenger-heading">
     <h2 id="messenger-heading">{esc(self.ui["messengerName"][lang])}</h2>
@@ -3512,6 +3526,7 @@ class Site:
             f'<a href="/minister-studies/exhorter/{query}">{esc(pack["exName"])}</a>'
             f'<a href="/minister-studies/licensed/{query}">{esc(pack["liName"])}</a>'
             f'<a href="/minister-studies/ordained/{query}">{esc(pack["orName"])}</a>'
+            f'<a href="/minister-studies/world-missions/{query}">World Missions</a>'
         )
         inner = indent + "  "
         lines = [
@@ -3571,6 +3586,7 @@ class Site:
             f'            {card("exhorter", pack["exName"], pack["exMark"])}\n'
             f'            {card("licensed", pack["liName"], pack["liMark"])}\n'
             f'            {card("ordained", pack["orName"], pack["orMark"])}\n'
+            f'            {card("world-missions", "World Missions", "Missionary Development Path")}\n'
             "          </div>\n"
             f'          <p>{esc(pack["national"])}</p>\n'
             "        </section>\n"
@@ -4108,7 +4124,7 @@ class Site:
             raise SystemExit("courses/index.html has no catalog body")
         hrefs = []
         main = re.search(r"<main\b[^>]*>(.*)</main>", html, flags=re.S)
-        for href in re.findall(r'href="(/(?:courses|apply)[^"]*)"', main.group(1)):
+        for href in re.findall(r'href="(/(?:courses|apply|minister-studies)[^"]*)"', main.group(1)):
             if href not in hrefs:
                 hrefs.append(href)
         packs = {}

@@ -70,6 +70,10 @@ def ordained(course_id, code, title, book, chapters, description):
     return shell(course_id, code, title, book, chapters, description, level="Ordained")
 
 
+def missions(course_id, code, title, book, chapters, description):
+    return shell(course_id, code, title, book, chapters, description, level="World Missions")
+
+
 def lay(acts, course_id, key, title, items):
     """Keep multiple-choice questions in a quiz. Use native steps for the other kinds."""
     buf = []

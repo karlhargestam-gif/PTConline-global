@@ -12,6 +12,10 @@ SAME_OK = {
     "Messenger College",
     "Doug Petersen and Jennifer Hargestam",
     "English",
+    "World Missions",
+    "Missionary Development Path",
+    "MDP101",
+    "PCG Global Missions",
 }
 
 
