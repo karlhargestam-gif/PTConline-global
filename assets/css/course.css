@@ -73,7 +73,7 @@
 .prose h1,
 .catalog h1 {
   margin: 8px 0 0;
-  font-size: clamp(30px, 3vw, 36px);
+  font-size: var(--fs-lg);
   font-weight: 500;
   line-height: 1.12;
   letter-spacing: -0.01em;
