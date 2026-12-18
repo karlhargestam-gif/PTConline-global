@@ -14,13 +14,13 @@ body.step-course .footer-langs {
   max-width: 760px;
   margin: 0 auto;
   padding: 28px var(--gutter) 64px;
-  font-size: 1.0625rem;
+  font-size: var(--fs-base);
   line-height: 1.7;
 }
 
 .course-landing h1 {
   margin: 0 0 18px;
-  font-size: clamp(30px, 3vw, 36px);
+  font-size: var(--fs-lg);
   font-weight: 500;
   letter-spacing: -0.01em;
   line-height: 1.12;
@@ -319,7 +319,7 @@ body.step-course .footer-langs {
 .step-pane {
   max-width: 760px;
   margin: 0 auto;
-  font-size: 1.0625rem;
+  font-size: var(--fs-base);
   line-height: 1.7;
 }
 
@@ -676,7 +676,7 @@ html[data-ms-region="US"] .step-side {
   }
 
   .course-landing h1 {
-    font-size: 1.85rem;
+    font-size: var(--fs-lg);
   }
 
   .cert {
