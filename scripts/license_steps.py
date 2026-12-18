@@ -66,6 +66,10 @@ def licensed(course_id, code, title, book, chapters, description):
     return shell(course_id, code, title, book, chapters, description, level="Licensed")
 
 
+def ordained(course_id, code, title, book, chapters, description):
+    return shell(course_id, code, title, book, chapters, description, level="Ordained")
+
+
 def lay(acts, course_id, key, title, items):
     """Keep multiple-choice questions in a quiz. Use native steps for the other kinds."""
     buf = []
