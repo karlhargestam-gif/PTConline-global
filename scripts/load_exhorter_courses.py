@@ -135,7 +135,7 @@ def chapter(title, activities):
     return {"title": title, "activities": activities}
 
 
-def shell(course_id, code, title, book, chapters, description):
+def shell(course_id, code, title, book, chapters, description, level="Exhorter"):
     welcome = chapter(
         "Welcome",
         [
@@ -149,7 +149,7 @@ def shell(course_id, code, title, book, chapters, description):
         "id": course_id,
         "code": code,
         "title": title,
-        "level": "Exhorter",
+        "level": level,
         "series": "PCG Minister's Study Series on PTC",
         "passMark": 80,
         "rule": "Complete all units.",

@@ -1,6 +1,6 @@
 {
   "id": "the-gospels",
-  "code": "the-gospels",
+  "code": "L203",
   "title": "The Gospels",
   "level": "Licensed",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,209 +10,558 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "Four Portraits, One Jesus",
-  "coming": "Content coming",
   "units": [
     {
       "title": "The Gospels",
       "chapters": [
         {
-          "title": "Topic 1 An Introduction to the Gospels",
+          "title": "Welcome",
           "activities": [
             {
-              "type": "Reading",
-              "title": "Topic 1 Tasks",
+              "type": "Article",
+              "title": "The Gospels",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Lecture notes for topic 1",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Introduction to the Gospels",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Quiz 1 Introduction to the Gospels",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Gospels",
+                "paragraphs": [
+                  "This course walks through the historical settings of the Gospels, what the authors conveyed to first-century Christians, and how these writings apply to the church today. The textbook for this course is Four Portraits, One Jesus by Mark L. Strauss. https://www.pcg.org/product/four-portraits-one-jesus"
+                ]
               }
             }
           ]
         },
         {
-          "title": "Topic 2 The Historical Setting of the Gospels",
+          "title": "Topic 1 - An Introduction to the Gospels",
           "activities": [
             {
               "type": "Reading",
-              "title": "Topic 2 Objectives",
+              "title": "Topic 1",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Topic 1",
+                "paragraphs": [
+                  "Read the lecture notes for topic 1 and chapter 1. The notes file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Topic 2 Tasks",
+              "type": "Video",
+              "title": "Introduction to the Gospels",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "xrzq_X1NNaA",
+                "videoTitle": "Introduction to the Gospels"
               }
             },
             {
-              "type": "Reading",
-              "title": "Introduction to the Gospels Notes Topic 2",
+              "type": "Quiz",
+              "title": "Quiz 1 - Introduction to the Gospels",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who is the intended audience of Matthew?",
+                    "choices": [
+                      "Romans",
+                      "Greeks",
+                      "Jews",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "Jews"
+                  },
+                  {
+                    "text": "Before Jesus, gospel referred to what?",
+                    "choices": [
+                      "An agricultural term",
+                      "A military term",
+                      "A religious term",
+                      "A fishing term"
+                    ],
+                    "answer": 1,
+                    "explain": "A military term"
+                  },
+                  {
+                    "text": "Which Gospel is not Synoptic?",
+                    "choices": [
+                      "Matthew",
+                      "Mark",
+                      "Luke",
+                      "John"
+                    ],
+                    "answer": 3,
+                    "explain": "John"
+                  },
+                  {
+                    "text": "Which statement is not true of the Synoptics?",
+                    "choices": [
+                      "They focus on the Kingdom",
+                      "They use parables",
+                      "They tell of the Galilean ministry",
+                      "They include many long conversations between Jesus and others"
+                    ],
+                    "answer": 3,
+                    "explain": "They include many long conversations between Jesus and others"
+                  },
+                  {
+                    "text": "What does it mean to read the Gospels horizontally?",
+                    "choices": [
+                      "Compare the Gospels to see distinctive theological perspectives",
+                      "Find contradictions",
+                      "Read while lying down",
+                      "Find one unique perspective only"
+                    ],
+                    "answer": 0,
+                    "explain": "Compare the Gospels to see distinctive theological perspectives"
+                  },
+                  {
+                    "text": "What does it mean to read vertically?",
+                    "choices": [
+                      "Compare the Gospels",
+                      "Read to find the unique perspective of the author",
+                      "Find a connection with the Father",
+                      "Read while standing"
+                    ],
+                    "answer": 1,
+                    "explain": "Read to find the unique perspective of the author"
+                  },
+                  {
+                    "text": "What is the genre of the Gospels?",
+                    "choices": [
+                      "Historical narrative",
+                      "Poetry",
+                      "Prophetic literature",
+                      "All of these"
+                    ],
+                    "answer": 0,
+                    "explain": "Historical narrative"
+                  },
+                  {
+                    "text": "What are the three genre headings in this quiz?",
+                    "choices": [
+                      "Historical, poetic, narrative",
+                      "Poetic, narrative, theology",
+                      "Narrative, theology, history",
+                      "Theology, history, poetic"
+                    ],
+                    "answer": 2,
+                    "explain": "Narrative, theology, history"
+                  },
+                  {
+                    "text": "What do you look for when reading as narrative?",
+                    "choices": [
+                      "Plot, characters, and the setting",
+                      "Theme, interpretation, and setting",
+                      "Theme, characters, and plot",
+                      "Interpretation, setting, and theology"
+                    ],
+                    "answer": 0,
+                    "explain": "Plot, characters, and the setting"
+                  },
+                  {
+                    "text": "Which statement is false?",
+                    "choices": [
+                      "Historical narrative can be motivated by theology",
+                      "It is not legitimate to investigate the Gospels as historical narrative",
+                      "The four Gospels testify to salvation",
+                      "The writers intended historical accuracy"
+                    ],
+                    "answer": 1,
+                    "explain": "It is not legitimate to investigate the Gospels as historical narrative"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 2 - The Historical Setting of the Gospels",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 2",
+              "body": {
+                "kind": "article",
+                "title": "Topic 2",
+                "paragraphs": [
+                  "Read chapters 4 through 6. The objectives cover Hellenization, Roman rule, Jewish groups, and social values."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Jewish Groups.pptx",
+              "type": "Article",
+              "title": "Ancient Greece and Rome",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Ancient Greece and Rome",
+                "paragraphs": [
+                  "Read the Ancient Greece sections a through h and the Ancient Rome sections a through f."
+                ],
+                "source": "https://www.ushistory.org/civ/"
               }
             },
             {
-              "type": "Reading",
+              "type": "Article",
+              "title": "Jewish Groups",
+              "body": {
+                "kind": "article",
+                "title": "Jewish Groups",
+                "paragraphs": [
+                  "This topic names the Jewish Groups presentation. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Lecture notes for topic 2",
+              "body": {
+                "kind": "article",
+                "title": "Lecture notes for topic 2",
+                "paragraphs": [
+                  "The lecture notes for topic 2 are not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
               "title": "Topic 2 Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "Topic 3 Mark: The Gospel of the Suffering Son of God",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Topic 3 Objectives",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 3 Tasks",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 3 Lecture notes",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 3 Quiz (Quiz 3)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reflection Assignment",
-              "title": "Reflection",
-              "body": {
-                "kind": "coming"
               },
               "assessment": {
-                "id": "the-gospels-c2-reflect",
-                "status": "live",
-                "kind": "assignment",
-                "prompt": "Read Mark 10:45. What did the Son of Man come to do, and how will you follow?",
-                "minChars": 40
-              }
-            },
-            {
-              "type": "Quiz",
-              "title": "Chapter quiz",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "the-gospels-c2",
+                "id": "the-gospels-t2-q1",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Mark 1:15. Jesus proclaims that the kingdom is at hand and tells the people to do what?",
+                    "text": "What was the Jewish supreme court?",
                     "choices": [
-                      "Repent and believe the good news",
-                      "Wait without repentance",
-                      "Earn the kingdom",
-                      "Ignore the time"
+                      "Sadducees",
+                      "A synagogal council",
+                      "The Pharisees",
+                      "The Sanhedrin"
                     ],
-                    "answer": 0,
-                    "explain": "Mark 1:14–15, World English Bible."
+                    "answer": 3,
+                    "explain": "The Sanhedrin"
                   },
                   {
-                    "text": "Mark 10:45. The Son of Man came to serve and to give his life as what?",
+                    "text": "Whom did the Romans regard as the leader of the Jews?",
                     "choices": [
-                      "A ransom for many",
-                      "An example with no death",
-                      "A ransom for no one",
-                      "A payment the disciple must match"
+                      "The chief priests",
+                      "The high priest",
+                      "King Herod",
+                      "Pontius Pilate"
                     ],
-                    "answer": 0,
-                    "explain": "Mark 10:45, World English Bible."
+                    "answer": 1,
+                    "explain": "The high priest"
                   },
                   {
-                    "text": "Mark 8:34. Whoever would follow Jesus must do what?",
+                    "text": "Which group had regular jobs and temple duties?",
                     "choices": [
-                      "Deny self, take up the cross, and follow",
-                      "Keep self at the center",
-                      "Avoid the cross",
-                      "Follow without a decision"
+                      "Priests",
+                      "Elders",
+                      "Scribes",
+                      "Pharisees"
                     ],
                     "answer": 0,
-                    "explain": "Mark 8:34, World English Bible. The person still chooses to follow."
+                    "explain": "Priests"
                   },
                   {
-                    "text": "Mark 15:39. The centurion at the cross says Jesus is what?",
+                    "text": "Which group did not believe in the resurrection?",
                     "choices": [
+                      "Elders",
+                      "Pharisees",
+                      "Sadducees",
+                      "Zealots"
+                    ],
+                    "answer": 2,
+                    "explain": "Sadducees"
+                  },
+                  {
+                    "text": "What is Hellenization?",
+                    "choices": [
+                      "Roman cultural influence",
+                      "Becoming like Greeks",
+                      "Worship of a god named Helen",
+                      "None of these"
+                    ],
+                    "answer": 1,
+                    "explain": "Becoming like Greeks"
+                  },
+                  {
+                    "text": "What was the most common place of worship outside the temple?",
+                    "choices": [
+                      "The Sanhedrin",
+                      "The synagogue",
+                      "The priest's home",
+                      "None of these"
+                    ],
+                    "answer": 1,
+                    "explain": "The synagogue"
+                  },
+                  {
+                    "text": "What was cultural identity in first-century Palestine?",
+                    "choices": [
+                      "Individualism",
+                      "Socialism",
+                      "Federalism",
+                      "Group orientation"
+                    ],
+                    "answer": 3,
+                    "explain": "Group orientation"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Social status in the first century",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Social status was not important in first-century Palestine.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Topic 2 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is Herod the Great known for?",
+                    "choices": [
+                      "Patronage of Augustus",
+                      "Building programs",
+                      "Cruelty",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "What were core Jewish beliefs?",
+                    "choices": [
+                      "Polytheism",
+                      "Monotheism, Israel in covenant with God, and the Torah as the standard",
+                      "The Mishnah as the only standard",
+                      "None of these"
+                    ],
+                    "answer": 1,
+                    "explain": "Monotheism, Israel in covenant with God, and the Torah as the standard"
+                  },
+                  {
+                    "text": "What was the most important social event?",
+                    "choices": [
+                      "Funerals",
+                      "Births",
+                      "Naming a child",
+                      "Weddings"
+                    ],
+                    "answer": 3,
+                    "explain": "Weddings"
+                  },
+                  {
+                    "text": "What is Alexander the Great known for?",
+                    "choices": [
+                      "Hellenization of conquered areas",
+                      "Roads",
+                      "Roman culture",
+                      "All of these"
+                    ],
+                    "answer": 0,
+                    "explain": "Hellenization of conquered areas"
+                  },
+                  {
+                    "text": "What was the Pax Romana?",
+                    "choices": [
+                      "A judicial process",
+                      "A period of about 200 years of unusual peace and prosperity",
+                      "A highway",
+                      "An agreement with Herod"
+                    ],
+                    "answer": 1,
+                    "explain": "A period of about 200 years of unusual peace and prosperity"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 3 - Mark",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 3",
+              "body": {
+                "kind": "article",
+                "title": "Topic 3",
+                "paragraphs": [
+                  "Read Mark, the topic 3 notes, and chapter 7. The notes file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "John Mark",
+              "body": {
+                "kind": "article",
+                "title": "John Mark",
+                "paragraphs": [
+                  "Read the encyclopedia entry on John Mark."
+                ],
+                "source": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/John-Mark"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Topic 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "John Mark was a native of where?",
+                    "choices": [
+                      "Greece",
+                      "Israel",
+                      "Cyprus",
+                      "Galatia"
+                    ],
+                    "answer": 2,
+                    "explain": "Cyprus"
+                  },
+                  {
+                    "text": "Mark was a close acquaintance of whom?",
+                    "choices": [
+                      "John",
+                      "Matthew",
+                      "Luke",
+                      "Peter"
+                    ],
+                    "answer": 3,
+                    "explain": "Peter"
+                  },
+                  {
+                    "text": "Mark was written from where?",
+                    "choices": [
+                      "Jerusalem",
+                      "Antioch",
+                      "Rome",
+                      "Alexandria"
+                    ],
+                    "answer": 2,
+                    "explain": "Rome"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Mark and the resurrection",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Mark gives more post-resurrection detail than any Gospel.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Mark as the first Gospel",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Many scholars hold that Mark was the first Gospel.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Topic 3 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t3-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which is not a theme of Mark?",
+                    "choices": [
+                      "The power of the Kingdom",
                       "The Son of God",
-                      "Only a failed teacher",
-                      "A criminal and nothing more",
-                      "Unknown"
+                      "The Servant-Messiah",
+                      "The church is comprised of Jews and Gentiles"
                     ],
-                    "answer": 0,
-                    "explain": "Mark 15:39, World English Bible."
+                    "answer": 3,
+                    "explain": "The church is comprised of Jews and Gentiles"
                   },
                   {
-                    "text": "Mark 16:6. The young man at the tomb says Jesus is what?",
+                    "text": "The first half describes Jesus as the mighty Son of God through what?",
                     "choices": [
-                      "Risen",
-                      "Still dead",
-                      "Moved by the disciples",
-                      "Never buried"
+                      "Healing",
+                      "Authority",
+                      "Power over demons",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "How do the disciples respond to the three predictions of death?",
+                    "choices": [
+                      "They fail to understand him",
+                      "They understand and accept",
+                      "They try to tell him he is wrong",
+                      "None of these"
                     ],
                     "answer": 0,
-                    "explain": "Mark 16:6, World English Bible."
+                    "explain": "They fail to understand him"
+                  },
+                  {
+                    "text": "What is Mark's writing style?",
+                    "choices": [
+                      "Long narratives",
+                      "Topical groups of three",
+                      "Fast-moving vivid stories",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "Mark was written to show what?",
+                    "choices": [
+                      "A Servant-Messiah",
+                      "A call for a persecuted church to follow through suffering",
+                      "Both a Servant-Messiah and a call to follow through suffering",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "Both a Servant-Messiah and a call to follow through suffering"
                   }
                 ]
               }
@@ -220,233 +569,154 @@
           ]
         },
         {
-          "title": "Topic 4 Matthew: The Gospel of the Messiah",
+          "title": "Topic 4 - Matthew",
           "activities": [
             {
               "type": "Reading",
-              "title": "Topic 4 Objectives",
+              "title": "Topic 4",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 4 Tasks",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 4 Lecture Notes",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 4 Quiz (Quiz 4)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reflection Assignment",
-              "title": "Reflection",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "the-gospels-c3-reflect",
-                "status": "live",
-                "kind": "assignment",
-                "prompt": "Read Matthew 28:18–20. What authority sends you, and whom will you disciple?",
-                "minChars": 40
+                "kind": "article",
+                "title": "Topic 4",
+                "paragraphs": [
+                  "Read Matthew, the topic 4 notes, and chapter 8. The notes cover the discourses, Matthew's Christology, and the themes."
+                ]
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Topic 4 Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "the-gospels-c3",
+                "id": "the-gospels-t4-q1",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Matthew 1:23 says Jesus' name means what?",
+                    "text": "What is the central theme?",
                     "choices": [
-                      "God with us",
-                      "God far off",
-                      "A man only",
-                      "A title with no promise"
+                      "The Son of Man",
+                      "Jesus is the predicted Messiah",
+                      "The Trinity",
+                      "The Son of God"
                     ],
-                    "answer": 0,
-                    "explain": "Matthew 1:23, World English Bible."
-                  },
-                  {
-                    "text": "Matthew 5:17. Jesus came to do what with the law and the prophets?",
-                    "choices": [
-                      "Fulfill them",
-                      "Abolish the Scriptures",
-                      "Ignore them",
-                      "Replace them with silence"
-                    ],
-                    "answer": 0,
-                    "explain": "Matthew 5:17, World English Bible."
-                  },
-                  {
-                    "text": "Matthew 16:16. Peter confesses that Jesus is what?",
-                    "choices": [
-                      "The Christ, the Son of the living God",
-                      "John the Baptist",
-                      "A prophet and no more",
-                      "A king with no cross"
-                    ],
-                    "answer": 0,
-                    "explain": "Matthew 16:16, World English Bible."
-                  },
-                  {
-                    "text": "Matthew 28:18–20. All authority belongs to Jesus, and the church is told to do what?",
-                    "choices": [
-                      "Make disciples of all nations",
-                      "Stay on the mountain",
-                      "Baptize so that the water saves",
-                      "Teach nothing"
-                    ],
-                    "answer": 0,
-                    "explain": "Matthew 28:18–20, World English Bible. Baptism is a command in the name of the Father, the Son, and the Holy Spirit."
-                  },
-                  {
-                    "text": "Matthew 26:28. The cup is the covenant in his blood, poured out for what?",
-                    "choices": [
-                      "The forgiveness of sins",
-                      "A symbol with no forgiveness",
-                      "The righteous only",
-                      "A new law that saves by works"
-                    ],
-                    "answer": 0,
-                    "explain": "Matthew 26:28, World English Bible."
+                    "answer": 1,
+                    "explain": "Jesus is the predicted Messiah"
                   }
                 ]
               }
-            }
-          ]
-        },
-        {
-          "title": "Topic 5 Luke: The Gospel of the Savior for All People",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Topic 5 Objectives",
-              "body": {
-                "kind": "coming"
-              }
             },
             {
-              "type": "Reading",
-              "title": "Topic 5 Tasks",
+              "type": "True or false",
+              "title": "Matthew after the resurrection",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 5 Lecture Notes",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 5 Quiz (Quiz 5)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reflection Assignment",
-              "title": "Reflection",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "the-gospels-c4-reflect",
-                "status": "live",
-                "kind": "assignment",
-                "prompt": "Read Luke 19:10. Whom did the Son of Man come to seek, and who around you is lost?",
-                "minChars": 40
+                "kind": "true_false",
+                "prompt": "Matthew gives numerous post-resurrection stories.",
+                "answer": false,
+                "explain": "False."
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Topic 4 Quiz (2)",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "the-gospels-c4",
+                "id": "the-gospels-t4-q2",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Luke 2:10–11. The angel announces a Savior who is what?",
+                    "text": "What is the main point?",
                     "choices": [
-                      "Christ the Lord",
-                      "A local teacher only",
-                      "A secret",
-                      "Caesar"
+                      "The Messiah for the Jews only",
+                      "God in the flesh",
+                      "The Messiah bringing salvation to the Jews and the entire world",
+                      "A healer"
                     ],
-                    "answer": 0,
-                    "explain": "Luke 2:10–11, World English Bible."
+                    "answer": 2,
+                    "explain": "The Messiah bringing salvation to the Jews and the entire world"
                   },
                   {
-                    "text": "Luke 4:18–19. Jesus says the Spirit has anointed him to do what?",
+                    "text": "Who was the original audience?",
                     "choices": [
-                      "Proclaim good news to the poor and liberty to the captives",
-                      "Keep the scroll closed",
-                      "Speak only to the comfortable",
-                      "Refuse the prophecy"
+                      "Predominantly Jewish, or a mixed audience",
+                      "Jewish only",
+                      "A Gentile church in Rome",
+                      "Antioch only"
                     ],
                     "answer": 0,
-                    "explain": "Luke 4:18–19, World English Bible."
+                    "explain": "Predominantly Jewish, or a mixed audience"
                   },
                   {
-                    "text": "Luke 15:7. There is joy in heaven over what?",
+                    "text": "How does Matthew portray the leaders?",
                     "choices": [
-                      "One sinner who repents",
-                      "A sinner who will not turn",
-                      "No one",
-                      "A crowd that never repents"
+                      "Evil",
+                      "Corrupt",
+                      "Blind",
+                      "All of these: evil, corrupt, blind, hypocrites, and wicked"
                     ],
-                    "answer": 0,
-                    "explain": "Luke 15:7, World English Bible. The person still repents."
+                    "answer": 3,
+                    "explain": "All of these: evil, corrupt, blind, hypocrites, and wicked"
                   },
                   {
-                    "text": "Luke 19:10. The Son of Man came to do what?",
+                    "text": "What was familiar to a Jewish audience?",
                     "choices": [
-                      "Seek and save the lost",
-                      "Avoid the lost",
-                      "Save those who were never lost",
-                      "Seek and then refuse"
+                      "Old Testament language",
+                      "Miracles",
+                      "The title the Word",
+                      "All of these"
                     ],
                     "answer": 0,
-                    "explain": "Luke 19:10, World English Bible."
+                    "explain": "Old Testament language"
                   },
                   {
-                    "text": "Luke 24:46–47. Repentance and forgiveness are to be preached to whom?",
+                    "text": "The Great Commission delegates what?",
                     "choices": [
-                      "All nations",
-                      "One city",
-                      "No one",
-                      "Only those who already believe"
+                      "Baptize, build, and teach",
+                      "Make disciples, baptize, and teach them to obey",
+                      "Make disciples, baptize, and wait for the Spirit",
+                      "Preach only"
+                    ],
+                    "answer": 1,
+                    "explain": "Make disciples, baptize, and teach them to obey"
+                  },
+                  {
+                    "text": "What is a favorite title in Matthew?",
+                    "choices": [
+                      "Son of Man",
+                      "Son of God",
+                      "Son of David",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "Son of David"
+                  },
+                  {
+                    "text": "Jesus challenges the leaders by what?",
+                    "choices": [
+                      "Clearing the temple",
+                      "Debates",
+                      "Woes",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "Which statement is not correct?",
+                    "choices": [
+                      "Matthew is written in chronological order",
+                      "Genealogies name key people",
+                      "Not everyone understood the parables",
+                      "Matthew is one of two Gospels with a birth narrative"
                     ],
                     "answer": 0,
-                    "explain": "Luke 24:46–47, World English Bible."
+                    "explain": "Matthew is written in chronological order"
                   }
                 ]
               }
@@ -454,123 +724,302 @@
           ]
         },
         {
-          "title": "Topic 6 John: The Gospel of the Son Who Reveals the Father",
+          "title": "Topic 5 - Luke",
           "activities": [
             {
               "type": "Reading",
-              "title": "Topic 6 Objectives",
+              "title": "Topic 5",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 6 Tasks",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Gospel of John",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 6 Lecture Notes",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Topic 6 Quiz (Quiz 6)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reflection Assignment",
-              "title": "Reflection",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "the-gospels-c5-reflect",
-                "status": "live",
-                "kind": "assignment",
-                "prompt": "Read John 20:31. Why was this Gospel written, and do you believe?",
-                "minChars": 40
+                "kind": "article",
+                "title": "Topic 5",
+                "paragraphs": [
+                  "Read Luke, the topic 5 notes, and chapter 9. The notes cover the birth narrative, the Nazareth sermon, the portrait of Jesus, and the travel narrative."
+                ]
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Topic 5 Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "the-gospels-c5",
+                "id": "the-gospels-t5-q1",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "John 1:1 says the Word was what?",
+                    "text": "Which statement is true?",
                     "choices": [
-                      "God",
-                      "A creature",
-                      "A metaphor with no person",
-                      "Less than God"
+                      "Luke and Mark include John's ethical preaching",
+                      "Luke and Matthew include it",
+                      "Only Luke contains details of John's preaching",
+                      "All three contain those details"
                     ],
-                    "answer": 0,
-                    "explain": "John 1:1, World English Bible."
+                    "answer": 2,
+                    "explain": "Only Luke contains details of John's preaching"
                   },
                   {
-                    "text": "John 3:16. God loved the world by doing what?",
+                    "text": "What is the central theme of the birth narrative?",
                     "choices": [
-                      "Giving his only Son, so that whoever believes has eternal life",
-                      "Leaving the world",
-                      "Saving the world with no Son",
-                      "Giving life to those who do not believe"
+                      "The arrival of salvation",
+                      "Fulfillment",
+                      "Power to create life in Elizabeth and Mary",
+                      "Both the arrival of salvation and power to create life in Elizabeth and Mary"
                     ],
-                    "answer": 0,
-                    "explain": "John 3:16, World English Bible."
+                    "answer": 3,
+                    "explain": "Both the arrival of salvation and power to create life in Elizabeth and Mary"
                   },
                   {
-                    "text": "John 14:6. Jesus is the way to whom?",
+                    "text": "What is the significance of the Nazareth sermon?",
                     "choices": [
-                      "The Father",
-                      "Many gods",
-                      "No one",
-                      "A path that avoids the Father"
+                      "It sets the stage",
+                      "It is the first attempt to kill him",
+                      "His hometown rejects him",
+                      "All of these"
                     ],
-                    "answer": 0,
-                    "explain": "John 14:6, World English Bible."
+                    "answer": 3,
+                    "explain": "All of these"
                   },
                   {
-                    "text": "John 19:30. On the cross Jesus said what?",
+                    "text": "What is only in Luke?",
                     "choices": [
-                      "It is finished",
-                      "It has not begun",
-                      "Someone else must finish the payment",
-                      "The cross was a mistake"
+                      "The road to Emmaus",
+                      "The healing of the servant's ear",
+                      "Both the road to Emmaus and the healing of the servant's ear",
+                      "None of these"
                     ],
-                    "answer": 0,
-                    "explain": "John 19:30, World English Bible."
+                    "answer": 2,
+                    "explain": "Both the road to Emmaus and the healing of the servant's ear"
                   },
                   {
-                    "text": "John 20:31. These things were written so that you may believe and have what?",
+                    "text": "Why did Jesus open the disciples' minds?",
                     "choices": [
-                      "Life in his name",
-                      "Life in your own name",
-                      "Doubt as the goal",
-                      "A story with no life"
+                      "To show he was not a ghost",
+                      "So they would understand the Scriptures",
+                      "To give Holy Spirit power",
+                      "So they would not be afraid"
+                    ],
+                    "answer": 1,
+                    "explain": "So they would understand the Scriptures"
+                  },
+                  {
+                    "text": "What is the best summary of Jesus in Luke?",
+                    "choices": [
+                      "Savior of Israel",
+                      "King of kings",
+                      "God in the flesh",
+                      "Savior of all people"
+                    ],
+                    "answer": 3,
+                    "explain": "Savior of all people"
+                  },
+                  {
+                    "text": "How are the religious leaders characterized?",
+                    "choices": [
+                      "Self-righteous, rejecting God's invitation",
+                      "Hopelessly lost",
+                      "Arrogant",
+                      "Both hopelessly lost and arrogant"
                     ],
                     "answer": 0,
-                    "explain": "John 20:31, World English Bible."
+                    "explain": "Self-righteous, rejecting God's invitation"
+                  },
+                  {
+                    "text": "Salvation comes to whom?",
+                    "choices": [
+                      "Everyone without distinction of response",
+                      "The Jewish community only",
+                      "Outsiders, those who humble themselves",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "Outsiders, those who humble themselves"
+                  },
+                  {
+                    "text": "Luke speaks more of whom?",
+                    "choices": [
+                      "Sinners and tax collectors",
+                      "Women",
+                      "Samaritans",
+                      "All of these, including the poor"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these, including the poor"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Luke the writer",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Luke is the only Gentile writer of the New Testament.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Topic 6 - John",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Topic 6",
+              "body": {
+                "kind": "article",
+                "title": "Topic 6",
+                "paragraphs": [
+                  "Read John, the topic 6 notes, and chapter 10. The notes cover the portrait, the purpose, the I AM sayings, Nicodemus, the Samaritan woman, the prologue, and dualism."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Gospel of John",
+              "body": {
+                "kind": "video",
+                "youtube": "QHmGcmmnSI4",
+                "videoTitle": "Gospel of John"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Topic 6 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t6-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is the central theme?",
+                    "choices": [
+                      "To testify of the Spirit",
+                      "To reveal the Father and bring others into relationship with him",
+                      "To establish the church",
+                      "None of these"
+                    ],
+                    "answer": 1,
+                    "explain": "To reveal the Father and bring others into relationship with him"
+                  },
+                  {
+                    "text": "How does the Gospel conclude?",
+                    "choices": [
+                      "By stating the purpose, that you may believe",
+                      "With an emphasis on the Father only",
+                      "Believe and be baptized",
+                      "None of these"
+                    ],
+                    "answer": 0,
+                    "explain": "By stating the purpose, that you may believe"
+                  },
+                  {
+                    "text": "Which statement is false?",
+                    "choices": [
+                      "About 90 percent of John is unique",
+                      "John focuses on the last weeks",
+                      "The author does not claim to be an eyewitness",
+                      "The author is familiar with the geography"
+                    ],
+                    "answer": 2,
+                    "explain": "The author does not claim to be an eyewitness"
+                  },
+                  {
+                    "text": "John the Baptist's testimony includes what?",
+                    "choices": [
+                      "The Father's voice",
+                      "He acknowledges the Messiah",
+                      "The dove",
+                      "Only that he acknowledges the Messiah and the dove"
+                    ],
+                    "answer": 3,
+                    "explain": "Only that he acknowledges the Messiah and the dove"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "John's miracles",
+              "body": {
+                "kind": "true_false",
+                "prompt": "John contains many miracles that are not in the Synoptics.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Miracles as signs",
+              "body": {
+                "kind": "true_false",
+                "prompt": "John presents miracles as signs.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Topic 6 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t6-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What was Nicodemus's position?",
+                    "choices": [
+                      "A businessman",
+                      "A Pharisee",
+                      "A member of the ruling council",
+                      "A Pharisee and a member of the ruling council"
+                    ],
+                    "answer": 3,
+                    "explain": "A Pharisee and a member of the ruling council"
+                  },
+                  {
+                    "text": "What metaphors belong to Nicodemus and the Samaritan woman?",
+                    "choices": [
+                      "New birth and living water",
+                      "New birth and bread",
+                      "Bread and living water",
+                      "The Good Shepherd and living water"
+                    ],
+                    "answer": 0,
+                    "explain": "New birth and living water"
+                  },
+                  {
+                    "text": "What caused disciples to leave?",
+                    "choices": [
+                      "That he would suffer and die",
+                      "Persecution",
+                      "Unless they eat his flesh and drink his blood",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "Unless they eat his flesh and drink his blood"
+                  },
+                  {
+                    "text": "Why did the religious community want him dead?",
+                    "choices": [
+                      "Hypocrisy",
+                      "He was dividing the people",
+                      "He claimed to be God, existing before Abraham",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "He claimed to be God, existing before Abraham"
                   }
                 ]
               }
@@ -578,48 +1027,163 @@
           ]
         },
         {
-          "title": "Topic 7 The Historical Jesus",
+          "title": "Topic 7 - The Historical Jesus",
           "activities": [
             {
               "type": "Reading",
-              "title": "Topic 7 Objectives",
+              "title": "Topic 7",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Topic 7",
+                "paragraphs": [
+                  "Read chapters 11, 12, and 17. The notes cover objections to historicity, portraits of Jesus, contradictions, and miracles. The notes file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Topic 7 Tasks",
+              "type": "Video",
+              "title": "Theological Liberalism",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "7-utwkfgyyI",
+                "videoTitle": "Theological Liberalism"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Theological Liberalism",
+              "type": "Quiz",
+              "title": "Topic 7 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t7-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is rationalism, as this quiz words it?",
+                    "choices": [
+                      "Reason, or logical thought, can understand",
+                      "Emotions can understand",
+                      "Jesus used rational thought only",
+                      "Philosophy is religious"
+                    ],
+                    "answer": 0,
+                    "explain": "Reason, or logical thought, can understand"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Topic 7 Lecture notes",
+              "type": "True or false",
+              "title": "Eyewitness agreement",
               "body": {
-                "kind": "coming"
+                "kind": "true_false",
+                "prompt": "All scholars believe the Gospels are eyewitness accounts.",
+                "answer": false,
+                "explain": "False."
               }
             },
             {
-              "type": "Reading",
-              "title": "Topic 7 Quiz (Quiz 7)",
+              "type": "Quiz",
+              "title": "Topic 7 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "the-gospels-t7-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is the result of a philosophy that trusts only the senses?",
+                    "choices": [
+                      "The spiritual is rejected",
+                      "Miracles are rejected",
+                      "Deity is rejected",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "How do scholars who reject deity explain miracles?",
+                    "choices": [
+                      "Myths",
+                      "Rational explanations",
+                      "Later stories",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "What is a common view of Jesus in this discussion?",
+                    "choices": [
+                      "An ethics teacher",
+                      "A moral teacher of brotherhood",
+                      "Delusional",
+                      "An ethics teacher and a moral teacher of brotherhood"
+                    ],
+                    "answer": 3,
+                    "explain": "An ethics teacher and a moral teacher of brotherhood"
+                  },
+                  {
+                    "text": "Which branch of theology came from the search for the historical Jesus?",
+                    "choices": [
+                      "Liberation theology",
+                      "Liberal theology",
+                      "New age thought",
+                      "A school called Historical"
+                    ],
+                    "answer": 1,
+                    "explain": "Liberal theology"
+                  },
+                  {
+                    "text": "What do some contemporary theologians believe, in this quiz?",
+                    "choices": [
+                      "Jesus was only a man",
+                      "Babylonian and Persian ideas were added",
+                      "Miracles were embellished over time",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "A prominent position calls Jesus a revolutionary, an eschatological prophet, or a cynic. Which school is that?",
+                    "choices": [
+                      "Evangelicalism",
+                      "Liberal theology",
+                      "Fundamentalism",
+                      "Socialism"
+                    ],
+                    "answer": 1,
+                    "explain": "Liberal theology"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "Miracles and witnesses",
               "body": {
-                "kind": "coming"
+                "kind": "true_false",
+                "prompt": "Miracles are attested by eyewitnesses and are consistent.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Healer and exorcist",
+              "body": {
+                "kind": "true_false",
+                "prompt": "There is near-universal agreement that Jesus was seen as a healer and an exorcist.",
+                "answer": true,
+                "explain": "True."
               }
             }
           ]

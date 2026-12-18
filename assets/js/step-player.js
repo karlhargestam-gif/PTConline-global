@@ -744,6 +744,9 @@
     var player = body.src
       ? "<audio class=\"step-audio\" preload=\"none\" src=\"" + E.esc(body.src) + "\"></audio>"
       : "<p>" + E.esc(body.note || "This audio is named in the course. A playable file is not on this page.") + "</p>";
+    if (body.href) {
+      player += "<p><a href=\"" + E.esc(body.href) + "\">" + E.esc(body.linkTitle || copy.openHere || "Open here") + "</a></p>";
+    }
     var controls = body.src
       ? "<p class=\"step-audio-tools\"><button type=\"button\" class=\"button\" id=\"step-audio-toggle\">" + E.esc(copy.audioPlay || "Play") + "</button>" +
         "<input id=\"step-audio-scrub\" type=\"range\" min=\"0\" max=\"100\" value=\"0\" aria-label=\"" + E.esc(copy.scrub || "Position") + "\">" +

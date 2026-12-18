@@ -525,6 +525,10 @@ def _type_icon(kind):
         "Article": '<path d="M7 4h7l4 4v12H7z"/>',
         "Reflection Assignment": '<path d="M6 18h12M8 15l7-7 2 2-7 7H8z"/>',
         "Quiz": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "True or false": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "Matching": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "Ordering": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "Audio": '<path d="M9 7v10l8-5z"/>',
     }
     path = paths.get(kind, '<path d="M6 4h8a3 3 0 0 1 3 3v13H9a3 3 0 0 0-3 3z"/>')
     return f'<svg class="step-ico" viewBox="0 0 24 24" aria-hidden="true">{path}</svg>'
