@@ -309,7 +309,7 @@
 }
 .dmd-stat-num {
   color: #ffffff;
-  font-size: var(--size-h1);
+  font-size: var(--fs-xl);
 }
 .prose .dmd-stats p { color: #F5F5F7; }
 

@@ -749,18 +749,24 @@ a.button:focus-visible {
   }
 }
 
-@media (min-width: 1100px) {
-  .banner-name { font-size: 1.28rem; }
-  .site-banner.is-shrunk .banner-name { font-size: 1.05rem; }
+.banner-name { font-size: var(--fs-md); }
+.site-banner.is-shrunk .banner-name { font-size: var(--fs-base); }
+
+/* Church hubs keep the previous type scale. church-hub.css is unchanged. */
+body:has(.hub-frame) {
+  --size-small: 1rem;
+  --size-body: 1.125rem;
+  --size-lead: 1.375rem;
+  --size-h3: 1.5rem;
+  --size-h2: 1.75rem;
+  --size-h1: 2.25rem;
+  --size-display: 2.75rem;
+  font-size: 1.125rem;
 }
 
-/* Church hubs keep the previous desktop type scale. church-hub.css is unchanged. */
-@media (min-width: 769px) {
+@media (min-width: 720px) {
   body:has(.hub-frame) {
-    --size-small: 1rem;
     --size-body: 1.1875rem;
-    --size-lead: 1.375rem;
-    --size-h3: 1.5rem;
     font-size: 1.1875rem;
   }
 }

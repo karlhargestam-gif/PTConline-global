@@ -895,7 +895,7 @@ def scale_problems(root, pages):
             body_size = _length_px(body.get("font-size"), variables)
             leading = _unitless(body.get("line-height"), variables)
             where = f"{rel} at {width}px"
-            expected_body = 18 if width < 720 else (17 if width >= 769 else 19)
+            expected_body = 15 if width < 769 else 16
             if body_size is None or abs(body_size - expected_body) > 0.2:
                 problems.append(f"{where}: body text is not the {expected_body:g}px scale")
             if leading is None or abs(leading - 1.58) > 0.01:
@@ -903,34 +903,16 @@ def scale_problems(root, pages):
             if home:
                 heading = _paint("h1", set(), [("section", {"hero"})], rules, width)
                 section = _paint("section", {"vision-section"}, [], rules, width)
-                raw_size = (heading.get("font-size") or "").replace(" ", "")
-                if width <= 600:
-                    expected = 27.0
-                    actual = _length_px(heading.get("font-size"), variables)
-                elif "clamp(28px,3.75vw,44px)" in raw_size:
-                    expected = max(28.0, min(44.0, width * 0.0375))
-                    actual = expected
-                elif "clamp(32px,4.3vw,51px)" in raw_size:
-                    expected = max(32.0, min(51.0, width * 0.043))
-                    actual = expected
-                else:
-                    expected = None
-                    actual = _length_px(heading.get("font-size"), variables)
+                expected = _length_px("var(--fs-xl)", variables)
+                actual = _length_px(heading.get("font-size"), variables)
             else:
                 heading = _paint("h1", set(), [("header", {"masthead"})], rules, width)
                 section = _paint("header", {"masthead"}, [], rules, width)
-                raw_size = (heading.get("font-size") or "").replace(" ", "")
                 if "church-hub.css" in " ".join(hrefs):
                     expected = _length_px("var(--size-h1)", variables)
                     actual = _length_px(heading.get("font-size"), variables)
-                elif "clamp(26px,2.6vw,32px)" in raw_size:
-                    expected = max(26.0, min(32.0, width * 0.026))
-                    actual = expected
-                elif "clamp(30px,3vw,36px)" in raw_size:
-                    expected = max(30.0, min(36.0, width * 0.03))
-                    actual = expected
                 else:
-                    expected = max(30.0, min(36.0, width * 0.03))
+                    expected = _length_px("var(--fs-lg)", variables)
                     actual = _length_px(heading.get("font-size"), variables)
             if expected is None or actual is None or abs(actual - expected) > 0.2:
                 problems.append(f"{where}: heading is off the shared scale")
