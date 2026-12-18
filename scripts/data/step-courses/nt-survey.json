@@ -1,6 +1,6 @@
 {
   "id": "nt-survey",
-  "code": "nt-survey",
+  "code": "E103",
   "title": "New Testament Survey",
   "level": "Exhorter",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,111 +10,355 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "New Testament Survey",
-  "coming": "Content coming",
   "units": [
     {
       "title": "New Testament Survey",
       "chapters": [
         {
-          "title": "Intro and Background of the New Testament",
+          "title": "Welcome",
           "activities": [
             {
-              "type": "Reading",
-              "title": "Content coming",
+              "type": "Article",
+              "title": "New Testament Survey",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "New Testament Survey",
+                "paragraphs": [
+                  "This course explores the New Testament. The textbook is New Testament Survey by Walter M. Dunetti and the Evangelical Training Association (pcg.org/product/new-testament-survey)."
+                ]
               }
             }
           ]
         },
         {
-          "title": "Chapter 1",
+          "title": "Chapter 1 - Intro and Background",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 1 - Intro and Background to the New Testament",
+              "title": "Chapter 1",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 1",
+                "paragraphs": [
+                  "Read chapter 1 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview: The New Testament",
+              "type": "Video",
+              "title": "Overview: New Testament",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Q0BrP8bqj0c",
+                "videoTitle": "Overview: New Testament"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - New Testament Introduction",
+              "type": "Video",
+              "title": "New Testament Introduction",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "8qgxSUA3cKM",
+                "videoTitle": "New Testament Introduction"
               }
             },
             {
-              "type": "Reading",
+              "type": "Article",
               "title": "New Testament Introduction Notes",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "New Testament Introduction Notes",
+                "paragraphs": [
+                  "This chapter includes the notes named New Testament Introduction Notes."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Intertestamental Period",
+              "type": "Video",
+              "title": "Intertestamental Period",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "38cZayuBr4o",
+                "videoTitle": "Intertestamental Period"
               }
             },
             {
-              "type": "Reading",
-              "title": "The Intertestamental Period Notes",
+              "type": "Article",
+              "title": "Intertestamental Period Notes",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 1 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 1 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "The Gospels",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Content coming",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Intertestamental Period Notes",
+                "paragraphs": [
+                  "This chapter includes the notes named Intertestamental Period Notes."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Chapter 1 - Intro and Background Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 3, 4, 5, 6, and 8 on pages 11-12.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 1 - Intro and Background Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Last book in the New Testament",
+                    "choices": [
+                      "Revelation"
+                    ],
+                    "answer": 0,
+                    "explain": "Revelation"
+                  },
+                  {
+                    "text": "Books named together in this test",
+                    "choices": [
+                      "Hebrews, James, and 1 Peter"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrews, James, and 1 Peter"
+                  },
+                  {
+                    "text": "A person named in this test",
+                    "choices": [
+                      "James"
+                    ],
+                    "answer": 0,
+                    "explain": "James"
+                  },
+                  {
+                    "text": "An institution named in this test",
+                    "choices": [
+                      "Synagogue"
+                    ],
+                    "answer": 0,
+                    "explain": "Synagogue"
+                  },
+                  {
+                    "text": "A translation named in this test",
+                    "choices": [
+                      "Septuagint"
+                    ],
+                    "answer": 0,
+                    "explain": "Septuagint"
+                  },
+                  {
+                    "text": "What this test joins",
+                    "choices": [
+                      "Monotheism",
+                      "The law of God",
+                      "Monotheism and The law of God"
+                    ],
+                    "answer": 2,
+                    "explain": "Monotheism and The law of God"
+                  },
+                  {
+                    "text": "A verse named in this test",
+                    "choices": [
+                      "Galatians 4:4"
+                    ],
+                    "answer": 0,
+                    "explain": "Galatians 4:4"
+                  },
+                  {
+                    "text": "Matthew",
+                    "choices": [
+                      "King of the Jews",
+                      "Servant of the Lord",
+                      "Son of Man",
+                      "Son of God"
+                    ],
+                    "answer": 0,
+                    "explain": "King of the Jews"
+                  },
+                  {
+                    "text": "Mark",
+                    "choices": [
+                      "King of the Jews",
+                      "Servant of the Lord",
+                      "Son of Man",
+                      "Son of God"
+                    ],
+                    "answer": 1,
+                    "explain": "Servant of the Lord"
+                  },
+                  {
+                    "text": "Luke",
+                    "choices": [
+                      "King of the Jews",
+                      "Servant of the Lord",
+                      "Son of Man",
+                      "Son of God"
+                    ],
+                    "answer": 2,
+                    "explain": "Son of Man"
+                  },
+                  {
+                    "text": "John",
+                    "choices": [
+                      "King of the Jews",
+                      "Servant of the Lord",
+                      "Son of Man",
+                      "Son of God"
+                    ],
+                    "answer": 3,
+                    "explain": "Son of God"
+                  },
+                  {
+                    "text": "Pharisees",
+                    "choices": [
+                      "Old Testament teachers",
+                      "political and priestly leaders of the Sanhedrin",
+                      "united the world through Greek",
+                      "emperor at Christ's birth",
+                      "Roman-appointed King of the Jews"
+                    ],
+                    "answer": 0,
+                    "explain": "Old Testament teachers"
+                  },
+                  {
+                    "text": "Sadducees",
+                    "choices": [
+                      "Old Testament teachers",
+                      "political and priestly leaders of the Sanhedrin",
+                      "united the world through Greek",
+                      "emperor at Christ's birth",
+                      "Roman-appointed King of the Jews"
+                    ],
+                    "answer": 1,
+                    "explain": "political and priestly leaders of the Sanhedrin"
+                  },
+                  {
+                    "text": "Alexander the Great",
+                    "choices": [
+                      "Old Testament teachers",
+                      "political and priestly leaders of the Sanhedrin",
+                      "united the world through Greek",
+                      "emperor at Christ's birth",
+                      "Roman-appointed King of the Jews"
+                    ],
+                    "answer": 2,
+                    "explain": "united the world through Greek"
+                  },
+                  {
+                    "text": "Caesar Augustus",
+                    "choices": [
+                      "Old Testament teachers",
+                      "political and priestly leaders of the Sanhedrin",
+                      "united the world through Greek",
+                      "emperor at Christ's birth",
+                      "Roman-appointed King of the Jews"
+                    ],
+                    "answer": 3,
+                    "explain": "emperor at Christ's birth"
+                  },
+                  {
+                    "text": "Herod the Great",
+                    "choices": [
+                      "Old Testament teachers",
+                      "political and priestly leaders of the Sanhedrin",
+                      "united the world through Greek",
+                      "emperor at Christ's birth",
+                      "Roman-appointed King of the Jews"
+                    ],
+                    "answer": 4,
+                    "explain": "Roman-appointed King of the Jews"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2 - The Gospels",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2",
+                "paragraphs": [
+                  "Read chapter 2 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What Are the Synoptic Gospels?",
+              "body": {
+                "kind": "article",
+                "title": "What Are the Synoptic Gospels?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What Are the Synoptic Gospels? (Mark Strauss)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Matthew 1-13",
+              "body": {
+                "kind": "video",
+                "youtube": "3Dv4-n6OYGI",
+                "videoTitle": "Matthew 1-13"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Matthew 14-28",
+              "body": {
+                "kind": "video",
+                "youtube": "GGCF3OPWN14",
+                "videoTitle": "Matthew 14-28"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Mark",
+              "body": {
+                "kind": "video",
+                "youtube": "HGHqu9-DtXk",
+                "videoTitle": "Mark"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Luke 1-9",
+              "body": {
+                "kind": "video",
+                "youtube": "XIb_dCIxzr0",
+                "videoTitle": "Luke 1-9"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Luke 10-24",
+              "body": {
+                "kind": "video",
+                "youtube": "26z_KhwNdD8",
+                "videoTitle": "Luke 10-24"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 - The Gospels Reflection",
               "body": {
                 "kind": "coming"
               },
@@ -122,13 +366,13 @@
                 "id": "nt-survey-c2-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Matthew 28:18–20 and John 20:21. What is the church sent to do?",
+                "prompt": "Answer questions 1, 4, 5, 7, and 8 on pages 18-19.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Chapter 2 - The Gospels Quiz",
               "body": {
                 "kind": "coming"
               },
@@ -139,59 +383,131 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "The four Gospels tell the story of whom?",
+                    "text": "A Gospel named in this test",
                     "choices": [
-                      "Jesus",
-                      "Four different saviors",
-                      "Rome",
-                      "No one in particular"
+                      "Mark"
                     ],
                     "answer": 0,
-                    "explain": "Matthew 1:1, Mark 1:1, Luke 1:1–4, and John 20:31, World English Bible."
+                    "explain": "Mark"
                   },
                   {
-                    "text": "Mark 1:1 calls the book the gospel of whom?",
+                    "text": "A definition keyed in this test",
                     "choices": [
-                      "Jesus Christ, the Son of God",
-                      "John the Baptist",
-                      "The emperor",
-                      "An unnamed teacher"
+                      "A story or situation in the human realm"
                     ],
                     "answer": 0,
-                    "explain": "Mark 1:1, World English Bible."
+                    "explain": "A story or situation in the human realm"
                   },
                   {
-                    "text": "John 20:31 says the Gospel was written so that the reader may do what?",
+                    "text": "A people named in this test",
                     "choices": [
-                      "Believe that Jesus is the Christ and have life",
-                      "Doubt",
-                      "Stop at the signs",
-                      "Believe in the writer"
+                      "The Greeks"
                     ],
                     "answer": 0,
-                    "explain": "John 20:31, World English Bible."
+                    "explain": "The Greeks"
                   },
                   {
-                    "text": "Luke 24:44. Jesus says the Law, the Prophets, and the Psalms wrote about whom?",
+                    "text": "Luke's vocation in this test",
                     "choices": [
-                      "Him",
-                      "A messiah still entirely future with no arrival",
-                      "Moses only",
-                      "No one"
+                      "Physician"
                     ],
                     "answer": 0,
-                    "explain": "Luke 24:44, World English Bible."
+                    "explain": "Physician"
                   },
                   {
-                    "text": "Matthew 28:19. Disciples are baptized in the name of the Father, the Son, and the Holy Spirit after they are what?",
+                    "text": "A word keyed in this test",
                     "choices": [
-                      "Made disciples, people who are taught to follow",
-                      "Saved by the water itself",
-                      "Left without a command",
-                      "Infants with no household in view in this verse"
+                      "Euthos"
                     ],
                     "answer": 0,
-                    "explain": "Matthew 28:19, World English Bible. The command is to make disciples and baptize. The water is not called the saving act."
+                    "explain": "Euthos"
+                  },
+                  {
+                    "text": "The Gospel in this test is addressed primarily to Roman readers.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The name for these Gospels",
+                    "choices": [
+                      "Synoptic Gospels"
+                    ],
+                    "answer": 0,
+                    "explain": "Synoptic Gospels"
+                  },
+                  {
+                    "text": "Baptism",
+                    "choices": [
+                      "Matthew 3, Mark 1, Luke 3",
+                      "Matthew 4, Mark 1, Luke 4",
+                      "Matthew 17, Mark 9, Luke 9",
+                      "Matthew 26-27, Mark 14-15, Luke 22-23",
+                      "Matthew 28, Mark 16, Luke 24"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 3, Mark 1, Luke 3"
+                  },
+                  {
+                    "text": "Temptation",
+                    "choices": [
+                      "Matthew 3, Mark 1, Luke 3",
+                      "Matthew 4, Mark 1, Luke 4",
+                      "Matthew 17, Mark 9, Luke 9",
+                      "Matthew 26-27, Mark 14-15, Luke 22-23",
+                      "Matthew 28, Mark 16, Luke 24"
+                    ],
+                    "answer": 1,
+                    "explain": "Matthew 4, Mark 1, Luke 4"
+                  },
+                  {
+                    "text": "Transfiguration",
+                    "choices": [
+                      "Matthew 3, Mark 1, Luke 3",
+                      "Matthew 4, Mark 1, Luke 4",
+                      "Matthew 17, Mark 9, Luke 9",
+                      "Matthew 26-27, Mark 14-15, Luke 22-23",
+                      "Matthew 28, Mark 16, Luke 24"
+                    ],
+                    "answer": 2,
+                    "explain": "Matthew 17, Mark 9, Luke 9"
+                  },
+                  {
+                    "text": "Trial, death, and burial",
+                    "choices": [
+                      "Matthew 3, Mark 1, Luke 3",
+                      "Matthew 4, Mark 1, Luke 4",
+                      "Matthew 17, Mark 9, Luke 9",
+                      "Matthew 26-27, Mark 14-15, Luke 22-23",
+                      "Matthew 28, Mark 16, Luke 24"
+                    ],
+                    "answer": 3,
+                    "explain": "Matthew 26-27, Mark 14-15, Luke 22-23"
+                  },
+                  {
+                    "text": "Resurrection",
+                    "choices": [
+                      "Matthew 3, Mark 1, Luke 3",
+                      "Matthew 4, Mark 1, Luke 4",
+                      "Matthew 17, Mark 9, Luke 9",
+                      "Matthew 26-27, Mark 14-15, Luke 22-23",
+                      "Matthew 28, Mark 16, Luke 24"
+                    ],
+                    "answer": 4,
+                    "explain": "Matthew 28, Mark 16, Luke 24"
+                  },
+                  {
+                    "text": "Order the teaching blocks",
+                    "choices": [
+                      "Sermon on the Mount → Commission to the Twelve → Parables of the Kingdom → Meaning of Greatness and Forgiveness → Olivet Discourse",
+                      "Olivet Discourse → Meaning of Greatness and Forgiveness → Parables of the Kingdom → Commission to the Twelve → Sermon on the Mount",
+                      "Commission to the Twelve → Parables of the Kingdom → Meaning of Greatness and Forgiveness → Olivet Discourse → Sermon on the Mount"
+                    ],
+                    "answer": 0,
+                    "explain": "Sermon on the Mount → Commission to the Twelve → Parables of the Kingdom → Meaning of Greatness and Forgiveness → Olivet Discourse"
                   }
                 ]
               }
@@ -199,154 +515,563 @@
           ]
         },
         {
-          "title": "Chapter 2",
+          "title": "Chapter 3 - The Gospel of John",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 2 - The Synoptic Gospels",
+              "title": "Chapter 3",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 3",
+                "paragraphs": [
+                  "Read chapter 3 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What Are the Synoptic Gospels?",
+              "type": "Article",
+              "title": "The Gospel in John",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Gospel in John",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Gospel in John."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview of Matthew 1-13",
+              "type": "Video",
+              "title": "John 1-12",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "G-2e9mMf7E8",
+                "videoTitle": "John 1-12"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview of Matthew 14-28",
+              "type": "Video",
+              "title": "John 13-21",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "RUfh_wOsauk",
+                "videoTitle": "John 13-21"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Mark",
+              "type": "Article",
+              "title": "Jesus' I Am Statements",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - Luke 1-9",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview Luke 10-24",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 2 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 2 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "Chapter 3",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Chapter 3 - The Gospel of John",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Article - The Gospel in John",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - John 1-12",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview John 13-21",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Article - Jesus' I Am Statements: 7 Life Changing Truths",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 3 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 3 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "The Acts of the Apostles",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Content coming",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Jesus' I Am Statements",
+                "paragraphs": [
+                  "Read the article named for this chapter: Jesus' I Am Statements."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Chapter 3 - The Gospel of John Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1-5 on page 25.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 3 - The Gospel of John Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The discourse named in this test",
+                    "choices": [
+                      "Upper Room Discourse"
+                    ],
+                    "answer": 0,
+                    "explain": "Upper Room Discourse"
+                  },
+                  {
+                    "text": "A Gospel named in this test",
+                    "choices": [
+                      "Matthew"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew"
+                  },
+                  {
+                    "text": "Words named together",
+                    "choices": [
+                      "Signs, Believe, and Life"
+                    ],
+                    "answer": 0,
+                    "explain": "Signs, Believe, and Life"
+                  },
+                  {
+                    "text": "I am the bread of life",
+                    "choices": [
+                      "John 6:35",
+                      "John 8:12 and 9:5",
+                      "John 10:7 and 9",
+                      "John 10:11",
+                      "John 11:25",
+                      "John 14:6",
+                      "John 15:1"
+                    ],
+                    "answer": 0,
+                    "explain": "John 6:35"
+                  },
+                  {
+                    "text": "I am the light",
+                    "choices": [
+                      "John 6:35",
+                      "John 8:12 and 9:5",
+                      "John 10:7 and 9",
+                      "John 10:11",
+                      "John 11:25",
+                      "John 14:6",
+                      "John 15:1"
+                    ],
+                    "answer": 1,
+                    "explain": "John 8:12 and 9:5"
+                  },
+                  {
+                    "text": "I am the door",
+                    "choices": [
+                      "John 6:35",
+                      "John 8:12 and 9:5",
+                      "John 10:7 and 9",
+                      "John 10:11",
+                      "John 11:25",
+                      "John 14:6",
+                      "John 15:1"
+                    ],
+                    "answer": 2,
+                    "explain": "John 10:7 and 9"
+                  },
+                  {
+                    "text": "I am the good shepherd",
+                    "choices": [
+                      "John 6:35",
+                      "John 8:12 and 9:5",
+                      "John 10:7 and 9",
+                      "John 10:11",
+                      "John 11:25",
+                      "John 14:6",
+                      "John 15:1"
+                    ],
+                    "answer": 3,
+                    "explain": "John 10:11"
+                  },
+                  {
+                    "text": "I am the resurrection",
+                    "choices": [
+                      "John 6:35",
+                      "John 8:12 and 9:5",
+                      "John 10:7 and 9",
+                      "John 10:11",
+                      "John 11:25",
+                      "John 14:6",
+                      "John 15:1"
+                    ],
+                    "answer": 4,
+                    "explain": "John 11:25"
+                  },
+                  {
+                    "text": "I am the way, the truth, and the life",
+                    "choices": [
+                      "John 6:35",
+                      "John 8:12 and 9:5",
+                      "John 10:7 and 9",
+                      "John 10:11",
+                      "John 11:25",
+                      "John 14:6",
+                      "John 15:1"
+                    ],
+                    "answer": 5,
+                    "explain": "John 14:6"
+                  },
+                  {
+                    "text": "I am the vine",
+                    "choices": [
+                      "John 6:35",
+                      "John 8:12 and 9:5",
+                      "John 10:7 and 9",
+                      "John 10:11",
+                      "John 11:25",
+                      "John 14:6",
+                      "John 15:1"
+                    ],
+                    "answer": 6,
+                    "explain": "John 15:1"
+                  },
+                  {
+                    "text": "Wine",
+                    "choices": [
+                      "quality",
+                      "distance",
+                      "time",
+                      "quantity",
+                      "natural law",
+                      "helplessness",
+                      "death"
+                    ],
+                    "answer": 0,
+                    "explain": "quality"
+                  },
+                  {
+                    "text": "Nobleman's son",
+                    "choices": [
+                      "quality",
+                      "distance",
+                      "time",
+                      "quantity",
+                      "natural law",
+                      "helplessness",
+                      "death"
+                    ],
+                    "answer": 1,
+                    "explain": "distance"
+                  },
+                  {
+                    "text": "Impotent man",
+                    "choices": [
+                      "quality",
+                      "distance",
+                      "time",
+                      "quantity",
+                      "natural law",
+                      "helplessness",
+                      "death"
+                    ],
+                    "answer": 2,
+                    "explain": "time"
+                  },
+                  {
+                    "text": "Five thousand fed",
+                    "choices": [
+                      "quality",
+                      "distance",
+                      "time",
+                      "quantity",
+                      "natural law",
+                      "helplessness",
+                      "death"
+                    ],
+                    "answer": 3,
+                    "explain": "quantity"
+                  },
+                  {
+                    "text": "Walking on water",
+                    "choices": [
+                      "quality",
+                      "distance",
+                      "time",
+                      "quantity",
+                      "natural law",
+                      "helplessness",
+                      "death"
+                    ],
+                    "answer": 4,
+                    "explain": "natural law"
+                  },
+                  {
+                    "text": "Blind man",
+                    "choices": [
+                      "quality",
+                      "distance",
+                      "time",
+                      "quantity",
+                      "natural law",
+                      "helplessness",
+                      "death"
+                    ],
+                    "answer": 5,
+                    "explain": "helplessness"
+                  },
+                  {
+                    "text": "Lazarus",
+                    "choices": [
+                      "quality",
+                      "distance",
+                      "time",
+                      "quantity",
+                      "natural law",
+                      "helplessness",
+                      "death"
+                    ],
+                    "answer": 6,
+                    "explain": "death"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4 - Acts",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4",
+                "paragraphs": [
+                  "Read chapter 4 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Overview of Acts",
+              "body": {
+                "kind": "video",
+                "youtube": "o1MMvKxUmrk",
+                "videoTitle": "Overview of Acts"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Overview of Acts Notes",
+              "body": {
+                "kind": "article",
+                "title": "Overview of Acts Notes",
+                "paragraphs": [
+                  "This chapter includes the notes named Overview of Acts Notes."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Acts 1-12",
+              "body": {
+                "kind": "video",
+                "youtube": "CGbNw855ksw",
+                "videoTitle": "Acts 1-12"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Acts 13-28",
+              "body": {
+                "kind": "video",
+                "youtube": "Z-17KxpjL0Q",
+                "videoTitle": "Acts 13-28"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Mission of the Church",
+              "body": {
+                "kind": "article",
+                "title": "The Mission of the Church",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Mission of the Church."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 - Acts Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1, 2, 3, 4, and 7 on page 32.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 4 - Acts Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "A keyed answer in this test",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "One statement in this chapter test is false.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "A person named in this test",
+                    "choices": [
+                      "Philip"
+                    ],
+                    "answer": 0,
+                    "explain": "Philip"
+                  },
+                  {
+                    "text": "A line named in this test",
+                    "choices": [
+                      "The spirit of unity"
+                    ],
+                    "answer": 0,
+                    "explain": "The spirit of unity"
+                  },
+                  {
+                    "text": "The two people named together",
+                    "choices": [
+                      "Peter and Paul"
+                    ],
+                    "answer": 0,
+                    "explain": "Peter and Paul"
+                  },
+                  {
+                    "text": "One statement in this chapter test is true.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The subject named in this test",
+                    "choices": [
+                      "Person and work of the Holy Spirit"
+                    ],
+                    "answer": 0,
+                    "explain": "Person and work of the Holy Spirit"
+                  },
+                  {
+                    "text": "The span of years named in this test",
+                    "choices": [
+                      "60-65 years"
+                    ],
+                    "answer": 0,
+                    "explain": "60-65 years"
+                  },
+                  {
+                    "text": "The person the book addresses",
+                    "choices": [
+                      "Theophilus"
+                    ],
+                    "answer": 0,
+                    "explain": "Theophilus"
+                  },
+                  {
+                    "text": "First journey",
+                    "choices": [
+                      "Galatia",
+                      "Macedonia",
+                      "Asia"
+                    ],
+                    "answer": 0,
+                    "explain": "Galatia"
+                  },
+                  {
+                    "text": "Second journey",
+                    "choices": [
+                      "Galatia",
+                      "Macedonia",
+                      "Asia"
+                    ],
+                    "answer": 1,
+                    "explain": "Macedonia"
+                  },
+                  {
+                    "text": "Third journey",
+                    "choices": [
+                      "Galatia",
+                      "Macedonia",
+                      "Asia"
+                    ],
+                    "answer": 2,
+                    "explain": "Asia"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5 - Paul",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5",
+                "paragraphs": [
+                  "Read chapter 5 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Paul and His Letters",
+              "body": {
+                "kind": "video",
+                "youtube": "bdn82wvzLXc",
+                "videoTitle": "Paul and His Letters"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Paul and His Letters Notes",
+              "body": {
+                "kind": "article",
+                "title": "Paul and His Letters Notes",
+                "paragraphs": [
+                  "This chapter includes the notes for Paul and His Letters."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "1 Thessalonians",
+              "body": {
+                "kind": "video",
+                "youtube": "No7Nq6IX23c",
+                "videoTitle": "1 Thessalonians"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "2 Thessalonians",
+              "body": {
+                "kind": "video",
+                "youtube": "kbPBDKOn1cc",
+                "videoTitle": "2 Thessalonians"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 - Paul Reflection",
               "body": {
                 "kind": "coming"
               },
@@ -354,13 +1079,13 @@
                 "id": "nt-survey-c5-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Acts 1:8. Where does the witness go, and what is your part?",
+                "prompt": "Answer questions 3, 4, 6, 7, and 9 on pages 39-40.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Chapter 5 - Paul Quiz",
               "body": {
                 "kind": "coming"
               },
@@ -371,59 +1096,80 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Acts 1:8 names the path of witness as what?",
+                    "text": "The theme named in this test",
                     "choices": [
-                      "Jerusalem, Judea, Samaria, and the ends of the earth",
-                      "Jerusalem only",
-                      "Rome first",
-                      "Nowhere"
+                      "Return, the day of the Lord"
                     ],
                     "answer": 0,
-                    "explain": "Acts 1:8, World English Bible."
+                    "explain": "Return, the day of the Lord"
                   },
                   {
-                    "text": "Acts 2:41. Those who received the word were what?",
+                    "text": "A region named in this test",
                     "choices": [
-                      "Baptized, and added",
-                      "Saved by the water before they received the word",
-                      "Sent away",
-                      "Unable to answer"
+                      "Macedonia"
                     ],
                     "answer": 0,
-                    "explain": "Acts 2:41, World English Bible. They received the word. Baptism followed."
+                    "explain": "Macedonia"
                   },
                   {
-                    "text": "Acts 4:12. Salvation is in whose name?",
+                    "text": "A city named in this test",
                     "choices": [
-                      "Jesus",
-                      "The apostles",
-                      "The temple",
-                      "No name"
+                      "Syrian Antioch"
                     ],
                     "answer": 0,
-                    "explain": "Acts 4:12, World English Bible."
+                    "explain": "Syrian Antioch"
                   },
                   {
-                    "text": "Acts 13:2–3. The Spirit called Barnabas and Saul, and the church did what?",
+                    "text": "A keyed answer in this test",
                     "choices": [
-                      "Sent them",
-                      "Kept them",
-                      "Refused to pray",
-                      "Replaced the Spirit's word"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Acts 13:2–3, World English Bible."
+                    "explain": "All of the Above"
                   },
                   {
-                    "text": "Acts 28:30–31. At the end of the book Paul is still doing what?",
+                    "text": "Eschatological letters",
                     "choices": [
-                      "Proclaiming the kingdom and teaching about the Lord Jesus",
-                      "Silent in Rome",
-                      "Done with the nations",
-                      "Denying the resurrection"
+                      "1-2 Thessalonians",
+                      "1-2 Corinthians, Galatians, Romans",
+                      "Colossians, Philemon, Ephesians, Philippians",
+                      "1-2 Timothy, Titus"
                     ],
                     "answer": 0,
-                    "explain": "Acts 28:30–31, World English Bible."
+                    "explain": "1-2 Thessalonians"
+                  },
+                  {
+                    "text": "Soteriological letters",
+                    "choices": [
+                      "1-2 Thessalonians",
+                      "1-2 Corinthians, Galatians, Romans",
+                      "Colossians, Philemon, Ephesians, Philippians",
+                      "1-2 Timothy, Titus"
+                    ],
+                    "answer": 1,
+                    "explain": "1-2 Corinthians, Galatians, Romans"
+                  },
+                  {
+                    "text": "Christological letters",
+                    "choices": [
+                      "1-2 Thessalonians",
+                      "1-2 Corinthians, Galatians, Romans",
+                      "Colossians, Philemon, Ephesians, Philippians",
+                      "1-2 Timothy, Titus"
+                    ],
+                    "answer": 2,
+                    "explain": "Colossians, Philemon, Ephesians, Philippians"
+                  },
+                  {
+                    "text": "Ecclesiological letters",
+                    "choices": [
+                      "1-2 Thessalonians",
+                      "1-2 Corinthians, Galatians, Romans",
+                      "Colossians, Philemon, Ephesians, Philippians",
+                      "1-2 Timothy, Titus"
+                    ],
+                    "answer": 3,
+                    "explain": "1-2 Timothy, Titus"
                   }
                 ]
               }
@@ -431,86 +1177,153 @@
           ]
         },
         {
-          "title": "Chapter 4",
+          "title": "Chapter 6 - Paul and Corinth",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 4 - The Acts of the Apostles",
+              "title": "Chapter 6",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 6",
+                "paragraphs": [
+                  "Read chapter 6 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview of Acts",
+              "type": "Video",
+              "title": "1 Corinthians",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "yiHf8klCCc4",
+                "videoTitle": "1 Corinthians"
               }
             },
             {
-              "type": "Reading",
-              "title": "Overview of Acts Notes",
+              "type": "Video",
+              "title": "2 Corinthians",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "3lfPK2vfC54",
+                "videoTitle": "2 Corinthians"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Acts 1-12",
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 - Paul and Corinth Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 2, 3, 4, 6, and 7 on page 45.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Acts 13-28",
+              "type": "Quiz",
+              "title": "Chapter 6 - Paul and Corinth Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "The Mission of the Church",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 4 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 4 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "One statement in this chapter test is true.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "A doctrine named in this test",
+                    "choices": [
+                      "Resurrection of the dead"
+                    ],
+                    "answer": 0,
+                    "explain": "Resurrection of the dead"
+                  },
+                  {
+                    "text": "A keyed answer in this test",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "A span of time named in this test",
+                    "choices": [
+                      "18 months"
+                    ],
+                    "answer": 0,
+                    "explain": "18 months"
+                  },
+                  {
+                    "text": "A word named in this test",
+                    "choices": [
+                      "Salvation"
+                    ],
+                    "answer": 0,
+                    "explain": "Salvation"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "The Letters of Paul",
+          "title": "Chapter 7 - Galatians and Romans",
           "activities": [
             {
               "type": "Reading",
-              "title": "Content coming",
+              "title": "Chapter 7",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 7",
+                "paragraphs": [
+                  "Read chapter 7 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Galatians",
+              "body": {
+                "kind": "video",
+                "youtube": "vmx4UjRFp0M",
+                "videoTitle": "Galatians"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Romans 1-4",
+              "body": {
+                "kind": "video",
+                "youtube": "ej_6dVdJSIU",
+                "videoTitle": "Romans 1-4"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Romans 5-16",
+              "body": {
+                "kind": "video",
+                "youtube": "0SVTl4Xa5fY",
+                "videoTitle": "Romans 5-16"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Chapter 7 - Galatians and Romans Reflection",
               "body": {
                 "kind": "coming"
               },
@@ -518,13 +1331,13 @@
                 "id": "nt-survey-c7-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Romans 1:16–17. Why is Paul not ashamed of the gospel?",
+                "prompt": "Answer questions 1, 3, 4, 6, and 8 on page 50.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Chapter 7 - Galatians and Romans Quiz",
               "body": {
                 "kind": "coming"
               },
@@ -535,59 +1348,60 @@
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Romans 1:16. The gospel is the power of God for salvation to whom?",
+                    "text": "One statement in this chapter test is false.",
                     "choices": [
-                      "Everyone who believes",
-                      "Those who never hear",
-                      "Those who earn it",
-                      "No one"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "Romans 1:16, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "Romans 3:23–24. Sinners are justified how?",
+                    "text": "One statement in this chapter test is true.",
                     "choices": [
-                      "By grace, through the redemption in Christ Jesus",
-                      "By works of the law",
-                      "By comparing themselves with worse sinners",
-                      "Not at all"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "Romans 3:23–24, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "Galatians 2:16. A person is not justified by works of the law but through what?",
+                    "text": "The doctrine named in this test",
                     "choices": [
-                      "Faith in Jesus Christ",
-                      "The law as a savior",
-                      "Circumcision",
-                      "Pride"
+                      "Justification by Faith"
                     ],
                     "answer": 0,
-                    "explain": "Galatians 2:16, World English Bible."
+                    "explain": "Justification by Faith"
                   },
                   {
-                    "text": "1 Corinthians 15:3–4. Paul passed on that Christ died, was buried, and what?",
+                    "text": "Autobiographical section of Galatians",
                     "choices": [
-                      "Rose",
-                      "Remained dead",
-                      "Was only a symbol",
-                      "Left the tomb a secret"
+                      "the gospel revealed",
+                      "the gospel prophesied",
+                      "the gospel applied"
                     ],
                     "answer": 0,
-                    "explain": "1 Corinthians 15:3–4, World English Bible."
+                    "explain": "the gospel revealed"
                   },
                   {
-                    "text": "The person who believes still does what?",
+                    "text": "Doctrinal section of Galatians",
                     "choices": [
-                      "Believes",
-                      "Is saved with no response",
-                      "Earns the righteousness",
-                      "Waits for the gospel to skip them"
+                      "the gospel revealed",
+                      "the gospel prophesied",
+                      "the gospel applied"
                     ],
-                    "answer": 0,
-                    "explain": "Romans 10:9–10, World English Bible."
+                    "answer": 1,
+                    "explain": "the gospel prophesied"
+                  },
+                  {
+                    "text": "Practical section of Galatians",
+                    "choices": [
+                      "the gospel revealed",
+                      "the gospel prophesied",
+                      "the gospel applied"
+                    ],
+                    "answer": 2,
+                    "explain": "the gospel applied"
                   }
                 ]
               }
@@ -595,400 +1409,142 @@
           ]
         },
         {
-          "title": "Chapter 5",
+          "title": "Chapter 8 - Prison Letters",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 5 - Pauline Epistles (1 & 2 Thessalonians)",
+              "title": "Chapter 8",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 8",
+                "paragraphs": [
+                  "Read chapter 8 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Paul and His Letters",
+              "type": "Video",
+              "title": "Prison Letters",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "vGT_D2CRQI8",
+                "videoTitle": "Prison Letters"
               }
             },
             {
-              "type": "Reading",
-              "title": "Paul and His Letters Notes",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - 1 Thessalonians",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - 2 Thessalonians",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 5 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 5 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "Chapter 6",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Chapter 6 - Pauline Epistles (1 & 2 Corinthians)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - 1 Corinthians",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - 2 Corinthians",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 6 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 6 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "Chapter 7",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Chapter 7 - Pauline Epistles (Galatians and Romans)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - Galatians",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - Romans 1-4",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - Romans 5-16",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 7 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 7 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "Chapter 8",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Chapter 8 - Pauline Epistles (Prison Letters)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "The Prison Letters",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Article",
               "title": "Prison Letters Notes",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Prison Letters Notes",
+                "paragraphs": [
+                  "This chapter includes the notes for the Prison Letters."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Ephesians",
+              "type": "Video",
+              "title": "Ephesians",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Y71r-T98E2Q",
+                "videoTitle": "Ephesians"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Philippians",
+              "type": "Video",
+              "title": "Philippians",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "oE9qqW1-BkU",
+                "videoTitle": "Philippians"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Colossians",
+              "type": "Video",
+              "title": "Colossians",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "pXTXlDxQsvc",
+                "videoTitle": "Colossians"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Philemon",
+              "type": "Video",
+              "title": "Philemon",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 8 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 8 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "Chapter 9",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Chapter 9 - Pauline Epistles (Pastoral Letters)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - The Pastoral Letters",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "The Pastoral Letters Notes",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - 1 Timothy",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - 2 Timothy",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Video - Overview - Titus",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 9 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 9 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "The General Letters",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Content coming",
-              "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "aW9Q3Jt6Yvk",
+                "videoTitle": "Philemon"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Chapter 8 - Prison Letters Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "nt-survey-c13-reflect",
+                "id": "nt-survey-c8-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read James 1:22 and 1 Peter 1:15. What will you do with the word you hear?",
+                "prompt": "Answer questions 1, 2, 6, 7, and 8 on page 59.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Chapter 8 - Prison Letters Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "nt-survey-c13",
+                "id": "nt-survey-c8",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "James 1:22 says be doers of the word and not what?",
+                    "text": "The theme named in this test",
                     "choices": [
-                      "Hearers only",
-                      "Doers",
-                      "Believers",
-                      "Anyone who prays"
+                      "Incarnation and exaltation of Christ"
                     ],
                     "answer": 0,
-                    "explain": "James 1:22, World English Bible."
+                    "explain": "Incarnation and exaltation of Christ"
                   },
                   {
-                    "text": "James 2:17. Faith by itself, if it has no works, is what?",
+                    "text": "A letter named in this test",
                     "choices": [
-                      "Dead",
-                      "The definition of saving faith with no fruit",
-                      "Greater",
-                      "Unnecessary to discuss"
+                      "Philemon"
                     ],
                     "answer": 0,
-                    "explain": "James 2:17, World English Bible. Works do not replace faith. Faith that is alive acts."
+                    "explain": "Philemon"
                   },
                   {
-                    "text": "1 Peter 1:3 says God caused us to be born again to what?",
+                    "text": "A keyed answer in this test",
                     "choices": [
-                      "A living hope through the resurrection of Jesus",
-                      "A hope with no resurrection",
-                      "Our own merit",
-                      "Despair"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "1 Peter 1:3, World English Bible."
+                    "explain": "All of the Above"
                   },
                   {
-                    "text": "1 John 4:9–10. Love is shown in what?",
+                    "text": "The name for these letters",
                     "choices": [
-                      "God sending his Son as the atoning sacrifice",
-                      "Our love inventing God",
-                      "No sacrifice",
-                      "A love that ignores sin"
+                      "Prison Epistles"
                     ],
                     "answer": 0,
-                    "explain": "1 John 4:9–10, World English Bible."
+                    "explain": "Prison Epistles"
                   },
                   {
-                    "text": "Hebrews 1:1–2. In these last days God has spoken by whom?",
+                    "text": "Order Ephesians",
                     "choices": [
-                      "His Son",
-                      "No one",
-                      "Angels only",
-                      "The prophets and never the Son"
+                      "election, predestination, and purpose → Jew and Gentile share an inheritance → walking → husband and wife → warfare",
+                      "warfare → husband and wife → walking → Jew and Gentile share an inheritance → election, predestination, and purpose",
+                      "Jew and Gentile share an inheritance → walking → husband and wife → warfare → election, predestination, and purpose"
                     ],
                     "answer": 0,
-                    "explain": "Hebrews 1:1–2, World English Bible."
+                    "explain": "election, predestination, and purpose → Jew and Gentile share an inheritance → walking → husband and wife → warfare"
                   }
                 ]
               }
@@ -996,217 +1552,495 @@
           ]
         },
         {
-          "title": "Chapter 10",
+          "title": "Chapter 9 - Pastoral Letters",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 10 - The Church and Suffering (James, Hebrews, 1 Peter)",
+              "title": "Chapter 9",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 9",
+                "paragraphs": [
+                  "Read chapter 9 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - General Epistles",
+              "type": "Video",
+              "title": "Pastoral Letters",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "5X39Cb_N3rQ",
+                "videoTitle": "Pastoral Letters"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Hebrews",
+              "type": "Article",
+              "title": "Pastoral Letters Notes",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Pastoral Letters Notes",
+                "paragraphs": [
+                  "This chapter includes the notes for the Pastoral Letters."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - James",
+              "type": "Video",
+              "title": "1 Timothy",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "7RoqnGcEjcs",
+                "videoTitle": "1 Timothy"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - 1 Peter",
+              "type": "Video",
+              "title": "2 Timothy",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "urlvnxCaL00",
+                "videoTitle": "2 Timothy"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 10 Reflection Assignment",
+              "type": "Video",
+              "title": "Titus",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "PUEYCVXJM3k",
+                "videoTitle": "Titus"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 10 Quiz",
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 - Pastoral Letters Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1, 4, 5, 6, and 9 on pages 65-66.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Quiz",
+              "title": "Chapter 9 - Pastoral Letters Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c9",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The theme named in this test",
+                    "choices": [
+                      "Sound doctrine"
+                    ],
+                    "answer": 0,
+                    "explain": "Sound doctrine"
+                  },
+                  {
+                    "text": "Timothy's responsibilities in this test",
+                    "choices": [
+                      "personal and pastoral responsibilities"
+                    ],
+                    "answer": 0,
+                    "explain": "personal and pastoral responsibilities"
+                  },
+                  {
+                    "text": "A city named in this test",
+                    "choices": [
+                      "Lystra"
+                    ],
+                    "answer": 0,
+                    "explain": "Lystra"
+                  },
+                  {
+                    "text": "Child",
+                    "choices": [
+                      "strong",
+                      "hardship",
+                      "obey the rules",
+                      "labor",
+                      "rightly handling the Word",
+                      "honorable",
+                      "gentle"
+                    ],
+                    "answer": 0,
+                    "explain": "strong"
+                  },
+                  {
+                    "text": "Soldier",
+                    "choices": [
+                      "strong",
+                      "hardship",
+                      "obey the rules",
+                      "labor",
+                      "rightly handling the Word",
+                      "honorable",
+                      "gentle"
+                    ],
+                    "answer": 1,
+                    "explain": "hardship"
+                  },
+                  {
+                    "text": "Athlete",
+                    "choices": [
+                      "strong",
+                      "hardship",
+                      "obey the rules",
+                      "labor",
+                      "rightly handling the Word",
+                      "honorable",
+                      "gentle"
+                    ],
+                    "answer": 2,
+                    "explain": "obey the rules"
+                  },
+                  {
+                    "text": "Farmer",
+                    "choices": [
+                      "strong",
+                      "hardship",
+                      "obey the rules",
+                      "labor",
+                      "rightly handling the Word",
+                      "honorable",
+                      "gentle"
+                    ],
+                    "answer": 3,
+                    "explain": "labor"
+                  },
+                  {
+                    "text": "Workman",
+                    "choices": [
+                      "strong",
+                      "hardship",
+                      "obey the rules",
+                      "labor",
+                      "rightly handling the Word",
+                      "honorable",
+                      "gentle"
+                    ],
+                    "answer": 4,
+                    "explain": "rightly handling the Word"
+                  },
+                  {
+                    "text": "Vessel",
+                    "choices": [
+                      "strong",
+                      "hardship",
+                      "obey the rules",
+                      "labor",
+                      "rightly handling the Word",
+                      "honorable",
+                      "gentle"
+                    ],
+                    "answer": 5,
+                    "explain": "honorable"
+                  },
+                  {
+                    "text": "Servant",
+                    "choices": [
+                      "strong",
+                      "hardship",
+                      "obey the rules",
+                      "labor",
+                      "rightly handling the Word",
+                      "honorable",
+                      "gentle"
+                    ],
+                    "answer": 6,
+                    "explain": "gentle"
+                  },
+                  {
+                    "text": "Order the pastoral duties",
+                    "choices": [
+                      "prayer life → organization → administration",
+                      "administration → organization → prayer life",
+                      "organization → administration → prayer life"
+                    ],
+                    "answer": 0,
+                    "explain": "prayer life → organization → administration"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Chapter 11",
+          "title": "Chapter 10 - General Letters",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 11 - The Church & False Teaching (2 Peter, Jude, 1, 2, & 3 John)",
+              "title": "Chapter 10",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 10",
+                "paragraphs": [
+                  "Read chapter 10 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - 2 Peter",
+              "type": "Article",
+              "title": "General Epistles",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "General Epistles",
+                "paragraphs": [
+                  "Read the article named for this chapter: General Epistles."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - 1-3 John",
+              "type": "Video",
+              "title": "Hebrews",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "1fNWTZZwgbs",
+                "videoTitle": "Hebrews"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Jude",
+              "type": "Video",
+              "title": "James",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "qn-hLHWwRYY",
+                "videoTitle": "James"
               }
             },
             {
+              "type": "Video",
+              "title": "1 Peter",
+              "body": {
+                "kind": "video",
+                "youtube": "WhP7AZQlzCg",
+                "videoTitle": "1 Peter"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 10 - General Letters Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 2, 4, 6, 7, and 9 on page 74.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 10 - General Letters Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c10",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The aim named in this test",
+                    "choices": [
+                      "Encouraging believers to have hope"
+                    ],
+                    "answer": 0,
+                    "explain": "Encouraging believers to have hope"
+                  },
+                  {
+                    "text": "The theme named in this test",
+                    "choices": [
+                      "Superiority of Christ and the life of faith"
+                    ],
+                    "answer": 0,
+                    "explain": "Superiority of Christ and the life of faith"
+                  },
+                  {
+                    "text": "One statement in this chapter test is false.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "James is identified as",
+                    "choices": [
+                      "James the Lord's brother"
+                    ],
+                    "answer": 0,
+                    "explain": "James the Lord's brother"
+                  },
+                  {
+                    "text": "James",
+                    "choices": [
+                      "trials in the church",
+                      "press forward",
+                      "suffering under Nero"
+                    ],
+                    "answer": 0,
+                    "explain": "trials in the church"
+                  },
+                  {
+                    "text": "Hebrews",
+                    "choices": [
+                      "trials in the church",
+                      "press forward",
+                      "suffering under Nero"
+                    ],
+                    "answer": 1,
+                    "explain": "press forward"
+                  },
+                  {
+                    "text": "1 Peter",
+                    "choices": [
+                      "trials in the church",
+                      "press forward",
+                      "suffering under Nero"
+                    ],
+                    "answer": 2,
+                    "explain": "suffering under Nero"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 11 - General Letters Continued",
+          "activities": [
+            {
               "type": "Reading",
+              "title": "Chapter 11",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 11",
+                "paragraphs": [
+                  "Read chapter 11 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "2 Peter",
+              "body": {
+                "kind": "video",
+                "youtube": "wWLv_ITyKYc",
+                "videoTitle": "2 Peter"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "1-3 John",
+              "body": {
+                "kind": "video",
+                "youtube": "l3QkE6nKylM",
+                "videoTitle": "1-3 John"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jude",
+              "body": {
+                "kind": "video",
+                "youtube": "6UoCmakZmys",
+                "videoTitle": "Jude"
+              }
+            },
+            {
+              "type": "Article",
               "title": "7 Traits of False Teachers",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 11 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 11 Quiz",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
-              }
-            }
-          ]
-        },
-        {
-          "title": "The Revelation of Jesus Christ",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Content coming",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "7 Traits of False Teachers",
+                "paragraphs": [
+                  "Read the article named for this chapter: 7 Traits of False Teachers."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Chapter 11 - General Letters Continued Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "nt-survey-c16-reflect",
+                "id": "nt-survey-c11-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Revelation 1:17–18. Who is speaking, and why does that steady you?",
+                "prompt": "Answer questions 1, 4, 6, 8, and 9 on page 83.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Chapter 11 - General Letters Continued Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "nt-survey-c16",
+                "id": "nt-survey-c11",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Revelation 1:17–18. The one like a son of man says he is what?",
+                    "text": "One statement in this chapter test is true.",
                     "choices": [
-                      "The first and the last, the living one who was dead and is alive",
-                      "An angel only",
-                      "John himself",
-                      "A symbol with no person"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "Revelation 1:17–18, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "Revelation 5:9. The Lamb was slain and purchased people from where?",
+                    "text": "What they believed about Christ",
                     "choices": [
-                      "Every tribe, language, people, and nation",
-                      "One nation",
-                      "Heaven only",
-                      "No one"
+                      "They believed Christ was fully a real human"
                     ],
                     "answer": 0,
-                    "explain": "Revelation 5:9, World English Bible."
+                    "explain": "They believed Christ was fully a real human"
                   },
                   {
-                    "text": "Revelation 21:3–4. God will dwell with his people and do what?",
+                    "text": "A keyed answer in this test",
                     "choices": [
-                      "Wipe away every tear",
-                      "Leave death in charge",
-                      "Forget the city",
-                      "Stay distant"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Revelation 21:3–4, World English Bible."
+                    "explain": "All of the Above"
                   },
                   {
-                    "text": "Revelation 22:17. The Spirit and the bride say what?",
+                    "text": "The teaching named in this test",
                     "choices": [
-                      "Come",
-                      "Stay away",
-                      "It is too late for every person",
-                      "Come only if you have never been invited"
+                      "Gnosticism"
                     ],
                     "answer": 0,
-                    "explain": "Revelation 22:17, World English Bible. The hearer still comes."
+                    "explain": "Gnosticism"
                   },
                   {
-                    "text": "Revelation 22:20. Jesus says he is coming, and John answers how?",
+                    "text": "Order 2 Peter",
                     "choices": [
-                      "Amen. Come, Lord Jesus.",
-                      "Do not come",
-                      "The promise is empty",
-                      "Come later with no prayer"
+                      "heed the Word given by the Spirit → false teachers' certain judgment → the second coming as vindication → be diligent and be found in peace",
+                      "be diligent and be found in peace → the second coming as vindication → false teachers' certain judgment → heed the Word given by the Spirit",
+                      "false teachers' certain judgment → the second coming as vindication → be diligent and be found in peace → heed the Word given by the Spirit"
                     ],
                     "answer": 0,
-                    "explain": "Revelation 22:20, World English Bible."
+                    "explain": "heed the Word given by the Spirit → false teachers' certain judgment → the second coming as vindication → be diligent and be found in peace"
                   }
                 ]
               }
@@ -1214,62 +2048,233 @@
           ]
         },
         {
-          "title": "Chapter 12",
+          "title": "Chapter 12 - Revelation",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 12 - Book of the Revelation",
+              "title": "Chapter 12",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 12",
+                "paragraphs": [
+                  "Read chapter 12 of New Testament Survey by Walter M. Dunetti and the Evangelical Training Association."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Revelation 1-11",
+              "type": "Video",
+              "title": "Revelation 1-11",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "5nvVVcYD-0w",
+                "videoTitle": "Revelation 1-11"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Overview - Revelation 12-22",
+              "type": "Video",
+              "title": "Revelation 12-22",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "QpnIrbq2bKo",
+                "videoTitle": "Revelation 12-22"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Revelation - Background and Application",
+              "type": "Video",
+              "title": "Background and Application",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "kStkv0QuDZ4",
+                "videoTitle": "Background and Application"
               }
             },
             {
-              "type": "Reading",
-              "title": "Revelation Background and Application Notes",
+              "type": "Article",
+              "title": "Revelation Notes",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Revelation Notes",
+                "paragraphs": [
+                  "This chapter includes the notes for Revelation."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 12 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 12 - Revelation Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 2, 3, 5, 7, and 8 on page 89.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 12 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 12 - Revelation Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-c12",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "One statement in this chapter test is true.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The kind of writing named in this test",
+                    "choices": [
+                      "Apocalyptic"
+                    ],
+                    "answer": 0,
+                    "explain": "Apocalyptic"
+                  },
+                  {
+                    "text": "Son of Man",
+                    "choices": [
+                      "the Lord amidst the churches",
+                      "the Lamb and the wrath of God",
+                      "King of Kings",
+                      "the bridegroom with the bride"
+                    ],
+                    "answer": 0,
+                    "explain": "the Lord amidst the churches"
+                  },
+                  {
+                    "text": "Throne and Lamb",
+                    "choices": [
+                      "the Lord amidst the churches",
+                      "the Lamb and the wrath of God",
+                      "King of Kings",
+                      "the bridegroom with the bride"
+                    ],
+                    "answer": 1,
+                    "explain": "the Lamb and the wrath of God"
+                  },
+                  {
+                    "text": "Woman and beast",
+                    "choices": [
+                      "the Lord amidst the churches",
+                      "the Lamb and the wrath of God",
+                      "King of Kings",
+                      "the bridegroom with the bride"
+                    ],
+                    "answer": 2,
+                    "explain": "King of Kings"
+                  },
+                  {
+                    "text": "New Jerusalem",
+                    "choices": [
+                      "the Lord amidst the churches",
+                      "the Lamb and the wrath of God",
+                      "King of Kings",
+                      "the bridegroom with the bride"
+                    ],
+                    "answer": 3,
+                    "explain": "the bridegroom with the bride"
+                  },
+                  {
+                    "text": "Patmos",
+                    "choices": [
+                      "Son of Man",
+                      "throne and Lamb",
+                      "woman and beast",
+                      "New Jerusalem"
+                    ],
+                    "answer": 0,
+                    "explain": "Son of Man"
+                  },
+                  {
+                    "text": "Heaven",
+                    "choices": [
+                      "Son of Man",
+                      "throne and Lamb",
+                      "woman and beast",
+                      "New Jerusalem"
+                    ],
+                    "answer": 1,
+                    "explain": "throne and Lamb"
+                  },
+                  {
+                    "text": "Wilderness",
+                    "choices": [
+                      "Son of Man",
+                      "throne and Lamb",
+                      "woman and beast",
+                      "New Jerusalem"
+                    ],
+                    "answer": 2,
+                    "explain": "woman and beast"
+                  },
+                  {
+                    "text": "Mountain",
+                    "choices": [
+                      "Son of Man",
+                      "throne and Lamb",
+                      "woman and beast",
+                      "New Jerusalem"
+                    ],
+                    "answer": 3,
+                    "explain": "New Jerusalem"
+                  },
+                  {
+                    "text": "Preterist",
+                    "choices": [
+                      "first-century fulfilled",
+                      "church and world history",
+                      "mostly future",
+                      "spiritual, not historical"
+                    ],
+                    "answer": 0,
+                    "explain": "first-century fulfilled"
+                  },
+                  {
+                    "text": "Historicist",
+                    "choices": [
+                      "first-century fulfilled",
+                      "church and world history",
+                      "mostly future",
+                      "spiritual, not historical"
+                    ],
+                    "answer": 1,
+                    "explain": "church and world history"
+                  },
+                  {
+                    "text": "Futurist",
+                    "choices": [
+                      "first-century fulfilled",
+                      "church and world history",
+                      "mostly future",
+                      "spiritual, not historical"
+                    ],
+                    "answer": 2,
+                    "explain": "mostly future"
+                  },
+                  {
+                    "text": "Idealist",
+                    "choices": [
+                      "first-century fulfilled",
+                      "church and world history",
+                      "mostly future",
+                      "spiritual, not historical"
+                    ],
+                    "answer": 3,
+                    "explain": "spiritual, not historical"
+                  }
+                ]
               }
             }
           ]
@@ -1278,17 +2283,17 @@
           "title": "Final Project",
           "activities": [
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Final Project",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nt-survey-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 350-500 word essay on new learnings, a moment that stood out, your favorite section, and how you will apply it.",
+                "minChars": 1750
               }
             }
           ]

@@ -7,7 +7,12 @@
   var root = document.getElementById("main") || mount;
   var playerLang = "en";
   try { playerLang = E.languageFromLocation(location.pathname, location.search); } catch (err) { playerLang = "en"; }
-  if (playerLang === "nv" || playerLang === "cro" || playerLang === "lkt") {
+  var namLangs = {};
+  String(document.documentElement.getAttribute("data-nam-langs") || "nv,cro,lkt").split(",").forEach(function (code) {
+    code = code.trim();
+    if (code) namLangs[code] = true;
+  });
+  if (namLangs[playerLang]) {
     document.documentElement.removeAttribute("data-ms-region");
   }
   if (document.documentElement.getAttribute("data-ms-region") === "US") {
@@ -592,13 +597,15 @@
         scores: E.chapterScores(items, state.quizzes),
         partners: course.partners || []
       };
-      var nativeTrack = playerLang === "nv" || playerLang === "cro" || playerLang === "lkt";
+      var nativeTrack = !!namLangs[playerLang];
       var ministerCourse = location.pathname.indexOf("/minister-studies/") === 0
         || /Minister/.test(course.completionLine || "");
-      if (nativeTrack && ministerCourse) {
+      if (ministerCourse) {
         record.logoIds = ["pcg-global-missions", "ptc"];
         record.partners = [];
         record.oneChanceLine = "";
+      }
+      if (nativeTrack && ministerCourse) {
         record.completionLine = "Course completed – PCG Minister's Study Series on PTC";
         record.credentialLine = "Submit this printed certificate to Brother David Alvarez, Native American Ministries Director, to apply for Exhorter, Licensed, or Ordained ministerial credentials. This certificate records that the course is complete and is for that submission.";
       }

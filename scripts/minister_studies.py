@@ -12,6 +12,8 @@ from languages import FONT, MENU_CODES, NAMES, RTL_CODES
 from minister_copy import all_packs
 
 HOST = "https://ptconline.global"
+NAM_LANGS = ("nv", "cro", "lkt")
+TALENT_STUDIES = "https://pcg.talentlms.com/"
 SERIES = "PCG Minister's Study Series on PTC"
 SOURCE_STUDIES = "https://www.pcg.org/multiply/minister-studies"
 SOURCE_CREDENTIALS = "https://www.pcg.org/about/credentials"
@@ -216,7 +218,7 @@ def _public_index():
 def _head(site, title, description, canonical_path):
     canonical = f"{HOST}/{canonical_path}"
     return f"""<!doctype html>
-<html lang="en">
+<html lang="en" data-nam-langs="{','.join(NAM_LANGS)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -264,7 +266,8 @@ def _head(site, title, description, canonical_path):
 (function () {{
   var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{{2}})/);
   var lang = new URLSearchParams(location.search).get("lang") || "";
-  var nativeMinistry = lang === "nv" || lang === "cro" || lang === "lkt";
+  var nam = (document.documentElement.getAttribute("data-nam-langs") || "").split(",");
+  var nativeMinistry = nam.indexOf(lang) >= 0;
   if (match && match[1].toUpperCase() === "US" && !nativeMinistry) document.documentElement.setAttribute("data-ms-region", "US");
 }})();
 </script>
@@ -276,7 +279,7 @@ def _picker(canonical_path):
     path = "/" + canonical_path
     from tribal import feedback
 
-    tribal = ("nv", "cro", "lkt")
+    tribal = NAM_LANGS
     items = []
 
     def add(code):
@@ -502,6 +505,7 @@ def _us_gate():
     return (
         '<p class="ms-us-gate">In the United States, this course is taken on the Pentecostal Church of God site.</p>'
         f'<p class="ms-us-gate"><a class="button" href="{SOURCE_STUDIES}">Minister\'s studies on pcg.org</a></p>'
+        f'<p class="ms-us-gate"><a class="button" href="{TALENT_STUDIES}">Pentecostal Church of God courses</a></p>'
     )
 
 
