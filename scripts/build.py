@@ -92,6 +92,7 @@ ENGLISH_ONLY_ROUTES = {
     "resources/gods-story",
     "ecq",
     "courses/missiology/semester",
+    "verify",
 }
 # English pages that should link their locale editions in the body, not only in the hidden menu.
 EDITION_LINK_ROUTES = {
@@ -1341,7 +1342,7 @@ class Site:
             )
             body = (
                 f"<p>{''.join(bits)}{esc(title)}</p>"
-                f'<video src="{esc(src)}" controls preload="metadata">{track_html}</video>'
+                f'<video src="{esc(src)}" controls preload="none">{track_html}</video>'
             )
         elif href:
             bits.append(f'<a href="{esc(href)}"{anchor_attrs(href)}>{esc(title)}</a>')
@@ -1603,6 +1604,7 @@ class Site:
 </div>
 </div>
 <script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/qrcode.js"></script>
 <script src="/assets/js/step-engine.js"></script>
 <script src="/assets/js/step-player.js"></script>
 '''
@@ -3300,6 +3302,35 @@ class Site:
                 ),
             )
 
+    def render_verify(self):
+        lang = "en"
+        title = "Certificate record"
+        description = "This page shows the name, course, date, and certificate number carried in a completion record."
+        body = '''<header class="masthead"><p class="kicker">PTC</p><h1>Certificate record</h1>
+<p class="lead">Open this page from the code on a completion record.</p></header>
+<article class="prose" id="verify-card">
+<p id="verify-status">Waiting for a completion record.</p>
+<dl class="verify-fields">
+<div><dt>Name</dt><dd id="v-name"></dd></div>
+<div><dt>Course</dt><dd id="v-course"></dd></div>
+<div><dt>Date</dt><dd id="v-date"></dd></div>
+<div><dt>Certificate number</dt><dd id="v-id"></dd></div>
+</dl>
+</article>
+<script src="/assets/js/verify.js"></script>'''
+        html = self.document(
+            lang,
+            "verify",
+            title,
+            description,
+            body,
+            self.jsonld("page", lang, "verify", title, description),
+            "course-page",
+            english_only=True,
+        )
+        html = html.replace('content="index, follow"', 'content="noindex, nofollow"', 1)
+        self.emit(self.out_path(lang, "verify"), html)
+
     def sitemap(self):
         routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "start-a-mission-school", "start-a-mission-school/register", "start-a-mission-school/join", "ecq", "courses/missiology/semester", "courses/missiology/group"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
@@ -4173,6 +4204,7 @@ class Site:
         render_church_gateways(self)
         ENGLISH_ONLY_ROUTES.update(minister_study_routes())
         render_minister_studies(self)
+        self.render_verify()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")

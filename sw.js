@@ -1,33 +1,31 @@
-/* Offline cache for step-course pages. Network first, then the saved copy. */
-var CACHE = "ptc-step-courses-v1";
+/* Offline cache for course pages in every language folder. Network first, then the saved copy. */
+var CACHE = "ptc-step-courses-v2";
 var PRECACHE = [
+  "/assets/js/qrcode.js",
   "/assets/js/cert-marks.js",
   "/assets/js/step-engine.js",
   "/assets/js/step-player.js",
   "/assets/js/course-start.js",
+  "/assets/js/verify.js",
+  "/assets/css/tokens.css",
+  "/assets/css/base.css",
   "/assets/css/step-player.css",
   "/assets/css/course.css",
+  "/assets/css/fonts.css",
   "/assets/data/step-guide.json",
-  "/assets/data/step-courses/acts.json",
-  "/assets/data/step-courses/formation.json",
-  "/assets/data/step-courses/orality.json",
-  "/assets/data/step-courses/missiology.json",
   "/assets/brand/guide.svg",
-  "/courses/acts/",
-  "/courses/formation/",
-  "/courses/orality/",
-  "/courses/missiology/semester/"
+  "/assets/brand/pcg-icon-white.png",
+  "/assets/brand/ptc-lockup.png"
 ];
 
 function wanted(path) {
   return path.indexOf("/courses/") !== -1
-    || path.indexOf("/assets/js/step-") === 0
-    || path === "/assets/js/course-start.js"
-    || path === "/assets/js/cert-marks.js"
-    || path === "/assets/css/step-player.css"
-    || path === "/assets/css/course.css"
+    || path.indexOf("/minister-studies/") !== -1
+    || path.indexOf("/assets/js/") === 0
+    || path.indexOf("/assets/css/") === 0
     || path.indexOf("/assets/data/step-") === 0
-    || path === "/assets/brand/guide.svg"
+    || path.indexOf("/assets/brand/") === 0
+    || path.indexOf("/assets/fonts/") === 0
     || path.indexOf("/assets/syllabi/") === 0
     || path.indexOf("/assets/resources/") === 0
     || path.indexOf("/assets/subtitles/") === 0;
@@ -41,7 +39,23 @@ self.addEventListener("install", function (event) {
 });
 
 self.addEventListener("activate", function (event) {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(caches.keys().then(function (keys) {
+    return Promise.all(keys.filter(function (key) { return key !== CACHE; }).map(function (key) {
+      return caches.delete(key);
+    }));
+  }).then(function () { return self.clients.claim(); }));
+});
+
+self.addEventListener("message", function (event) {
+  var data = event.data || {};
+  if (data.type !== "cache-urls" || !data.urls) return;
+  event.waitUntil(caches.open(CACHE).then(function (cache) {
+    return Promise.all(data.urls.map(function (url) {
+      return fetch(url).then(function (response) {
+        if (response && response.ok) return cache.put(url, response);
+      }).catch(function () {});
+    }));
+  }));
 });
 
 self.addEventListener("fetch", function (event) {

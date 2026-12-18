@@ -110,7 +110,40 @@
     stepsLeft: "Finish the earlier steps to open the completion record.",
     lockedPreview: "This step opens after the earlier steps.",
     preview: "Preview",
-    charsLeft: "{n} more characters"
+    charsLeft: "{n} more characters",
+    exit: "Exit",
+    downloadPdf: "Download PDF",
+    yourName: "Your name",
+    saveOffline: "Save course offline",
+    savedOffline: "Saved for offline",
+    sharePastor: "Share my journal with my pastor",
+    whatsapp: "WhatsApp",
+    messenger: "Messenger",
+    copyLink: "Copy text",
+    certificateHeading: "Certificate of Completion",
+    averageScore: "Average quiz score",
+    shareCourse: "Share this course",
+    myCourses: "My courses",
+    saveProgress: "Save progress",
+    progressHelp: "Copy this code and keep it. Paste it on another device to restore the courses on this device.",
+    progressCode: "Progress code",
+    pasteCode: "Paste a progress code",
+    copyCode: "Copy code",
+    restoreProgress: "Restore progress",
+    trueWord: "True",
+    falseWord: "False",
+    matchPrompt: "Match each pair.",
+    orderPrompt: "Put these in order.",
+    up: "Up",
+    down: "Down",
+    audioPlay: "Play",
+    audioPause: "Pause",
+    transcript: "Transcript",
+    scrub: "Position",
+    resource: "This step is a file. Open it, then continue.",
+    openHere: "Open here",
+    missedTitle: "Review the questions you missed",
+    correctAnswer: "The line to remember"
   };
 
   function say(key) {
@@ -129,6 +162,8 @@
     if (kind === "video") return "video";
     if (kind === "article" || kind === "stack") return "article";
     if (kind === "link") return "link";
+    if (kind === "audio") return "video";
+    if (kind === "true_false" || kind === "matching" || kind === "ordering") return "quiz";
     if (kind === "resource" || kind === "file" || kind === "slide" || kind === "chart" || kind === "download") return "resource";
     if (kind === "reading") return "reading";
     return "coming";
@@ -365,6 +400,10 @@
     if (body.kind === "article") return renderArticle(body);
     if (body.kind === "resource" || body.kind === "file" || body.kind === "slide" || body.kind === "chart" || body.kind === "download") return renderResource(body);
     if (body.kind === "link") return renderLink(body);
+    if (body.kind === "audio") return renderAudio(body);
+    if (body.kind === "true_false") return renderTrueFalse(item);
+    if (body.kind === "matching") return renderMatching(item);
+    if (body.kind === "ordering") return renderOrdering(item);
     if (body.kind === "stack") {
       return (body.parts || []).map(function (part) {
         if (part.kind === "article") return renderArticle(part);
@@ -399,7 +438,16 @@
     var index = quizPick.index || 0;
     var question = questions[index];
     var locked = quizPick.phase === "feedback";
-    var choices = (question.choices || []).map(function (choice, choiceIndex) {
+    if (!quizPick.orders) quizPick.orders = {};
+    if (!quizPick.orders[index]) {
+      var seed = E.hashSeed(item.assessment.id + ":" + index + ":" + (quizPick.shuffleNonce || 0));
+      quizPick.orders[index] = E.choiceOrder(question.choices || [], seed);
+    }
+    var choices = quizPick.orders[index].map(function (choiceIndex) {
+      var choice = question.choices[choiceIndex];
+      var word = String(choice || "").trim().toLowerCase();
+      if (word === "true") choice = copy.trueWord || choice;
+      if (word === "false") choice = copy.falseWord || choice;
       var cls = "step-choice";
       if (locked && choiceIndex === Number(quizPick.picks[index])) {
         cls += choiceIndex === Number(question.answer) ? " is-right" : " is-wrong";
@@ -488,11 +536,82 @@
         URL.revokeObjectURL(url);
       });
     }
-    root.querySelectorAll(".step-choice").forEach(function (button) {
+    root.querySelectorAll(".step-choice[data-choice]").forEach(function (button) {
       button.addEventListener("click", function () { answerQuestion(item, Number(button.getAttribute("data-choice"))); });
     });
     var again = document.getElementById("step-try-again");
     if (again) again.addEventListener("click", function () { retryQuiz(item); });
+    root.querySelectorAll("[data-tf]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var body = item.body || {};
+        var yes = body.answer === true || body.answer === "true" || body.answer === "True";
+        var picked = button.getAttribute("data-tf") === "1";
+        var memory = stepMemory(item);
+        memory.pick = picked;
+        memory.ok = picked === yes;
+        memory.feedback = (picked === yes ? (copy.right || "") : (copy.wrong || "")) + " " + (body.explain || "");
+        save();
+        showStep(item.n);
+      });
+    });
+    root.querySelectorAll("[data-left]").forEach(function (button) {
+      button.addEventListener("click", function () { stepMemory(item).left = Number(button.getAttribute("data-left")); showStep(item.n); });
+    });
+    root.querySelectorAll("[data-right]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var memory = stepMemory(item);
+        if (memory.left == null) return;
+        var pairs = item.body.pairs || [];
+        var left = memory.left;
+        var right = Number(button.getAttribute("data-right"));
+        if (left === right) {
+          memory.matched[left] = true;
+          memory.feedback = copy.right || "";
+        } else {
+          memory.feedback = (copy.wrong || "") + " " + (pairs[left] ? pairs[left].right : "");
+        }
+        memory.left = null;
+        save();
+        showStep(item.n);
+      });
+    });
+    root.querySelectorAll("[data-up], [data-down]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var memory = stepMemory(item);
+        var index = Number(button.getAttribute("data-up") != null ? button.getAttribute("data-up") : button.getAttribute("data-down"));
+        var delta = button.hasAttribute("data-up") ? -1 : 1;
+        var next = index + delta;
+        if (next < 0 || next >= memory.order.length) return;
+        var tmp = memory.order[index];
+        memory.order[index] = memory.order[next];
+        memory.order[next] = tmp;
+        save();
+        showStep(item.n);
+      });
+    });
+    var audio = root.querySelector(".step-audio");
+    var toggle = document.getElementById("step-audio-toggle");
+    var scrub = document.getElementById("step-audio-scrub");
+    if (audio && toggle) {
+      toggle.addEventListener("click", function () {
+        if (audio.paused) { audio.play(); toggle.textContent = copy.audioPause || "Pause"; }
+        else { audio.pause(); toggle.textContent = copy.audioPlay || "Play"; }
+        stepMemory(item).played = true;
+        save();
+        var primary = document.getElementById("step-primary");
+        if (primary) primary.disabled = false;
+      });
+      audio.addEventListener("timeupdate", function () {
+        if (!scrub || !audio.duration) return;
+        scrub.value = String(Math.round((audio.currentTime / audio.duration) * 100));
+      });
+      if (scrub) scrub.addEventListener("input", function () {
+        if (audio.duration) audio.currentTime = (Number(scrub.value) / 100) * audio.duration;
+      });
+      root.querySelectorAll("[data-speed]").forEach(function (button) {
+        button.addEventListener("click", function () { audio.playbackRate = Number(button.getAttribute("data-speed")); });
+      });
+    }
   }
 
   function reflectionMin(item) {
@@ -512,7 +631,7 @@
   }
 
   function answerQuestion(item, choice) {
-    if (!quizPick || quizPick.phase === "feedback" || quizPick.phase === "result") return;
+    if (!quizPick || quizPick.phase === "feedback" || quizPick.phase === "result" || !item.assessment || !item.assessment.questions) return;
     var questions = item.assessment.questions;
     var index = quizPick.index || 0;
     var question = questions[index];
@@ -525,7 +644,7 @@
   }
 
   function advanceQuiz(item) {
-    if (!quizPick || quizPick.phase !== "feedback") return;
+    if (!quizPick || quizPick.phase !== "feedback" || !item.assessment || !item.assessment.questions) return;
     var questions = item.assessment.questions;
     var index = quizPick.index || 0;
     if (index + 1 < questions.length) {
@@ -551,8 +670,88 @@
   }
 
   function retryQuiz(item) {
-    quizPick = { n: item.n, index: 0, picks: [], feedback: "", phase: "ask", finished: false, review: [] };
+    quizPick = {
+      n: item.n,
+      index: 0,
+      picks: [],
+      feedback: "",
+      phase: "ask",
+      finished: false,
+      review: [],
+      orders: {},
+      shuffleNonce: ((quizPick && quizPick.shuffleNonce) || 0) + 1
+    };
     showStep(item.n);
+  }
+
+  function stepMemory(item) {
+    var key = String(item.n);
+    if (!state.steps) state.steps = {};
+    if (!state.steps[key]) state.steps[key] = {};
+    return state.steps[key];
+  }
+
+  function renderTrueFalse(item) {
+    var body = item.body || {};
+    var yes = body.answer === true || body.answer === "true" || body.answer === "True";
+    var memory = stepMemory(item);
+    var picked = memory.pick;
+    var buttons = ["True", "False"].map(function (word, index) {
+      var cls = "step-choice";
+      var value = index === 0;
+      if (picked != null && (value === (picked === true || picked === "true"))) cls += value === yes ? " is-right" : " is-wrong";
+      return "<button type=\"button\" class=\"" + cls + "\" data-tf=\"" + (value ? "1" : "0") + "\">" + E.esc(word === "True" ? (copy.trueWord || "True") : (copy.falseWord || "False")) + "</button>";
+    }).join("");
+    var feedback = memory.feedback ? "<p class=\"step-feedback\" role=\"status\">" + E.esc(memory.feedback) + "</p>" : "";
+    return "<h3>" + E.esc(body.prompt || item.title) + "</h3><div class=\"step-choices\">" + buttons + "</div>" + feedback;
+  }
+
+  function renderMatching(item) {
+    var pairs = (item.body && item.body.pairs) || [];
+    var memory = stepMemory(item);
+    if (!memory.matched) memory.matched = {};
+    var rights = pairs.map(function (pair) { return pair.right; });
+    var lefts = pairs.map(function (pair, index) {
+      var done = memory.matched[index] != null;
+      return "<button type=\"button\" class=\"step-choice" + (done ? " is-right" : "") + (memory.left === index ? " is-current" : "") + "\" data-left=\"" + index + "\">" + E.esc(pair.left) + "</button>";
+    }).join("");
+    var rightButtons = rights.map(function (right, index) {
+      return "<button type=\"button\" class=\"step-choice\" data-right=\"" + index + "\">" + E.esc(right) + "</button>";
+    }).join("");
+    var feedback = memory.feedback ? "<p class=\"step-feedback\" role=\"status\">" + E.esc(memory.feedback) + "</p>" : "";
+    return "<p>" + E.esc(copy.matchPrompt || "Match each pair.") + "</p><div class=\"step-match\"><div>" + lefts + "</div><div>" + rightButtons + "</div></div>" + feedback;
+  }
+
+  function renderOrdering(item) {
+    var memory = stepMemory(item);
+    var items = (item.body && item.body.items) || [];
+    if (!memory.order) {
+      memory.order = E.choiceOrder(items, E.hashSeed((item.title || "") + item.n));
+      if (memory.order.length > 1 && memory.order.every(function (value, index) { return value === index; })) {
+        var swap = memory.order[0];
+        memory.order[0] = memory.order[1];
+        memory.order[1] = swap;
+      }
+    }
+    var rows = memory.order.map(function (original, index) {
+      return "<li class=\"step-order-row\"><span>" + E.esc(items[original]) + "</span><span><button type=\"button\" class=\"button secondary\" data-up=\"" + index + "\">" + E.esc(copy.up || "Up") + "</button><button type=\"button\" class=\"button secondary\" data-down=\"" + index + "\">" + E.esc(copy.down || "Down") + "</button></span></li>";
+    }).join("");
+    return "<p>" + E.esc(copy.orderPrompt || "Put these in order.") + "</p><ol class=\"step-order\">" + rows + "</ol>";
+  }
+
+  function renderAudio(body) {
+    var transcript = body.transcript ? "<details class=\"step-transcript\"><summary>" + E.esc(copy.transcript || "Transcript") + "</summary><p>" + E.esc(body.transcript) + "</p></details>" : "";
+    var player = body.src
+      ? "<audio class=\"step-audio\" preload=\"none\" src=\"" + E.esc(body.src) + "\"></audio>"
+      : "<p>" + E.esc(body.note || "This audio is named in the course. A playable file is not on this page.") + "</p>";
+    var controls = body.src
+      ? "<p class=\"step-audio-tools\"><button type=\"button\" class=\"button\" id=\"step-audio-toggle\">" + E.esc(copy.audioPlay || "Play") + "</button>" +
+        "<input id=\"step-audio-scrub\" type=\"range\" min=\"0\" max=\"100\" value=\"0\" aria-label=\"" + E.esc(copy.scrub || "Position") + "\">" +
+        ["0.75", "1", "1.25", "1.5"].map(function (speed) {
+          return "<button type=\"button\" class=\"button secondary\" data-speed=\"" + speed + "\">" + speed + "×</button>";
+        }).join("") + "</p>"
+      : "";
+    return "<h3>" + E.esc(body.title || "") + "</h3>" + player + controls + transcript;
   }
 
   function showHome() {
@@ -610,6 +809,18 @@
         record.credentialLine = "Submit this printed certificate to Brother David Alvarez, Native American Ministries Director, to apply for Exhorter, Licensed, or Ordained ministerial credentials. This certificate records that the course is complete and is for that submission.";
       }
       if (sheet) sheet.innerHTML = E.certificateHtml(record);
+      var tools = screen && screen.querySelector(".cert-tools");
+      if (tools && !document.getElementById("cert-pastor")) {
+        var pastorBtn = document.createElement("button");
+        pastorBtn.type = "button";
+        pastorBtn.className = "button secondary";
+        pastorBtn.id = "cert-pastor";
+        pastorBtn.textContent = copy.sharePastor || "Share my journal with my pastor";
+        pastorBtn.addEventListener("click", function () {
+          shareJournal(E.journalEntries(items, state.answers));
+        });
+        tools.appendChild(pastorBtn);
+      }
       if (screen) screen.hidden = false;
       var learner = document.getElementById("step-learner");
       if (learner) learner.value = state.name || "";
@@ -636,56 +847,90 @@
       if (downloadCert && !downloadCert.dataset.bound) {
         downloadCert.dataset.bound = "1";
         downloadCert.addEventListener("click", function () {
+          var payload = { n: state.name || "", t: record.title || "", d: state.completedOn || "", id: record.number || "" };
+          var coded = utf8ToUrl(JSON.stringify(payload));
+          var verify = location.origin + "/verify/#c=" + coded;
           var lines = [
-            "Certificate of Completion",
-            record.completionLine,
-            state.name,
-            record.title + " " + record.code,
-            record.level,
-            record.dateLabel,
-            record.hasQuizzes === false ? "" : "Average quiz score " + record.average + "%",
-            record.number,
-            record.oneChanceLine,
-            record.credentialLine
-          ];
-          function save(image) {
-            var blob = new Blob([E.pdfBytes(lines, image)], { type: "application/pdf" });
-            var url = URL.createObjectURL(blob);
-            var link = document.createElement("a");
-            link.href = url;
-            link.download = course.id + "-completion.pdf";
-            document.body.appendChild(link);
-            link.click();
-            link.remove();
-            URL.revokeObjectURL(url);
-          }
-          var box = document.querySelector("#cert-sheet.cert-logos");
-          var imgs = box ? Array.prototype.slice.call(box.querySelectorAll("img")) : [];
-          if (!imgs.length || imgs.some(function (img) { return !img.complete || !img.naturalWidth; })) {
-            save(null);
-            return;
-          }
-          var gap = 28;
-          var height = 140;
-          var widths = imgs.map(function (img) { return Math.round(height * img.naturalWidth / img.naturalHeight); });
-          var total = widths.reduce(function (sum, width) { return sum + width; }, 0) + gap * Math.max(0, imgs.length - 1);
+            copy.certificateHeading || "Certificate of Completion",
+            record.completionLine || "",
+            state.name || "",
+            (record.title || "") + " " + (record.code || ""),
+            record.level || "",
+            record.dateLabel || "",
+            record.hasQuizzes === false ? "" : (copy.averageScore || "Average quiz score") + " " + record.average + "%",
+            record.number || "",
+            record.oneChanceLine || "",
+            record.credentialLine || ""
+          ].filter(function (line) { return String(line || "").trim(); });
           var canvas = document.createElement("canvas");
-          canvas.width = total;
-          canvas.height = height;
+          canvas.width = 1650;
+          canvas.height = 1275;
           var ctx = canvas.getContext("2d");
           ctx.fillStyle = "#ffffff";
-          ctx.fillRect(0, 0, total, height);
-          var x = 0;
-          imgs.forEach(function (img, index) {
-            ctx.drawImage(img, x, 0, widths[index], height);
-            x += widths[index] + gap;
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.strokeStyle = "#111111";
+          ctx.lineWidth = 16;
+          ctx.strokeRect(40, 40, canvas.width - 80, canvas.height - 80);
+          ctx.strokeStyle = "#d42a1b";
+          ctx.lineWidth = 4;
+          ctx.strokeRect(56, 56, canvas.width - 112, canvas.height - 112);
+          var box = document.querySelector("#cert-sheet.cert-logos");
+          var imgs = box ? Array.prototype.slice.call(box.querySelectorAll("img")) : [];
+          var lx = 180;
+          imgs.forEach(function (img) {
+            if (!img.complete || !img.naturalWidth) return;
+            var h = 90;
+            var w = Math.round(h * img.naturalWidth / img.naturalHeight);
+            ctx.drawImage(img, lx, 90, w, h);
+            lx += w + 36;
           });
-          var data = canvas.toDataURL("image/jpeg", 0.92);
-          var bin = atob(data.split(",")[1]);
+          ctx.fillStyle = "#111111";
+          ctx.textAlign = "center";
+          ctx.font = "44px 'Noto Sans', 'Noto Sans Arabic', 'Noto Naskh Arabic', 'Noto Sans Devanagari', 'Droid Sans Fallback', sans-serif";
+          var y = 260;
+          lines.forEach(function (line) {
+            ctx.fillText(String(line), canvas.width / 2, y);
+            y += 62;
+          });
+          if (typeof qrcode === "function" && coded) {
+            try {
+              var qr = qrcode(0, "M");
+              qr.addData(verify);
+              qr.make();
+              var count = qr.getModuleCount();
+              var cell = 6;
+              var ox = canvas.width / 2 - (count * cell) / 2;
+              var oy = canvas.height - 80 - count * cell;
+              var row;
+              var col;
+              for (row = 0; row < count; row += 1) {
+                for (col = 0; col < count; col += 1) {
+                  ctx.fillStyle = qr.isDark(row, col) ? "#111111" : "#ffffff";
+                  ctx.fillRect(ox + col * cell, oy + row * cell, cell, cell);
+                }
+              }
+            } catch (err) {}
+          }
+          var dataUrl = canvas.toDataURL("image/jpeg", 0.92);
+          var bin = atob(dataUrl.split(",")[1]);
           var bytes = new Uint8Array(bin.length);
-          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-          save({ bytes: bytes, width: total, height: height, single: box.classList.contains("is-single") });
+          var i;
+          for (i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
+          var blob = new Blob([E.pdfBytes([], { bytes: bytes, width: canvas.width, height: canvas.height, page: true })], { type: "application/pdf" });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = course.id + "-completion.pdf";
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          URL.revokeObjectURL(url);
         });
+      }
+      var certHeading = document.querySelector("#cert-sheet h2, #cert-sheet h1, #step-learner");
+      if (certHeading) {
+        certHeading.setAttribute("tabindex", "-1");
+        certHeading.focus();
       }
       return;
     }
@@ -696,6 +941,7 @@
     var line = waitingOnQuiz ? (copy.quizRetry || copy.quizWait) : (copy.stepsLeft || copy.quizWait);
     document.getElementById("step-pane").innerHTML = "<h2>" + E.esc(copy.courseWalked) + "</h2><p>" + E.esc(line) + "</p>";
     speak(line);
+    focusHeading();
   }
 
   function showCelebrate(item) {
@@ -708,6 +954,7 @@
     var message = lastInUnit ? copy.unitDone : copy.chapterDone;
     document.getElementById("step-pane").innerHTML = "<h2>" + E.esc(message) + "</h2>";
     speak(message);
+    focusHeading();
     var primary = document.getElementById("step-primary");
     primary.hidden = false;
     primary.disabled = false;
@@ -732,6 +979,23 @@
     if (!assessment || assessment.status !== "live") return true;
     if (assessment.kind === "assignment") return E.assignmentReady(readAnswer(item), reflectionMin(item));
     if (assessment.kind === "quiz") return !!(state.quizzes[assessment.id] && state.quizzes[assessment.id].passed);
+    return true;
+  }
+
+  function interactiveReady(item) {
+    var body = item.body || {};
+    var memory = state.steps && state.steps[String(item.n)];
+    if (body.kind === "true_false") return !!(memory && memory.ok);
+    if (body.kind === "matching") {
+      var pairs = body.pairs || [];
+      return pairs.every(function (_, index) { return memory && memory.matched && memory.matched[index]; });
+    }
+    if (body.kind === "ordering") {
+      var order = memory && memory.order;
+      if (!order) return false;
+      return order.every(function (value, index) { return value === index; });
+    }
+    if (body.kind === "audio") return !body.src || !!(memory && memory.played);
     return true;
   }
 
@@ -771,6 +1035,12 @@
   function showStep(index) {
     var item = items[index];
     if (!item) return;
+    if (E.isPlaceholder(item)) {
+      var skip = nextOpen(index, 1);
+      if (skip >= 0) showStep(skip);
+      else showFinish();
+      return;
+    }
     var set = E.doneSet(state.done);
     var inDeepWeek = deepChapter && item.chapterTitle === deepChapter;
     if (!inDeepWeek && !E.isOpen(set, index, items) && !set[index]) {
@@ -798,7 +1068,9 @@
         finished: !!(priorQuiz && priorQuiz.passed),
         scored: priorQuiz && priorQuiz.passed ? { percent: priorQuiz.best || 0, passed: true, correct: 0, total: 0 } : null,
         review: [],
-        correct: false
+        correct: false,
+        orders: {},
+        shuffleNonce: 0
       };
     }
     var chapterCount = item.chapterSize;
@@ -818,13 +1090,35 @@
     var quizMode = item.assessment && item.assessment.kind === "quiz" && item.assessment.status === "live";
     primary.hidden = false;
     primary.textContent = quizMode && quizPick.phase === "feedback" ? (copy.next || "Next") : (copy.complete || "Complete & continue");
-    primary.disabled = quizMode ? (quizPick.phase === "feedback" ? false : !canComplete(item)) : (item.assessment && item.assessment.kind === "assignment" ? !canComplete(item) : false);
+    if (quizMode) primary.disabled = quizPick.phase === "feedback" ? false : !canComplete(item);
+    else if (item.assessment && item.assessment.kind === "assignment") primary.disabled = !canComplete(item);
+    else if (item.body && (item.body.kind === "true_false" || item.body.kind === "matching" || item.body.kind === "ordering" || item.body.kind === "audio")) primary.disabled = !interactiveReady(item);
+    else primary.disabled = false;
     if (back) back.hidden = false;
     var extra = quizPick && quizPick.phase === "feedback" ? (quizPick.correct ? copy.right : copy.wrong) : "";
     guideFor(item, freshChapter, extra);
     paintOutline();
     var current = root.querySelector("[data-step=\"" + index + "\"]");
     if (current) current.setAttribute("aria-current", "step");
+    focusHeading();
+  }
+
+  function nextOpen(from, dir) {
+    var i = from + dir;
+    while (i >= 0 && i < items.length) {
+      if (!E.isPlaceholder(items[i])) return i;
+      i += dir;
+    }
+    return -1;
+  }
+
+  function focusHeading() {
+    var feedback = document.querySelector("#step-pane .step-feedback");
+    var heading = document.querySelector("#step-pane h2, #step-pane h3");
+    var target = feedback || heading;
+    if (!target) return;
+    target.setAttribute("tabindex", "-1");
+    target.focus();
   }
 
   function completeCurrent() {
@@ -843,13 +1137,13 @@
     }
     if (!canComplete(item)) return;
     if (!E.isPlaceholder(item) && state.done.indexOf(item.n) === -1) state.done.push(item.n);
-    var next = item.n + 1;
-    state.place = next < items.length ? next : item.n;
+    var next = nextOpen(item.n, 1);
+    state.place = next >= 0 ? next : item.n;
     save();
     var endOfChapter = item.activityIndex + 1 === item.chapterSize;
     paintProgress();
     paintOutline();
-    if (next >= items.length) {
+    if (next < 0) {
       showFinish();
       return;
     }
@@ -882,15 +1176,41 @@
     });
     var toggle = document.getElementById("step-outline-toggle");
     if (toggle) {
-      toggle.textContent = copy.outline;
       toggle.addEventListener("click", function () {
         var stage = document.getElementById("step-stage");
         var open = stage ? stage.classList.toggle("is-outline") : false;
         toggle.setAttribute("aria-expanded", open ? "true" : "false");
         var label = toggle.querySelector("span");
         if (label) label.textContent = open ? (copy.closeOutline || "Close outline") : (copy.outline || "Outline");
+        if (open) {
+          var closeBtn = document.getElementById("step-outline-close");
+          if (closeBtn) closeBtn.focus();
+        }
       });
     }
+    document.addEventListener("keydown", function (event) {
+      if (event.key !== "Escape") return;
+      var stage = document.getElementById("step-stage");
+      if (stage && stage.classList.contains("is-outline")) {
+        closeOutline();
+        if (toggle) {
+          toggle.setAttribute("aria-expanded", "false");
+          var label = toggle.querySelector("span");
+          if (label) label.textContent = copy.outline || "Outline";
+          toggle.focus();
+        }
+        return;
+      }
+      var journal = document.getElementById("journal-screen");
+      if (journal && !journal.hidden) {
+        journal.hidden = true;
+        var journalButton = document.getElementById("step-journal");
+        if (journalButton) journalButton.focus();
+        return;
+      }
+      var cert = document.getElementById("cert-screen");
+      if (cert && !cert.hidden) showHome();
+    });
     function openPlayer(event) {
       if (event) event.preventDefault();
       var current = E.currentLiveIndex(E.doneSet(state.done), items);
@@ -912,8 +1232,8 @@
     document.getElementById("step-primary").addEventListener("click", function () {
       if (mode === "preview") return;
       if (mode === "celebrate") {
-        var next = openIndex + 1;
-        if (next < items.length) showStep(next);
+        var next = nextOpen(openIndex, 1);
+        if (next >= 0) showStep(next);
         else showFinish();
         return;
       }
@@ -930,7 +1250,8 @@
     if (back) {
       back.textContent = copy.back;
       back.addEventListener("click", function () {
-        if (openIndex > 0) showStep(openIndex - 1);
+        var previous = nextOpen(openIndex, -1);
+        if (previous >= 0) showStep(previous);
         else showHome();
       });
     }
@@ -939,10 +1260,12 @@
   function start(data, guidePack) {
     course = data;
     items = E.flatten(course);
+    consumeSync();
     var params = new URLSearchParams(location.search);
     if (PLAYER_LANGS.indexOf(playerLang) === -1) playerLang = "en";
     var pack = (guidePack && (guidePack[playerLang] || guidePack.en)) || {};
     copy = Object.assign({}, EN, guidePack && guidePack.en, pack);
+    paintChrome();
     state = E.courseState(E.readStore(), course.id);
     try { localStorage.setItem(cacheKey, JSON.stringify(course)); } catch (err) {}
     bind();
@@ -971,7 +1294,54 @@
       navigator.serviceWorker.register(sw).catch(function () {});
     }
     ensureJournal();
-    if (window.ptcInstallCourseTools) window.ptcInstallCourseTools({ title: course.title });
+    if (window.ptcInstallCourseTools) window.ptcInstallCourseTools({ title: course.title, copy: copy });
+    cacheCourse();
+  }
+
+  function utf8ToUrl(text) {
+    return btoa(unescape(encodeURIComponent(String(text || "")))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function consumeSync() {
+    if (window.ptcSyncDone) return;
+    var match = (location.hash || "").match(/sync=([^&]+)/);
+    if (!match) return;
+    window.ptcSyncDone = true;
+    try {
+      var incoming = E.importCode(decodeURIComponent(match[1]));
+      E.writeStore(E.mergeStore(E.readStore(), incoming));
+    } catch (err) {}
+    if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+  }
+
+  function paintChrome() {
+    var exit = document.getElementById("step-exit");
+    if (exit) exit.textContent = copy.exit || "Exit";
+    var certExit = document.getElementById("cert-exit");
+    if (certExit) certExit.textContent = copy.exit || "Exit";
+    var close = document.getElementById("step-outline-close");
+    if (close) close.textContent = copy.closeOutline || "Close outline";
+    var back = document.getElementById("step-back");
+    if (back) back.textContent = copy.back || "Back";
+    var print = document.getElementById("step-print-cert");
+    if (print) print.textContent = copy.printAnswer || "Print";
+    var download = document.getElementById("step-download-cert");
+    if (download) download.textContent = copy.downloadPdf || "Download PDF";
+    var nameLabel = document.querySelector("label[for='step-learner']");
+    if (nameLabel) nameLabel.textContent = copy.yourName || "Your name";
+    var toggle = document.getElementById("step-outline-toggle");
+    if (toggle) {
+      var span = toggle.querySelector("span");
+      if (span) span.textContent = copy.outline || "Outline";
+    }
+  }
+
+  function cacheCourse() {
+    if (!("serviceWorker" in navigator)) return;
+    var urls = [location.pathname + location.search, mount.getAttribute("data-src") || "", mount.getAttribute("data-guide") || ""].filter(Boolean);
+    navigator.serviceWorker.ready.then(function (reg) {
+      if (reg.active) reg.active.postMessage({ type: "cache-urls", urls: urls });
+    }).catch(function () {});
   }
 
   function ensureJournal() {
@@ -985,7 +1355,17 @@
     button.className = "button secondary";
     button.textContent = copy.journal || "My journal";
     button.addEventListener("click", showJournal);
+    var offline = document.createElement("button");
+    offline.type = "button";
+    offline.className = "button secondary";
+    offline.id = "step-offline";
+    offline.textContent = copy.saveOffline || "Save course offline";
+    offline.addEventListener("click", function () {
+      cacheCourse();
+      offline.textContent = copy.savedOffline || "Saved for offline";
+    });
     row.appendChild(button);
+    row.appendChild(offline);
     footer.appendChild(row);
   }
 
@@ -1005,9 +1385,15 @@
     screen.innerHTML =
       "<p class=\"cert-tools\"><button type=\"button\" id=\"journal-exit\">" + E.esc(copy.back || "Back") + "</button>" +
       "<button type=\"button\" class=\"button\" id=\"journal-print\">" + E.esc(copy.printAnswer || "Print") + "</button>" +
-      "<button type=\"button\" class=\"button secondary\" id=\"journal-download\">" + E.esc(copy.downloadAnswer || "Download") + "</button></p>" +
+      "<button type=\"button\" class=\"button secondary\" id=\"journal-download\">" + E.esc(copy.downloadAnswer || "Download") + "</button>" +
+      "<button type=\"button\" class=\"button secondary\" id=\"journal-pastor\">" + E.esc(copy.sharePastor || "Share my journal with my pastor") + "</button></p>" +
       "<div class=\"journal-sheet\"><h2>" + E.esc(copy.journal || "My journal") + "</h2><p>" + E.esc(course.title || "") + "</p>" + body + "</div>";
     screen.hidden = false;
+    var journalHeading = screen.querySelector("h2");
+    if (journalHeading) {
+      journalHeading.setAttribute("tabindex", "-1");
+      journalHeading.focus();
+    }
     document.getElementById("journal-exit").addEventListener("click", function () { screen.hidden = true; });
     document.getElementById("journal-print").addEventListener("click", function () {
       document.body.classList.add("step-printing-journal");
@@ -1028,6 +1414,37 @@
       link.click();
       link.remove();
       URL.revokeObjectURL(url);
+    });
+    var pastor = document.getElementById("journal-pastor");
+    if (pastor) pastor.addEventListener("click", function () { shareJournal(rows); });
+  }
+
+  function journalText(rows) {
+    var lines = [course.title || "", new Date().toISOString().slice(0, 10), ""];
+    (rows || []).forEach(function (row) {
+      lines.push(row.chapter || row.title || "", row.prompt || "", row.text || "", "");
+    });
+    return lines.join("\n");
+  }
+
+  function shareJournal(rows) {
+    var text = journalText(rows);
+    var encoded = encodeURIComponent(text);
+    if (navigator.share) {
+      navigator.share({ title: course.title || "", text: text }).catch(function () {});
+      return;
+    }
+    var box = document.getElementById("journal-screen");
+    if (!box || document.getElementById("journal-share-row")) return;
+    var row = document.createElement("p");
+    row.id = "journal-share-row";
+    row.className = "step-share-row";
+    row.innerHTML = "<a class=\"button\" href=\"https://wa.me/?text=" + encoded + "\">" + E.esc(copy.whatsapp || "WhatsApp") + "</a>" +
+      "<a class=\"button secondary\" href=\"https://www.facebook.com/dialog/send?link=" + encodeURIComponent(location.href) + "\">" + E.esc(copy.messenger || "Messenger") + "</a>" +
+      "<button type=\"button\" class=\"button secondary\" id=\"journal-copy\">" + E.esc(copy.copyLink || "Copy text") + "</button>";
+    box.insertBefore(row, box.querySelector(".journal-sheet"));
+    document.getElementById("journal-copy").addEventListener("click", function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(text);
     });
   }
 

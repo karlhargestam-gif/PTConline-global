@@ -881,3 +881,54 @@ html[data-ms-region="US"] .step-side {
     margin: 12mm;
   }
 }
+
+.step-tf,
+.step-audio-tools,
+.step-order-row span:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.step-match {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.step-tf button,
+.step-match button,
+.step-order-row button,
+.step-audio-tools button,
+.step-audio-tools input {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.step-order {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-order-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 8px;
+}
+
+.step-audio-tools input {
+  flex: 1 1 8rem;
+}
+
+#step-pane h2:focus,
+#step-pane h3:focus,
+#step-pane .step-feedback:focus,
+#journal-screen h2:focus,
+#cert-sheet h2:focus {
+  outline: 3px solid #1D1D1F;
+  outline-offset: 3px;
+}

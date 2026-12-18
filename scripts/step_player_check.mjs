@@ -57,6 +57,26 @@ const pdfBytes = engine.pdfBytes(["Certificate of Completion", course.credential
 const pdf = typeof pdfBytes === "string" ? pdfBytes : new TextDecoder("latin1").decode(pdfBytes);
 check("pdf starts with the pdf header", pdf.startsWith("%PDF-1.4"));
 check("pdf names the credential line", pdf.includes("Pentecostal Church of God leadership"));
+const tfOrder = engine.choiceOrder(["False", "True"], 7);
+check("true and false stay in natural order", tfOrder.join() === "1,0");
+const shuffleA = engine.choiceOrder(["a", "b", "c", "d"], 1);
+const shuffleB = engine.choiceOrder(["a", "b", "c", "d"], 99);
+check("quiz choices leave index order", shuffleA.join() !== "0,1,2,3" || shuffleB.join() !== "0,1,2,3");
+check("shuffled choices keep every index", shuffleA.slice().sort().join() === "0,1,2,3");
+const merged = engine.mergeStore(
+  { courses: { c: { done: [0], answers: { "1": "short note" }, quizzes: { q: { best: 40, passed: false, attempts: 1 } } } } },
+  { courses: { c: { done: [1], answers: { "1": "a longer reflection from this device" }, quizzes: { q: { best: 90, passed: true, attempts: 1 } } } } }
+);
+check("restore unions completed steps", merged.courses.c.done.indexOf(0) >= 0 && merged.courses.c.done.indexOf(1) >= 0);
+check("restore keeps the longer reflection", merged.courses.c.answers["1"] === "a longer reflection from this device");
+check("restore keeps the higher quiz score", merged.courses.c.quizzes.q.best === 90 && merged.courses.c.quizzes.q.passed === true);
+const kept = engine.mergeStore(
+  { courses: { c: { answers: { "1": "the longer newer note" } } } },
+  { courses: { c: { answers: { "1": "old" } } } }
+);
+check("restore does not replace a longer reflection with a shorter one", kept.courses.c.answers["1"] === "the longer newer note");
+check("empty incoming reflection stays put", engine.longerText("kept on this device", "") === "kept on this device");
+check("equal length keeps the newer reflection", engine.longerText("same", "same") === "same");
 
 if (problems.length) {
   console.error(problems.join("\n"));

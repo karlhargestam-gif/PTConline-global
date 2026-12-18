@@ -644,6 +644,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 </div>
 <script src="/assets/js/course-start.js"></script>
 <script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/qrcode.js"></script>
 <script src="/assets/js/step-engine.js"></script>
 <script src="/assets/js/step-player.js"></script>
 """

@@ -62,19 +62,65 @@
 
   function exportCode(store) {
     if (window.StepEngine) return window.StepEngine.exportCode(store);
-    return "PTC1." + utf8ToB64(JSON.stringify({ v: 1, courses: (store && store.courses) || {} })).replace(/=+$/, "");
+    return "PTC1." + utf8ToB64(JSON.stringify({ v: 1, courses: (store && store.courses) || {} })).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
   }
 
   function importCode(code) {
     if (window.StepEngine) return window.StepEngine.importCode(code);
     var raw = String(code || "").trim();
     if (raw.indexOf("PTC1.") === 0) raw = raw.slice(5);
-    raw = raw.replace(/\s+/g, "");
+    raw = raw.replace(/\s+/g, "").replace(/-/g, "+").replace(/_/g, "/");
     if (!raw) throw new Error("empty");
     while (raw.length % 4) raw += "=";
     var data = JSON.parse(b64ToUtf8(raw));
     if (!data || typeof data !== "object" || !data.courses) throw new Error("bad");
     return data;
+  }
+
+  function longerText(previous, next) {
+    var left = String(previous || "");
+    var right = String(next || "");
+    if (!right.trim()) return left;
+    if (!left.trim()) return right;
+    if (right.trim().length > left.trim().length) return right;
+    if (left.trim().length > right.trim().length) return left;
+    return right;
+  }
+
+  function fallbackMerge(current, incoming) {
+    var store = current && current.courses ? current : { courses: {} };
+    var courses = (incoming && incoming.courses) || {};
+    Object.keys(courses).forEach(function (id) {
+      var next = courses[id] || {};
+      var prev = store.courses[id] || {};
+      var done = {};
+      (prev.done || []).concat(next.done || []).forEach(function (n) {
+        if (typeof n === "number") done[n] = true;
+      });
+      var answers = {};
+      Object.keys(prev.answers || {}).concat(Object.keys(next.answers || {})).forEach(function (key) {
+        answers[key] = longerText(prev.answers && prev.answers[key], next.answers && next.answers[key]);
+      });
+      var quizzes = {};
+      Object.keys(prev.quizzes || {}).concat(Object.keys(next.quizzes || {})).forEach(function (key) {
+        var a = (prev.quizzes && prev.quizzes[key]) || {};
+        var b = (next.quizzes && next.quizzes[key]) || {};
+        var best = Math.max(Number(a.best) || 0, Number(b.best) || 0);
+        quizzes[key] = { best: best, passed: !!(a.passed || b.passed), attempts: (Number(a.attempts) || 0) + (Number(b.attempts) || 0) };
+      });
+      store.courses[id] = {
+        done: Object.keys(done).map(function (n) { return Number(n); }),
+        answers: answers,
+        quizzes: quizzes,
+        place: Math.max(Number(prev.place) || 0, Number(next.place) || 0),
+        name: next.name || prev.name || "",
+        title: next.title || prev.title || "",
+        href: next.href || prev.href || "",
+        complete: !!(prev.complete || next.complete),
+        steps: Object.assign({}, prev.steps || {}, next.steps || {})
+      };
+    });
+    return store;
   }
 
   function startLink() {
@@ -89,8 +135,15 @@
     return "https://www.facebook.com/dialog/send?link=" + link + "&redirect_uri=" + encodeURIComponent(location.origin + "/");
   }
 
-  function installCourseTools() {
-    if (document.querySelector("[data-step-share]")) return;
+  function installCourseTools(options) {
+    var labels = (options && options.copy) || {};
+    var existing = document.querySelector("[data-step-share]");
+    if (existing && labels.shareCourse) {
+      var shareLabel = existing.querySelector(".step-share-label");
+      if (shareLabel) shareLabel.textContent = labels.shareCourse;
+      return;
+    }
+    if (existing) return;
     var host = document.querySelector(".masthead") || document.querySelector(".course-landing") || document.querySelector("main");
     if (!host) return;
     var shareUrl = startLink();
@@ -98,7 +151,7 @@
     box.className = "step-share";
     box.setAttribute("data-step-share", "");
     box.innerHTML =
-      "<p class=\"step-share-label\">Share this course</p>" +
+      "<p class=\"step-share-label\">" + (labels.shareCourse || "Share this course") + "</p>" +
       "<p class=\"step-share-row\">" +
       "<a class=\"button\" data-share=\"messenger\" href=\"" + messengerHref(shareUrl) + "\">Messenger</a>" +
       "<a class=\"button secondary\" data-share=\"whatsapp\" href=\"https://wa.me/?text=" + encodeURIComponent(shareUrl) + "\">WhatsApp</a>" +
@@ -106,18 +159,20 @@
       "</p>" +
       "<p class=\"step-share-note\" data-share-note hidden role=\"status\"></p>" +
       "<p class=\"step-port-row\">" +
-      "<button type=\"button\" class=\"button secondary\" data-port=\"open\">My courses</button>" +
+      "<button type=\"button\" class=\"button secondary\" data-port=\"open\">" + (labels.myCourses || "My courses") + "</button>" +
       "</p>" +
       "<div class=\"step-port\" data-course-port hidden>" +
       "<h2>My courses</h2>" +
       "<ul data-course-list></ul>" +
-      "<h2>Save progress</h2>" +
-      "<p>Copy this code and keep it. Paste it on another device to restore the courses on this device.</p>" +
-      "<label class=\"step-label\" for=\"ptc-progress-code\">Progress code</label>" +
-      "<textarea id=\"ptc-progress-code\" rows=\"4\" spellcheck=\"false\" placeholder=\"Paste a progress code\"></textarea>" +
+      "<h2>" + (labels.saveProgress || "Save progress") + "</h2>" +
+      "<p>" + (labels.progressHelp || "Copy this code and keep it. Paste it on another device to restore the courses on this device.") + "</p>" +
+      "<label class=\"step-label\" for=\"ptc-progress-code\">" + (labels.progressCode || "Progress code") + "</label>" +
+      "<textarea id=\"ptc-progress-code\" rows=\"4\" spellcheck=\"false\" placeholder=\"" + (labels.pasteCode || "Paste a progress code") + "\"></textarea>" +
+      "<canvas id=\"ptc-sync-qr\" width=\"168\" height=\"168\" hidden></canvas>" +
+      "<p id=\"ptc-sync-link\" class=\"step-note\"></p>" +
       "<p class=\"step-port-row\">" +
-      "<button type=\"button\" class=\"button\" data-port=\"copy\">Copy code</button>" +
-      "<button type=\"button\" class=\"button secondary\" data-port=\"restore\">Restore progress</button>" +
+      "<button type=\"button\" class=\"button\" data-port=\"copy\">" + (labels.copyCode || "Copy code") + "</button>" +
+      "<button type=\"button\" class=\"button secondary\" data-port=\"restore\">" + (labels.restoreProgress || "Restore progress") + "</button>" +
       "</p>" +
       "<p data-port-status role=\"status\"></p>" +
       "</div>";
@@ -165,12 +220,45 @@
     box.querySelector("[data-port=\"open\"]").addEventListener("click", function () {
       panel.hidden = !panel.hidden;
       if (!panel.hidden) {
-        field.value = exportCode(readStore());
+        var code = exportCode(readStore());
+        field.value = code;
         paintList();
+        drawSync(code);
       }
     });
+    function drawSync(code) {
+      var canvas = document.getElementById("ptc-sync-qr");
+      var note = document.getElementById("ptc-sync-link");
+      var href = location.origin + location.pathname + location.search + "#sync=" + encodeURIComponent(code);
+      if (note) note.textContent = href;
+      if (!canvas || typeof qrcode !== "function") return;
+      try {
+        var qr = qrcode(0, "M");
+        qr.addData(href);
+        qr.make();
+        var count = qr.getModuleCount();
+        var cell = Math.floor(168 / count);
+        canvas.hidden = false;
+        canvas.width = count * cell;
+        canvas.height = count * cell;
+        var ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "#111";
+        var r;
+        var c;
+        for (r = 0; r < count; r += 1) {
+          for (c = 0; c < count; c += 1) {
+            if (qr.isDark(r, c)) ctx.fillRect(c * cell, r * cell, cell, cell);
+          }
+        }
+      } catch (err) {
+        canvas.hidden = true;
+      }
+    }
     box.querySelector("[data-port=\"copy\"]").addEventListener("click", function () {
       field.value = exportCode(readStore());
+      drawSync(field.value);
       var done = function () {
         status.textContent = "The code is copied. Keep it. It restores the courses on this device.";
       };
@@ -180,7 +268,7 @@
     box.querySelector("[data-port=\"restore\"]").addEventListener("click", function () {
       try {
         var incoming = importCode(field.value);
-        var merged = window.StepEngine ? window.StepEngine.mergeStore(readStore(), incoming) : incoming;
+        var merged = window.StepEngine ? window.StepEngine.mergeStore(readStore(), incoming) : fallbackMerge(readStore(), incoming);
         localStorage.setItem("ptc-step-player-v1", JSON.stringify(merged));
         status.textContent = "Progress restored on this device.";
         window.setTimeout(function () { location.reload(); }, 400);

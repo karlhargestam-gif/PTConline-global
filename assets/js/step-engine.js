@@ -72,7 +72,66 @@
       return !(body.href || body.src);
     }
     if (kind === "link") return !(body.source || body.href);
+    if (kind === "audio") return !(body.src || body.title);
+    if (kind === "true_false") return body.answer == null;
+    if (kind === "matching") return !(body.pairs && body.pairs.length);
+    if (kind === "ordering") return !(body.items && body.items.length);
     return false;
+  }
+
+  function isTrueFalsePair(choices) {
+    if (!choices || choices.length !== 2) return false;
+    var a = String(choices[0] || "").trim().toLowerCase();
+    var b = String(choices[1] || "").trim().toLowerCase();
+    return (a === "true" || a === "false") && (b === "true" || b === "false") && a !== b;
+  }
+
+  function mixSeed(seed) {
+    var s = seed >>> 0;
+    return function () {
+      s = (s + 0x6D2B79F5) >>> 0;
+      var t = Math.imul(s ^ (s >>> 15), s | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function hashSeed(text) {
+    var h = 2166136261;
+    var s = String(text || "");
+    var i;
+    for (i = 0; i < s.length; i += 1) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  function choiceOrder(choices, seed) {
+    var n = (choices || []).length;
+    var order = [];
+    var i;
+    var j;
+    var tmp;
+    for (i = 0; i < n; i += 1) order.push(i);
+    if (isTrueFalsePair(choices)) {
+      var yes = 0;
+      var no = 1;
+      choices.forEach(function (choice, index) {
+        var word = String(choice || "").trim().toLowerCase();
+        if (word === "true") yes = index;
+        if (word === "false") no = index;
+      });
+      return [yes, no];
+    }
+    var rand = mixSeed(typeof seed === "number" ? seed : hashSeed(seed));
+    for (i = n - 1; i > 0; i -= 1) {
+      j = Math.floor(rand() * (i + 1));
+      tmp = order[i];
+      order[i] = order[j];
+      order[j] = tmp;
+    }
+    return order;
   }
 
   function isOpen(set, n, items) {
@@ -243,13 +302,13 @@
 
   function exportCode(store) {
     var payload = { v: 1, courses: (store && store.courses) || {} };
-    return "PTC1." + utf8ToB64(JSON.stringify(payload)).replace(/=+$/, "");
+    return "PTC1." + utf8ToB64(JSON.stringify(payload)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
   }
 
   function importCode(code) {
     var raw = String(code || "").trim();
     if (raw.indexOf("PTC1.") === 0) raw = raw.slice(5);
-    raw = raw.replace(/\s+/g, "");
+    raw = raw.replace(/\s+/g, "").replace(/-/g, "+").replace(/_/g, "/");
     if (!raw) throw new Error("empty");
     while (raw.length % 4) raw += "=";
     var data = JSON.parse(b64ToUtf8(raw));
@@ -275,6 +334,26 @@
     return out;
   }
 
+  function longerText(previous, next) {
+    var left = String(previous || "");
+    var right = String(next || "");
+    if (!right.trim()) return left;
+    if (!left.trim()) return right;
+    if (right.trim().length > left.trim().length) return right;
+    if (left.trim().length > right.trim().length) return left;
+    return right;
+  }
+
+  function mergeAnswers(previous, next) {
+    var out = {};
+    var seen = {};
+    Object.keys(previous || {}).concat(Object.keys(next || {})).forEach(function (key) { seen[key] = true; });
+    Object.keys(seen).forEach(function (key) {
+      out[key] = longerText(previous && previous[key], next && next[key]);
+    });
+    return out;
+  }
+
   function mergeStore(current, incoming) {
     var store = current && typeof current === "object" ? current : { courses: {} };
     if (!store.courses) store.courses = {};
@@ -288,7 +367,7 @@
       });
       store.courses[id] = {
         done: Object.keys(done).map(function (n) { return Number(n); }),
-        answers: Object.assign({}, prev.answers || {}, next.answers || {}),
+        answers: mergeAnswers(prev.answers, next.answers),
         quizzes: mergeQuizzes(prev.quizzes, next.quizzes),
         place: Math.max(Number(prev.place) || 0, Number(next.place) || 0),
         name: next.name || prev.name || "",
@@ -299,7 +378,8 @@
         certificateNumber: prev.certificateNumber || next.certificateNumber || "",
         title: next.title || prev.title || "",
         href: next.href || prev.href || "",
-        complete: !!(prev.complete || next.complete)
+        complete: !!(prev.complete || next.complete),
+        steps: Object.assign({}, prev.steps || {}, next.steps || {})
       };
     });
     return store;
@@ -423,7 +503,8 @@
       certificateNumber: row.certificateNumber || "",
       title: row.title || "",
       href: row.href || "",
-      complete: !!row.complete
+      complete: !!row.complete,
+      steps: row.steps && typeof row.steps === "object" ? row.steps : {}
     };
   }
 
@@ -513,29 +594,37 @@
     }
     var commands = [];
     if (image && image.bytes && image.width && image.height) {
-      var maxW = image.single ? 792 * 0.36 : 792 * 0.86;
+      var maxW = image.page ? 792 * 0.92 : (image.single ? 792 * 0.36 : 792 * 0.86);
       var scale = maxW / image.width;
       var drawW = image.width * scale;
       var drawH = image.height * scale;
-      if (drawH > 78) {
+      if (!image.page && drawH > 78) {
         scale = 78 / image.height;
         drawW = image.width * scale;
         drawH = image.height * scale;
       }
+      if (image.page && drawH > 560) {
+        scale = 560 / image.height;
+        drawW = image.width * scale;
+        drawH = image.height * scale;
+      }
       var x = (792 - drawW) / 2;
+      var y = image.page ? (612 - drawH) / 2 : 500;
       commands.push(
         "q",
-        drawW.toFixed(2) + " 0 0 " + drawH.toFixed(2) + " " + x.toFixed(2) + " 500 cm",
+        drawW.toFixed(2) + " 0 0 " + drawH.toFixed(2) + " " + x.toFixed(2) + " " + y.toFixed(2) + " cm",
         "/Im1 Do",
         "Q"
       );
     }
-    commands.push("BT", "/F1 16 Tf", "64 470 Td");
-    (lines || []).forEach(function (line, index) {
-      if (index) commands.push("0 -20 Td");
-      commands.push("(" + pdfEscape(line) + ") Tj");
-    });
-    commands.push("ET");
+    if (!image || !image.page) {
+      commands.push("BT", "/F1 16 Tf", "64 470 Td");
+      (lines || []).forEach(function (line, index) {
+        if (index) commands.push("0 -20 Td");
+        commands.push("(" + pdfEscape(line) + ") Tj");
+      });
+      commands.push("ET");
+    }
     var stream = encoder.encode(commands.join("\n"));
     var objects = [];
     function add(body) { objects.push(body); return objects.length; }
@@ -615,6 +704,10 @@
     esc: esc,
     MENU_CODES: MENU_CODES,
     isPlaceholder: isPlaceholder,
+    choiceOrder: choiceOrder,
+    hashSeed: hashSeed,
+    isTrueFalsePair: isTrueFalsePair,
+    longerText: longerText,
     currentLiveIndex: currentLiveIndex,
     progressPair: progressPair,
     chapterProgress: chapterProgress,
