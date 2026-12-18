@@ -175,6 +175,38 @@
           "textbook": false
         }
       ]
+    },
+    {
+      "id": "forerunner",
+      "name": "Forerunner",
+      "mark": "Going First",
+      "summary": "Twelve weeks into ministry: spiritual formation, basic doctrine, Pentecostal uniqueness, and reviews of Radical by David Platt.",
+      "courses": [
+        {
+          "id": "forerunner-weeks-1-5",
+          "title": "Forerunner: Weeks 1-5",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "forerunner-weeks-6-9",
+          "title": "Forerunner: Weeks 6-9",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "forerunner-weeks-10-12",
+          "title": "Forerunner: Weeks 10-12",
+          "status": "open",
+          "textbook": true
+        },
+        {
+          "id": "forerunner-book-reviews",
+          "title": "Forerunner: Book Reviews",
+          "status": "open",
+          "textbook": true
+        }
+      ]
     }
   ],
   "strings": {

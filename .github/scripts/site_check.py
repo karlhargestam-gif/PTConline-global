@@ -1146,6 +1146,15 @@ def catalog_problems(root):
         "Missionary Development Path",
         "MDP101",
         "PCG Global Missions",
+        "Forerunner",
+        "Forerunner: Weeks 1-5",
+        "Forerunner: Weeks 6-9",
+        "Forerunner: Weeks 10-12",
+        "Forerunner: Book Reviews",
+        "FXP-26b-INT1",
+        "FXP-26b-INT2",
+        "FXP-26b-INT3",
+        "FXP-26b-INT4",
     }
     english_body = (
         "Mission One Eleven courses are open to watch and study.",

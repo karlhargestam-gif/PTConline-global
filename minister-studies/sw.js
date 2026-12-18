@@ -1,4 +1,4 @@
-var CACHE = "ptc-ms-steps-v3";
+var CACHE = "ptc-ms-steps-v4";
 var PRECACHE = [
   "/assets/js/cert-marks.js",
   "/assets/js/step-engine.js",
@@ -6,6 +6,10 @@ var PRECACHE = [
   "/assets/css/step-player.css",
   "/assets/data/step-courses/nearer-to-god.json",
   "/assets/data/step-courses/missionary-development-path.json",
+  "/assets/data/step-courses/forerunner-weeks-1-5.json",
+  "/assets/data/step-courses/forerunner-weeks-6-9.json",
+  "/assets/data/step-courses/forerunner-weeks-10-12.json",
+  "/assets/data/step-courses/forerunner-book-reviews.json",
   "/assets/data/step-guide.json"
 ];
 

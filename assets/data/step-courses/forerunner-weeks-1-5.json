@@ -1,0 +1,1481 @@
+{
+  "id": "forerunner-weeks-1-5",
+  "code": "FXP-26b-INT1",
+  "title": "Forerunner: Weeks 1-5",
+  "level": "Forerunner",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Radical: Taking Back Your Faith from the American Dream",
+  "units": [
+    {
+      "title": "Forerunner: Weeks 1-5",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Forerunner: Weeks 1-5",
+              "body": {
+                "kind": "article",
+                "title": "Forerunner: Weeks 1-5",
+                "paragraphs": [
+                  "Weeks 1-5 address spiritual formation. You will make a spiritual growth plan, take strengths and gifts assessments, and study calling and who God has created you to be. The textbook for this course is Radical: Taking Back Your Faith from the American Dream by David Platt. https://www.amazon.com/Radical-Taking-Faith-American-Dream/dp/1601422210"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Welcome to the Forerunner Experience",
+              "body": {
+                "kind": "video",
+                "youtube": "NV8Etkmg2bw",
+                "videoTitle": "Welcome to the Forerunner Experience"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What You Will Be Learning",
+              "body": {
+                "kind": "article",
+                "title": "What You Will Be Learning",
+                "paragraphs": [
+                  "These weeks cover biblical studies, spiritual formation, and practical leadership. Later weeks add theology and doctrine, then Pentecostal uniqueness. A final project and a final exam come at the end. An optional journal may be prepared for Messenger College. Exhorter credentials are a separate application."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Group Conversation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-welcome-talk-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Each week, write 200 to 250 words and reply to two classmates in 100 to 150 words altogether. The class forum is not on this page, so use the journal for that writing.",
+                "minChars": 200
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Ready to Run",
+              "body": {
+                "kind": "article",
+                "title": "Ready to Run",
+                "paragraphs": [
+                  "A new week opens as you finish the one before it. You can also find the community with @wearePCG and #ForerunnerPCG."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 1 - Beginnings",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 1 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 1 Objectives",
+                "paragraphs": [
+                  "To get you acquainted with the platform, to begin a relationship with your mentor and your group, and to take the first steps of a spiritual growth plan."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 1 Conversation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w1-post-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 200 to 250 words for this week's conversation, then reply to two classmates in 100 to 150 words altogether. The class forum is not on this page, so write the post here.",
+                "minChars": 1000
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Planning for Growth",
+              "body": {
+                "kind": "article",
+                "title": "Planning for Growth",
+                "paragraphs": [
+                  "Be prepared to discuss your growth plan with your mentor. Take the spiritual growth assessment on pages 3-6, then use the growth-plan guide."
+                ],
+                "source": "http://blog.lifeway.com/growingdisciples/files/2013/08/Spiritual_Growth_Assessment.pdf"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Spiritual Growth Plan",
+              "body": {
+                "kind": "article",
+                "title": "Spiritual Growth Plan",
+                "paragraphs": [
+                  "Use this guide after the assessment."
+                ],
+                "source": "https://docs.wixstatic.com/ugd/18e4e6_101f8ecec0ff499b9c4324a9cae0ed7f.pdf"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Identity in Christ",
+              "body": {
+                "kind": "article",
+                "title": "Identity in Christ",
+                "paragraphs": [
+                  "Spiritual formation begins with two questions: Who am I, and whose am I?"
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Intro to Spiritual Formation",
+              "body": {
+                "kind": "article",
+                "title": "Intro to Spiritual Formation",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "My Spiritual Journey",
+              "body": {
+                "kind": "video",
+                "youtube": "iZICXoVfzBI",
+                "videoTitle": "My Spiritual Journey"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Five Stages of Growth",
+              "body": {
+                "kind": "article",
+                "title": "Five Stages of Growth",
+                "paragraphs": [
+                  "Five Stages of Growth is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "I Am All He Says I Am",
+              "body": {
+                "kind": "video",
+                "youtube": "ra8xwPVNLEw",
+                "videoTitle": "I Am All He Says I Am"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "I Am All He Says I Am, notes",
+              "body": {
+                "kind": "article",
+                "title": "I Am All He Says I Am, notes",
+                "paragraphs": [
+                  "I Am All He Says I Am, notes is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Personality Assessment",
+              "body": {
+                "kind": "article",
+                "title": "Personality Assessment",
+                "paragraphs": [
+                  "Take the Enneagram assessment. The lesson also names the Enneagram Institute and CliftonStrengths. You are not confined to a box by the result."
+                ],
+                "source": "https://www.yourenneagramcoach.com/p/yecassessment"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "How to Hear God's Voice",
+              "body": {
+                "kind": "article",
+                "title": "How to Hear God's Voice",
+                "paragraphs": [
+                  "How to Hear God's Voice is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: Torah, Beginnings",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: Torah, Beginnings",
+                "paragraphs": [
+                  "Pay careful attention to Genesis. The first book of the Torah is the reading for this week."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Genesis 1-11",
+              "body": {
+                "kind": "video",
+                "youtube": "KOUV7mWDI34",
+                "videoTitle": "Genesis 1-11"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Genesis 12-50",
+              "body": {
+                "kind": "video",
+                "youtube": "VpbWbyx1008",
+                "videoTitle": "Genesis 12-50"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Enneagram Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w1-ennea-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In 3 or 4 sentences, what did you learn about yourself in the Enneagram assessment? What number were you assigned? Did it seem accurate? How might this help you understand who God created you to be?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "God speaks in four primary ways. Which was not one of them?",
+                    "choices": [
+                      "Through his Word",
+                      "Through circumstance",
+                      "Through emotion",
+                      "Through people"
+                    ],
+                    "answer": 2,
+                    "explain": "Through emotion"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The image of God",
+              "body": {
+                "kind": "true_false",
+                "prompt": "All creation bears the image of God.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w1-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which best describes Genesis 1-11?",
+                    "choices": [
+                      "Symbolic mythology",
+                      "Utter perfection",
+                      "A redemption story",
+                      "A downward spiral"
+                    ],
+                    "answer": 3,
+                    "explain": "A downward spiral"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Before the fall",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Before the fall, Adam and Eve enjoyed complete perfection.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Genesis 12-50",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Genesis 12-50 is God's rescue plan for humanity.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w1-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which is the order of the three patriarchs?",
+                    "choices": [
+                      "Isaac, Jacob, Joseph",
+                      "Abraham, Isaac, Jacob",
+                      "Abraham, Jacob, Esau",
+                      "Abraham, Jacob, Joseph"
+                    ],
+                    "answer": 1,
+                    "explain": "Abraham, Isaac, Jacob"
+                  },
+                  {
+                    "text": "Finish the line: What man planned for evil,",
+                    "choices": [
+                      "God planned for good",
+                      "God's grace allowed",
+                      "God was helpless to repair",
+                      "God demolished in the flood"
+                    ],
+                    "answer": 0,
+                    "explain": "God planned for good"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Book Review",
+              "body": {
+                "kind": "article",
+                "title": "Book Review",
+                "paragraphs": [
+                  "The textbook for this course is Radical: Taking Back Your Faith from the American Dream by David Platt. https://www.amazon.com/Radical-Taking-Faith-American-Dream/dp/1601422210 Reviews begin in Forerunner: Book Reviews."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 2 - Calling and Covenant",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 2 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 2 Objectives",
+                "paragraphs": [
+                  "Introduce God's calling, and define covenant in its original context."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Meet Your Mentor",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w2-meet-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Schedule the first meeting with your mentor and come ready to talk about your growth plan.",
+                "minChars": 200
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Video Chat: Model the Way",
+              "body": {
+                "kind": "article",
+                "title": "Video Chat: Model the Way",
+                "paragraphs": [
+                  "Video Chat: Model the Way is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Understanding Calling",
+              "body": {
+                "kind": "article",
+                "title": "Understanding Calling",
+                "paragraphs": [
+                  "This week's formation theme is understanding calling."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Ultimate Why",
+              "body": {
+                "kind": "article",
+                "title": "The Ultimate Why",
+                "paragraphs": [
+                  "The Ultimate Why is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Everyone, Everywhere",
+              "body": {
+                "kind": "article",
+                "title": "Everyone, Everywhere",
+                "paragraphs": [
+                  "Everyone, Everywhere is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Understanding Call",
+              "body": {
+                "kind": "article",
+                "title": "Understanding Call",
+                "paragraphs": [
+                  "Understanding Call is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Spiritual Disciplines Journal",
+              "body": {
+                "kind": "article",
+                "title": "Spiritual Disciplines Journal",
+                "paragraphs": [
+                  "Optional: eight one-page entries, submitted later as one document. The practices are written prayer, solitude, meditation, prayer, confession, Sabbath, worship, and celebration."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: God's Covenant",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: God's Covenant",
+                "paragraphs": [
+                  "Read Exodus and Numbers. Optional files are named in the course and are not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Exodus 1-18",
+              "body": {
+                "kind": "video",
+                "youtube": "0uf-PgW7rqE",
+                "videoTitle": "Exodus 1-18"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Exodus 19-40",
+              "body": {
+                "kind": "video",
+                "youtube": "b0GhR-2kPKI",
+                "videoTitle": "Exodus 19-40"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Numbers",
+              "body": {
+                "kind": "video",
+                "youtube": "zebxH-5o-SQ",
+                "videoTitle": "Numbers"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The primary call is which of these?",
+                    "choices": [
+                      "By him, to him, and for him",
+                      "Everywhere and everything",
+                      "To a specific task",
+                      "To go to heaven"
+                    ],
+                    "answer": 0,
+                    "explain": "By him, to him, and for him"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "A select few",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Only a select few have been called.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Secondary calling",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Secondary calling is limited to what we do for a living.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Why you do it",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The big issue is not what you do. It is why, how, and for whom.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 2 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In its historical context, a covenant is what?",
+                    "choices": [
+                      "A legal contract",
+                      "A verbal commitment",
+                      "A marriage ceremony",
+                      "A spiritual promise"
+                    ],
+                    "answer": 0,
+                    "explain": "A legal contract"
+                  },
+                  {
+                    "text": "What is the significance of Mount Sinai?",
+                    "choices": [
+                      "It is their place of escape",
+                      "It is where they actually meet God",
+                      "It is an oasis",
+                      "It seals their fate"
+                    ],
+                    "answer": 1,
+                    "explain": "It is where they actually meet God"
+                  },
+                  {
+                    "text": "The Passover represents what?",
+                    "choices": [
+                      "God's justice and mercy",
+                      "Death and destruction",
+                      "God's wrath",
+                      "Release from sickness"
+                    ],
+                    "answer": 0,
+                    "explain": "God's justice and mercy"
+                  },
+                  {
+                    "text": "Which event in Numbers led to 40 years of wandering?",
+                    "choices": [
+                      "Balaam's donkey",
+                      "The bronze serpent",
+                      "Complaints about food and water",
+                      "Refusal to enter the promised land"
+                    ],
+                    "answer": 3,
+                    "explain": "Refusal to enter the promised land"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 2 Conversation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w2-post-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 200 to 250 words for this week's conversation, then reply to two classmates in 100 to 150 words altogether. The class forum is not on this page, so write the post here.",
+                "minChars": 1000
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Radical, chapter 1",
+              "body": {
+                "kind": "article",
+                "title": "Radical, chapter 1",
+                "paragraphs": [
+                  "Read chapter 1 of Radical by David Platt. The review is in Forerunner: Book Reviews."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 3 - Seizing the Promise",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 3 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 3 Objectives",
+                "paragraphs": [
+                  "Identify your gifts and abilities and connect them to the Kingdom, and learn from Israel's successes and failures."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Discovering Calling",
+              "body": {
+                "kind": "article",
+                "title": "Discovering Calling",
+                "paragraphs": [
+                  "This week's formation theme is discovering calling."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Do What You Are",
+              "body": {
+                "kind": "article",
+                "title": "Do What You Are",
+                "paragraphs": [
+                  "Do What You Are is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Do What You Are, notes",
+              "body": {
+                "kind": "article",
+                "title": "Do What You Are, notes",
+                "paragraphs": [
+                  "Do What You Are, notes is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Spiritual Gifts",
+              "body": {
+                "kind": "article",
+                "title": "Spiritual Gifts",
+                "paragraphs": [
+                  "The lesson names a spiritual gifts assessment. Take it on the linked page. The notes file is not on this page."
+                ],
+                "source": "http://www.umc.org/what-we-believe/spiritual-gifts-online-assessment"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "A Costly Privilege",
+              "body": {
+                "kind": "article",
+                "title": "A Costly Privilege",
+                "paragraphs": [
+                  "A Costly Privilege is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Know Yourself",
+              "body": {
+                "kind": "video",
+                "youtube": "SW5SBKc65w4",
+                "videoTitle": "Know Yourself"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: The Conquest",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: The Conquest",
+                "paragraphs": [
+                  "The reading is the books of history, Israel's conquest."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Joshua",
+              "body": {
+                "kind": "video",
+                "youtube": "JqOqJlFF_eU",
+                "videoTitle": "Joshua"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Judges",
+              "body": {
+                "kind": "video",
+                "youtube": "kOYy8iCfIJ4",
+                "videoTitle": "Judges"
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Giftedness",
+              "body": {
+                "kind": "true_false",
+                "prompt": "God usually calls along the line of giftedness.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is the best way to connect competency to the Kingdom?",
+                    "choices": [
+                      "Submission",
+                      "Serving",
+                      "Education",
+                      "Relationship"
+                    ],
+                    "answer": 1,
+                    "explain": "Serving"
+                  },
+                  {
+                    "text": "Spiritual gifts build the church through what?",
+                    "choices": [
+                      "Self-control",
+                      "Love",
+                      "Order",
+                      "Prophecy"
+                    ],
+                    "answer": 1,
+                    "explain": "Love"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The Jordan",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Moses parts the Jordan.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Canaanites and covenant",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Some Canaanites were welcomed on the basis of faith and covenant.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 3 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w3-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Jericho and Ai show what?",
+                    "choices": [
+                      "God's faithfulness and Israel's failure",
+                      "God's victory and humility",
+                      "God's wrath and victory",
+                      "None of these"
+                    ],
+                    "answer": 0,
+                    "explain": "God's faithfulness and Israel's failure"
+                  },
+                  {
+                    "text": "Which is not part of the Judges cycle?",
+                    "choices": [
+                      "Repentance",
+                      "Deliverance",
+                      "Oppression",
+                      "Prosperity"
+                    ],
+                    "answer": 3,
+                    "explain": "Prosperity"
+                  },
+                  {
+                    "text": "Which judge was considered pretty good?",
+                    "choices": [
+                      "Samson",
+                      "Gideon",
+                      "Ehud",
+                      "Jephthah"
+                    ],
+                    "answer": 2,
+                    "explain": "Ehud"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 3 Conversation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w3-post-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 200 to 250 words for this week's conversation, then reply to two classmates in 100 to 150 words altogether. The class forum is not on this page, so write the post here.",
+                "minChars": 1000
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Radical, chapter 2",
+              "body": {
+                "kind": "article",
+                "title": "Radical, chapter 2",
+                "paragraphs": [
+                  "Read chapter 2 of Radical by David Platt. The review is in Forerunner: Book Reviews."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 4 - Prayer",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 4 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 4 Objectives",
+                "paragraphs": [
+                  "Learn the why and the how of prayer, and consider the measure of devotion."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Disciplined Prayer",
+              "body": {
+                "kind": "article",
+                "title": "Disciplined Prayer",
+                "paragraphs": [
+                  "This week's formation theme is disciplined prayer."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Intro to Solitude",
+              "body": {
+                "kind": "article",
+                "title": "Intro to Solitude",
+                "paragraphs": [
+                  "Intro to Solitude is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Silence and Solitude, part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "BSipS-znHFA",
+                "videoTitle": "Silence and Solitude, part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Silence and Solitude, part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "vvF_dFXppi0",
+                "videoTitle": "Silence and Solitude, part 2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Why Pray?",
+              "body": {
+                "kind": "video",
+                "youtube": "Hm3JodBR-vs",
+                "videoTitle": "Why Pray?"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Why Pray?, notes",
+              "body": {
+                "kind": "article",
+                "title": "Why Pray?, notes",
+                "paragraphs": [
+                  "Why Pray?, notes is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "How to Pray",
+              "body": {
+                "kind": "article",
+                "title": "How to Pray",
+                "paragraphs": [
+                  "How to Pray is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Thank you, sorry, please",
+              "body": {
+                "kind": "article",
+                "title": "Thank you, sorry, please",
+                "paragraphs": [
+                  "The lesson frames prayer as thank you, sorry, and please."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Intro to Prayer",
+              "body": {
+                "kind": "article",
+                "title": "Intro to Prayer",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: Israel's Kings",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: Israel's Kings",
+                "paragraphs": [
+                  "The reading is the story of Israel's kings."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "1 Samuel",
+              "body": {
+                "kind": "video",
+                "youtube": "QJOju5Dw0V0",
+                "videoTitle": "1 Samuel"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "2 Samuel",
+              "body": {
+                "kind": "video",
+                "youtube": "YvoWDXNDJgs",
+                "videoTitle": "2 Samuel"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "1 and 2 Kings",
+              "body": {
+                "kind": "video",
+                "youtube": "bVFW3wbi9pk",
+                "videoTitle": "1 and 2 Kings"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 4 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Why practice the disciplines?",
+                    "choices": [
+                      "To look good",
+                      "So that God does whatever we want",
+                      "For the depth of relationship with God",
+                      "Because discipline is salvation"
+                    ],
+                    "answer": 2,
+                    "explain": "For the depth of relationship with God"
+                  },
+                  {
+                    "text": "Which is not an important aspect of prayer?",
+                    "choices": [
+                      "Volume",
+                      "Thanksgiving",
+                      "Repentance",
+                      "Listening"
+                    ],
+                    "answer": 0,
+                    "explain": "Volume"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Jesus at prayer",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Jesus prayed more than anyone else.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Samuel's prayer",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Samuel's prayer says God will exalt the proud.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "David's consequences",
+              "body": {
+                "kind": "true_false",
+                "prompt": "David is forgiven and escapes the consequences.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 4 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w4-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which is not a contrast in Samuel and Kings?",
+                    "choices": [
+                      "Righteous and wicked",
+                      "Proud and humble",
+                      "Faithful and faithless",
+                      "Protestant and Catholic"
+                    ],
+                    "answer": 3,
+                    "explain": "Protestant and Catholic"
+                  },
+                  {
+                    "text": "The promise to David is called what?",
+                    "choices": [
+                      "The Templar promise",
+                      "The messianic promise",
+                      "The Israelite creed",
+                      "The Davidic exhortation"
+                    ],
+                    "answer": 1,
+                    "explain": "The messianic promise"
+                  },
+                  {
+                    "text": "Solomon resembles Pharaoh in which way?",
+                    "choices": [
+                      "Slave labor",
+                      "Wealth",
+                      "Idolatry",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 4 Response",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w4-research-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "There is no group post this week. Research the prompt named with the lesson and respond in 300 to 350 words.",
+                "minChars": 1500
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Radical, chapter 3",
+              "body": {
+                "kind": "article",
+                "title": "Radical, chapter 3",
+                "paragraphs": [
+                  "Read chapter 3 of Radical by David Platt. The review is in Forerunner: Book Reviews."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 5 - Worship",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 5 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 5 Objectives",
+                "paragraphs": [
+                  "Learn the why and the how of worship, and consider proximity to God. Then take a short break before the next course."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Disciplined Worship",
+              "body": {
+                "kind": "article",
+                "title": "Disciplined Worship",
+                "paragraphs": [
+                  "This week's formation theme is disciplined worship."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Why and How of Worship",
+              "body": {
+                "kind": "article",
+                "title": "Why and How of Worship",
+                "paragraphs": [
+                  "Why and How of Worship is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Worship and the Affections",
+              "body": {
+                "kind": "article",
+                "title": "Worship and the Affections",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Lifestyle of Worship",
+              "body": {
+                "kind": "article",
+                "title": "Lifestyle of Worship",
+                "paragraphs": [
+                  "Lifestyle of Worship is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Clear the Stage",
+              "body": {
+                "kind": "video",
+                "youtube": "6smGew7dGto",
+                "videoTitle": "Clear the Stage"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: Poetry and Wisdom",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: Poetry and Wisdom",
+                "paragraphs": [
+                  "The reading is the books of poetry and wisdom."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Art of Biblical Poetry",
+              "body": {
+                "kind": "video",
+                "youtube": "q9yp1ZXbsEg",
+                "videoTitle": "The Art of Biblical Poetry"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Psalms",
+              "body": {
+                "kind": "video",
+                "youtube": "dpny22k_7uk",
+                "videoTitle": "Psalms"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Proverbs",
+              "body": {
+                "kind": "video",
+                "youtube": "Gab04dPs_uA",
+                "videoTitle": "Proverbs"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w5-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who is the ultimate worship leader?",
+                    "choices": [
+                      "David",
+                      "Jesus",
+                      "Kari Jobe",
+                      "Solomon"
+                    ],
+                    "answer": 1,
+                    "explain": "Jesus"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Confession",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Confession disarms the enemy.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The whole life",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Worship encompasses the whole life.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w5-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which is not a way to battle idolatry?",
+                    "choices": [
+                      "Gratefulness",
+                      "Serving and encouraging",
+                      "Heart and mind",
+                      "Go to church more often"
+                    ],
+                    "answer": 3,
+                    "explain": "Go to church more often"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Insiders",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Psalms is a prayer book for insiders.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Slow reading",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Psalms is designed for a lifetime of slow reading.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w5-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which couplet pattern was not mentioned?",
+                    "choices": [
+                      "Complete",
+                      "Deepen",
+                      "Contrast",
+                      "Irony"
+                    ],
+                    "answer": 3,
+                    "explain": "Irony"
+                  },
+                  {
+                    "text": "Wisdom literature addresses which question?",
+                    "choices": [
+                      "How do we live a good life?",
+                      "Is God real?",
+                      "Why are we here?",
+                      "Why is there evil?"
+                    ],
+                    "answer": 0,
+                    "explain": "How do we live a good life?"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 5 Response",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-1-5-w5-research-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "There is no group post this week. Research the prompt named with the lesson and respond in 300 to 350 words.",
+                "minChars": 1500
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Radical, chapter 4",
+              "body": {
+                "kind": "article",
+                "title": "Radical, chapter 4",
+                "paragraphs": [
+                  "Read chapter 4 of Radical by David Platt. The review is in Forerunner: Book Reviews."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Next course",
+              "body": {
+                "kind": "article",
+                "title": "Next course",
+                "paragraphs": [
+                  "Weeks 1-5 are complete. Weeks 6-9 open as the next course. Quizzes may be taken again. The questions stay the same and prepare you for the final exam."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

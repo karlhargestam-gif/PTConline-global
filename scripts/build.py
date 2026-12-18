@@ -1781,6 +1781,23 @@ class Site:
         missions_href = "/minister-studies/world-missions/missionary-development-path/"
         if lang != "en":
             missions_href += "?lang=" + lang
+        fx_cards = []
+        for slug, label, code in (
+            ("forerunner-weeks-1-5", "Forerunner: Weeks 1-5", "FXP-26b-INT1"),
+            ("forerunner-weeks-6-9", "Forerunner: Weeks 6-9", "FXP-26b-INT2"),
+            ("forerunner-weeks-10-12", "Forerunner: Weeks 10-12", "FXP-26b-INT3"),
+            ("forerunner-book-reviews", "Forerunner: Book Reviews", "FXP-26b-INT4"),
+        ):
+            href = "/minister-studies/forerunner/" + slug + "/"
+            if lang != "en":
+                href += "?lang=" + lang
+            fx_cards.append(
+                f'<a class="catalog-card" href="{esc(href)}">\n'
+                f"<h3>{label}</h3>\n"
+                f'<ul class="card-meta"><li>Forerunner</li><li>{code}</li><li>English</li></ul>\n'
+                f'<p class="card-open">{esc(self.ui["cardOpen"][lang])}</p>\n</a>'
+            )
+        forerunner_cards = "\n".join(fx_cards)
         ptc = [course for course in self.courses if course["provider"] == "ptc"]
         ptc_block = ""
         if ptc:
@@ -1820,6 +1837,12 @@ class Site:
         <ul class="card-meta"><li>PCG Global Missions</li><li>MDP101</li><li>16 {esc(self.ui["weeks"][lang])}</li><li>English</li></ul>
         <p class="card-open">{esc(self.ui["cardOpen"][lang])}</p>
       </a>
+    </div>
+  </section>
+  <section class="provider-block" aria-labelledby="forerunner-heading">
+    <h2 id="forerunner-heading">Forerunner</h2>
+    <div class="catalog-grid">
+      {forerunner_cards}
     </div>
   </section>
   <section class="provider-block" aria-labelledby="messenger-heading">
@@ -3527,6 +3550,7 @@ class Site:
             f'<a href="/minister-studies/licensed/{query}">{esc(pack["liName"])}</a>'
             f'<a href="/minister-studies/ordained/{query}">{esc(pack["orName"])}</a>'
             f'<a href="/minister-studies/world-missions/{query}">World Missions</a>'
+            f'<a href="/minister-studies/forerunner/{query}">Forerunner</a>'
         )
         inner = indent + "  "
         lines = [
@@ -3587,6 +3611,7 @@ class Site:
             f'            {card("licensed", pack["liName"], pack["liMark"])}\n'
             f'            {card("ordained", pack["orName"], pack["orMark"])}\n'
             f'            {card("world-missions", "World Missions", "Missionary Development Path")}\n'
+            f'            {card("forerunner", "Forerunner", "Going First")}\n'
             "          </div>\n"
             f'          <p>{esc(pack["national"])}</p>\n'
             "        </section>\n"

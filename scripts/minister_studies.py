@@ -117,11 +117,36 @@ LEVELS = [
             ("missionary-development-path", "Missionary Development Path", "open", False),
         ],
     },
+    {
+        "id": "forerunner",
+        "name": "Forerunner",
+        "mark": "Going First",
+        "summary": (
+            "Twelve weeks into ministry: spiritual formation, basic doctrine, Pentecostal uniqueness, "
+            "and reviews of Radical by David Platt."
+        ),
+        "public_note": (
+            "The path is four courses in order: Weeks 1-5, Weeks 6-9, Weeks 10-12, and Book Reviews. "
+            "An optional journal may be prepared for Messenger College. Exhorter credentials are a separate application."
+        ),
+        "courses": [
+            ("forerunner-weeks-1-5", "Forerunner: Weeks 1-5", "open", True),
+            ("forerunner-weeks-6-9", "Forerunner: Weeks 6-9", "open", True),
+            ("forerunner-weeks-10-12", "Forerunner: Weeks 10-12", "open", True),
+            ("forerunner-book-reviews", "Forerunner: Book Reviews", "open", True),
+        ],
+    },
 ]
 
 
 def _ms_prefix(level_id):
-    return {"exhorter": "ex", "licensed": "li", "ordained": "or", "world-missions": "wm"}[level_id]
+    return {
+        "exhorter": "ex",
+        "licensed": "li",
+        "ordained": "or",
+        "world-missions": "wm",
+        "forerunner": "fx",
+    }[level_id]
 
 
 def esc(value):
@@ -398,6 +423,7 @@ def _crumbs(parts):
         "Licensed": "liName",
         "Ordained": "orName",
         "World Missions": "wmName",
+        "Forerunner": "fxName",
     }
     for href, label in parts:
         key = level_key.get(label, "")
