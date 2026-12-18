@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-nam-langs="nv,cro,lkt">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -48,7 +48,8 @@
 (function () {
   var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{2})/);
   var lang = new URLSearchParams(location.search).get("lang") || "";
-  var nativeMinistry = lang === "nv" || lang === "cro" || lang === "lkt";
+  var nam = (document.documentElement.getAttribute("data-nam-langs") || "").split(",");
+  var nativeMinistry = nam.indexOf(lang) >= 0;
   if (match && match[1].toUpperCase() === "US" && !nativeMinistry) document.documentElement.setAttribute("data-ms-region", "US");
 })();
 </script>
@@ -138,7 +139,7 @@
 
 <p data-ms="completionRules">Completion rules. Complete all units.</p>
 <p data-ms="national">Complete the series, then apply through your national Pentecostal Church of God leadership.</p><p><a data-ms="about" href="https://www.pcg.org/about/credentials">About PCG credentials</a></p>
-<p class="ms-us-gate">In the United States, this course is taken on the Pentecostal Church of God site.</p><p class="ms-us-gate"><a class="button" href="https://www.pcg.org/multiply/minister-studies">Minister's studies on pcg.org</a></p>
+<p class="ms-us-gate">In the United States, this course is taken on the Pentecostal Church of God site.</p><p class="ms-us-gate"><a class="button" href="https://www.pcg.org/multiply/minister-studies">Minister's studies on pcg.org</a></p><p class="ms-us-gate"><a class="button" href="https://pcg.talentlms.com/">Pentecostal Church of God courses</a></p>
 </div>
 </article>
 <div class="step-stage" id="step-stage" hidden>
@@ -169,7 +170,9 @@
 <input id="step-learner" autocomplete="name">
 <div id="cert-sheet"></div>
 </div>
+<script src="/assets/js/course-start.js"></script>
 <script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/qrcode.js"></script>
 <script src="/assets/js/step-engine.js"></script>
 <script src="/assets/js/step-player.js"></script>
 

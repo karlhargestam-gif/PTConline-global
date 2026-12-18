@@ -1,6 +1,6 @@
 {
   "id": "21-laws-of-leadership",
-  "code": "21-laws-of-leadership",
+  "code": "O301",
   "title": "21 Laws of Leadership",
   "level": "Ordained",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,47 +10,72 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "The 21 Irrefutable Laws of Leadership",
-  "coming": "Content coming",
   "units": [
     {
       "title": "21 Laws of Leadership",
       "chapters": [
         {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "21 Laws of Leadership",
+              "body": {
+                "kind": "article",
+                "title": "21 Laws of Leadership",
+                "paragraphs": [
+                  "Maxwell's laws carry consequences. Apply them and people can follow. Ignore them and leadership stalls. Each law can be learned. The textbook for this course is The 21 Irrefutable Laws of Leadership by John Maxwell. https://www.pcg.org/product/the-21-irrefutable-laws-of-leadership"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "title": "Unit 1 - The Law of the Lid",
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 1 - The Law of the Lid",
+              "title": "The Law of the Lid",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of the Lid",
+                "paragraphs": [
+                  "Read the chapter. Leadership ability determines a person's level of effectiveness. The textbook for this course is The 21 Irrefutable Laws of Leadership by John Maxwell. https://www.pcg.org/product/the-21-irrefutable-laws-of-leadership"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"How Your Ministry is a Reflection of You\"",
+              "type": "Video",
+              "title": "How Your Ministry Is a Reflection of You",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "vb2JoK11Qs4",
+                "videoTitle": "How Your Ministry Is a Reflection of You"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Is it Time to Lift The Lid?",
+              "type": "Article",
+              "title": "Is It Time to Lift the Lid?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Is It Time to Lift the Lid?",
+                "paragraphs": [
+                  "Read the article named Is It Time to Lift the Lid? The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 1 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 1 - The Law of the Lid Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What would you change in your daily schedule so you can focus on leadership skills? How much time each week do you spend growing as a leader, through reading, classes, or podcasts?",
+                "minChars": 750
               }
             }
           ]
@@ -60,44 +85,56 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 2 - The Law of Influence",
+              "title": "The Law of Influence",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Influence",
+                "paragraphs": [
+                  "Read the chapter. The true measure of leadership is influence."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Podcast - \"Truth + Love = Influence\" (Influence Podcast)",
+              "type": "Audio",
+              "title": "Truth + Love = Influence",
               "body": {
-                "kind": "coming"
+                "kind": "audio",
+                "title": "Truth + Love = Influence",
+                "note": "This is a podcast page, not a file on this page.",
+                "href": "https://influenceresources.libsyn.com/172-truth-love-influence",
+                "linkTitle": "Open the episode"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"True Leaders Influence Others With Joy and Wisdom\"",
+              "type": "Video",
+              "title": "The Law of Influence",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "eEl9iBbXm7c",
+                "videoTitle": "The Law of Influence"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"4 Realms of Influence\"",
+              "type": "Video",
+              "title": "4 Realms of Influence",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "twiqJB2GI_c",
+                "videoTitle": "4 Realms of Influence"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 2 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 2 - The Law of Influence Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "How are others influencing you? How are you influencing others? How can you be more effective by listening, and by learning what interests and motivates each person?",
+                "minChars": 750
               }
             }
           ]
@@ -107,37 +144,47 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 3 - The Law of Process",
+              "title": "The Law of Process",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Process",
+                "paragraphs": [
+                  "Read the chapter. Leadership develops daily, not in a day."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Personal Growth Plan for Christian Leaders\"",
+              "type": "Article",
+              "title": "A Personal Growth Plan for Christian Leaders",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "A Personal Growth Plan for Christian Leaders",
+                "paragraphs": [
+                  "Read the article by Carey Waldie. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"How to Jumpstart Your Personal Growth\"",
+              "type": "Video",
+              "title": "The Law of Process",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "T9WIWz5PEQk",
+                "videoTitle": "The Law of Process"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 3 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 3 - The Law of Process Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What can you do to find out what you do not yet know? How will you begin and keep a daily discipline of growth in leadership?",
+                "minChars": 750
               }
             }
           ]
@@ -147,84 +194,115 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 4 - The Law of Navigation",
+              "title": "The Law of Navigation",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Navigation",
+                "paragraphs": [
+                  "Read the chapter. Anyone can steer the ship, but it takes a leader to chart the course."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article: \"The Law of Navigation - Keep the Vision\"",
+              "type": "Article",
+              "title": "The Law of Navigation: Keep the Vision",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Navigation: Keep the Vision",
+                "paragraphs": [
+                  "Read the article by Sylvia Pencak. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Start With a Dream, End With a Goal\"",
+              "type": "Video",
+              "title": "Start With a Dream, End With a Goal",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "P6BJdfIWITo",
+                "videoTitle": "Start With a Dream, End With a Goal"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"7 Goal-Setting Categories\"",
+              "type": "Video",
+              "title": "7 Goal-Setting Categories",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "8BtrZcNjBqk",
+                "videoTitle": "7 Goal-Setting Categories"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 4 Reflection Assignment",
+              "type": "Video",
+              "title": "What Is Your Why?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "3TUkbkDoV-g",
+                "videoTitle": "What Is Your Why?"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 4 - The Law of Navigation Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Which of the four navigation steps have you used? What gets in the way of all four? Of the parts of planning ahead, which do you do well, which do you skip, and what would help?",
+                "minChars": 750
               }
             }
           ]
         },
         {
-          "title": "Unit 5 - The Law of E.F. Hutton",
+          "title": "Unit 5 - The Law of E. F. Hutton",
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 5 - The Law of E.F. Hutton",
+              "title": "The Law of E. F. Hutton",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of E. F. Hutton",
+                "paragraphs": [
+                  "Read the chapter. When the real leader speaks, people listen."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Your Gut Helps Your Goals\"",
+              "type": "Article",
+              "title": "Your Gut Helps Your Goals",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Your Gut Helps Your Goals",
+                "paragraphs": [
+                  "Read the January 2008 note by Dr. John Townsend. The full note is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Becoming a Leader People Love to Follow\"",
+              "type": "Video",
+              "title": "The Law of E. F. Hutton",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "b5RlVhT-DA",
+                "videoTitle": "The Law of E. F. Hutton"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 5 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 5 - The Law of E. F. Hutton Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Of the seven areas of development, where are you strong and where do you need work? What steps will you take to grow?",
+                "minChars": 750
               }
             }
           ]
@@ -234,37 +312,47 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 6 - The Law of Solid Ground",
+              "title": "The Law of Solid Ground",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Solid Ground",
+                "paragraphs": [
+                  "Read the chapter. Trust is the foundation of leadership."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"When Trust Fails Many Pastors and Church Leaders\"",
+              "type": "Article",
+              "title": "When Trust Fails",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "When Trust Fails",
+                "paragraphs": [
+                  "Read the article by Brian Dodd on trust among pastors and church leaders. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - Albert Tate on Leadership",
+              "type": "Video",
+              "title": "Leadership",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "HDHcLQUfYlM",
+                "videoTitle": "Leadership"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 6 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 6 - The Law of Solid Ground Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Rate yourself from 1 to 5 on whether people follow you, whether you keep your word, and whether you build others up. Then write what those scores show you.",
+                "minChars": 750
               }
             }
           ]
@@ -274,37 +362,47 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 7 - The Law of Respect",
+              "title": "The Law of Respect",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Respect",
+                "paragraphs": [
+                  "Read the chapter. People naturally follow leaders stronger than themselves."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"6 Ways to Earn the Right to Lead People\"",
+              "type": "Article",
+              "title": "6 Ways to Earn the Right to Lead",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "6 Ways to Earn the Right to Lead",
+                "paragraphs": [
+                  "Read the article by Rick Warren. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Becoming an Authentic Leader\"",
+              "type": "Video",
+              "title": "The Law of Respect",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "FlBOUqpHeH0",
+                "videoTitle": "The Law of Respect"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 7 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 7 - The Law of Respect Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Which leaders are you fully following? In what ways are they stronger than you?",
+                "minChars": 750
               }
             }
           ]
@@ -314,44 +412,58 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 8 - The Law of Intuition",
+              "title": "The Law of Intuition",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Intuition",
+                "paragraphs": [
+                  "Read the chapter. Leaders evaluate everything with a leadership bias."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Perspective on Intuition from a Women's Leader\"",
+              "type": "Article",
+              "title": "A Perspective on Intuition",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "A Perspective on Intuition",
+                "paragraphs": [
+                  "Read the article by Simone Monroe. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"4 Ways Leaders Use Intuition\"",
+              "type": "Article",
+              "title": "4 Ways Leaders Use Intuition",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "4 Ways Leaders Use Intuition",
+                "paragraphs": [
+                  "Read the article by Shelley Row. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Becoming a Leader Who Anticipates\"",
+              "type": "Video",
+              "title": "The Law of Intuition",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "YW-fHAsaT_g",
+                "videoTitle": "The Law of Intuition"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 8 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 8 - The Law of Intuition Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What could you do to become more aware of the intangibles listed in this chapter?",
+                "minChars": 750
               }
             }
           ]
@@ -361,37 +473,47 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 9 - The Law of Magnetism",
+              "title": "The Law of Magnetism",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Magnetism",
+                "paragraphs": [
+                  "Read the chapter. Who you are is who you attract."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video: 3 Tips to Attract Millennials to Your Church\"",
+              "type": "Video",
+              "title": "3 Tips to Attract Millennials",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Bj3XaNDWdQU",
+                "videoTitle": "3 Tips to Attract Millennials"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"The Law of Magnetism\"",
+              "type": "Article",
+              "title": "The Law of Magnetism",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Magnetism",
+                "paragraphs": [
+                  "Read Sylvia Pencak's article on leading well. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 9 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 9 - The Law of Magnetism Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What one thing could you improve about yourself so that you attract stronger leaders?",
+                "minChars": 750
               }
             }
           ]
@@ -401,44 +523,56 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 10 - The Law of Connection",
+              "title": "The Law of Connection",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Connection",
+                "paragraphs": [
+                  "Read the chapter. Leaders touch a heart before they ask for a hand."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Emotional Connection and Leadership",
+              "type": "Article",
+              "title": "Emotional Connection and Leadership",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Emotional Connection and Leadership",
+                "paragraphs": [
+                  "Read the article on emotional connection and leadership. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Question and Connect\" with John Maxwell",
+              "type": "Video",
+              "title": "Question and Connect",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "9QlRwuh4DCU",
+                "videoTitle": "Question and Connect"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Why Online Ministry is About More Than Streaming Content",
+              "type": "Video",
+              "title": "Why Online Ministry Is About More Than Streaming",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "6lDeXqkAU_A",
+                "videoTitle": "Why Online Ministry Is About More Than Streaming"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 10 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 10 - The Law of Connection Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "How do you take the initiative to build relationships? What do you do when you do not share the other person's interests?",
+                "minChars": 750
               }
             }
           ]
@@ -448,37 +582,49 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 11 - The Law of the Inner Circle",
+              "title": "The Law of the Inner Circle",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of the Inner Circle",
+                "paragraphs": [
+                  "Read the chapter. A leader's potential is determined by those closest to that leader."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - 3 Essential Ingredients for Every Leader's Inner Circle\"",
+              "type": "Article",
+              "title": "3 Essential Ingredients",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "3 Essential Ingredients",
+                "paragraphs": [
+                  "Read the article by Carey Nieuwhof. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Overcoming Dissidence in Your Leadership Inner Circle\"",
+              "type": "Article",
+              "title": "Overcoming Dissidence in the Inner Circle",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Overcoming Dissidence in the Inner Circle",
+                "paragraphs": [
+                  "Read the article by Trish McFarlane. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 11 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 11 - The Law of the Inner Circle Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write about the five kinds of people in an inner circle: potential, positive, personal, productive, and proven value. Who fills those places around you?",
+                "minChars": 750
               }
             }
           ]
@@ -488,37 +634,54 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 12 - The Law of Empowerment",
+              "title": "The Law of Empowerment",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Empowerment",
+                "paragraphs": [
+                  "Read the chapter. Only secure leaders give power to others."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Creating an Empowering Culture 1\"",
+              "type": "Video",
+              "title": "Great Leaders Empower",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Z1aXTi9LmO0",
+                "videoTitle": "Great Leaders Empower"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Creating an Empowering Culture\" Part 2",
+              "type": "Video",
+              "title": "Creating an Empowering Culture, Part 1",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "x-pHJrGNdgE",
+                "videoTitle": "Creating an Empowering Culture, Part 1"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 12 Reflection Assignment",
+              "type": "Video",
+              "title": "Creating an Empowering Culture, Part 2",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "JLJKg_QgH_8",
+                "videoTitle": "Creating an Empowering Culture, Part 2"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 12 - The Law of Empowerment Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What makes it easier, and what makes it harder, to give someone else authority over a matter that matters to you?",
+                "minChars": 750
               }
             }
           ]
@@ -528,77 +691,104 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 13 - The Law of Reproduction",
+              "title": "The Law of Reproduction",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Reproduction",
+                "paragraphs": [
+                  "Read the chapter. It takes a leader to raise up a leader."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"3 Essentials in Developing Leaders\"",
+              "type": "Video",
+              "title": "3 Essentials in Developing Leaders",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "JDWLH6bV_T4",
+                "videoTitle": "3 Essentials in Developing Leaders"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Leadership Lean-in With Chris Hodges\"",
+              "type": "Video",
+              "title": "Leadership Lean-in with Chris Hodges",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "ykVDJv-v8-U",
+                "videoTitle": "Leadership Lean-in with Chris Hodges"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 13 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 13 - The Law of Reproduction Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u13-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write about developing leaders: the big picture, developing yourself, and an environment where emerging leaders can rise.",
+                "minChars": 750
               }
             }
           ]
         },
         {
-          "title": "Unit 14 - The Law of the Buy-In",
+          "title": "Unit 14 - The Law of Buy-In",
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 14 - The Law of Buy-In",
+              "title": "The Law of Buy-In",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Buy-In",
+                "paragraphs": [
+                  "Read the chapter. People buy into the leader, then the vision."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Attracting Others to Your Vision\" (John Maxwell)",
+              "type": "Article",
+              "title": "Attracting Others to Your Vision",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Attracting Others to Your Vision",
+                "paragraphs": [
+                  "Read the article by John Maxwell. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"How to Get People to Buy Into Your Vision\"",
+              "type": "Video",
+              "title": "The Law of Buy-In",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "qW6BTagr2sg",
+                "videoTitle": "The Law of Buy-In"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 14 Reflection Assignment",
+              "type": "Video",
+              "title": "Architects of Tomorrow",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "zAOg_rGVlr4",
+                "videoTitle": "Architects of Tomorrow"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 14 - The Law of Buy-In Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u14-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Have you given people a reason to trust you before you ask them to trust the vision? How can you tell?",
+                "minChars": 750
               }
             }
           ]
@@ -608,63 +798,86 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 15 - The Law of Victory",
+              "title": "The Law of Victory",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Victory",
+                "paragraphs": [
+                  "Read the chapter. Leaders find a way for the team to win."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Patrick Lencioni on Virtual Teams and Events\"",
+              "type": "Video",
+              "title": "How Virtual Teams and Events Can Serve the Work",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "SUhawiS5IcY",
+                "videoTitle": "How Virtual Teams and Events Can Serve the Work"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 15 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 15 - The Law of Victory Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u15-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write about unity of vision, the talents and differences on the team, and how you give encouragement, authority, and direction.",
+                "minChars": 750
               }
             }
           ]
         },
         {
-          "title": "Unit 16 - The Law of the Big-Mo",
+          "title": "Unit 16 - The Law of the Big Mo",
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 16 - The Law of The Big Mo",
+              "title": "The Law of the Big Mo",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of the Big Mo",
+                "paragraphs": [
+                  "Read the chapter. Momentum is a leader's best friend."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"How to Create Momentum in Your Ministry\"",
+              "type": "Article",
+              "title": "How to Create Momentum in Your Ministry",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "How to Create Momentum in Your Ministry",
+                "paragraphs": [
+                  "Read the Outreach Magazine article. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 16 Reflection Assignment",
+              "type": "Video",
+              "title": "Momentum",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Br1i2jKzOOM",
+                "videoTitle": "Momentum"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 16 - The Law of the Big Mo Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u16-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What do you do to keep the vision in front of your team?",
+                "minChars": 750
               }
             }
           ]
@@ -674,37 +887,49 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 17 - The Law of Priorities",
+              "title": "The Law of Priorities",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Priorities",
+                "paragraphs": [
+                  "Read the chapter. Activity is not necessarily accomplishment."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Setting Priorities in the Church\"",
+              "type": "Article",
+              "title": "Setting Priorities in the Church",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Setting Priorities in the Church",
+                "paragraphs": [
+                  "Read the article on setting priorities. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Five Thoughts on How We Can Lead Better\"",
+              "type": "Article",
+              "title": "Five Thoughts on How We Can Lead Better",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Five Thoughts on How We Can Lead Better",
+                "paragraphs": [
+                  "Read the article by Ed Stetzer. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 17 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 17 - The Law of Priorities Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u17-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Name the projects that belong in the top fifth of your work. How much time do you give them? What criteria do you use when you decide if you will take an opportunity?",
+                "minChars": 750
               }
             }
           ]
@@ -714,37 +939,47 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 18 - The Law of Sacrifice",
+              "title": "The Law of Sacrifice",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Sacrifice",
+                "paragraphs": [
+                  "Read the chapter. A leader must give up to go up."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"True Leadership is Sacrifice, Not Privilege\"",
+              "type": "Article",
+              "title": "True Leadership Is Sacrifice, Not Privilege",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "True Leadership Is Sacrifice, Not Privilege",
+                "paragraphs": [
+                  "Read the ChurchLeaders.com article. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"The Four Faces of a Leader\"",
+              "type": "Video",
+              "title": "The Law of Sacrifice",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "nuKnYpjBoWM",
+                "videoTitle": "The Law of Sacrifice"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 18 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 18 - The Law of Sacrifice Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u18-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "As responsibility grows, some personal rights shrink. How comfortable are you with sacrifice, and what have you already given up?",
+                "minChars": 750
               }
             }
           ]
@@ -754,37 +989,58 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 19 - The Law of Timing",
+              "title": "The Law of Timing",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Timing",
+                "paragraphs": [
+                  "Read the chapter. When to lead is as important as what to do and where to go."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Podcast - \"When it's Time to Say 'No' to Leading\"",
+              "type": "Audio",
+              "title": "When It Is Time to Say No to Leading, Part 1",
               "body": {
-                "kind": "coming"
+                "kind": "audio",
+                "title": "When It Is Time to Say No to Leading, Part 1",
+                "note": "This is a podcast page, not a file on this page.",
+                "href": "https://www.emotionallyhealthy.org/podcast/detail/When-its-Time-to-Say-No-To-Leading-Part-1",
+                "linkTitle": "Open part 1"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Leadership and Timing\"",
+              "type": "Audio",
+              "title": "When It Is Time to Say No to Leading, Part 2",
               "body": {
-                "kind": "coming"
+                "kind": "audio",
+                "title": "When It Is Time to Say No to Leading, Part 2",
+                "note": "This is a podcast page, not a file on this page.",
+                "href": "https://www.emotionallyhealthy.org/podcast/detail/When-Its-Time-to-Say-No-to-Leading-Part-2/",
+                "linkTitle": "Open part 2"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 19 Reflection Assignment",
+              "type": "Video",
+              "title": "The Law of Timing",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "jaWfZYOJqDE",
+                "videoTitle": "The Law of Timing"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 19 - The Law of Timing Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u19-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The four outcomes are disaster, resistance, mistake, and success. How can you tell the time is right, and what makes you hesitate?",
+                "minChars": 750
               }
             }
           ]
@@ -794,44 +1050,56 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 20 - The Law of Explosive Growth",
+              "title": "The Law of Explosive Growth",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Explosive Growth",
+                "paragraphs": [
+                  "Read the chapter. To add growth, lead followers. To multiply, lead leaders."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"The Multiplying Leader\" (Tony Morgan)",
+              "type": "Article",
+              "title": "The Multiplying Leader",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Multiplying Leader",
+                "paragraphs": [
+                  "Read the article by Tony Morgan. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - How to Develop Leaders",
+              "type": "Video",
+              "title": "Explosive Growth",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "8LHJiXGjvrg",
+                "videoTitle": "Explosive Growth"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Methods for Staff Development\"",
+              "type": "Video",
+              "title": "Methods for Staff Development",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "5U787wAvLbA",
+                "videoTitle": "Methods for Staff Development"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 20 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 20 - The Law of Explosive Growth Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u20-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What do you look for in a prospective leader? How do you invite people? How do you invest in developing leaders?",
+                "minChars": 750
               }
             }
           ]
@@ -841,30 +1109,45 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 21 - The Law of Legacy",
+              "title": "The Law of Legacy",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Law of Legacy",
+                "paragraphs": [
+                  "Read the chapter. A leader's lasting value is measured by succession."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Leaving a Legacy\"",
+              "type": "Video",
+              "title": "Legacy",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "ZplHoeQtkwE",
+                "videoTitle": "Legacy"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 21 Reflection Assignment",
+              "type": "Video",
+              "title": "Succession",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "hYJr1IwaPro",
+                "videoTitle": "Succession"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 21 - The Law of Legacy Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "21-laws-of-leadership-u21-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Take the long view. What are you giving up today so that tomorrow is stronger? How are you preparing for the day you leave? Use Maxwell's reflection points from the chapter.",
+                "minChars": 750
               }
             }
           ]

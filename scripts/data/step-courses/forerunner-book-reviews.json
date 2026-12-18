@@ -1,0 +1,275 @@
+{
+  "id": "forerunner-book-reviews",
+  "code": "FXP-26b-INT4",
+  "title": "Forerunner: Book Reviews",
+  "level": "Forerunner",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Radical: Taking Back Your Faith from the American Dream",
+  "units": [
+    {
+      "title": "Forerunner: Book Reviews",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Forerunner: Book Reviews",
+              "body": {
+                "kind": "article",
+                "title": "Forerunner: Book Reviews",
+                "paragraphs": [
+                  "Chapter reviews of Radical by David Platt. Graded questions appear only where the course key was recorded. The other prompts are journal entries. The textbook for this course is Radical: Taking Back Your Faith from the American Dream by David Platt. https://www.amazon.com/Radical-Taking-Faith-American-Dream/dp/1601422210"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Start Here",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Book Reviews",
+              "body": {
+                "kind": "article",
+                "title": "Book Reviews",
+                "paragraphs": [
+                  "The textbook for this course is Radical: Taking Back Your Faith from the American Dream by David Platt. https://www.amazon.com/Radical-Taking-Faith-American-Dream/dp/1601422210 Read each chapter before you answer. Chapters 1-4 come first. The later chapters follow."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1 - Someone Worth Losing Everything For",
+          "activities": [
+            {
+              "type": "Ordering",
+              "title": "If the first blank is who he says he is, put these five words in blank order: person, his promises, satisfaction, culture, abandonment to him.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Jesus",
+                  "promises",
+                  "satisfaction",
+                  "culture",
+                  "abandonment"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Jesus called them to the first word. Put these five words in blank order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "abandon",
+                  "uncertainty",
+                  "danger",
+                  "denunciation",
+                  "crucify"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "The cost of non-discipleship. Put these five words in blank order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "trinkets",
+                  "invitation",
+                  "infinite",
+                  "knowing",
+                  "experiencing"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Chapter 1",
+              "body": {
+                "kind": "true_false",
+                "prompt": "I read chapter 1 of Radical in full, with the goal of understanding and growing.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 1 Questions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-c1-q-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Platt was confronted by two big questions. What are they? In Luke 9, write the three responses Jesus gives the three inquirers. Was he using a gimmick, or what was he really doing? In 4 or 5 sentences, how can we twist Jesus into a version we are comfortable with and end up worshiping ourselves? Who does non-discipleship affect, and how? What two commitments must we make if we are serious about radical faith?",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2 - Too Hungry for Words",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 - Too Hungry for Words",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. Do you fear that interest in the Bible has faded? In 3 or 4 sentences, is God's Word enough for you? 2. Finish the statement from the chapter: Fundamentally, the gospel is what? 3. God is both a loving Father and a wrathful judge. List five other attributes of God. 4. Complete the sentence from the chapter about eternal truths, looking at God in his Word, greater awe, and deeper devotion. The option words in the lesson are promises, truths, realities, awe, worship, love, God, ourselves, and others. Write the sentence as you understand it from the chapter. 5. In 3 to 5 sentences, compare the modern-day gospel and the biblical gospel. 6. Platt tells of two people martyred for Christ. In 3 or 4 sentences, what makes the stories remarkable? 7. Why did God turn his face away from Jesus on the cross? 8. In 2 or 3 sentences, why is Jesus no longer one to be accepted or invited in, but one infinitely worth immediate and total surrender? 9. What is the only proper response to the revelation of God in the gospel? 10. Confirm that you read chapter 2 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3 - Beginning at the End of Ourselves",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 - Beginning at the End of Ourselves",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. Finish Platt's three sentences: The question for us is what? The problem for us is what? The challenge for us is what? 2. What dangerous assumption sits under the American dream, and what subtly fatal goal goes with it? 3. In two or more sentences, how does the gospel contradict that assumption? 4. In two or more sentences, how does the gospel contradict that goal? 5. In three or more sentences, why does God put people where they are desperate for his power? Use Joshua and Jericho if you wish. 6. The chapter asks you to connect events in Acts 1 through 13 with what God did. Using the chapter, match the scenes in your own words. Do not guess from memory if the book is beside you. 7. In 3 to 5 sentences, do you seek the power of the Holy Spirit? What do you need from him now? 8. Complete the sentence about God giving his people everything they need according to his life in them. Write it as you understand it from the chapter. 9. The lesson asks whether the Spirit's presence means we need not plan or organize. Answer in 2 or 3 sentences. 10. Confirm that you read chapter 3 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4 - The Great Why of God",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 - The Great Why of God",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. Complete the sentence: Jesus commands us to go to the ends of the earth, and anything less than radical devotion is unbiblical. Write the line as you understand it from the chapter. 2. What is the two-fold purpose behind the creation of the human race in Genesis 1? 3. What is the great why, the final global purpose of God in Scripture? 4. Is 'God loves me' the total essence of biblical Christianity? In 1 or 2 sentences, why or why not, and if not, what is the total message? 5. If God's purpose is to exalt himself, does that make him selfish? In 2 or 3 sentences, what is Platt's response? 6. Jesus has not merely called us to go to all nations. What did he do instead? 7. By thinking that only a few are called to go, what line have we drawn between obligations and privileges? Write the sentence from the chapter in your own words. 8. In 3 or 4 sentences, what is Platt saying when he asks whether anything less than passionate involvement in global mission sells God short? How does that move you? 9. Confirm that you read chapter 4 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5 - The Multiplying Community",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 - The Multiplying Community",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. Write out the Great Commission, Matthew 28:19-20. 2. What was the megastrategy of Jesus? 3. Complete the sentence about the right people, a community, equipped to carry out God's purpose. Write it as you understand it from the chapter. 4. Is making disciples easy? Explain in 2 or 3 sentences. 5. List the three major components of disciple making in this chapter. 6. Complete the sentence: disciple making is not a call for others to come to us, but a command for us to go. Write it from the chapter. 7. Complete the sentence: disciple making is a relationship, and sharing the life of Christ. Write it from the chapter. 8. Teaching is not confined to a classroom. What was the perpetual classroom for Jesus, and what did it provide? 9. In 2 or 3 sentences, why must the body of Christ reproduce the message, not only receive it? 10. In 3 or 4 sentences, contrast a church that merely disinfects Christians with a body that disciples them. 11. In 3 to 5 sentences, how has this chapter challenged you, and how is Forerunner training you to go? 12. Confirm that you read chapter 5 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6 - How Much Is Enough?",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 - How Much Is Enough?",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. Does caring for the poor earn salvation? If not, what is the means of salvation, and what is its basis? 2. Complete the sentence about concern for the poor and whether Christ is in our hearts. Write it from the chapter. 3. In 3 or 4 sentences, might materialism be a blind spot in your Christianity? 4. Is wealth inherently evil? If not, explain the truth of the matter in two or more sentences. 5. In Luke 16, the rich man and Lazarus: which character do you identify with, and why, in 3 or more sentences? 6. In Mark 10, what was Jesus exposing in the rich young ruler, and what did that man need most? 7. What two common errors do people make when they read the story of the rich young ruler? 8. Complete the sentence: Jesus is not a respectable teacher giving options. He is Lord and he gives commands. Write it from the chapter. 9. If wealth is not inherently evil, why do we give it away? 10. What word does Platt use for the struggle against materialism, and why does the word matter? Explain in 2 or 3 sentences. 11. Complete the sentence about money as a sign of our spiritual condition and our destination. Write it from the chapter. 12. Confirm that you read chapter 6 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7 - There Is No Other Plan",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 7 - There Is No Other Plan",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. Platt lists seven truths in Romans about people who have never heard of Jesus, each tied to a verse. Using the chapter, connect each truth to the verse he uses. 2. The divine plan has six movements: God sends his servants, his servants preach, people hear, hearers believe, believers call, and everyone who is called is saved. Put them in the order the chapter gives, in your own notes. 3. What is the one potential breakdown in that plan? What is God's Plan B? Explain in 2 or 3 more sentences. 4. Platt says we do not have time to waste our lives on an American dream. Why? 5. We often ask what God wants us to do, when the will of God is already clear. What answer does Platt give? 6. The question is not whether we can find God's will. It is whether we will obey it. Write 4 or more sentences. 7. Confirm that you read chapter 7 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8 - Living When Dying Is Gain",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 8 - Living When Dying Is Gain",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. When Jesus sends his disciples, he says they will be surrounded by people of great need. What four words, each starting with D, does Platt use? 2. Do you assume God's will is always safe? Has that changed? Explain in 3 or 4 sentences. 3. How do we know that we will be betrayed, hated, and persecuted? 4. What does ICHTHUS mean, and why does it matter? 5. In 3 or more sentences, what is the difference between the church as a troop carrier and the church as a luxury liner? Which should the church be? 6. What is the reward of the American dream, where is it found, and how does the reward of Christ surpass it? 7. Complete the sentence about Satan's attack serving God's purpose and providing salvation. Write it from the chapter. 8. In 'His sovereignty, our safety' and 'His love, our security,' what two reasons does Platt give that we have nothing to fear? 9. Jesus says the worst that can happen is that we are killed. How can that comfort us? 10. What one truth do the stories of John Paton, Jim Elliot, and C. T. Studd illustrate? 11. Complete the sentence: this world is not your home. Write it from the chapter. 12. Confirm that you read chapter 8 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9 - The Radical Experiment",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 - The Radical Experiment",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-book-reviews-ch9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "1. List the three claims this book makes. 2. What five practices does Platt ask readers to hold for a year? 3. In Matthew 9, why does Jesus look at the crowds and then tell the disciples to pray? 4. Complete the sentence about the Bible's power to restore, renew, and redeem. Write it from the chapter. 5. What four factors should shape where and how you give? 6. How could giving 2 percent of your time in another cultural context affect the other 98 percent? 7. In 3 or 4 sentences, why does a multiplying community, a church, matter? 8. Elisabeth Elliot's story says a martyr's death is normal obedience when you follow a Savior who died on a cross. In 3 or 4 sentences, how can radical obedience become the norm? 9. After you pray about the experiment, what is the most important lesson you learned from Radical? Write 4 or 5 sentences. 10. Confirm that you read chapter 9 of Radical in full.",
+                "minChars": 1250
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

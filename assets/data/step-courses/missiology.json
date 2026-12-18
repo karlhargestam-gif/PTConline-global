@@ -40,14 +40,48 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Missiology of Unreached People Groups Class Syllabus",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/syllabi/missiology-syllabus.pdf",
                 "title": "Missiology of Unreached People Groups Class Syllabus",
-                "source": "/assets/syllabi/missiology-syllabus.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "230 KB",
                 "note": "The class syllabus."
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Gospel Stories",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/gospel-stories.pdf",
+                "title": "Gospel Stories",
+                "docType": "PDF",
+                "size": "251 KB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Shorthand Gospel Story",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/shorthand-gospel.pdf",
+                "title": "Shorthand Gospel Story",
+                "docType": "PDF",
+                "size": "8 KB"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Reaching the Unreached",
+              "body": {
+                "kind": "link",
+                "title": "Reaching the Unreached",
+                "source": "/resources/gods-story/",
+                "author": "",
+                "note": ""
               }
             }
           ]
@@ -82,35 +116,38 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Core, pages 7–28",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-core.pdf",
                 "title": "Read: The Core, pages 7–28",
-                "source": "/assets/resources/the-core.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "8.7 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment, chapters 1–3",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment.pdf",
                 "title": "Read: The Assignment, chapters 1–3",
-                "source": "/assets/resources/the-assignment.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "1.4 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment Workbook, chapters 1–2",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment-workbook.pdf",
                 "title": "Read: The Assignment Workbook, chapters 1–2",
-                "source": "/assets/resources/the-assignment-workbook.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "519 KB",
                 "note": "The syllabus names this reading."
               }
             },
@@ -265,35 +302,38 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Core, pages 29–40",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-core.pdf",
                 "title": "Read: The Core, pages 29–40",
-                "source": "/assets/resources/the-core.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "8.7 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment, chapters 4–6",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment.pdf",
                 "title": "Read: The Assignment, chapters 4–6",
-                "source": "/assets/resources/the-assignment.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "1.4 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment Workbook, chapters 3–4",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment-workbook.pdf",
                 "title": "Read: The Assignment Workbook, chapters 3–4",
-                "source": "/assets/resources/the-assignment-workbook.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "519 KB",
                 "note": "The syllabus names this reading."
               }
             },
@@ -319,14 +359,12 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Video",
               "title": "Gospel Map Talk",
               "body": {
-                "kind": "link",
-                "title": "Gospel Map Talk",
-                "source": "https://vimeo.com/113801439",
-                "author": "",
-                "note": "The syllabus says to watch this before class."
+                "kind": "video",
+                "vimeo": "113801439",
+                "videoTitle": "Gospel Map Talk"
               }
             },
             {
@@ -459,35 +497,38 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Core, pages 41–50",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-core.pdf",
                 "title": "Read: The Core, pages 41–50",
-                "source": "/assets/resources/the-core.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "8.7 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment, chapters 7–9",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment.pdf",
                 "title": "Read: The Assignment, chapters 7–9",
-                "source": "/assets/resources/the-assignment.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "1.4 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment Workbook, chapters 5–6",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment-workbook.pdf",
                 "title": "Read: The Assignment Workbook, chapters 5–6",
-                "source": "/assets/resources/the-assignment-workbook.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "519 KB",
                 "note": "The syllabus names this reading."
               }
             },
@@ -649,35 +690,38 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Core, pages 51–62",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-core.pdf",
                 "title": "Read: The Core, pages 51–62",
-                "source": "/assets/resources/the-core.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "8.7 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment, chapters 10–12",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment.pdf",
                 "title": "Read: The Assignment, chapters 10–12",
-                "source": "/assets/resources/the-assignment.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "1.4 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment Workbook, chapters 7–8",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment-workbook.pdf",
                 "title": "Read: The Assignment Workbook, chapters 7–8",
-                "source": "/assets/resources/the-assignment-workbook.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "519 KB",
                 "note": "The syllabus names this reading."
               }
             },
@@ -860,35 +904,38 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Core, pages 63–76",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-core.pdf",
                 "title": "Read: The Core, pages 63–76",
-                "source": "/assets/resources/the-core.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "8.7 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment, chapters 13–14",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment.pdf",
                 "title": "Read: The Assignment, chapters 13–14",
-                "source": "/assets/resources/the-assignment.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "1.4 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment Workbook, chapters 9–10",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment-workbook.pdf",
                 "title": "Read: The Assignment Workbook, chapters 9–10",
-                "source": "/assets/resources/the-assignment-workbook.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "519 KB",
                 "note": "The syllabus names this reading."
               }
             },
@@ -1064,35 +1111,38 @@
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Core, pages 77–88",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-core.pdf",
                 "title": "Read: The Core, pages 77–88",
-                "source": "/assets/resources/the-core.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "8.7 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment, chapter 15",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment.pdf",
                 "title": "Read: The Assignment, chapter 15",
-                "source": "/assets/resources/the-assignment.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "1.4 MB",
                 "note": "The syllabus names this reading."
               }
             },
             {
-              "type": "Article",
+              "type": "Resource",
               "title": "Read: The Assignment Workbook, chapters 11–12",
               "body": {
-                "kind": "link",
+                "kind": "resource",
+                "href": "/assets/resources/the-assignment-workbook.pdf",
                 "title": "Read: The Assignment Workbook, chapters 11–12",
-                "source": "/assets/resources/the-assignment-workbook.pdf",
-                "author": "",
+                "docType": "PDF",
+                "size": "519 KB",
                 "note": "The syllabus names this reading."
               }
             },

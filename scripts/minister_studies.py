@@ -12,6 +12,8 @@ from languages import FONT, MENU_CODES, NAMES, RTL_CODES
 from minister_copy import all_packs
 
 HOST = "https://ptconline.global"
+NAM_LANGS = ("nv", "cro", "lkt")
+TALENT_STUDIES = "https://pcg.talentlms.com/"
 SERIES = "PCG Minister's Study Series on PTC"
 SOURCE_STUDIES = "https://www.pcg.org/multiply/minister-studies"
 SOURCE_CREDENTIALS = "https://www.pcg.org/about/credentials"
@@ -98,7 +100,53 @@ LEVELS = [
             ("church-story", "Church Story", "coming", False),
         ],
     },
+    {
+        "id": "world-missions",
+        "name": "World Missions",
+        "mark": "Missionary Development Path",
+        "summary": (
+            "An introduction to missionary life with PCG Global Missions: cultural assimilation, "
+            "spiritual formation, and a field practicum."
+        ),
+        "public_note": (
+            "Enrollment requires an interview and approval by Global Missions. "
+            "Vaccination, travel guidelines, and a background check are required. "
+            "Coursework is followed by a 7 to 10 day on-site missions field experience."
+        ),
+        "courses": [
+            ("missionary-development-path", "Missionary Development Path", "open", False),
+        ],
+    },
+    {
+        "id": "forerunner",
+        "name": "Forerunner",
+        "mark": "Going First",
+        "summary": (
+            "Twelve weeks into ministry: spiritual formation, basic doctrine, Pentecostal uniqueness, "
+            "and reviews of Radical by David Platt."
+        ),
+        "public_note": (
+            "The path is four courses in order: Weeks 1-5, Weeks 6-9, Weeks 10-12, and Book Reviews. "
+            "An optional journal may be prepared for Messenger College. Exhorter credentials are a separate application."
+        ),
+        "courses": [
+            ("forerunner-weeks-1-5", "Forerunner: Weeks 1-5", "open", True),
+            ("forerunner-weeks-6-9", "Forerunner: Weeks 6-9", "open", True),
+            ("forerunner-weeks-10-12", "Forerunner: Weeks 10-12", "open", True),
+            ("forerunner-book-reviews", "Forerunner: Book Reviews", "open", True),
+        ],
+    },
 ]
+
+
+def _ms_prefix(level_id):
+    return {
+        "exhorter": "ex",
+        "licensed": "li",
+        "ordained": "or",
+        "world-missions": "wm",
+        "forerunner": "fx",
+    }[level_id]
 
 
 def esc(value):
@@ -216,7 +264,7 @@ def _public_index():
 def _head(site, title, description, canonical_path):
     canonical = f"{HOST}/{canonical_path}"
     return f"""<!doctype html>
-<html lang="en">
+<html lang="en" data-nam-langs="{','.join(NAM_LANGS)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -264,7 +312,8 @@ def _head(site, title, description, canonical_path):
 (function () {{
   var match = document.cookie.match(/(?:^|; )ptc_country=([A-Za-z]{{2}})/);
   var lang = new URLSearchParams(location.search).get("lang") || "";
-  var nativeMinistry = lang === "nv" || lang === "cro" || lang === "lkt";
+  var nam = (document.documentElement.getAttribute("data-nam-langs") || "").split(",");
+  var nativeMinistry = nam.indexOf(lang) >= 0;
   if (match && match[1].toUpperCase() === "US" && !nativeMinistry) document.documentElement.setAttribute("data-ms-region", "US");
 }})();
 </script>
@@ -276,7 +325,7 @@ def _picker(canonical_path):
     path = "/" + canonical_path
     from tribal import feedback
 
-    tribal = ("nv", "cro", "lkt")
+    tribal = NAM_LANGS
     items = []
 
     def add(code):
@@ -369,7 +418,13 @@ def _launch(href, progress_key="", course_id=""):
 
 def _crumbs(parts):
     html_parts = ['<p class="ms-crumbs"><a href="/minister-studies/" data-ms="seriesCrumb">Minister\'s Study Series</a>']
-    level_key = {"Exhorter": "exName", "Licensed": "liName", "Ordained": "orName"}
+    level_key = {
+        "Exhorter": "exName",
+        "Licensed": "liName",
+        "Ordained": "orName",
+        "World Missions": "wmName",
+        "Forerunner": "fxName",
+    }
     for href, label in parts:
         key = level_key.get(label, "")
         attr = f' data-ms="{key}"' if key else ""
@@ -397,7 +452,7 @@ def _course_list(level):
 def _landing(site):
     levels = []
     for level in LEVELS:
-        prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+        prefix = _ms_prefix(level["id"])
         levels.append(
             f'<section class="ms-panel">'
             f'<p class="ms-kicker" data-ms="{prefix}Name">{esc(level["name"])}</p>'
@@ -464,7 +519,7 @@ def _level_page(site, level):
 {_course_list(level)}
 </section>
 """
-    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    prefix = _ms_prefix(level["id"])
     body = body.replace(
         f'<p class="ms-kicker">{esc(level["name"])}</p>',
         f'<p class="ms-kicker" data-ms="{prefix}Name">{esc(level["name"])}</p>',
@@ -502,6 +557,7 @@ def _us_gate():
     return (
         '<p class="ms-us-gate">In the United States, this course is taken on the Pentecostal Church of God site.</p>'
         f'<p class="ms-us-gate"><a class="button" href="{SOURCE_STUDIES}">Minister\'s studies on pcg.org</a></p>'
+        f'<p class="ms-us-gate"><a class="button" href="{TALENT_STUDIES}">Pentecostal Church of God courses</a></p>'
     )
 
 
@@ -521,6 +577,10 @@ def _type_icon(kind):
         "Article": '<path d="M7 4h7l4 4v12H7z"/>',
         "Reflection Assignment": '<path d="M6 18h12M8 15l7-7 2 2-7 7H8z"/>',
         "Quiz": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "True or false": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "Matching": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "Ordering": '<path d="M7 4h10v16H7zM10 8h4M10 12h4"/>',
+        "Audio": '<path d="M9 7v10l8-5z"/>',
     }
     path = paths.get(kind, '<path d="M6 4h8a3 3 0 0 1 3 3v13H9a3 3 0 0 0-3 3z"/>')
     return f'<svg class="step-ico" viewBox="0 0 24 24" aria-hidden="true">{path}</svg>'
@@ -587,7 +647,7 @@ def _step_course_page(site, level, course_id, title, textbook, step):
             '<p class="ms-book"><span data-ms="requiredBook">Required book</span>: '
             f'<span class="ms-book-title">{esc(row["book"])}</span>{author}</p>'
         )
-    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    prefix = _ms_prefix(level["id"])
     body = f"""
 <article class="course-landing" id="course-landing" data-step-player data-course="{esc(course_id)}" data-src="/assets/data/step-courses/{esc(course_id)}.json" data-guide="/assets/data/step-guide.json">
 {_crumbs([("/" + level_path(level["id"]), level["name"])])}
@@ -638,7 +698,9 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 <input id="step-learner" autocomplete="name">
 <div id="cert-sheet"></div>
 </div>
+<script src="/assets/js/course-start.js"></script>
 <script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/qrcode.js"></script>
 <script src="/assets/js/step-engine.js"></script>
 <script src="/assets/js/step-player.js"></script>
 """
@@ -716,7 +778,7 @@ def _course_page(site, level, index, course_id, title, status, textbook):
 {player}
 <script type="application/json" id="ms-course">{json.dumps(payload, ensure_ascii=False)}</script>
 """
-    prefix = {"exhorter": "ex", "licensed": "li", "ordained": "or"}[level["id"]]
+    prefix = _ms_prefix(level["id"])
     body = body.replace(
         f'<p class="ms-kicker">{esc(level["mark"])}</p>',
         f'<p class="ms-kicker" data-ms="{prefix}Mark">{esc(level["mark"])}</p>',

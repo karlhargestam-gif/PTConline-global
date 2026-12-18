@@ -21,13 +21,68 @@
       "title": "Spiritual Formation in a Missional Context",
       "chapters": [
         {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Orientation Video",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Orientation Video",
+                "src": "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Syllabus Spiritual Formation in a Missional Context",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/spiritual-formation-syllabus.pdf",
+                "title": "Syllabus Spiritual Formation in a Missional Context",
+                "docType": "PDF",
+                "size": "189 KB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Textbook: Following Jesus",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/following-jesus.pdf",
+                "title": "Textbook: Following Jesus",
+                "docType": "PDF",
+                "size": "718 KB"
+              }
+            }
+          ]
+        },
+        {
           "title": "Week 1: Counting the Cost",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 1 Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 1 Class Recording",
+                "src": "https://www.dropbox.com/s/5gwtji9pzqu206j/SF.Week%201%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w1_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w1_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w1_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -125,10 +180,29 @@
           "title": "Week 2: A Responder",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 2 Video Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 2 Video Recording",
+                "src": "https://www.dropbox.com/s/o0ky0szun2ckepg/SF.Week%202%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w2_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w2_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w2_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -226,10 +300,29 @@
           "title": "Week 3: Nehemiah",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 3 Video Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 3 Video Recording",
+                "src": "https://www.dropbox.com/s/cwzkrc5k78271vh/SF.Week%203%20Video.W21.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w3_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w3_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w3_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -327,10 +420,29 @@
           "title": "Week 4: God's Provision",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 4 Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 4 Class Recording",
+                "src": "https://www.dropbox.com/s/mj3jonsxh9tj0a8/SF.Week%204%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w4_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w4_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w4_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -428,10 +540,14 @@
           "title": "Week 5: Follow Me: The Call",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Resource",
+              "title": "Readings: Week 5",
               "body": {
-                "kind": "coming"
+                "kind": "resource",
+                "href": "/assets/resources/following-jesus.pdf",
+                "title": "Textbook: Following Jesus",
+                "docType": "PDF",
+                "size": "718 KB"
               }
             },
             {
@@ -529,10 +645,29 @@
           "title": "Week 6: Spiritual Warfare",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 6 Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 6 Class Recording",
+                "src": "https://www.dropbox.com/s/loo58zpuo5nyxl8/SF.Week%206%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w6_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w6_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w6_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {

@@ -1,6 +1,6 @@
 {
   "id": "basic-bible-truth",
-  "code": "basic-bible-truth",
+  "code": "E104",
   "title": "Basic Bible Truth",
   "level": "Exhorter",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,11 +10,26 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "Basic Bible Truth",
-  "coming": "Content coming",
   "units": [
     {
       "title": "Basic Bible Truth",
       "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Basic Bible Truth",
+              "body": {
+                "kind": "article",
+                "title": "Basic Bible Truth",
+                "paragraphs": [
+                  "This course studies the basic Bible doctrines of the Pentecostal revival: God, the Bible, man, sin, Jesus Christ, salvation, holiness, the Holy Spirit, ordinances, the church, the unseen world, the second coming of Christ, and judgment. The textbook is Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            }
+          ]
+        },
         {
           "title": "Unit One - God",
           "activities": [
@@ -22,138 +37,264 @@
               "type": "Reading",
               "title": "Chapter 1 - God",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 1 - God",
+                "paragraphs": [
+                  "Read chapter 1 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - \"Who is God?\" (The One Minute Apologist)",
+              "type": "Video",
+              "title": "Who is God?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Djn_etbdw7g",
+                "videoTitle": "Who is God?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - How God Reveals Himself",
+              "type": "Video",
+              "title": "How God Reveals Himself",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "kuu0oTn2g7A",
+                "videoTitle": "How God Reveals Himself"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Doctrine of God (Village Church Resources)",
+              "type": "Video",
+              "title": "The Doctrine of God",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "2OhezC8u4UI",
+                "videoTitle": "The Doctrine of God"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is God Like? (Seedbed)",
+              "type": "Video",
+              "title": "What is God Like?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "wLDtzv6VBGg",
+                "videoTitle": "What is God Like?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What is the Doctrine of the Trinity",
+              "type": "Article",
+              "title": "What Is the Doctrine of the Trinity?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit One Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit One Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What Is the Doctrine of the Trinity?",
+                "paragraphs": [
+                  "Read the article named for this chapter: one God in three Persons."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit One - God Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c0-reflect",
+                "id": "basic-bible-truth-u1-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Deuteronomy 6:4–5 and Matthew 28:19. What did you learn about who God is, and how will you answer him this week?",
+                "prompt": "Answer the odd-numbered review questions for this chapter.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit One - God Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c0",
+                "id": "basic-bible-truth-u1",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Deuteronomy 6:4 says the Lord is what?",
+                    "text": "Rapha",
                     "choices": [
-                      "One",
-                      "Many gods with one name",
-                      "A force without a will",
-                      "Unknown"
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
                     ],
                     "answer": 0,
-                    "explain": "Deuteronomy 6:4, World English Bible. The Lord is one."
+                    "explain": "heals"
                   },
                   {
-                    "text": "Matthew 28:19 names the baptism in the name of whom?",
+                    "text": "Nissi",
                     "choices": [
-                      "The Father, the Son, and the Holy Spirit",
-                      "The Father only",
-                      "The church only",
-                      "Moses and the prophets"
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
                     ],
-                    "answer": 0,
-                    "explain": "Matthew 28:19, World English Bible. One God, named as Father, Son, and Holy Spirit."
+                    "answer": 1,
+                    "explain": "banner"
                   },
                   {
-                    "text": "John 1:1 says the Word was what?",
+                    "text": "Shalom",
                     "choices": [
-                      "God",
-                      "A created angel",
-                      "A wise man only",
-                      "Silence"
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
                     ],
-                    "answer": 0,
-                    "explain": "John 1:1, World English Bible. The Word was with God and the Word was God."
+                    "answer": 2,
+                    "explain": "peace"
                   },
                   {
-                    "text": "Genesis 1:1 says God did what in the beginning?",
+                    "text": "Tsidkenu",
                     "choices": [
-                      "Created the heavens and the earth",
-                      "Found a world already finished",
-                      "Asked creation to make itself",
-                      "Rested before anything existed"
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
                     ],
-                    "answer": 0,
-                    "explain": "Genesis 1:1, World English Bible."
+                    "answer": 3,
+                    "explain": "righteousness"
                   },
                   {
-                    "text": "Genesis 3 shows the man and the woman did what when God had spoken?",
+                    "text": "Jireh",
                     "choices": [
-                      "They chose to disobey",
-                      "They had no choice",
-                      "They were forced to eat",
-                      "They had not yet been addressed"
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 4,
+                    "explain": "provides"
+                  },
+                  {
+                    "text": "El Elyon",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 5,
+                    "explain": "Most High"
+                  },
+                  {
+                    "text": "El Shaddai",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 6,
+                    "explain": "sufficient"
+                  },
+                  {
+                    "text": "Omnipotent",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
                     ],
                     "answer": 0,
-                    "explain": "Genesis 3:1–6, World English Bible. God had commanded. They still answered, and they disobeyed."
+                    "explain": "all powerful"
+                  },
+                  {
+                    "text": "Omnipresent",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
+                    ],
+                    "answer": 1,
+                    "explain": "everywhere"
+                  },
+                  {
+                    "text": "Omniscient",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
+                    ],
+                    "answer": 2,
+                    "explain": "knows everything"
+                  },
+                  {
+                    "text": "Sovereign",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
+                    ],
+                    "answer": 3,
+                    "explain": "never abdicates"
+                  },
+                  {
+                    "text": "Order the evidences of God's existence",
+                    "choices": [
+                      "Creation → Nature → Miracles → Prophecies → Man's Need",
+                      "Man's Need → Prophecies → Miracles → Nature → Creation",
+                      "Nature → Miracles → Prophecies → Man's Need → Creation"
+                    ],
+                    "answer": 0,
+                    "explain": "Creation → Nature → Miracles → Prophecies → Man's Need"
+                  },
+                  {
+                    "text": "Each method of revelation heightens our understanding of God.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The two divisions of the Law",
+                    "choices": [
+                      "Moral Law and Civil Law"
+                    ],
+                    "answer": 0,
+                    "explain": "Moral Law and Civil Law"
+                  },
+                  {
+                    "text": "Order the steps of revelation",
+                    "choices": [
+                      "Personal Encounters → Covenant and Law → Prophets → Scriptures → Jesus Christ",
+                      "Jesus Christ → Scriptures → Prophets → Covenant and Law → Personal Encounters",
+                      "Covenant and Law → Prophets → Scriptures → Jesus Christ → Personal Encounters"
+                    ],
+                    "answer": 0,
+                    "explain": "Personal Encounters → Covenant and Law → Prophets → Scriptures → Jesus Christ"
                   }
                 ]
               }
@@ -167,131 +308,159 @@
               "type": "Reading",
               "title": "Chapter 2 - The Bible",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 2 - The Bible",
+                "paragraphs": [
+                  "Read chapter 2 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Is All Scripture Really God-Breathed",
+              "type": "Video",
+              "title": "Is All Scripture Really God-Breathed",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "gkLRXMyFot0",
+                "videoTitle": "Is All Scripture Really God-Breathed"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Is the Bible Historically Reliable (One Minute Apologist)",
+              "type": "Video",
+              "title": "Historically Reliable",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "KmA6kOWwfWI",
+                "videoTitle": "Historically Reliable"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - History of Bible Translation",
+              "type": "Video",
+              "title": "History of Bible Translation",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "rb6ceumPOh4",
+                "videoTitle": "History of Bible Translation"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Biblical Canon",
+              "type": "Article",
+              "title": "The Biblical Canon",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Two Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Two Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Biblical Canon",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Biblical Canon."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Two - The Bible Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c1-reflect",
+                "id": "basic-bible-truth-u2-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read 2 Timothy 3:16–17. How will you let Scripture correct you this week?",
+                "prompt": "Answer the even-numbered review questions for this chapter.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Two - The Bible Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c1",
+                "id": "basic-bible-truth-u2",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "2 Timothy 3:16 says every Scripture is what?",
+                    "text": "Proofs of inspiration",
                     "choices": [
-                      "God-breathed",
-                      "A human guess",
-                      "Useful only for history",
-                      "Optional for the church"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "2 Timothy 3:16, World English Bible. Scripture is God-breathed and profitable."
+                    "explain": "All of the Above"
                   },
                   {
-                    "text": "2 Peter 1:21 says the prophets spoke as they were moved by whom?",
+                    "text": "Inspiration means God-breathed.",
                     "choices": [
-                      "The Holy Spirit",
-                      "Their own will alone",
-                      "The king of the day",
-                      "An unknown spirit"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "2 Peter 1:21, World English Bible. Men spoke from God as they were carried by the Holy Spirit."
+                    "explain": "True."
                   },
                   {
-                    "text": "Psalm 119:105 compares God's word to what?",
+                    "text": "Old Testament history writings",
                     "choices": [
-                      "A lamp to the feet and a light to the path",
-                      "A lock on the path",
-                      "A reward for the proud",
-                      "A secret kept from the reader"
+                      "Writings of Moses, Joshua, and Judges"
                     ],
                     "answer": 0,
-                    "explain": "Psalm 119:105, World English Bible."
+                    "explain": "Writings of Moses, Joshua, and Judges"
                   },
                   {
-                    "text": "John 17:17. Jesus says God's word is what?",
+                    "text": "The New Testament canon council",
                     "choices": [
-                      "Truth",
-                      "One opinion among many",
-                      "A burden with no use",
-                      "Finished and withdrawn"
+                      "Council of Hippo"
                     ],
                     "answer": 0,
-                    "explain": "John 17:17, World English Bible."
+                    "explain": "Council of Hippo"
                   },
                   {
-                    "text": "Hebrews 4:12 says the word of God is what?",
+                    "text": "The New Testament was written in",
                     "choices": [
-                      "Living and active",
-                      "Silent",
-                      "Only for scholars",
-                      "A dead letter"
+                      "Greek"
                     ],
                     "answer": 0,
-                    "explain": "Hebrews 4:12, World English Bible."
+                    "explain": "Greek"
+                  },
+                  {
+                    "text": "The Old Testament was written in",
+                    "choices": [
+                      "Hebrew"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrew"
+                  },
+                  {
+                    "text": "The writings of Moses are also called",
+                    "choices": [
+                      "Pentateuch, the Law, and the Five Books"
+                    ],
+                    "answer": 0,
+                    "explain": "Pentateuch, the Law, and the Five Books"
+                  },
+                  {
+                    "text": "The number of authors",
+                    "choices": [
+                      "40"
+                    ],
+                    "answer": 0,
+                    "explain": "40"
+                  },
+                  {
+                    "text": "Bible comes from the Greek word",
+                    "choices": [
+                      "Biblos"
+                    ],
+                    "answer": 0,
+                    "explain": "Biblos"
+                  },
+                  {
+                    "text": "Order the New Testament divisions",
+                    "choices": [
+                      "Gospels → History → Pauline Epistles → General Epistles → Prophecy",
+                      "Prophecy → General Epistles → Pauline Epistles → History → Gospels",
+                      "History → Pauline Epistles → General Epistles → Prophecy → Gospels"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospels → History → Pauline Epistles → General Epistles → Prophecy"
                   }
                 ]
               }
@@ -305,138 +474,129 @@
               "type": "Reading",
               "title": "Chapter 3 - Man",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 3 - Man",
+                "paragraphs": [
+                  "Read chapter 3 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "The Doctrine of Humanity (Village Church Resources)",
+              "type": "Video",
+              "title": "Doctrine of Humanity",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "mC8tKu1wRgk",
+                "videoTitle": "Doctrine of Humanity"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What it Means to be an Image Bearer (N.T. Wright)",
+              "type": "Video",
+              "title": "Image Bearer",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "yp-Ku-_ekAY",
+                "videoTitle": "Image Bearer"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - How do I Find My Purpose in Life?",
+              "type": "Video",
+              "title": "Find My Purpose",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "NUxeLTWI7oo",
+                "videoTitle": "Find My Purpose"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"What is the Fall of Man? What Happened at the Fall of Man?\"",
+              "type": "Article",
+              "title": "What is the Fall of Man?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What is the Fall of Man?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What is the Fall of Man? (Genesis 1-3)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"What Was the Effect of the Fall on Humanity\"",
+              "type": "Article",
+              "title": "What Was the Effect of the Fall on Humanity?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Three Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Three Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What Was the Effect of the Fall on Humanity?",
+                "paragraphs": [
+                  "Read the article named for this chapter. Adam is the representative, and the result is death."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Three - Man Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c2-reflect",
+                "id": "basic-bible-truth-u3-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Genesis 1:26–27. What does it mean that you are made in God's image, and how will you live that this week?",
+                "prompt": "Answer review questions 1, 3, 4, 5, and 6.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Three - Man Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c2",
+                "id": "basic-bible-truth-u3",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Genesis 1:27 says God created mankind in what?",
+                    "text": "Humanity continues in this until the age ends",
                     "choices": [
-                      "His own image",
-                      "The image of the animals",
-                      "No likeness at all",
-                      "The image of the serpent"
+                      "Spiritual Conflict"
                     ],
                     "answer": 0,
-                    "explain": "Genesis 1:27, World English Bible."
+                    "explain": "Spiritual Conflict"
                   },
                   {
-                    "text": "Genesis 2:7. How did the man become a living soul?",
+                    "text": "The answer is in God's provision, not man's will.",
                     "choices": [
-                      "God breathed into him",
-                      "He invented life himself",
-                      "The ground breathed",
-                      "An angel formed him"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "Genesis 2:7, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "After the command in the garden, who answered?",
+                    "text": "The passage on the dual nature of man",
                     "choices": [
-                      "The man and the woman",
-                      "No one, because they could not choose",
-                      "Only the serpent",
-                      "Only the animals"
+                      "Romans 7"
                     ],
                     "answer": 0,
-                    "explain": "Genesis 3:6, World English Bible. They still chose."
+                    "explain": "Romans 7"
                   },
                   {
-                    "text": "Psalm 8 asks what about mankind?",
+                    "text": "The fall did not mar God's image.",
                     "choices": [
-                      "What is man, that God is mindful of him",
-                      "Why God has forgotten the earth",
-                      "Why mankind made God",
-                      "Why the image was never given"
+                      "True",
+                      "False"
                     ],
-                    "answer": 0,
-                    "explain": "Psalm 8:4, World English Bible."
+                    "answer": 1,
+                    "explain": "False."
                   },
                   {
-                    "text": "Romans 3:23 says all have what?",
+                    "text": "What is true of man's creation",
                     "choices": [
-                      "Sinned and fall short of the glory of God",
-                      "Already arrived at God's glory",
-                      "No need of mercy",
-                      "Lost the image so completely that they are not addressed"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Romans 3:23, World English Bible. The person is still responsible."
+                    "explain": "All of the Above"
                   }
                 ]
               }
@@ -450,124 +610,191 @@
               "type": "Reading",
               "title": "Chapter 4 - Sin",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 4 - Sin",
+                "paragraphs": [
+                  "Read chapter 4 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is Sin? (One Minute Apologist)",
+              "type": "Video",
+              "title": "What is Sin?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "ut0StLJU4jk",
+                "videoTitle": "What is Sin?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Doctrine of Sin (Village Church Resources)",
+              "type": "Video",
+              "title": "Doctrine of Sin",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "E5KvKGZBCZE",
+                "videoTitle": "Doctrine of Sin"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Truth About Sin (Hamartiology)",
+              "type": "Article",
+              "title": "The Truth About Sin",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Four Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Four Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Truth About Sin",
+                "paragraphs": [
+                  "Read the article named for this chapter. Hamartiology is the study of sin."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Four - Sin Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c3-reflect",
+                "id": "basic-bible-truth-u4-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Romans 3:23 and Romans 6:23. Where do you need mercy, and what will you confess?",
+                "prompt": "Answer review questions 2, 4, 5, 8, and 9.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Four - Sin Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c3",
+                "id": "basic-bible-truth-u4",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Romans 6:23 says the wages of sin is what?",
+                    "text": "Psychological approach",
                     "choices": [
-                      "Death",
-                      "A small fine",
-                      "Nothing",
-                      "Automatic life"
+                      "no control",
+                      "society to blame",
+                      "human frailty"
                     ],
                     "answer": 0,
-                    "explain": "Romans 6:23, World English Bible. The gift of God is eternal life in Christ Jesus."
+                    "explain": "no control"
                   },
                   {
-                    "text": "1 John 1:8 says that if we say we have no sin, what is true?",
+                    "text": "Humanistic approach",
                     "choices": [
-                      "We deceive ourselves",
-                      "We are already pure",
-                      "The word agrees",
-                      "Confession is unnecessary"
+                      "no control",
+                      "society to blame",
+                      "human frailty"
                     ],
-                    "answer": 0,
-                    "explain": "1 John 1:8, World English Bible."
+                    "answer": 1,
+                    "explain": "society to blame"
                   },
                   {
-                    "text": "Isaiah 59:2 says iniquities do what between a person and God?",
+                    "text": "Universalism",
                     "choices": [
-                      "Separate",
-                      "Draw God closer with no repentance",
-                      "Erase the need to answer",
-                      "Have no effect"
+                      "no control",
+                      "society to blame",
+                      "human frailty"
                     ],
-                    "answer": 0,
-                    "explain": "Isaiah 59:2, World English Bible."
+                    "answer": 2,
+                    "explain": "human frailty"
                   },
                   {
-                    "text": "Genesis 3. Sin entered when the man and woman did what?",
+                    "text": "Inherited guilt",
                     "choices": [
-                      "Disobeyed God's command",
-                      "Were never spoken to",
-                      "Had the choice removed",
-                      "Obeyed and were still condemned"
+                      "stains before choice",
+                      "even the careful sin"
                     ],
                     "answer": 0,
-                    "explain": "Genesis 2:16–17 and 3:6, World English Bible."
+                    "explain": "stains before choice"
                   },
                   {
-                    "text": "Romans 5:12 says sin entered the world through whom?",
+                    "text": "Earned guilt",
                     "choices": [
-                      "One man",
-                      "An accident with no person",
-                      "The law alone",
-                      "The nations who never heard"
+                      "stains before choice",
+                      "even the careful sin"
+                    ],
+                    "answer": 1,
+                    "explain": "even the careful sin"
+                  },
+                  {
+                    "text": "Commission",
+                    "choices": [
+                      "doing the forbidden",
+                      "not doing what we should"
                     ],
                     "answer": 0,
-                    "explain": "Romans 5:12, World English Bible."
+                    "explain": "doing the forbidden"
+                  },
+                  {
+                    "text": "Omission",
+                    "choices": [
+                      "doing the forbidden",
+                      "not doing what we should"
+                    ],
+                    "answer": 1,
+                    "explain": "not doing what we should"
+                  },
+                  {
+                    "text": "God is not measured by human standards.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Justification rests on",
+                    "choices": [
+                      "Faith and fact"
+                    ],
+                    "answer": 0,
+                    "explain": "Faith and fact"
+                  },
+                  {
+                    "text": "Effects of sin",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Nature of sin",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Every sin is",
+                    "choices": [
+                      "Disobedience toward God"
+                    ],
+                    "answer": 0,
+                    "explain": "Disobedience toward God"
+                  },
+                  {
+                    "text": "Temptation does not promise fulfillment.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Satan's appeal to Eve",
+                    "choices": [
+                      "Her desire to be like God"
+                    ],
+                    "answer": 0,
+                    "explain": "Her desire to be like God"
                   }
                 ]
               }
@@ -581,131 +808,382 @@
               "type": "Reading",
               "title": "Chapter 5 - Jesus Christ",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 5 - Jesus Christ",
+                "paragraphs": [
+                  "Read chapter 5 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Who is Jesus Christ? (Seedbed)",
+              "type": "Video",
+              "title": "Who is Jesus Christ?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "HV9EuMMAMyk",
+                "videoTitle": "Who is Jesus Christ?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Work of Christ",
+              "type": "Article",
+              "title": "The Work of Christ",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Work of Christ",
+                "paragraphs": [
+                  "Read the article named for this chapter: the Christ of the Cross, Galatians 6:14."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Proofs of the Resurrection of Jesus Christ",
+              "type": "Video",
+              "title": "Proofs of the Resurrection",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "RzNREgNC11k",
+                "videoTitle": "Proofs of the Resurrection"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Four Reasons Jesus' Ascension Matters",
+              "type": "Article",
+              "title": "Four Reasons Jesus' Ascension Matters",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Five Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Five Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Four Reasons Jesus' Ascension Matters",
+                "paragraphs": [
+                  "Read the article named for this chapter: Four Reasons Jesus' Ascension Matters (Ed Stetzer)."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Five - Jesus Christ Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c4-reflect",
+                "id": "basic-bible-truth-u5-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read John 1:14 and 1 Corinthians 15:3–4. What will you confess about Jesus this week?",
+                "prompt": "Answer review questions 1, 3, 4, 5, and 7.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Five - Jesus Christ Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c4",
+                "id": "basic-bible-truth-u5",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "John 1:14 says the Word did what?",
+                    "text": "Christian Science",
                     "choices": [
-                      "Became flesh and lived among us",
-                      "Remained only an idea",
-                      "Became an angel",
-                      "Refused to be seen"
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
                     ],
                     "answer": 0,
-                    "explain": "John 1:14, World English Bible."
+                    "explain": "Divine Idea"
                   },
                   {
-                    "text": "1 Corinthians 15:3–4 says Christ died for sins, was buried, and then what?",
+                    "text": "Mormonism",
                     "choices": [
-                      "Rose on the third day",
-                      "Stayed in the tomb",
-                      "Became a memory only",
-                      "Returned as a different person"
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
                     ],
-                    "answer": 0,
-                    "explain": "1 Corinthians 15:3–4, World English Bible."
+                    "answer": 1,
+                    "explain": "the Father caused conception"
                   },
                   {
-                    "text": "Acts 4:12 says salvation is in whom?",
+                    "text": "Jehovah's Witnesses",
                     "choices": [
-                      "Jesus alone",
-                      "Any sincere teacher",
-                      "The law of Moses by itself",
-                      "The speaker's skill"
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
                     ],
-                    "answer": 0,
-                    "explain": "Acts 4:12, World English Bible. There is no other name."
+                    "answer": 2,
+                    "explain": "Spirit Creature"
                   },
                   {
-                    "text": "Hebrews 4:15 says Jesus was tempted and yet what?",
+                    "text": "Modernists",
                     "choices": [
-                      "Without sin",
-                      "Defeated by the temptation",
-                      "Unable to sympathize",
-                      "Distant from our weakness"
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
                     ],
-                    "answer": 0,
-                    "explain": "Hebrews 4:15, World English Bible."
+                    "answer": 3,
+                    "explain": "martyr only"
                   },
                   {
-                    "text": "John 14:6. Jesus says he is what?",
+                    "text": "Prophet",
                     "choices": [
-                      "The way, the truth, and the life",
-                      "One way among many",
-                      "A way only for Israel",
-                      "A teacher who does not lead to the Father"
+                      "reveals the message",
+                      "intermediary",
+                      "mediates between men"
                     ],
                     "answer": 0,
-                    "explain": "John 14:6, World English Bible. No one comes to the Father except through him."
+                    "explain": "reveals the message"
+                  },
+                  {
+                    "text": "Priest",
+                    "choices": [
+                      "reveals the message",
+                      "intermediary",
+                      "mediates between men"
+                    ],
+                    "answer": 1,
+                    "explain": "intermediary"
+                  },
+                  {
+                    "text": "King",
+                    "choices": [
+                      "reveals the message",
+                      "intermediary",
+                      "mediates between men"
+                    ],
+                    "answer": 2,
+                    "explain": "mediates between men"
+                  },
+                  {
+                    "text": "Betrayed by a friend",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalm 41:9"
+                  },
+                  {
+                    "text": "Thirty pieces of silver",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 1,
+                    "explain": "Zechariah 11:12"
+                  },
+                  {
+                    "text": "False witnesses",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 2,
+                    "explain": "Psalm 27:12"
+                  },
+                  {
+                    "text": "Silent",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 3,
+                    "explain": "Isaiah 53:7"
+                  },
+                  {
+                    "text": "Crucified with sinners",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 4,
+                    "explain": "Isaiah 53:12"
+                  },
+                  {
+                    "text": "Hands and feet pierced",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 5,
+                    "explain": "Psalm 22:16"
+                  },
+                  {
+                    "text": "Side pierced",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 6,
+                    "explain": "Zechariah 12:10"
+                  },
+                  {
+                    "text": "Lots cast for his clothes",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 7,
+                    "explain": "Psalm 22:18"
+                  },
+                  {
+                    "text": "No bones broken",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 8,
+                    "explain": "Psalm 34:20"
+                  },
+                  {
+                    "text": "Buried with the wealthy",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 9,
+                    "explain": "Isaiah 53:9"
+                  },
+                  {
+                    "text": "The kingdom is earthly.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The resurrection confirmed his identity and authority.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The title for identification with humanity",
+                    "choices": [
+                      "Son of Man"
+                    ],
+                    "answer": 0,
+                    "explain": "Son of Man"
+                  },
+                  {
+                    "text": "He is fully God and only partially human.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "What is not evidence of the divine nature",
+                    "choices": [
+                      "Practice of silence and solitude"
+                    ],
+                    "answer": 0,
+                    "explain": "Practice of silence and solitude"
+                  },
+                  {
+                    "text": "Son-of-God claims",
+                    "choices": [
+                      "Matthew 11:27, John 17:5, and John 3:16"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 11:27, John 17:5, and John 3:16"
+                  },
+                  {
+                    "text": "John teaches pre-existence and creation.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
                   }
                 ]
               }
@@ -719,124 +1197,227 @@
               "type": "Reading",
               "title": "Chapter 6 - Salvation",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 6 - Salvation",
+                "paragraphs": [
+                  "Read chapter 6 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is Salvation?",
+              "type": "Video",
+              "title": "What is Salvation?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "JcwwAx5OSwk",
+                "videoTitle": "What is Salvation?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Doctrine of Salvation (Village Church Resources)",
+              "type": "Video",
+              "title": "Doctrine of Salvation",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "kr72KrMIyR0",
+                "videoTitle": "Doctrine of Salvation"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What Does is Mean to be Saved by Grace Through Faith?",
+              "type": "Article",
+              "title": "Saved by Grace Through Faith?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Six Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Six Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Saved by Grace Through Faith?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Ephesians 2:8-9."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Six - Salvation Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c5-reflect",
+                "id": "basic-bible-truth-u6-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Ephesians 2:8–9. Write how you are trusting Christ, not your own work.",
+                "prompt": "Answer review questions 1, 3, 5, 7, and 10.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Six - Salvation Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c5",
+                "id": "basic-bible-truth-u6",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Ephesians 2:8–9 says we are saved by what?",
+                    "text": "Spiritism",
                     "choices": [
-                      "Grace through faith, not of works",
-                      "Works that earn the gift",
-                      "A ritual by itself",
-                      "Family membership"
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
                     ],
                     "answer": 0,
-                    "explain": "Ephesians 2:8–9, World English Bible. It is the gift of God."
+                    "explain": "atonement immoral"
                   },
                   {
-                    "text": "Romans 10:9 says the person who is saved does what?",
+                    "text": "Christian Science",
                     "choices": [
-                      "Confesses Jesus as Lord and believes God raised him",
-                      "Waits for someone else to believe",
-                      "Trusts works and skips the confession",
-                      "Is saved with no answer of their own"
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
                     ],
-                    "answer": 0,
-                    "explain": "Romans 10:9, World English Bible. The person still believes."
+                    "answer": 1,
+                    "explain": "blood has no power"
                   },
                   {
-                    "text": "John 3:16 says whoever believes in the Son has what?",
+                    "text": "Jehovah's Witnesses",
                     "choices": [
-                      "Eternal life",
-                      "A temporary reward only",
-                      "No change of standing",
-                      "Life whether they believe or not"
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
                     ],
-                    "answer": 0,
-                    "explain": "John 3:16, World English Bible."
+                    "answer": 2,
+                    "explain": "no guarantee of eternal life"
                   },
                   {
-                    "text": "Titus 3:5 says God saved us according to what?",
+                    "text": "Roman Catholicism",
                     "choices": [
-                      "His mercy, not works we did",
-                      "The wages we earned",
-                      "Water by itself",
-                      "Our righteousness"
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
                     ],
-                    "answer": 0,
-                    "explain": "Titus 3:5, World English Bible."
+                    "answer": 3,
+                    "explain": "faith in the church"
                   },
                   {
-                    "text": "Acts 10:44. When did the Holy Spirit fall on Cornelius's household?",
+                    "text": "Calvinism",
                     "choices": [
-                      "While they heard and believed, before they were baptized in water",
-                      "Before they heard the word",
-                      "Only after a lifetime of proving themselves",
-                      "The Spirit did not come"
+                      "limited atonement, irresistible grace, perseverance",
+                      "grace enables cooperation"
                     ],
                     "answer": 0,
-                    "explain": "Acts 10:43–48, World English Bible. Belief is named. Water baptism follows. The water is not what saves."
+                    "explain": "limited atonement, irresistible grace, perseverance"
+                  },
+                  {
+                    "text": "Arminianism",
+                    "choices": [
+                      "limited atonement, irresistible grace, perseverance",
+                      "grace enables cooperation"
+                    ],
+                    "answer": 1,
+                    "explain": "grace enables cooperation"
+                  },
+                  {
+                    "text": "Regeneration",
+                    "choices": [
+                      "create anew",
+                      "sins removed for good"
+                    ],
+                    "answer": 0,
+                    "explain": "create anew"
+                  },
+                  {
+                    "text": "Justification",
+                    "choices": [
+                      "create anew",
+                      "sins removed for good"
+                    ],
+                    "answer": 1,
+                    "explain": "sins removed for good"
+                  },
+                  {
+                    "text": "Conversion",
+                    "choices": [
+                      "ask forgiveness",
+                      "walk in obedience",
+                      "finishing the race"
+                    ],
+                    "answer": 0,
+                    "explain": "ask forgiveness"
+                  },
+                  {
+                    "text": "Continuation",
+                    "choices": [
+                      "ask forgiveness",
+                      "walk in obedience",
+                      "finishing the race"
+                    ],
+                    "answer": 1,
+                    "explain": "walk in obedience"
+                  },
+                  {
+                    "text": "Consummation",
+                    "choices": [
+                      "ask forgiveness",
+                      "walk in obedience",
+                      "finishing the race"
+                    ],
+                    "answer": 2,
+                    "explain": "finishing the race"
+                  },
+                  {
+                    "text": "One failure means a person is backslidden.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The cross became an object of glory.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The redemption-price cry",
+                    "choices": [
+                      "It is Finished"
+                    ],
+                    "answer": 0,
+                    "explain": "It is Finished"
+                  },
+                  {
+                    "text": "The high priest is of the order of",
+                    "choices": [
+                      "Melchizedec"
+                    ],
+                    "answer": 0,
+                    "explain": "Melchizedec"
+                  },
+                  {
+                    "text": "Sacrifices for the whole nation",
+                    "choices": [
+                      "Day of Atonement"
+                    ],
+                    "answer": 0,
+                    "explain": "Day of Atonement"
+                  },
+                  {
+                    "text": "The central theme of the covenants",
+                    "choices": [
+                      "Blood"
+                    ],
+                    "answer": 0,
+                    "explain": "Blood"
                   }
                 ]
               }
@@ -850,124 +1431,147 @@
               "type": "Reading",
               "title": "Chapter 7 - Holiness",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 7 - Holiness",
+                "paragraphs": [
+                  "Read chapter 7 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Holiness (Bible Project)",
+              "type": "Video",
+              "title": "Holiness",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "l9vn5UvsHvM",
+                "videoTitle": "Holiness"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - John Wesley on Holiness and Grace",
+              "type": "Video",
+              "title": "John Wesley on Holiness and Grace",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "EBWNsSMtou4",
+                "videoTitle": "John Wesley on Holiness and Grace"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What is Holiness According to the Bible?",
+              "type": "Article",
+              "title": "What is holiness according to the Bible?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Seven Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Seven Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What is holiness according to the Bible?",
+                "paragraphs": [
+                  "Read the article named for this chapter. Holiness is to be set apart. 1 Peter 1:16."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Seven - Holiness Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c6-reflect",
+                "id": "basic-bible-truth-u7-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read 1 Peter 1:15–16. Where is God calling you to be holy this week?",
+                "prompt": "Answer review questions 2, 3, 6, 9, and 10.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Seven - Holiness Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c6",
+                "id": "basic-bible-truth-u7",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "1 Peter 1:16 quotes God saying what?",
+                    "text": "Order the priorities",
                     "choices": [
-                      "You shall be holy, for I am holy",
-                      "Holiness is optional",
-                      "Holiness is only for angels",
-                      "Be holy and you will earn salvation"
+                      "Accept Christ → spiritual growth → hunger for spiritual things → become like Jesus → identify with believers → fulfill the commission",
+                      "fulfill the commission → identify with believers → become like Jesus → hunger for spiritual things → spiritual growth → Accept Christ",
+                      "spiritual growth → hunger for spiritual things → become like Jesus → identify with believers → fulfill the commission → Accept Christ"
                     ],
                     "answer": 0,
-                    "explain": "1 Peter 1:15–16, World English Bible. Holiness follows the call. It is not the price of being saved."
+                    "explain": "Accept Christ → spiritual growth → hunger for spiritual things → become like Jesus → identify with believers → fulfill the commission"
                   },
                   {
-                    "text": "1 Thessalonians 5:23. Paul prays that God will do what?",
+                    "text": "Positional holiness",
                     "choices": [
-                      "Sanctify the whole person",
-                      "Leave the person unchanged",
-                      "Sanctify only a public reputation",
-                      "Wait until the person is already perfect"
+                      "relationship to God",
+                      "responsibility to God and others"
                     ],
                     "answer": 0,
-                    "explain": "1 Thessalonians 5:23, World English Bible."
+                    "explain": "relationship to God"
                   },
                   {
-                    "text": "2 Corinthians 3:18 says believers are changed as they do what?",
+                    "text": "Personal holiness",
                     "choices": [
-                      "Behold the Lord",
-                      "Copy habits before they know him",
-                      "Hide from his glory",
-                      "Earn the next degree of glory"
+                      "relationship to God",
+                      "responsibility to God and others"
                     ],
-                    "answer": 0,
-                    "explain": "2 Corinthians 3:18, World English Bible."
+                    "answer": 1,
+                    "explain": "responsibility to God and others"
                   },
                   {
-                    "text": "Hebrews 12:14 says without holiness no one will what?",
+                    "text": "The Spirit's role",
                     "choices": [
-                      "See the Lord",
-                      "Need grace",
-                      "Be addressed by God",
-                      "Be responsible"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Hebrews 12:14, World English Bible."
+                    "explain": "All of the Above"
                   },
                   {
-                    "text": "Romans 6:14 says sin will not have dominion, because the believer is under what?",
+                    "text": "Body, soul, and spirit are involved.",
                     "choices": [
-                      "Grace",
-                      "No command at all",
-                      "The rule that grace ignores sin",
-                      "A law that saves by itself"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "Romans 6:14, World English Bible."
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What is true about holiness",
+                    "choices": [
+                      "attainable",
+                      "help is available",
+                      "attainable and help is available"
+                    ],
+                    "answer": 2,
+                    "explain": "attainable and help is available"
+                  },
+                  {
+                    "text": "New Testament aspects",
+                    "choices": [
+                      "Separation and purity"
+                    ],
+                    "answer": 0,
+                    "explain": "Separation and purity"
+                  },
+                  {
+                    "text": "Sanctification",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Holiness needs a standard.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
                   }
                 ]
               }
@@ -981,145 +1585,210 @@
               "type": "Reading",
               "title": "Chapter 8 - Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 8 - Holy Spirit",
+                "paragraphs": [
+                  "Read chapter 8 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Holy Spirit, Session 1 (John Bevere)",
+              "type": "Video",
+              "title": "Holy Spirit Session 1",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Mx75BWF6n2U",
+                "videoTitle": "Holy Spirit Session 1"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Holy Spirit Session 2 (John Bevere)",
+              "type": "Video",
+              "title": "Holy Spirit Session 2",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "UU0ikWup9xU",
+                "videoTitle": "Holy Spirit Session 2"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Five Truths About the Holy Spirit",
+              "type": "Article",
+              "title": "Five Truths About the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Five Truths About the Holy Spirit",
+                "paragraphs": [
+                  "Read the article named for this chapter: Five Truths About the Holy Spirit (Alistair Begg)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Baptism in the Holy Spirit",
+              "type": "Video",
+              "title": "Baptism in the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "XPlYA-10oC0",
+                "videoTitle": "Baptism in the Holy Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Why You Need to be Filled With the Holy Spirit",
+              "type": "Video",
+              "title": "Filled With the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "waJRjrmFoz0",
+                "videoTitle": "Filled With the Holy Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Descent of the Dove and the Meaning of Pentecost",
+              "type": "Article",
+              "title": "Descent of the Dove and the Meaning of Pentecost",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Eight Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Eight Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Descent of the Dove and the Meaning of Pentecost",
+                "paragraphs": [
+                  "Read the article named for this chapter: Descent of the Dove and the Meaning of Pentecost (Dale Coulter)."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Eight - Holy Spirit Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c7-reflect",
+                "id": "basic-bible-truth-u8-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Acts 1:4–8. What is the promise of the Holy Spirit, and how will you wait and obey?",
+                "prompt": "Answer all 10 review questions for this chapter.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Eight - Holy Spirit Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c7",
+                "id": "basic-bible-truth-u8",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Acts 1:5 distinguishes John's baptism from what?",
+                    "text": "Unbeliever's sins against the Spirit",
                     "choices": [
-                      "Baptism in the Holy Spirit",
-                      "A second water rite that saves",
-                      "No further promise",
-                      "Baptism in Moses"
+                      "despise, resist, blaspheme",
+                      "lie, quench, grieve"
                     ],
                     "answer": 0,
-                    "explain": "Acts 1:5, World English Bible. John baptized with water. They will be baptized in the Holy Spirit."
+                    "explain": "despise, resist, blaspheme"
                   },
                   {
-                    "text": "Acts 2:4 says they were filled with the Holy Spirit and began to what?",
+                    "text": "Believer's sins against the Spirit",
                     "choices": [
-                      "Speak with other languages",
-                      "Stay silent",
-                      "Forget the promise",
-                      "Replace Jesus"
+                      "despise, resist, blaspheme",
+                      "lie, quench, grieve"
                     ],
-                    "answer": 0,
-                    "explain": "Acts 2:4, World English Bible."
+                    "answer": 1,
+                    "explain": "lie, quench, grieve"
                   },
                   {
-                    "text": "John 14:16–17. Jesus promises another Helper. The Helper is what?",
+                    "text": "Information gifts",
                     "choices": [
-                      "A divine Person, the Spirit of truth",
-                      "A mood",
-                      "A book only",
-                      "An impersonal force"
+                      "knowledge, wisdom, discerning",
+                      "tongues, interpretation, prophecy",
+                      "faith, miracles, healing"
                     ],
                     "answer": 0,
-                    "explain": "John 14:16–17, World English Bible. The Spirit is he, not a thing."
+                    "explain": "knowledge, wisdom, discerning"
                   },
                   {
-                    "text": "Acts 1:8 says the Spirit comes so that they will be what?",
+                    "text": "Communication gifts",
                     "choices": [
-                      "Witnesses",
-                      "Finished with the nations",
-                      "Silent",
-                      "Saved by the power apart from Christ"
+                      "knowledge, wisdom, discerning",
+                      "tongues, interpretation, prophecy",
+                      "faith, miracles, healing"
                     ],
-                    "answer": 0,
-                    "explain": "Acts 1:8, World English Bible."
+                    "answer": 1,
+                    "explain": "tongues, interpretation, prophecy"
                   },
                   {
-                    "text": "The Holy Spirit fell on the Gentiles in Acts 10 before what?",
+                    "text": "Intervention gifts",
                     "choices": [
-                      "They were baptized in water",
-                      "They heard the gospel",
-                      "Peter spoke",
-                      "They believed the message"
+                      "knowledge, wisdom, discerning",
+                      "tongues, interpretation, prophecy",
+                      "faith, miracles, healing"
+                    ],
+                    "answer": 2,
+                    "explain": "faith, miracles, healing"
+                  },
+                  {
+                    "text": "Tongues as initial evidence",
+                    "choices": [
+                      "Acts 2:4"
                     ],
                     "answer": 0,
-                    "explain": "Acts 10:44–48, World English Bible. Water baptism followed the gift of the Spirit."
+                    "explain": "Acts 2:4"
+                  },
+                  {
+                    "text": "Paraclete",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Pentecost is also called",
+                    "choices": [
+                      "Feast of Weeks"
+                    ],
+                    "answer": 0,
+                    "explain": "Feast of Weeks"
+                  },
+                  {
+                    "text": "The Spirit's regenerative work is true.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The creed named in this test",
+                    "choices": [
+                      "Nicene Creed"
+                    ],
+                    "answer": 0,
+                    "explain": "Nicene Creed"
+                  },
+                  {
+                    "text": "The Spirit is not fully divine.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Who was anointed in the Old Testament",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The Spirit in creation",
+                    "choices": [
+                      "Genesis 1"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 1"
                   }
                 ]
               }
@@ -1133,138 +1802,186 @@
               "type": "Reading",
               "title": "Chapter 9 - Ordinances",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 9 - Ordinances",
+                "paragraphs": [
+                  "Read chapter 9 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What are the Sacraments/Ordinances (Tim Keller)",
+              "type": "Video",
+              "title": "Sacraments and Ordinances",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "nJDwMwtHZYA",
+                "videoTitle": "Sacraments and Ordinances"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Lord's Supper",
+              "type": "Article",
+              "title": "The Lord's Supper",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Lord's Supper",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Lord's Supper."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Is Baptism Necessary for Salvation",
+              "type": "Video",
+              "title": "Is Baptism Necessary for Salvation",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "75UDydZly6k",
+                "videoTitle": "Is Baptism Necessary for Salvation"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What is the Significance of Water Baptism",
+              "type": "Article",
+              "title": "Significance of Water Baptism",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Significance of Water Baptism",
+                "paragraphs": [
+                  "Read the article named for this chapter: Significance of Water Baptism."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What is the Biblical Definition of Marriage?",
+              "type": "Article",
+              "title": "Biblical Definition of Marriage",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Nine Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Nine Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Biblical Definition of Marriage",
+                "paragraphs": [
+                  "Read the article named for this chapter: Biblical Definition of Marriage."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Nine - Ordinances Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c8-reflect",
+                "id": "basic-bible-truth-u9-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Matthew 28:19 and 1 Corinthians 11:23–25. What will obedience to these commands look like for you?",
+                "prompt": "Answer review questions 2, 4, 5, 7, 8, and 10.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Nine - Ordinances Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c8",
+                "id": "basic-bible-truth-u9",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Matthew 28:19 commands the church to do what?",
+                    "text": "Order the marriage patterns",
                     "choices": [
-                      "Make disciples, baptizing them",
-                      "Baptize infants so that the water saves them",
-                      "Skip baptism",
-                      "Baptize without a name"
+                      "Unity → Relationships → Sanctity",
+                      "Sanctity → Relationships → Unity",
+                      "Relationships → Sanctity → Unity"
                     ],
                     "answer": 0,
-                    "explain": "Matthew 28:19, World English Bible. Baptism is commanded. It is not named as what saves."
+                    "explain": "Unity → Relationships → Sanctity"
                   },
                   {
-                    "text": "Acts 8:36–38. The Ethiopian is baptized after what?",
+                    "text": "Catholic view",
                     "choices": [
-                      "He believes the good news about Jesus",
-                      "The water saves him before he hears",
-                      "Philip refuses the request",
-                      "He earns the right by a long fast"
+                      "Transubstantiation",
+                      "Consubstantiation"
                     ],
                     "answer": 0,
-                    "explain": "Acts 8:35–38, World English Bible. Faith comes first. Baptism follows."
+                    "explain": "Transubstantiation"
                   },
                   {
-                    "text": "Romans 6:4 uses baptism as a picture of what?",
+                    "text": "Lutheran view",
                     "choices": [
-                      "Burial and rising with Christ",
-                      "The moment that earns forgiveness",
-                      "A work that replaces the cross",
-                      "A private symbol with no command"
+                      "Transubstantiation",
+                      "Consubstantiation"
                     ],
-                    "answer": 0,
-                    "explain": "Romans 6:4, World English Bible. The picture is union with Christ's death and resurrection."
+                    "answer": 1,
+                    "explain": "Consubstantiation"
                   },
                   {
-                    "text": "1 Corinthians 11:24–25 says the bread and the cup are for what?",
+                    "text": "Marriage makes the two one.",
                     "choices": [
-                      "Remembrance of the Lord's death",
-                      "A new sacrifice for sin",
-                      "A meal that saves by itself",
-                      "A rite for unbelievers"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "1 Corinthians 11:24–26, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "Ephesians 2:8. The ordinances do not replace what?",
+                    "text": "Purpose of the Supper",
                     "choices": [
-                      "Salvation by grace through faith",
-                      "The command to obey",
-                      "The church",
-                      "The Lord's supper"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Ephesians 2:8–9, World English Bible. Grace through faith saves. Baptism and the supper are commands that follow."
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The early church did not understand the bread and the cup.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The feast the Supper is rooted in",
+                    "choices": [
+                      "Passover"
+                    ],
+                    "answer": 0,
+                    "explain": "Passover"
+                  },
+                  {
+                    "text": "The baptism formula verse",
+                    "choices": [
+                      "Matthew 28:19"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:19"
+                  },
+                  {
+                    "text": "Baptism followed conversion.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "John's baptism",
+                    "choices": [
+                      "repentance",
+                      "accepting the kingdom",
+                      "repentance and accepting the kingdom"
+                    ],
+                    "answer": 2,
+                    "explain": "repentance and accepting the kingdom"
+                  },
+                  {
+                    "text": "Jewish baptism",
+                    "choices": [
+                      "Ceremonial cleansing"
+                    ],
+                    "answer": 0,
+                    "explain": "Ceremonial cleansing"
                   }
                 ]
               }
@@ -1278,131 +1995,196 @@
               "type": "Reading",
               "title": "Chapter 10 - The Church",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 10 - The Church",
+                "paragraphs": [
+                  "Read chapter 10 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What is the Theological Study of Ecclesiology?",
+              "type": "Article",
+              "title": "What is the Theological Study of Ecclesiology?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What is the Theological Study of Ecclesiology?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What is the Theological Study of Ecclesiology?"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is Eccelsiology? (One Minute Apologist)",
+              "type": "Video",
+              "title": "What is Ecclesiology?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "W9ds87Br2X4",
+                "videoTitle": "What is Ecclesiology?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Doctrine of the Church (Village Church Resources)",
+              "type": "Video",
+              "title": "Doctrine of the Church",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "TY7eShHadq8",
+                "videoTitle": "Doctrine of the Church"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Organization of the Church",
+              "type": "Article",
+              "title": "The Organization of the Church",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Ten Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Ten Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Organization of the Church",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Organization of the Church."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Ten - The Church Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c9-reflect",
+                "id": "basic-bible-truth-u10-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Ephesians 2:19–22. What is your place in the church, and whom will you serve?",
+                "prompt": "Answer review questions 1, 3, 4, 5, 7, and 9.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Ten - The Church Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c9",
+                "id": "basic-bible-truth-u10",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Matthew 16:18. Jesus says he will build what?",
+                    "text": "Order the worship patterns",
                     "choices": [
-                      "His church",
-                      "A private faith with no people",
-                      "A nation that replaces the gospel",
-                      "Nothing that lasts"
+                      "Worshiping the Lord → Proclaiming the Word → Building the Saints → Evangelizing the World",
+                      "Evangelizing the World → Building the Saints → Proclaiming the Word → Worshiping the Lord",
+                      "Proclaiming the Word → Building the Saints → Evangelizing the World → Worshiping the Lord"
                     ],
                     "answer": 0,
-                    "explain": "Matthew 16:18, World English Bible."
+                    "explain": "Worshiping the Lord → Proclaiming the Word → Building the Saints → Evangelizing the World"
                   },
                   {
-                    "text": "Acts 2:42 says the believers devoted themselves to what?",
+                    "text": "Order the organization history",
                     "choices": [
-                      "The apostles' teaching, fellowship, the breaking of bread, and prayers",
-                      "A building only",
-                      "Silence",
-                      "The temple sacrifices"
+                      "homes and synagogue → persecutions end and it becomes a state religion → Episcopal → Congregational",
+                      "Congregational → Episcopal → persecutions end and it becomes a state religion → homes and synagogue",
+                      "persecutions end and it becomes a state religion → Episcopal → Congregational → homes and synagogue"
                     ],
                     "answer": 0,
-                    "explain": "Acts 2:42, World English Bible."
+                    "explain": "homes and synagogue → persecutions end and it becomes a state religion → Episcopal → Congregational"
                   },
                   {
-                    "text": "1 Corinthians 12:13 says we were baptized in one Spirit into what?",
+                    "text": "Episcopal",
                     "choices": [
-                      "One body",
-                      "Many competing bodies with no unity",
-                      "No people at all",
-                      "A body that excludes the nations"
+                      "centralized, pastors appointed",
+                      "local choice"
                     ],
                     "answer": 0,
-                    "explain": "1 Corinthians 12:13, World English Bible."
+                    "explain": "centralized, pastors appointed"
                   },
                   {
-                    "text": "Ephesians 2:20 says the church is built on what?",
+                    "text": "Congregational",
                     "choices": [
-                      "The apostles and prophets, Christ Jesus the cornerstone",
-                      "One modern teacher",
-                      "The law alone",
-                      "Human success"
+                      "centralized, pastors appointed",
+                      "local choice"
                     ],
-                    "answer": 0,
-                    "explain": "Ephesians 2:19–22, World English Bible."
+                    "answer": 1,
+                    "explain": "local choice"
                   },
                   {
-                    "text": "Matthew 28:19. The church is sent to do what?",
+                    "text": "The Congregation",
                     "choices": [
-                      "Make disciples of all nations",
-                      "Stay in one city until it is perfect",
-                      "Wait with no message",
-                      "Replace the gospel with a program"
+                      "covenant body",
+                      "center of worship",
+                      "approach through priests"
                     ],
                     "answer": 0,
-                    "explain": "Matthew 28:19, World English Bible."
+                    "explain": "covenant body"
+                  },
+                  {
+                    "text": "The tabernacle",
+                    "choices": [
+                      "covenant body",
+                      "center of worship",
+                      "approach through priests"
+                    ],
+                    "answer": 1,
+                    "explain": "center of worship"
+                  },
+                  {
+                    "text": "The priesthood",
+                    "choices": [
+                      "covenant body",
+                      "center of worship",
+                      "approach through priests"
+                    ],
+                    "answer": 2,
+                    "explain": "approach through priests"
+                  },
+                  {
+                    "text": "God calls those who can become qualified.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What is not an Ephesians ministry",
+                    "choices": [
+                      "Deacons"
+                    ],
+                    "answer": 0,
+                    "explain": "Deacons"
+                  },
+                  {
+                    "text": "Nurturing ways",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "What is not a Great Commission text",
+                    "choices": [
+                      "Romans 8:28"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 8:28"
+                  },
+                  {
+                    "text": "Christ and the Church",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The church began at Pentecost.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
                   }
                 ]
               }
@@ -1416,124 +2198,167 @@
               "type": "Reading",
               "title": "Chapter 11 - The Unseen World",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 11 - The Unseen World",
+                "paragraphs": [
+                  "Read chapter 11 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What are Angels and What do They Do? (One Minute Apologist)",
+              "type": "Video",
+              "title": "Angels",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "0_WNJ_zembs",
+                "videoTitle": "Angels"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What are Demons and What do They Do? (One Minute Apologist)",
+              "type": "Video",
+              "title": "Demons",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "4uJ_jQG1wFM",
+                "videoTitle": "Demons"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Suffering and the Reality of Spiritual Warfare",
+              "type": "Article",
+              "title": "Suffering and the Reality of Spiritual Warfare",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Eleven Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Eleven Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Suffering and the Reality of Spiritual Warfare",
+                "paragraphs": [
+                  "Read the article named for this chapter: Ephesians 6:12 and Daniel."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Eleven - The Unseen World Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c10-reflect",
+                "id": "basic-bible-truth-u11-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Ephesians 6:10–18. Where do you need to stand, and what will you pray?",
+                "prompt": "Answer review questions 2, 5, 6, 8, and 9.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Eleven - The Unseen World Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c10",
+                "id": "basic-bible-truth-u11",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Ephesians 6:12 says the struggle is not against what?",
+                    "text": "Satanism",
                     "choices": [
-                      "Flesh and blood",
-                      "The devil's schemes",
-                      "Spiritual forces",
-                      "The need to pray"
+                      "Satan will overcome God",
+                      "talking with the dead",
+                      "Satan is a myth"
                     ],
                     "answer": 0,
-                    "explain": "Ephesians 6:12, World English Bible."
+                    "explain": "Satan will overcome God"
                   },
                   {
-                    "text": "James 4:7 puts which two steps together?",
+                    "text": "Spiritism",
                     "choices": [
-                      "Submit to God, and resist the devil",
-                      "Resist God, and submit to the devil",
-                      "Submit to no one",
-                      "Resist with no surrender"
+                      "Satan will overcome God",
+                      "talking with the dead",
+                      "Satan is a myth"
                     ],
-                    "answer": 0,
-                    "explain": "James 4:7, World English Bible. The person still submits and still resists."
+                    "answer": 1,
+                    "explain": "talking with the dead"
                   },
                   {
-                    "text": "1 Peter 5:8 says the devil prowls like what?",
+                    "text": "Modernism",
                     "choices": [
-                      "A roaring lion",
-                      "A harmless idea",
-                      "An equal of God",
-                      "A power the believer must obey"
+                      "Satan will overcome God",
+                      "talking with the dead",
+                      "Satan is a myth"
                     ],
-                    "answer": 0,
-                    "explain": "1 Peter 5:8, World English Bible. He is an enemy. He is not God's equal."
+                    "answer": 2,
+                    "explain": "Satan is a myth"
                   },
                   {
-                    "text": "Colossians 2:15 says Jesus did what to the powers?",
+                    "text": "Possession",
                     "choices": [
-                      "Disarmed them at the cross",
-                      "Left them in charge",
-                      "Shared his throne with them",
-                      "Ignored them"
+                      "from a heart open to Satan",
+                      "influence, not control"
                     ],
                     "answer": 0,
-                    "explain": "Colossians 2:15, World English Bible."
+                    "explain": "from a heart open to Satan"
                   },
                   {
-                    "text": "Ephesians 6:17 says the Spirit's sword is what?",
+                    "text": "Oppression",
                     "choices": [
-                      "The word of God",
-                      "Anger",
-                      "Silence",
-                      "A plan with no Scripture"
+                      "from a heart open to Satan",
+                      "influence, not control"
+                    ],
+                    "answer": 1,
+                    "explain": "influence, not control"
+                  },
+                  {
+                    "text": "Roles of angels",
+                    "choices": [
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Ephesians 6:17, World English Bible."
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Demons are enemies of redemption.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Egotism was in Lucifer's fall.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The angel hierarchy named in this test",
+                    "choices": [
+                      "Archangel, Seraphim, Cherubim"
+                    ],
+                    "answer": 0,
+                    "explain": "Archangel, Seraphim, Cherubim"
+                  },
+                  {
+                    "text": "What is false about angels",
+                    "choices": [
+                      "They belong to the family of God"
+                    ],
+                    "answer": 0,
+                    "explain": "They belong to the family of God"
+                  },
+                  {
+                    "text": "Order Satan's work",
+                    "choices": [
+                      "Tempter → Hinderer → Accuser → Liar",
+                      "Liar → Accuser → Hinderer → Tempter",
+                      "Hinderer → Accuser → Liar → Tempter"
+                    ],
+                    "answer": 0,
+                    "explain": "Tempter → Hinderer → Accuser → Liar"
                   }
                 ]
               }
@@ -1545,133 +2370,194 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 12 - The Second Coming of Christ",
+              "title": "Chapter 12 - Second Coming of Christ",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 12 - Second Coming of Christ",
+                "paragraphs": [
+                  "Read chapter 12 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Second Coming of Christ EXPLAINED (The Beat by Alan Parr)",
+              "type": "Video",
+              "title": "Second Coming Explained",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "obw5cTD-XUs",
+                "videoTitle": "Second Coming Explained"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Exposing the Antichrist (Jimmy Evans)",
+              "type": "Video",
+              "title": "Exposing the Antichrist",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "qBuN-1VBbek",
+                "videoTitle": "Exposing the Antichrist"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Views of the Millennium (Gospel Coalition)",
+              "type": "Article",
+              "title": "Views of the Millennium",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Views of the Millennium",
+                "paragraphs": [
+                  "Read the article named for this chapter: Views of the Millennium."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - \"What is the Afterlife Like?\"",
+              "type": "Video",
+              "title": "What is the Afterlife Like?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Twelve Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Twelve Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "61UQgMoF8Z0",
+                "videoTitle": "What is the Afterlife Like?"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Twelve - Second Coming of Christ Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c11-reflect",
+                "id": "basic-bible-truth-u12-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Acts 1:11 and Matthew 24:36. How does the Lord's coming shape this week?",
+                "prompt": "Answer review questions 1, 3, 4, 5, and 8.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Twelve - Second Coming of Christ Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c11",
+                "id": "basic-bible-truth-u12",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Acts 1:11 says Jesus will come how?",
+                    "text": "The view that the thousand years are not literal",
                     "choices": [
-                      "In the same way the disciples saw him go into heaven",
-                      "Only as a memory",
-                      "Not at all",
-                      "In secret so that no one can tell"
+                      "Amillennialism"
                     ],
                     "answer": 0,
-                    "explain": "Acts 1:11, World English Bible."
+                    "explain": "Amillennialism"
                   },
                   {
-                    "text": "1 Thessalonians 4:16–17 says the Lord will descend and the dead in Christ will what?",
+                    "text": "The view that the thousand years end before Christ comes",
                     "choices": [
-                      "Rise",
-                      "Stay in the grave",
-                      "Be forgotten",
-                      "Rise only if they earned it"
+                      "Postmillennialism"
                     ],
                     "answer": 0,
-                    "explain": "1 Thessalonians 4:16–17, World English Bible."
+                    "explain": "Postmillennialism"
                   },
                   {
-                    "text": "Matthew 24:36 says the day and hour are known by whom?",
+                    "text": "The word \"rapture\" is in the Bible.",
                     "choices": [
-                      "The Father, not the disciples",
-                      "Anyone who calculates it",
-                      "No one, including the Father",
-                      "The angels only"
+                      "True",
+                      "False"
                     ],
-                    "answer": 0,
-                    "explain": "Matthew 24:36, World English Bible."
+                    "answer": 1,
+                    "explain": "False."
                   },
                   {
-                    "text": "Titus 2:13 calls the blessed hope what?",
+                    "text": "The return of Christ",
                     "choices": [
-                      "The appearing of our great God and Savior, Jesus Christ",
-                      "A hope with no person",
-                      "The improvement of the present age alone",
-                      "A secret the church should ignore"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Titus 2:13, World English Bible."
+                    "explain": "All of the Above"
                   },
                   {
-                    "text": "2 Peter 3:11–12. Because the day of the Lord is coming, Peter asks what kind of people we should be?",
+                    "text": "The Old Testament does not foretell the ascension.",
                     "choices": [
-                      "Holy and godly",
-                      "Careless",
-                      "Unconcerned with obedience",
-                      "Sure that the promise is empty"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "2 Peter 3:11–12, World English Bible."
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What is not taught about the death of sinners",
+                    "choices": [
+                      "Hope"
+                    ],
+                    "answer": 0,
+                    "explain": "Hope"
+                  },
+                  {
+                    "text": "The death of believers",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Order the end-time events",
+                    "choices": [
+                      "Rapture → Tribulation → Antichrist → Armageddon → Consummation → Christ's reign",
+                      "Christ's reign → Consummation → Armageddon → Antichrist → Tribulation → Rapture",
+                      "Tribulation → Antichrist → Armageddon → Consummation → Christ's reign → Rapture"
+                    ],
+                    "answer": 0,
+                    "explain": "Rapture → Tribulation → Antichrist → Armageddon → Consummation → Christ's reign"
+                  },
+                  {
+                    "text": "Post-tribulation",
+                    "choices": [
+                      "the church goes through it",
+                      "a balance of the views",
+                      "Christ returns before it"
+                    ],
+                    "answer": 0,
+                    "explain": "the church goes through it"
+                  },
+                  {
+                    "text": "Mid-tribulation",
+                    "choices": [
+                      "the church goes through it",
+                      "a balance of the views",
+                      "Christ returns before it"
+                    ],
+                    "answer": 1,
+                    "explain": "a balance of the views"
+                  },
+                  {
+                    "text": "Pre-tribulation",
+                    "choices": [
+                      "the church goes through it",
+                      "a balance of the views",
+                      "Christ returns before it"
+                    ],
+                    "answer": 2,
+                    "explain": "Christ returns before it"
+                  },
+                  {
+                    "text": "Rapture",
+                    "choices": [
+                      "caught up in the air",
+                      "establish the Kingdom"
+                    ],
+                    "answer": 0,
+                    "explain": "caught up in the air"
+                  },
+                  {
+                    "text": "Return to earth",
+                    "choices": [
+                      "caught up in the air",
+                      "establish the Kingdom"
+                    ],
+                    "answer": 1,
+                    "explain": "establish the Kingdom"
                   }
                 ]
               }
@@ -1685,124 +2571,155 @@
               "type": "Reading",
               "title": "Chapter 13 - Judgment",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 13 - Judgment",
+                "paragraphs": [
+                  "Read chapter 13 of Basic Bible Truth by Aaron Wilson."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What Happens at the Final Judgment",
+              "type": "Video",
+              "title": "Final Judgment",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "AQteC2x6i_A",
+                "videoTitle": "Final Judgment"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What is the Judgment Seat of Christ?",
+              "type": "Article",
+              "title": "What is the Judgment Seat of Christ?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What is the Judgment Seat of Christ?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What is the Judgment Seat of Christ?"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is Hell in a Nutshell?",
+              "type": "Video",
+              "title": "What is Hell in a Nutshell?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Thirteen Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit Thirteen Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "FIot0DtBXCs",
+                "videoTitle": "What is Hell in a Nutshell?"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "Unit Thirteen - Judgment Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c12-reflect",
+                "id": "basic-bible-truth-u13-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Hebrews 9:27 and John 5:24. What are you trusting when you think about judgment?",
+                "prompt": "Answer the odd-numbered review questions for this chapter.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "Unit Thirteen - Judgment Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "basic-bible-truth-c12",
+                "id": "basic-bible-truth-u13",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Hebrews 9:27 says people die once, and then what?",
+                    "text": "Universalism",
                     "choices": [
-                      "Judgment",
-                      "A second chance after death to decide",
-                      "Nothing",
-                      "Automatic acquittal with no judge"
+                      "all saved",
+                      "annihilation"
                     ],
                     "answer": 0,
-                    "explain": "Hebrews 9:27, World English Bible."
+                    "explain": "all saved"
                   },
                   {
-                    "text": "2 Corinthians 5:10 says we must all appear before whom?",
+                    "text": "Temporary punishment",
                     "choices": [
-                      "The judgment seat of Christ",
-                      "No one",
-                      "Only an earthly court",
-                      "Our own conscience alone"
+                      "all saved",
+                      "annihilation"
                     ],
-                    "answer": 0,
-                    "explain": "2 Corinthians 5:10, World English Bible."
+                    "answer": 1,
+                    "explain": "annihilation"
                   },
                   {
-                    "text": "John 5:24 says the person who hears and believes has what?",
+                    "text": "Bema",
                     "choices": [
-                      "Eternal life and does not come into judgment",
-                      "Judgment that replaces faith",
-                      "Life only if the works are perfect",
-                      "No relationship to the Son"
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
                     ],
                     "answer": 0,
-                    "explain": "John 5:24, World English Bible. The person still hears and believes."
+                    "explain": "believers rewarded"
                   },
                   {
-                    "text": "Revelation 20:12 says the dead were judged according to what?",
+                    "text": "Judgment of the nations",
                     "choices": [
-                      "Their works, from the books",
-                      "A lottery",
-                      "No record",
-                      "The silence of the throne"
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
                     ],
-                    "answer": 0,
-                    "explain": "Revelation 20:12, World English Bible. Another book is the book of life."
+                    "answer": 1,
+                    "explain": "start of the millennium"
                   },
                   {
-                    "text": "Romans 8:1 says there is no condemnation for whom?",
+                    "text": "Great White Throne",
                     "choices": [
-                      "Those who are in Christ Jesus",
-                      "Those who never needed mercy",
-                      "Every person whether they believe or not",
-                      "Those who trust their own record"
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
+                    ],
+                    "answer": 2,
+                    "explain": "time separated from eternity"
+                  },
+                  {
+                    "text": "Satan's destiny",
+                    "choices": [
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
+                    ],
+                    "answer": 3,
+                    "explain": "final judgment"
+                  },
+                  {
+                    "text": "Eternal damnation is unjust.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Judgment is not eternal.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The new heaven and the new earth",
+                    "choices": [
+                      "Revelation 21"
                     ],
                     "answer": 0,
-                    "explain": "Romans 8:1, World English Bible."
+                    "explain": "Revelation 21"
                   }
                 ]
               }
@@ -1813,38 +2730,48 @@
           "title": "Final Project",
           "activities": [
             {
-              "type": "Reading",
+              "type": "Article",
               "title": "Final Project",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Final Project",
+                "paragraphs": [
+                  "The final project has three steps."
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Article",
               "title": "Origins of the Nicene Creed",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Origins of the Nicene Creed",
+                "paragraphs": [
+                  "Read the history article named Origins of the Nicene Creed. It begins in Alexandria in 320 AD."
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Video",
               "title": "The Nicene Creed",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "jK2ZWvuZWLY",
+                "videoTitle": "The Nicene Creed"
               }
             },
             {
-              "type": "Reading",
-              "title": "Nicene Creed Written Assignment",
+              "type": "Reflection Assignment",
+              "title": "Nicene Creed Essay",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 300-500 word essay on why the Nicene Creed still matters.",
+                "minChars": 1500
               }
             }
           ]

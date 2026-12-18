@@ -1,6 +1,6 @@
 {
   "id": "bible-holy-spirit",
-  "code": "bible-holy-spirit",
+  "code": "E105",
   "title": "The Bible Says & the Holy Spirit",
   "level": "Exhorter",
   "series": "PCG Minister's Study Series on PTC",
@@ -9,69 +9,202 @@
   "completionLine": "Course completed - PCG Minister's Study Series on PTC",
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
-  "book": "What the Bible Says About the Holy Spirit",
-  "coming": "Content coming",
+  "book": "What the Bible Says about the Holy Spirit",
   "units": [
     {
       "title": "The Bible Says & the Holy Spirit",
       "chapters": [
         {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "The Bible Says & the Holy Spirit",
+              "body": {
+                "kind": "article",
+                "title": "The Bible Says & the Holy Spirit",
+                "paragraphs": [
+                  "This course walks the Bible book by book and looks at what the Scriptures teach about the Holy Spirit. The textbook is What the Bible Says about the Holy Spirit by Stanley Horton (pcg.org/resources)."
+                ]
+              }
+            }
+          ]
+        },
+        {
           "title": "Introduction",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 1 - The Spirit in the World Today",
+              "title": "Introduction",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Introduction",
+                "paragraphs": [
+                  "Read the introduction of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Is the Holy Spirit God?",
+              "type": "Video",
+              "title": "Is the Holy Spirit God?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Sqm0InW2Jss",
+                "videoTitle": "Is the Holy Spirit God?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Is the Holy Spirit God?",
+              "type": "Article",
+              "title": "Is the Holy Spirit God?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Is the Holy Spirit God?",
+                "paragraphs": [
+                  "Read the article named for this section: Is the Holy Spirit God? (Alyssa Roat)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Holy Spirit is a Person",
+              "type": "Video",
+              "title": "The Holy Spirit is a Person",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "BXVzd6ehW2k",
+                "videoTitle": "The Holy Spirit is a Person"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - How do we Know the Holy Spirit is a Person?",
+              "type": "Article",
+              "title": "How do we Know the Holy Spirit is a Person?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "How do we Know the Holy Spirit is a Person?",
+                "paragraphs": [
+                  "Read the article named for this section: How do we Know the Holy Spirit is a Person?"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 1 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Introduction Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-intro-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words on how Scripture shows the Spirit is God and a person.",
+                "minChars": 1250
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 1 Quiz",
+              "type": "Quiz",
+              "title": "Introduction Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-intro",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The line of demarcation",
+                    "choices": [
+                      "the supernatural"
+                    ],
+                    "answer": 0,
+                    "explain": "the supernatural"
+                  },
+                  {
+                    "text": "Searches all things",
+                    "choices": [
+                      "1 Corinthians 2:10",
+                      "Ephesians 1:17 and Isaiah 11:2",
+                      "Ephesians 4:30 and Isaiah 63:10",
+                      "1 Corinthians 12:11",
+                      "Acts 13:2 and 16:6"
+                    ],
+                    "answer": 0,
+                    "explain": "1 Corinthians 2:10"
+                  },
+                  {
+                    "text": "Intelligence and wisdom",
+                    "choices": [
+                      "1 Corinthians 2:10",
+                      "Ephesians 1:17 and Isaiah 11:2",
+                      "Ephesians 4:30 and Isaiah 63:10",
+                      "1 Corinthians 12:11",
+                      "Acts 13:2 and 16:6"
+                    ],
+                    "answer": 1,
+                    "explain": "Ephesians 1:17 and Isaiah 11:2"
+                  },
+                  {
+                    "text": "Grieved and vexed",
+                    "choices": [
+                      "1 Corinthians 2:10",
+                      "Ephesians 1:17 and Isaiah 11:2",
+                      "Ephesians 4:30 and Isaiah 63:10",
+                      "1 Corinthians 12:11",
+                      "Acts 13:2 and 16:6"
+                    ],
+                    "answer": 2,
+                    "explain": "Ephesians 4:30 and Isaiah 63:10"
+                  },
+                  {
+                    "text": "Distributes gifts",
+                    "choices": [
+                      "1 Corinthians 2:10",
+                      "Ephesians 1:17 and Isaiah 11:2",
+                      "Ephesians 4:30 and Isaiah 63:10",
+                      "1 Corinthians 12:11",
+                      "Acts 13:2 and 16:6"
+                    ],
+                    "answer": 3,
+                    "explain": "1 Corinthians 12:11"
+                  },
+                  {
+                    "text": "Directed missionary movements",
+                    "choices": [
+                      "1 Corinthians 2:10",
+                      "Ephesians 1:17 and Isaiah 11:2",
+                      "Ephesians 4:30 and Isaiah 63:10",
+                      "1 Corinthians 12:11",
+                      "Acts 13:2 and 16:6"
+                    ],
+                    "answer": 4,
+                    "explain": "Acts 13:2 and 16:6"
+                  },
+                  {
+                    "text": "The Spirit is a distinct person.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Books with no reference to the Spirit",
+                    "choices": [
+                      "2 John, 3 John, and Philemon"
+                    ],
+                    "answer": 0,
+                    "explain": "2 John, 3 John, and Philemon"
+                  },
+                  {
+                    "text": "Awareness of the Spirit runs through the Bible.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  }
+                ]
               }
             }
           ]
@@ -81,140 +214,135 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 2 - The Spirit in the Pentateuch",
+              "title": "The Spirit in the Pentateuch",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the Pentateuch",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Reasons to Walk in the Spirit (Mystery of Ruach)",
+              "type": "Video",
+              "title": "Reasons to Walk in the Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "06muAvAbejw",
+                "videoTitle": "Reasons to Walk in the Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What was the Role of the Holy Spirit in the Old Testament?",
+              "type": "Article",
+              "title": "Role of the Holy Spirit in the Old Testament",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Role of the Holy Spirit in the Old Testament",
+                "paragraphs": [
+                  "Read the article named for this section: Role of the Holy Spirit in the Old Testament."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - How Was the Holy Spirit Involved in Creation?",
+              "type": "Article",
+              "title": "How Was the Holy Spirit Involved in Creation?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "How Was the Holy Spirit Involved in Creation?",
+                "paragraphs": [
+                  "Read the article named for this section: How Was the Holy Spirit Involved in Creation?"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Audio - The Spirit in the OT & the Spirit in Christianity (Bible Project)",
+              "type": "Article",
+              "title": "The Spirit of the Old Testament",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit of the Old Testament",
+                "paragraphs": [
+                  "This section names the Bible Project audio: The Spirit of the Old Testament and the Spirit of Christianity. A playable file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What is the Breath of Life?",
+              "type": "Article",
+              "title": "What is the Breath of Life?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 2 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 2 Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What is the Breath of Life?",
+                "paragraphs": [
+                  "Read the article named for this section: What is the Breath of Life?"
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "The Spirit in the Pentateuch Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "bible-holy-spirit-c1-reflect",
+                "id": "bible-holy-spirit-pentateuch-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Genesis 1:2. Where do you see the Spirit at work in the first books, and how will you honor him?",
+                "prompt": "Write on the Spirit's role in the creation of the world and of humanity.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "The Spirit in the Pentateuch Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "bible-holy-spirit-c1",
+                "id": "bible-holy-spirit-pentateuch",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Genesis 1:2 says the Spirit of God was doing what?",
+                    "text": "Joshua was one of the seventy.",
                     "choices": [
-                      "Hovering over the face of the waters",
-                      "Absent from creation",
-                      "Created by the deep",
-                      "Resting with no part in the work"
+                      "True",
+                      "False"
                     ],
-                    "answer": 0,
-                    "explain": "Genesis 1:2, World English Bible."
+                    "answer": 1,
+                    "explain": "False."
                   },
                   {
-                    "text": "Exodus 31:3. Bezalel is filled with what for the work of the tabernacle?",
+                    "text": "The Spirit connected to Moses",
                     "choices": [
-                      "The Spirit of God",
-                      "Skill he stole",
-                      "Nothing",
-                      "Fear only"
+                      "Numbers 11"
                     ],
                     "answer": 0,
-                    "explain": "Exodus 31:1–5, World English Bible."
+                    "explain": "Numbers 11"
                   },
                   {
-                    "text": "Numbers 11:25. The Lord took of the Spirit on Moses and did what?",
+                    "text": "Abraham as a man of the Spirit",
                     "choices": [
-                      "Put it on the seventy elders, and they prophesied",
-                      "Removed the Spirit from Israel",
-                      "Gave the Spirit to Pharaoh",
-                      "Kept the elders silent"
+                      "his function as a prophet"
                     ],
                     "answer": 0,
-                    "explain": "Numbers 11:25, World English Bible."
+                    "explain": "his function as a prophet"
                   },
                   {
-                    "text": "The Spirit in these texts is treated as what?",
+                    "text": "Man's spirit comes from God and returns to God.",
                     "choices": [
-                      "God present and at work",
-                      "A mood of the writer",
-                      "A created servant equal to the deep",
-                      "Absent"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "Genesis 1:2 and Exodus 31:3, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "The people who receive the Spirit still do what?",
+                    "text": "The Hebrew word",
                     "choices": [
-                      "The work God gives them",
-                      "Nothing, because the Spirit replaces the person",
-                      "Whatever they please against the word",
-                      "The work before God speaks"
+                      "Ruach"
                     ],
                     "answer": 0,
-                    "explain": "Exodus 31:3–5, World English Bible."
+                    "explain": "Ruach"
                   }
                 ]
               }
@@ -226,65 +354,132 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 3 - The Spirit in the History of Israel",
+              "title": "The Spirit in the History of Israel",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the History of Israel",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Ministry of the Spirit in the Days of the Judges",
+              "type": "Article",
+              "title": "The Ministry of the Spirit in the Days of the Judges",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Ministry of the Spirit in the Days of the Judges",
+                "paragraphs": [
+                  "Read the article named for this section (John Koessler)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - How do 1 and 2 Samuel Help Us Understand the Role of the Holy Spirit?",
+              "type": "Video",
+              "title": "1 and 2 Samuel",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "eGel6re0Z0g",
+                "videoTitle": "1 and 2 Samuel"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - David's Anointing",
+              "type": "Article",
+              "title": "David's Anointing",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "David's Anointing",
+                "paragraphs": [
+                  "Read the article named for this section: David's Anointing (1 Samuel 16)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Power of Yielding to God's Spirit",
+              "type": "Video",
+              "title": "The Power of Yielding to God's Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "TjY8g2_loPc",
+                "videoTitle": "The Power of Yielding to God's Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Rebuilding the Real You (Nehemiah)",
+              "type": "Video",
+              "title": "Rebuilding the Real You",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "USQ2w3R4kww",
+                "videoTitle": "Rebuilding the Real You"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 3 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "The Spirit in the History of Israel Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-history-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write on the Spirit in Israel's history, and on Nehemiah as a type of the Spirit.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 3 Quiz",
+              "type": "Quiz",
+              "title": "The Spirit in the History of Israel Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-history",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In Kings and Chronicles the Spirit is tied to the prophets.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The king \"from that day forward\"",
+                    "choices": [
+                      "David"
+                    ],
+                    "answer": 0,
+                    "explain": "David"
+                  },
+                  {
+                    "text": "Bursts of power",
+                    "choices": [
+                      "Samson"
+                    ],
+                    "answer": 0,
+                    "explain": "Samson"
+                  },
+                  {
+                    "text": "Recognized as judge before military victories",
+                    "choices": [
+                      "Deborah"
+                    ],
+                    "answer": 0,
+                    "explain": "Deborah"
+                  },
+                  {
+                    "text": "The first mention in the historical books",
+                    "choices": [
+                      "Judges"
+                    ],
+                    "answer": 0,
+                    "explain": "Judges"
+                  }
+                ]
               }
             }
           ]
@@ -294,51 +489,168 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 4 - The Spirit in the Writing Prophets",
+              "title": "The Spirit in the Writing Prophets",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the Writing Prophets",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Article",
               "title": "The Holy Spirit in the Book of Isaiah",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Holy Spirit in the Book of Isaiah",
+                "paragraphs": [
+                  "This section names the document The Holy Spirit in the Book of Isaiah (A. B. Simpson). The file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Promise of the Spirit",
+              "type": "Article",
+              "title": "The Promise of the Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Promise of the Spirit",
+                "paragraphs": [
+                  "This section names the document The Promise of the Spirit (Anthony D. Palma). The file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What Does God Mean When He Says Not by Might...?",
+              "type": "Article",
+              "title": "Not by might nor by power",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Not by might nor by power",
+                "paragraphs": [
+                  "Read the article named for Zechariah 4:6."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 4 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "The Spirit in the Writing Prophets Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-prophets-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a synopsis of the Zechariah article: the context of Zechariah 4:6, and how you will apply it.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 4 Quiz",
+              "type": "Quiz",
+              "title": "The Spirit in the Writing Prophets Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-prophets",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Zechariah's first vision",
+                    "choices": [
+                      "horsemen among the myrtles",
+                      "four horns",
+                      "a surveyor with a measuring line",
+                      "the high priest in filthy garments",
+                      "the Spirit of God, the giver of power"
+                    ],
+                    "answer": 0,
+                    "explain": "horsemen among the myrtles"
+                  },
+                  {
+                    "text": "Zechariah's second vision",
+                    "choices": [
+                      "horsemen among the myrtles",
+                      "four horns",
+                      "a surveyor with a measuring line",
+                      "the high priest in filthy garments",
+                      "the Spirit of God, the giver of power"
+                    ],
+                    "answer": 1,
+                    "explain": "four horns"
+                  },
+                  {
+                    "text": "Zechariah's third vision",
+                    "choices": [
+                      "horsemen among the myrtles",
+                      "four horns",
+                      "a surveyor with a measuring line",
+                      "the high priest in filthy garments",
+                      "the Spirit of God, the giver of power"
+                    ],
+                    "answer": 2,
+                    "explain": "a surveyor with a measuring line"
+                  },
+                  {
+                    "text": "Zechariah's fourth vision",
+                    "choices": [
+                      "horsemen among the myrtles",
+                      "four horns",
+                      "a surveyor with a measuring line",
+                      "the high priest in filthy garments",
+                      "the Spirit of God, the giver of power"
+                    ],
+                    "answer": 3,
+                    "explain": "the high priest in filthy garments"
+                  },
+                  {
+                    "text": "Zechariah's fifth vision",
+                    "choices": [
+                      "horsemen among the myrtles",
+                      "four horns",
+                      "a surveyor with a measuring line",
+                      "the high priest in filthy garments",
+                      "the Spirit of God, the giver of power"
+                    ],
+                    "answer": 4,
+                    "explain": "the Spirit of God, the giver of power"
+                  },
+                  {
+                    "text": "Who mentions the Spirit most after Isaiah and Micah",
+                    "choices": [
+                      "Ezekiel"
+                    ],
+                    "answer": 0,
+                    "explain": "Ezekiel"
+                  },
+                  {
+                    "text": "Isaiah's Messiah climax is the Spirit resting on him.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The \"golden age\" prophets",
+                    "choices": [
+                      "Micah and Isaiah"
+                    ],
+                    "answer": 0,
+                    "explain": "Micah and Isaiah"
+                  },
+                  {
+                    "text": "Joel",
+                    "choices": [
+                      "dreams and visions remove limitations, and social restrictions are removed"
+                    ],
+                    "answer": 0,
+                    "explain": "dreams and visions remove limitations, and social restrictions are removed"
+                  }
+                ]
               }
             }
           ]
@@ -348,126 +660,171 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 5 - The Spirit in the Life and Ministry of Jesus",
+              "title": "The Spirit in the Life and Ministry of Jesus",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the Life and Ministry of Jesus",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Jesus and the Spirit (D.A. Carson)",
+              "type": "Video",
+              "title": "Jesus and the Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Fgu4VCSn4mM",
+                "videoTitle": "Jesus and the Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Why Jesus Needed the Holy Spirit",
+              "type": "Article",
+              "title": "Why Jesus Needed the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Why Jesus Needed the Holy Spirit",
+                "paragraphs": [
+                  "Read the article named for this section: Why Jesus Needed the Holy Spirit."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Jesus Depended on the Holy Spirit",
+              "type": "Article",
+              "title": "Jesus Depended on the Holy Spirit",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 5 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 5 Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Jesus Depended on the Holy Spirit",
+                "paragraphs": [
+                  "Read the article named for this section: Jesus Depended on the Holy Spirit (Scot McKnight)."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "The Spirit in the Life and Ministry of Jesus Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "bible-holy-spirit-c4-reflect",
+                "id": "bible-holy-spirit-jesus-life-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Luke 4:18–19. How did the Spirit rest on Jesus, and what does that mean for his mission?",
+                "prompt": "Write on the Spirit's role in Jesus' life and ministry, and how you will apply it.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "The Spirit in the Life and Ministry of Jesus Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "bible-holy-spirit-c4",
+                "id": "bible-holy-spirit-jesus-life",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Matthew 3:16. At Jesus' baptism the Spirit descended like what?",
+                    "text": "Blasphemy of the Spirit is willful.",
                     "choices": [
-                      "A dove",
-                      "A storm that rejected him",
-                      "Nothing",
-                      "Fire on the crowd only"
+                      "True",
+                      "False"
                     ],
                     "answer": 0,
-                    "explain": "Matthew 3:16, World English Bible. This is the Spirit coming on the Son. It is not the water that makes him the Son."
+                    "explain": "True."
                   },
                   {
-                    "text": "Luke 4:1 says Jesus was led by the Spirit into the wilderness and then what?",
+                    "text": "Led by the Spirit",
                     "choices": [
-                      "Tempted, and he answered with Scripture",
-                      "Defeated",
-                      "Silent with no word",
-                      "Willing to worship the tempter"
+                      "Matthew 4:1 and Luke 4:1",
+                      "Luke 4:18-21",
+                      "Luke 10:21"
                     ],
                     "answer": 0,
-                    "explain": "Luke 4:1–4, World English Bible."
+                    "explain": "Matthew 4:1 and Luke 4:1"
                   },
                   {
-                    "text": "Luke 4:18. The Spirit anointed Jesus to proclaim what?",
+                    "text": "Ministering",
                     "choices": [
-                      "Good news to the poor",
-                      "Judgment with no mercy",
-                      "A closed year",
-                      "Silence"
+                      "Matthew 4:1 and Luke 4:1",
+                      "Luke 4:18-21",
+                      "Luke 10:21"
                     ],
-                    "answer": 0,
-                    "explain": "Luke 4:18, World English Bible."
+                    "answer": 1,
+                    "explain": "Luke 4:18-21"
                   },
                   {
-                    "text": "John 3:34 says God gives the Spirit to the Son how?",
+                    "text": "Rejoicing",
                     "choices": [
-                      "Without measure",
-                      "Sparingly, as an afterthought",
-                      "Not at all",
-                      "Only after the resurrection"
+                      "Matthew 4:1 and Luke 4:1",
+                      "Luke 4:18-21",
+                      "Luke 10:21"
                     ],
-                    "answer": 0,
-                    "explain": "John 3:34, World English Bible."
+                    "answer": 2,
+                    "explain": "Luke 10:21"
                   },
                   {
-                    "text": "The Spirit on Jesus does not replace what?",
+                    "text": "Matthew's record of John's prophecy",
                     "choices": [
-                      "The Son's obedience",
-                      "The Father",
-                      "The Scriptures he quotes",
-                      "The mission"
+                      "Matthew 3:11",
+                      "Mark 1:8",
+                      "Luke 3:16",
+                      "John 1:33"
                     ],
                     "answer": 0,
-                    "explain": "Luke 4:1–12, World English Bible. Jesus still obeys."
+                    "explain": "Matthew 3:11"
+                  },
+                  {
+                    "text": "Mark's record of John's prophecy",
+                    "choices": [
+                      "Matthew 3:11",
+                      "Mark 1:8",
+                      "Luke 3:16",
+                      "John 1:33"
+                    ],
+                    "answer": 1,
+                    "explain": "Mark 1:8"
+                  },
+                  {
+                    "text": "Luke's record of John's prophecy",
+                    "choices": [
+                      "Matthew 3:11",
+                      "Mark 1:8",
+                      "Luke 3:16",
+                      "John 1:33"
+                    ],
+                    "answer": 2,
+                    "explain": "Luke 3:16"
+                  },
+                  {
+                    "text": "John's record of John's prophecy",
+                    "choices": [
+                      "Matthew 3:11",
+                      "Mark 1:8",
+                      "Luke 3:16",
+                      "John 1:33"
+                    ],
+                    "answer": 3,
+                    "explain": "John 1:33"
+                  },
+                  {
+                    "text": "John the Baptist was not filled until his ministry.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Who waited for the \"consolation of Israel\"",
+                    "choices": [
+                      "Zechariah, Elizabeth, Simeon, and Anna"
+                    ],
+                    "answer": 0,
+                    "explain": "Zechariah, Elizabeth, Simeon, and Anna"
                   }
                 ]
               }
@@ -479,58 +836,167 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 6 - The Spirit in the Teaching of Jesus",
+              "title": "The Spirit in the Teaching of Jesus",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the Teaching of Jesus",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Worshipping in Spirit and in Truth (Jeremy Riddle)",
+              "type": "Video",
+              "title": "Worshipping in Spirit and in Truth",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "X2-egA1JfZ0",
+                "videoTitle": "Worshipping in Spirit and in Truth"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What Does Born of Water and the Spirit Mean?",
+              "type": "Article",
+              "title": "Born of Water and the Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Born of Water and the Spirit",
+                "paragraphs": [
+                  "Read the article named for John 3:5."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Receive the Holy Spirit",
+              "type": "Article",
+              "title": "Receive the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Receive the Holy Spirit",
+                "paragraphs": [
+                  "Read the article named for this section: Receive the Holy Spirit."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Promise of the Spirit",
+              "type": "Video",
+              "title": "The Promise of the Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "wwah2-eQoWE",
+                "videoTitle": "The Promise of the Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 6 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "The Spirit in the Teaching of Jesus Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-jesus-teach-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write about 100 words on each of these: worship in Spirit and truth, born of water and the Spirit, and John 20.",
+                "minChars": 1500
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 6 Quiz",
+              "type": "Quiz",
+              "title": "The Spirit in the Teaching of Jesus Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-jesus-teach",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "John 20 is explained by",
+                    "choices": [
+                      "Regeneration"
+                    ],
+                    "answer": 0,
+                    "explain": "Regeneration"
+                  },
+                  {
+                    "text": "John 20:22 is a measure of the Spirit.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What the Spirit does",
+                    "choices": [
+                      "Reprove, convict, and convince"
+                    ],
+                    "answer": 0,
+                    "explain": "Reprove, convict, and convince"
+                  },
+                  {
+                    "text": "Paraclete",
+                    "choices": [
+                      "Comforter"
+                    ],
+                    "answer": 0,
+                    "explain": "Comforter"
+                  },
+                  {
+                    "text": "Spirit and truth",
+                    "choices": [
+                      "John 4"
+                    ],
+                    "answer": 0,
+                    "explain": "John 4"
+                  },
+                  {
+                    "text": "Born from above is the first step.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The Gospel with the most teaching on the Spirit",
+                    "choices": [
+                      "John"
+                    ],
+                    "answer": 0,
+                    "explain": "John"
+                  },
+                  {
+                    "text": "The primary purpose of the Spirit's power",
+                    "choices": [
+                      "teach and make disciples"
+                    ],
+                    "answer": 0,
+                    "explain": "teach and make disciples"
+                  },
+                  {
+                    "text": "Not everyone will welcome the gospel.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Order Jesus' teaching on the Spirit",
+                    "choices": [
+                      "Spirit as God's gift → Spirit with the disciples to help in ministry → Baptize in the name of the Father, the Son, and the Spirit → Wait in Jerusalem",
+                      "Wait in Jerusalem → Baptize in the name of the Father, the Son, and the Spirit → Spirit with the disciples to help in ministry → Spirit as God's gift",
+                      "Spirit with the disciples to help in ministry → Baptize in the name of the Father, the Son, and the Spirit → Wait in Jerusalem → Spirit as God's gift"
+                    ],
+                    "answer": 0,
+                    "explain": "Spirit as God's gift → Spirit with the disciples to help in ministry → Baptize in the name of the Father, the Son, and the Spirit → Wait in Jerusalem"
+                  }
+                ]
               }
             }
           ]
@@ -540,133 +1006,123 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 7 - The Spirit in the Book of Acts",
+              "title": "The Spirit in the Book of Acts",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the Book of Acts",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Holy Spirit in Luke/Acts",
+              "type": "Article",
+              "title": "The Holy Spirit in Luke-Acts",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Holy Spirit in Luke-Acts",
+                "paragraphs": [
+                  "Read the article named for this section: The Holy Spirit in Luke-Acts (Twelftree)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Baptism in the Holy Spirit (PCG Resources)",
+              "type": "Article",
+              "title": "Baptism in the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Baptism in the Holy Spirit",
+                "paragraphs": [
+                  "This section names the PCG Resources document Baptism in the Holy Spirit. The file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Baptism in the Holy Spirit (Influence Podcast)",
+              "type": "Article",
+              "title": "Baptism in the Holy Spirit audio",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Baptism in the Holy Spirit audio",
+                "paragraphs": [
+                  "This section names the Influence audio Baptism in the Holy Spirit. A playable file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Immersed in the Holy Spirit",
+              "type": "Video",
+              "title": "Immersed in the Holy Spirit",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 7 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Chapter 7 Quiz",
-              "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "jmxxRqzwQDo",
+                "videoTitle": "Immersed in the Holy Spirit"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Reflection",
+              "title": "The Spirit in the Book of Acts Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "bible-holy-spirit-c6-reflect",
+                "id": "bible-holy-spirit-acts-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "prompt": "Read Acts 1:8 and 2:1–4. What did the Spirit do, and what did the disciples still do?",
+                "prompt": "Write what Spirit baptism is, with Scripture, and why it matters.",
                 "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter quiz",
+              "title": "The Spirit in the Book of Acts Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "bible-holy-spirit-c6",
+                "id": "bible-holy-spirit-acts",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Acts 1:8. Power from the Spirit is for what?",
+                    "text": "Other examples of tongues as initial evidence",
                     "choices": [
-                      "Witness to the ends of the earth",
-                      "Silence",
-                      "A private experience with no witness",
-                      "Replacing the gospel"
+                      "Acts 10 and Acts 19"
                     ],
                     "answer": 0,
-                    "explain": "Acts 1:8, World English Bible."
+                    "explain": "Acts 10 and Acts 19"
                   },
                   {
-                    "text": "Acts 2:4. They were all filled and spoke as what gave them utterance?",
+                    "text": "Tongues at Pentecost",
                     "choices": [
-                      "The Spirit",
-                      "Their own rehearsal only",
-                      "The crowd",
-                      "The temple choir"
+                      "All of the Above"
                     ],
                     "answer": 0,
-                    "explain": "Acts 2:4, World English Bible."
+                    "explain": "All of the Above"
                   },
                   {
-                    "text": "Acts 2:38–39. The promise is for whom?",
+                    "text": "The signs",
                     "choices": [
-                      "Those who repent, and their children, and all who are far off",
-                      "The apostles only",
-                      "One nation only",
-                      "No one after that day"
+                      "a sound like a violent wind, and tongues of fire"
                     ],
                     "answer": 0,
-                    "explain": "Acts 2:38–39, World English Bible. Repentance is still the person's answer. Water baptism follows. The promise is the Spirit."
+                    "explain": "a sound like a violent wind, and tongues of fire"
                   },
                   {
-                    "text": "Acts 10:44–46. The Spirit fell on Gentiles and they did what?",
+                    "text": "The descriptor",
                     "choices": [
-                      "Spoke with other languages",
-                      "Were refused the gift",
-                      "Received the Spirit only after years of proving themselves",
-                      "Stayed unchanged and silent"
+                      "immersion into a relationship with a Divine Person"
                     ],
                     "answer": 0,
-                    "explain": "Acts 10:44–46, World English Bible."
+                    "explain": "immersion into a relationship with a Divine Person"
                   },
                   {
-                    "text": "The book of Acts shows the Spirit as what?",
+                    "text": "Baptism is a mere memory.",
                     "choices": [
-                      "A divine Person who fills and sends",
-                      "A memory of Jesus with no presence",
-                      "An impersonal wind only",
-                      "A gift that cancels obedience"
+                      "True",
+                      "False"
                     ],
-                    "answer": 0,
-                    "explain": "Acts 13:2, World English Bible. The Spirit speaks and the church still sends."
+                    "answer": 1,
+                    "explain": "False."
                   }
                 ]
               }
@@ -678,51 +1134,213 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 8 - The Spirit in Everyday Living",
+              "title": "The Spirit in Everyday Living",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in Everyday Living",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is the Fruit of the Holy Spirit?",
+              "type": "Video",
+              "title": "Fruit of the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "ZHSy1lStFBk",
+                "videoTitle": "Fruit of the Holy Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What Does it Mean to be Led by the Spirit? (Craig Keener)",
+              "type": "Article",
+              "title": "Led by the Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Led by the Spirit",
+                "paragraphs": [
+                  "Read the article named for this section: Led by the Spirit (Craig Keener)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Walk in a New Spiritual Dimension (Wayman Ming)",
+              "type": "Video",
+              "title": "Walk in a New Spiritual Dimension",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "gqx1cVTFvu4",
+                "videoTitle": "Walk in a New Spiritual Dimension"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 8 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "The Spirit in Everyday Living Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-daily-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write on walking in the Spirit and a fruitful life.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 8 Quiz",
+              "type": "Quiz",
+              "title": "The Spirit in Everyday Living Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-daily",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The problem was man's weakness, not the law.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Love",
+                    "choices": [
+                      "Calvary",
+                      "unknown to the world",
+                      "right relationship",
+                      "with people who try to upset you",
+                      "generosity",
+                      "character",
+                      "humility"
+                    ],
+                    "answer": 0,
+                    "explain": "Calvary"
+                  },
+                  {
+                    "text": "Joy",
+                    "choices": [
+                      "Calvary",
+                      "unknown to the world",
+                      "right relationship",
+                      "with people who try to upset you",
+                      "generosity",
+                      "character",
+                      "humility"
+                    ],
+                    "answer": 1,
+                    "explain": "unknown to the world"
+                  },
+                  {
+                    "text": "Peace",
+                    "choices": [
+                      "Calvary",
+                      "unknown to the world",
+                      "right relationship",
+                      "with people who try to upset you",
+                      "generosity",
+                      "character",
+                      "humility"
+                    ],
+                    "answer": 2,
+                    "explain": "right relationship"
+                  },
+                  {
+                    "text": "Patience",
+                    "choices": [
+                      "Calvary",
+                      "unknown to the world",
+                      "right relationship",
+                      "with people who try to upset you",
+                      "generosity",
+                      "character",
+                      "humility"
+                    ],
+                    "answer": 3,
+                    "explain": "with people who try to upset you"
+                  },
+                  {
+                    "text": "Kindness",
+                    "choices": [
+                      "Calvary",
+                      "unknown to the world",
+                      "right relationship",
+                      "with people who try to upset you",
+                      "generosity",
+                      "character",
+                      "humility"
+                    ],
+                    "answer": 4,
+                    "explain": "generosity"
+                  },
+                  {
+                    "text": "Goodness",
+                    "choices": [
+                      "Calvary",
+                      "unknown to the world",
+                      "right relationship",
+                      "with people who try to upset you",
+                      "generosity",
+                      "character",
+                      "humility"
+                    ],
+                    "answer": 5,
+                    "explain": "character"
+                  },
+                  {
+                    "text": "Gentleness",
+                    "choices": [
+                      "Calvary",
+                      "unknown to the world",
+                      "right relationship",
+                      "with people who try to upset you",
+                      "generosity",
+                      "character",
+                      "humility"
+                    ],
+                    "answer": 6,
+                    "explain": "humility"
+                  },
+                  {
+                    "text": "Live by the Spirit",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Romans and Galatians",
+                    "choices": [
+                      "new life versus the law",
+                      "the Spirit in believers and the church"
+                    ],
+                    "answer": 0,
+                    "explain": "new life versus the law"
+                  },
+                  {
+                    "text": "Corinthians and Ephesians",
+                    "choices": [
+                      "new life versus the law",
+                      "the Spirit in believers and the church"
+                    ],
+                    "answer": 1,
+                    "explain": "the Spirit in believers and the church"
+                  },
+                  {
+                    "text": "Paul and his companions were continually filled with joy and the Spirit.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  }
+                ]
               }
             }
           ]
@@ -732,51 +1350,155 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 9 - The Spirit in the Ministry of Believers",
+              "title": "The Spirit in the Ministry of Believers",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the Ministry of Believers",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Spiritual Gifts - What are they and how do they Work?",
+              "type": "Video",
+              "title": "Spiritual Gifts, Part 1",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "XEOpGng_b5M",
+                "videoTitle": "Spiritual Gifts, Part 1"
               }
             },
             {
-              "type": "Reading",
-              "title": "The Gifts of the Holy Spirit (PCG Resources)",
+              "type": "Article",
+              "title": "The Gifts of the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Gifts of the Holy Spirit",
+                "paragraphs": [
+                  "This section names the PCG Resources document The Gifts of the Holy Spirit. The file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - 6 Ways Spiritual Gifts Help Outside of Services",
+              "type": "Article",
+              "title": "6 Ways Spiritual Gifts Help Outside of Services",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "6 Ways Spiritual Gifts Help Outside of Services",
+                "paragraphs": [
+                  "Read the article named for this section."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 9 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "The Spirit in the Ministry of Believers Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-gifts-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write what the gifts are and how they function in a believer's ministry.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 9 Quiz",
+              "type": "Quiz",
+              "title": "The Spirit in the Ministry of Believers Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-gifts",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Paul's main concern in 1 Corinthians",
+                    "choices": [
+                      "fellowship and unity"
+                    ],
+                    "answer": 0,
+                    "explain": "fellowship and unity"
+                  },
+                  {
+                    "text": "The cross is understood by the natural mind.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The Greek word",
+                    "choices": [
+                      "Charismata"
+                    ],
+                    "answer": 0,
+                    "explain": "Charismata"
+                  },
+                  {
+                    "text": "The lists of gifts are samples.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The word for the Spirit's work in giving gifts",
+                    "choices": [
+                      "Agent"
+                    ],
+                    "answer": 0,
+                    "explain": "Agent"
+                  },
+                  {
+                    "text": "The line on love",
+                    "choices": [
+                      "Love is the heart's controlling motive"
+                    ],
+                    "answer": 0,
+                    "explain": "Love is the heart's controlling motive"
+                  },
+                  {
+                    "text": "The line on the body",
+                    "choices": [
+                      "formed and unified, bodies in harmony and interdependence"
+                    ],
+                    "answer": 0,
+                    "explain": "formed and unified, bodies in harmony and interdependence"
+                  },
+                  {
+                    "text": "The line on variety",
+                    "choices": [
+                      "central unity with a variety of spiritual gifts"
+                    ],
+                    "answer": 0,
+                    "explain": "central unity with a variety of spiritual gifts"
+                  },
+                  {
+                    "text": "The line from the stomach and food",
+                    "choices": [
+                      "stomach and food, the body and the Lord"
+                    ],
+                    "answer": 0,
+                    "explain": "stomach and food, the body and the Lord"
+                  },
+                  {
+                    "text": "What the Spirit teaches",
+                    "choices": [
+                      "The Spirit teaches. He does not satisfy the natural world."
+                    ],
+                    "answer": 0,
+                    "explain": "The Spirit teaches. He does not satisfy the natural world."
+                  }
+                ]
               }
             }
           ]
@@ -786,51 +1508,166 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 10 - The Spirit in the Ministry of the Church",
+              "title": "The Spirit in the Ministry of the Church",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in the Ministry of the Church",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - In Step With the Spirit",
+              "type": "Article",
+              "title": "In Step With the Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "In Step With the Spirit",
+                "paragraphs": [
+                  "Read the article named for this section: In Step With the Spirit."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Gifts of the Holy Spirit (Rick Renner)",
+              "type": "Video",
+              "title": "Gifts of the Holy Spirit",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "ZWYWjlKWkDI",
+                "videoTitle": "Gifts of the Holy Spirit"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - How is the Holy Spirit Connected to Church Growth",
+              "type": "Article",
+              "title": "Holy Spirit and Church Growth",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Holy Spirit and Church Growth",
+                "paragraphs": [
+                  "Read the article named for this section: Holy Spirit and Church Growth (Dan Reiland)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 10 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "The Spirit in the Ministry of the Church Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-church-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write how the church partners with the Spirit, and why that matters for growth.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 10 Quiz",
+              "type": "Quiz",
+              "title": "The Spirit in the Ministry of the Church Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-church",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The key to using gifts in the church",
+                    "choices": [
+                      "Edification"
+                    ],
+                    "answer": 0,
+                    "explain": "Edification"
+                  },
+                  {
+                    "text": "Tongues with interpretation edify like prophecy.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Tongues are this to unbelievers",
+                    "choices": [
+                      "a sign"
+                    ],
+                    "answer": 0,
+                    "explain": "a sign"
+                  },
+                  {
+                    "text": "Order the public use of tongues",
+                    "choices": [
+                      "Two or three at most → One at a time → One interprets → No interpreter, no public tongues",
+                      "No interpreter, no public tongues → One interprets → One at a time → Two or three at most",
+                      "One at a time → One interprets → No interpreter, no public tongues → Two or three at most"
+                    ],
+                    "answer": 0,
+                    "explain": "Two or three at most → One at a time → One interprets → No interpreter, no public tongues"
+                  },
+                  {
+                    "text": "The governing principle",
+                    "choices": [
+                      "Love"
+                    ],
+                    "answer": 0,
+                    "explain": "Love"
+                  },
+                  {
+                    "text": "The key to ministry in the Spirit",
+                    "choices": [
+                      "fruit of the Spirit"
+                    ],
+                    "answer": 0,
+                    "explain": "fruit of the Spirit"
+                  },
+                  {
+                    "text": "Renewal",
+                    "choices": [
+                      "new relationships",
+                      "new life"
+                    ],
+                    "answer": 0,
+                    "explain": "new relationships"
+                  },
+                  {
+                    "text": "Regeneration",
+                    "choices": [
+                      "new relationships",
+                      "new life"
+                    ],
+                    "answer": 1,
+                    "explain": "new life"
+                  },
+                  {
+                    "text": "The line on the deposit",
+                    "choices": [
+                      "a deposit, the first installment of the future inheritance"
+                    ],
+                    "answer": 0,
+                    "explain": "a deposit, the first installment of the future inheritance"
+                  },
+                  {
+                    "text": "The line on the seal",
+                    "choices": [
+                      "a seal of ownership, a trademark of workmanship"
+                    ],
+                    "answer": 0,
+                    "explain": "a seal of ownership, a trademark of workmanship"
+                  },
+                  {
+                    "text": "Who prophesies",
+                    "choices": [
+                      "men and women, and the word is from God"
+                    ],
+                    "answer": 0,
+                    "explain": "men and women, and the word is from God"
+                  }
+                ]
               }
             }
           ]
@@ -840,44 +1677,127 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 11 - The Spirit in Supernatural Demonstrations",
+              "title": "The Spirit in Supernatural Demonstrations",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Spirit in Supernatural Demonstrations",
+                "paragraphs": [
+                  "Read this section of What the Bible Says about the Holy Spirit by Stanley Horton."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - A Demonstration of the Power of God",
+              "type": "Article",
+              "title": "A Demonstration of the Power of God",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "A Demonstration of the Power of God",
+                "paragraphs": [
+                  "Read the article named for this section and answer its three questions for you to consider (Rick Renner)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Demonstration of the Holy Spirit Power",
+              "type": "Video",
+              "title": "Demonstration of the Holy Spirit Power",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "VgHR0zaVFFA",
+                "videoTitle": "Demonstration of the Holy Spirit Power"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 11 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "The Spirit in Supernatural Demonstrations Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-power-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the three questions for you to consider in Renner's article.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 11 Quiz",
+              "type": "Quiz",
+              "title": "The Spirit in Supernatural Demonstrations Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-power",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Spirit baptism is climactic.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Establishment of the church",
+                    "choices": [
+                      "Ephesians 4:11-16",
+                      "1 Corinthians 12 and 14",
+                      "administration, ruling, ministry, giving, helps, mercy, exhortation"
+                    ],
+                    "answer": 0,
+                    "explain": "Ephesians 4:11-16"
+                  },
+                  {
+                    "text": "Edification of the local body",
+                    "choices": [
+                      "Ephesians 4:11-16",
+                      "1 Corinthians 12 and 14",
+                      "administration, ruling, ministry, giving, helps, mercy, exhortation"
+                    ],
+                    "answer": 1,
+                    "explain": "1 Corinthians 12 and 14"
+                  },
+                  {
+                    "text": "Service and outreach",
+                    "choices": [
+                      "Ephesians 4:11-16",
+                      "1 Corinthians 12 and 14",
+                      "administration, ruling, ministry, giving, helps, mercy, exhortation"
+                    ],
+                    "answer": 2,
+                    "explain": "administration, ruling, ministry, giving, helps, mercy, exhortation"
+                  },
+                  {
+                    "text": "Order the demonstrations",
+                    "choices": [
+                      "wisdom → knowledge → faith → healings → miracles → prophecy → distinguishing spirits → tongues → interpretation → administration",
+                      "administration → interpretation → tongues → distinguishing spirits → prophecy → miracles → healings → faith → knowledge → wisdom",
+                      "knowledge → faith → healings → miracles → prophecy → distinguishing spirits → tongues → interpretation → administration → wisdom"
+                    ],
+                    "answer": 0,
+                    "explain": "wisdom → knowledge → faith → healings → miracles → prophecy → distinguishing spirits → tongues → interpretation → administration"
+                  },
+                  {
+                    "text": "The line on the apostolic work",
+                    "choices": [
+                      "Apostolic, church-building, accompanying miracles, the work of the Spirit"
+                    ],
+                    "answer": 0,
+                    "explain": "Apostolic, church-building, accompanying miracles, the work of the Spirit"
+                  },
+                  {
+                    "text": "The line on the saint",
+                    "choices": [
+                      "saint and evil, God and anointed"
+                    ],
+                    "answer": 0,
+                    "explain": "saint and evil, God and anointed"
+                  }
+                ]
               }
             }
           ]
@@ -886,17 +1806,17 @@
           "title": "Final Project",
           "activities": [
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Final Project",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "bible-holy-spirit-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 350-500 word essay on new learnings, a moment that stood out, your favorite section, and what you will study or preach from it.",
+                "minChars": 1750
               }
             }
           ]

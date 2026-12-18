@@ -21,13 +21,68 @@
       "title": "Book of Acts",
       "chapters": [
         {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Orientation Video",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Orientation Video",
+                "src": "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Syllabus",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/syllabi/acts-syllabus.pdf",
+                "title": "Syllabus",
+                "docType": "PDF",
+                "size": "196 KB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Acts of the Holy Spirit",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/acts-of-the-holy-spirit.pdf",
+                "title": "Acts of the Holy Spirit",
+                "docType": "PDF",
+                "size": "26 MB"
+              }
+            }
+          ]
+        },
+        {
           "title": "Week 1: Acts 1–2",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 1 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 1 Video Class Recording",
+                "src": "https://www.dropbox.com/s/oglojlmzgdmsopn/Book%20of%20Acts.Week%201.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w1_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w1_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w1_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -125,10 +180,29 @@
           "title": "Week 2: Acts 3–4",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 2 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 2 Video Class Recording",
+                "src": "https://www.dropbox.com/s/1v2eol6eym6ablg/Book%20of%20Acts.Week%202.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w2_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w2_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w2_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -226,10 +300,14 @@
           "title": "Week 3: Acts 5–7",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Resource",
+              "title": "Week 3 Reading",
               "body": {
-                "kind": "coming"
+                "kind": "resource",
+                "href": "/assets/resources/acts-of-the-holy-spirit.pdf",
+                "title": "Acts of the Holy Spirit",
+                "docType": "PDF",
+                "size": "26 MB"
               }
             },
             {
@@ -327,10 +405,29 @@
           "title": "Week 4: Acts 8–9",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 4 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 4 Video Class Recording",
+                "src": "https://www.dropbox.com/s/qc1rimgc296mw0t/Book%20of%20Acts.Week%204.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w4_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w4_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w4_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -428,10 +525,14 @@
           "title": "Week 5: Acts 10–11",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Resource",
+              "title": "Week 5 Reading",
               "body": {
-                "kind": "coming"
+                "kind": "resource",
+                "href": "/assets/resources/acts-of-the-holy-spirit.pdf",
+                "title": "Acts of the Holy Spirit",
+                "docType": "PDF",
+                "size": "26 MB"
               }
             },
             {
@@ -529,10 +630,29 @@
           "title": "Week 6: Acts 12–13",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 6 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 6 Video Class Recording",
+                "src": "https://www.dropbox.com/s/elvdg0z2iq913su/Book%20of%20Acts.Week%206.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w6_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w6_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w6_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {

@@ -1,6 +1,6 @@
 {
   "id": "radical-christianity",
-  "code": "radical-christianity",
+  "code": "E106",
   "title": "Radical Christianity",
   "level": "Exhorter",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,68 +10,138 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "Radical",
-  "coming": "Content coming",
   "units": [
     {
       "title": "Radical Christianity",
       "chapters": [
         {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Radical Christianity",
+              "body": {
+                "kind": "article",
+                "title": "Radical Christianity",
+                "paragraphs": [
+                  "This course asks what Jesus said about being his disciple, and invites you to believe and obey what you have heard. The textbook is Radical by David Platt (pcg.org/resources)."
+                ]
+              }
+            }
+          ]
+        },
+        {
           "title": "Chapter 1 - Someone Worth Losing Everything For",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 1 - Something Worth Losing Everything For",
+              "title": "Chapter 1",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 1",
+                "paragraphs": [
+                  "Read chapter 1 of Radical by David Platt in full. The book is listed at pcg.org/product/radical."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - \"Radical\" Book Intro",
+              "type": "Video",
+              "title": "Radical, book introduction",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Mlrrq2ft_3c",
+                "videoTitle": "Radical, book introduction"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is a Disciple?",
+              "type": "Video",
+              "title": "What is a Disciple?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "m1y5HC8EJzM",
+                "videoTitle": "What is a Disciple?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What Does it Mean to “Count the Cost”",
+              "type": "Article",
+              "title": "What Does it Mean to Count the Cost",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What Does it Mean to Count the Cost",
+                "paragraphs": [
+                  "Read the article named for this chapter: What Does it Mean to Count the Cost (Luke 14:28)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - The Tragic Cost of Non-Discipleship",
+              "type": "Video",
+              "title": "The Tragic Cost of Non-Discipleship",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "sOEEsS5-y9g",
+                "videoTitle": "The Tragic Cost of Non-Discipleship"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 1 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 1 - Someone Worth Losing Everything For Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words on how you define discipleship, what it means to count the cost, and why non-discipleship is a problem.",
+                "minChars": 1250
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 1 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 1 - Someone Worth Losing Everything For Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 1 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Words from the first written line",
+                    "choices": [
+                      "trinkets / invitation / infinite / knowing / experiencing"
+                    ],
+                    "answer": 0,
+                    "explain": "trinkets / invitation / infinite / knowing / experiencing"
+                  },
+                  {
+                    "text": "Words from the second written line",
+                    "choices": [
+                      "abandon / uncertainty / danger / insecurity / crucify"
+                    ],
+                    "answer": 0,
+                    "explain": "abandon / uncertainty / danger / insecurity / crucify"
+                  },
+                  {
+                    "text": "Words from the third written line",
+                    "choices": [
+                      "Jesus / promises / satisfaction / culture / abandonment"
+                    ],
+                    "answer": 0,
+                    "explain": "Jesus / promises / satisfaction / culture / abandonment"
+                  }
+                ]
               }
             }
           ]
@@ -81,51 +151,90 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 2 - Too Hungry For Words",
+              "title": "Chapter 2",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 2",
+                "paragraphs": [
+                  "Read chapter 2 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is the Gospel? (Village Church Resources)",
+              "type": "Video",
+              "title": "What is the Gospel?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "qSUAGm_J5dM",
+                "videoTitle": "What is the Gospel?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Gospel in a Nutshell",
+              "type": "Article",
+              "title": "The Gospel in a Nutshell",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Gospel in a Nutshell",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Gospel in a Nutshell (Dane Burgess, from Bob Thune)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Power of a Gospel Centered Church",
+              "type": "Article",
+              "title": "The Power of a Gospel-Centered Church",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Power of a Gospel-Centered Church",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Power of a Gospel-Centered Church."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 2 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 - Too Hungry for Words Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write about 50-75 words on each of the article's five areas.",
+                "minChars": 1250
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 2 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 2 - Too Hungry for Words Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 2 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Words from the written line",
+                    "choices": [
+                      "realities / God / awe / worship"
+                    ],
+                    "answer": 0,
+                    "explain": "realities / God / awe / worship"
+                  }
+                ]
               }
             }
           ]
@@ -135,58 +244,327 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 3 - Beginning at the End of Ourselves",
+              "title": "Chapter 3",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 3",
+                "paragraphs": [
+                  "Read chapter 3 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What Does the Bible Mean by 'Dying to Self'?",
+              "type": "Video",
+              "title": "Dying to Self",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "bHcLbjScdGI",
+                "videoTitle": "Dying to Self"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Pentecost as a Paradigm",
+              "type": "Article",
+              "title": "Pentecost as a Paradigm",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Pentecost as a Paradigm",
+                "paragraphs": [
+                  "Read the article named for this chapter: Pentecost as a Paradigm (Robert Menzies)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - 5 Reasons Charismatic Churches are Growing",
+              "type": "Article",
+              "title": "5 Reasons Charismatic Churches are Growing",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "5 Reasons Charismatic Churches are Growing",
+                "paragraphs": [
+                  "Read the article named for this chapter: 5 Reasons Charismatic Churches are Growing (Carey Nieuwhof)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - How Love Drives Disciple Making",
+              "type": "Video",
+              "title": "How Love Drives Disciple Making",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "LaWfPDJCfqU",
+                "videoTitle": "How Love Drives Disciple Making"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 3 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 - Beginning at the End of Ourselves Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 300-350 words on the three ways love drives discipleship, which one marked you most, and how it relates to this chapter.",
+                "minChars": 1500
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 3 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 3 - Beginning at the End of Ourselves Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 3 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Acts 1",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 0,
+                    "explain": "launches with 120"
+                  },
+                  {
+                    "text": "Acts 2",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 1,
+                    "explain": "3,000 and more"
+                  },
+                  {
+                    "text": "Acts 3",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 2,
+                    "explain": "a crippled man stands"
+                  },
+                  {
+                    "text": "Acts 4",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 3,
+                    "explain": "Peter and John pray, and the building shakes"
+                  },
+                  {
+                    "text": "Acts 5",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 4,
+                    "explain": "healings and exorcisms"
+                  },
+                  {
+                    "text": "Acts 6-7",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 5,
+                    "explain": "disciples in danger"
+                  },
+                  {
+                    "text": "Acts 8",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 6,
+                    "explain": "Judea and Samaria"
+                  },
+                  {
+                    "text": "Acts 9",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 7,
+                    "explain": "Saul is converted"
+                  },
+                  {
+                    "text": "Acts 10",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 8,
+                    "explain": "barriers collapse"
+                  },
+                  {
+                    "text": "Acts 11",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 9,
+                    "explain": "Antioch is founded"
+                  },
+                  {
+                    "text": "Acts 12",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 10,
+                    "explain": "chains fall off"
+                  },
+                  {
+                    "text": "Acts 13",
+                    "choices": [
+                      "launches with 120",
+                      "3,000 and more",
+                      "a crippled man stands",
+                      "Peter and John pray, and the building shakes",
+                      "healings and exorcisms",
+                      "disciples in danger",
+                      "Judea and Samaria",
+                      "Saul is converted",
+                      "barriers collapse",
+                      "Antioch is founded",
+                      "chains fall off",
+                      "Paul travels"
+                    ],
+                    "answer": 11,
+                    "explain": "Paul travels"
+                  },
+                  {
+                    "text": "Words from the written line",
+                    "choices": [
+                      "power / purposes / everything / presence"
+                    ],
+                    "answer": 0,
+                    "explain": "power / purposes / everything / presence"
+                  }
+                ]
               }
             }
           ]
@@ -196,51 +574,98 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 4 - The Great Why of God",
+              "title": "Chapter 4",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 4",
+                "paragraphs": [
+                  "Read chapter 4 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Missional and Missions: Getting Our Language Right",
+              "type": "Article",
+              "title": "Missional and Missions",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Missional and Missions",
+                "paragraphs": [
+                  "Read the article named for this chapter: Missional and Missions (Ed Stetzer)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Living on Mission (Ed Stetzer)",
+              "type": "Article",
+              "title": "Living on Mission",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Living on Mission",
+                "paragraphs": [
+                  "Read the article named for this chapter: Living on Mission (Ed Stetzer)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Platt and Chan: Mission is Not Your God",
+              "type": "Video",
+              "title": "Mission is Not Your God",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "RIAOKCthT9E",
+                "videoTitle": "Mission is Not Your God"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 4 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 - The Great Why of God Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words. Define the mission of God, and write about living on mission without making mission a god.",
+                "minChars": 1250
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 4 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 4 - The Great Why of God Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 4 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Words from the first written line",
+                    "choices": [
+                      "unbiblically / obligations / privileges"
+                    ],
+                    "answer": 0,
+                    "explain": "unbiblically / obligations / privileges"
+                  },
+                  {
+                    "text": "Words from the second written line",
+                    "choices": [
+                      "go / ends / earth / devotion / Christianity"
+                    ],
+                    "answer": 0,
+                    "explain": "go / ends / earth / devotion / Christianity"
+                  }
+                ]
               }
             }
           ]
@@ -250,220 +675,508 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 5 - The Multiplying Community",
+              "title": "Chapter 5",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 5",
+                "paragraphs": [
+                  "Read chapter 5 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Redefining Discipleship and Discipling",
+              "type": "Video",
+              "title": "Redefining Discipleship and Discipling",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "srba6NHV5Eo",
+                "videoTitle": "Redefining Discipleship and Discipling"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Conversion Community",
+              "type": "Article",
+              "title": "The Conversion Community",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Conversion Community",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Conversion Community."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Your Church is Only as Good as its Disciples",
+              "type": "Video",
+              "title": "Your Church is Only as Good as its Disciples",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "MU3i5aYB-IE",
+                "videoTitle": "Your Church is Only as Good as its Disciples"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - 10 Key Values of a Multiplying Church",
+              "type": "Article",
+              "title": "10 Key Values of a Multiplying Church",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "10 Key Values of a Multiplying Church",
+                "paragraphs": [
+                  "Read the article named for this chapter: 10 Key Values of a Multiplying Church (Lindy Lowry)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 5 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 - The Multiplying Community Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 300-350 words on the two points: discipling into the church or into Jesus, and how the world disciples people.",
+                "minChars": 1500
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 5 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 5 - The Multiplying Community Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 5 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Words from the first written line",
+                    "choices": [
+                      "relationship / life / life"
+                    ],
+                    "answer": 0,
+                    "explain": "relationship / life / life"
+                  },
+                  {
+                    "text": "Words from the second written line",
+                    "choices": [
+                      "come / hear / go / share"
+                    ],
+                    "answer": 0,
+                    "explain": "come / hear / go / share"
+                  },
+                  {
+                    "text": "Words from the third written line",
+                    "choices": [
+                      "programs / building / community / enabled / equipped"
+                    ],
+                    "answer": 0,
+                    "explain": "programs / building / community / enabled / equipped"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Chapter 6 - How Much is Enough?",
+          "title": "Chapter 6 - How Much Is Enough?",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 6 - How Much is Enough?",
+              "title": "Chapter 6",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 6",
+                "paragraphs": [
+                  "Read chapter 6 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Rescuing the Person Outside the Walls",
+              "type": "Article",
+              "title": "Rescuing the Person Outside the Walls",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Rescuing the Person Outside the Walls",
+                "paragraphs": [
+                  "Read the article named for this chapter: Rescuing the Person Outside the Walls (Ron Hutchcraft)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Promoting Health in a Hurting World",
+              "type": "Article",
+              "title": "Promoting Health in a Hurting World",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Promoting Health in a Hurting World",
+                "paragraphs": [
+                  "Read the article named for this chapter: Promoting Health in a Hurting World (JoAnn Butrin)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Digital Ministry with Miles McPherson",
+              "type": "Video",
+              "title": "Digital Ministry",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "TfodX7nJunM",
+                "videoTitle": "Digital Ministry"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 6 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 - How Much Is Enough? Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 300-350 words on changing the method without compromising the message.",
+                "minChars": 1500
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 6 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 6 - How Much Is Enough? Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 6 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Words from the first written line",
+                    "choices": [
+                      "barometer / neglect / hearts / indicator / eternal / treasures"
+                    ],
+                    "answer": 0,
+                    "explain": "barometer / neglect / hearts / indicator / eternal / treasures"
+                  },
+                  {
+                    "text": "Words from the second written line",
+                    "choices": [
+                      "respectable teacher / sovereign / options / commands"
+                    ],
+                    "answer": 0,
+                    "explain": "respectable teacher / sovereign / options / commands"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Chapter 7 - There is No Plan B",
+          "title": "Chapter 7 - There Is No Plan B",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 7 - There is No Plan B",
+              "title": "Chapter 7",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 7",
+                "paragraphs": [
+                  "Read chapter 7 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Article",
               "title": "There is No Plan B",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "There is No Plan B",
+                "paragraphs": [
+                  "This chapter names the document There is No Plan B. The file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - At the Foot of the Cross",
+              "type": "Video",
+              "title": "At the Foot of the Cross",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "W8GHBFw1jDM",
+                "videoTitle": "At the Foot of the Cross"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Justified at the Cross",
+              "type": "Video",
+              "title": "Justified at the Cross",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "aTbTegioEx8",
+                "videoTitle": "Justified at the Cross"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 7 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 7 - There Is No Plan B Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 300-350 word summary of the two talks.",
+                "minChars": 1500
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 7 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 7 - There Is No Plan B Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c7",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 7 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Order the sending",
+                    "choices": [
+                      "God sends his servants → servants preach → people hear → hearers believe → believers call → everyone who calls is saved",
+                      "everyone who calls is saved → believers call → hearers believe → people hear → servants preach → God sends his servants",
+                      "servants preach → people hear → hearers believe → believers call → everyone who calls is saved → God sends his servants"
+                    ],
+                    "answer": 0,
+                    "explain": "God sends his servants → servants preach → people hear → hearers believe → believers call → everyone who calls is saved"
+                  },
+                  {
+                    "text": "Knowledge of God",
+                    "choices": [
+                      "Romans 1:18",
+                      "Romans 1:21",
+                      "Romans 3:10",
+                      "Romans 3:20",
+                      "Romans 3:21-22",
+                      "Romans 5:1",
+                      "Romans 10:13-15"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 1:18"
+                  },
+                  {
+                    "text": "Reject God",
+                    "choices": [
+                      "Romans 1:18",
+                      "Romans 1:21",
+                      "Romans 3:10",
+                      "Romans 3:20",
+                      "Romans 3:21-22",
+                      "Romans 5:1",
+                      "Romans 10:13-15"
+                    ],
+                    "answer": 1,
+                    "explain": "Romans 1:21"
+                  },
+                  {
+                    "text": "Guilty",
+                    "choices": [
+                      "Romans 1:18",
+                      "Romans 1:21",
+                      "Romans 3:10",
+                      "Romans 3:20",
+                      "Romans 3:21-22",
+                      "Romans 5:1",
+                      "Romans 10:13-15"
+                    ],
+                    "answer": 2,
+                    "explain": "Romans 3:10"
+                  },
+                  {
+                    "text": "Condemned",
+                    "choices": [
+                      "Romans 1:18",
+                      "Romans 1:21",
+                      "Romans 3:10",
+                      "Romans 3:20",
+                      "Romans 3:21-22",
+                      "Romans 5:1",
+                      "Romans 10:13-15"
+                    ],
+                    "answer": 3,
+                    "explain": "Romans 3:20"
+                  },
+                  {
+                    "text": "Way of salvation",
+                    "choices": [
+                      "Romans 1:18",
+                      "Romans 1:21",
+                      "Romans 3:10",
+                      "Romans 3:20",
+                      "Romans 3:21-22",
+                      "Romans 5:1",
+                      "Romans 10:13-15"
+                    ],
+                    "answer": 4,
+                    "explain": "Romans 3:21-22"
+                  },
+                  {
+                    "text": "Faith in Christ",
+                    "choices": [
+                      "Romans 1:18",
+                      "Romans 1:21",
+                      "Romans 3:10",
+                      "Romans 3:20",
+                      "Romans 3:21-22",
+                      "Romans 5:1",
+                      "Romans 10:13-15"
+                    ],
+                    "answer": 5,
+                    "explain": "Romans 5:1"
+                  },
+                  {
+                    "text": "Make the gospel known",
+                    "choices": [
+                      "Romans 1:18",
+                      "Romans 1:21",
+                      "Romans 3:10",
+                      "Romans 3:20",
+                      "Romans 3:21-22",
+                      "Romans 5:1",
+                      "Romans 10:13-15"
+                    ],
+                    "answer": 6,
+                    "explain": "Romans 10:13-15"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Chapter 8 - Living When Dying is Gain",
+          "title": "Chapter 8 - Living When Dying Is Gain",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 8 - Living When Dying is Gain",
+              "title": "Chapter 8",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 8",
+                "paragraphs": [
+                  "Read chapter 8 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - What Does it Mean that \"To Die is Gain\"?",
+              "type": "Article",
+              "title": "What Does it Mean that To Die is Gain?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What Does it Mean that To Die is Gain?",
+                "paragraphs": [
+                  "Read the article named for this chapter on Philippians 1:21."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Losing Your Life to Find It",
+              "type": "Video",
+              "title": "Losing Your Life to Find It",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "miUsIAx7aRo",
+                "videoTitle": "Losing Your Life to Find It"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - How and Why God Equips Those Called to be Martyrs",
+              "type": "Article",
+              "title": "How and Why God Equips Those Called to be Martyrs",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "How and Why God Equips Those Called to be Martyrs",
+                "paragraphs": [
+                  "Read the article named for this chapter (Bethany Jenkins)."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 8 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Chapter 8 - Living When Dying Is Gain Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 300-350 words on what \"to live is Christ, to die is gain\" means to you.",
+                "minChars": 1500
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 8 Quiz",
+              "type": "Quiz",
+              "title": "Chapter 8 - Living When Dying Is Gain Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c8",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 8 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Words from the first written line",
+                    "choices": [
+                      "home / desires / thinking / dreams / ambitions / world"
+                    ],
+                    "answer": 0,
+                    "explain": "home / desires / thinking / dreams / ambitions / world"
+                  },
+                  {
+                    "text": "Words from the second written line",
+                    "choices": [
+                      "permission / purposes / cross / strategy / salvation"
+                    ],
+                    "answer": 0,
+                    "explain": "permission / purposes / cross / strategy / salvation"
+                  }
+                ]
               }
             }
           ]
@@ -473,37 +1186,77 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 9 - The Radical Experiment",
+              "title": "Chapter 9",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Chapter 9",
+                "paragraphs": [
+                  "Read chapter 9 of Radical by David Platt in full."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Impacting Eternity Part 1",
+              "type": "Video",
+              "title": "Impacting Eternity, Part 1",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "uSJn1E3UYUY",
+                "videoTitle": "Impacting Eternity, Part 1"
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Impacting Eternity Part 2",
+              "type": "Video",
+              "title": "Impacting Eternity, Part 2",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "D4pPD2Ma6Hg",
+                "videoTitle": "Impacting Eternity, Part 2"
               }
             },
             {
-              "type": "Reading",
-              "title": "Chapter 9 Quiz",
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 - The Radical Experiment Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write what this chapter asks you to remember from the Radical Experiment.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Quiz",
+              "title": "Chapter 9 - The Radical Experiment Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-c9",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "I read chapter 9 of Radical in full.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Words from the written line",
+                    "choices": [
+                      "supernatural / redeem / renew / refresh / restore"
+                    ],
+                    "answer": 0,
+                    "explain": "supernatural / redeem / renew / refresh / restore"
+                  }
+                ]
               }
             }
           ]
@@ -512,17 +1265,17 @@
           "title": "Final Project",
           "activities": [
             {
-              "type": "Reading",
-              "title": "Final Project",
+              "type": "Reflection Assignment",
+              "title": "Book Review",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "radical-christianity-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 500-700 word review: the main points, what you will take with you, and how you will apply it.",
+                "minChars": 2500
               }
             }
           ]

@@ -46,10 +46,136 @@
     return set;
   }
 
-  function isOpen(set, n) {
+  var MENU_CODES = [
+    "en", "es", "pt", "fil", "ceb", "vi", "id",
+    "fr", "sw", "am", "ht", "hi", "bn", "ne", "ur", "my", "km", "lo", "th",
+    "zh-Hans", "zh-Hant", "ja", "ko", "ms", "dz", "ar", "ru", "ro", "hu", "mk", "de", "sv",
+    "nv", "cro", "lkt"
+  ];
+
+  function isLiveAssessment(item) {
+    var assessment = item && item.assessment;
+    if (!assessment || assessment.status !== "live") return false;
+    if (assessment.kind === "quiz") return !!(assessment.questions && assessment.questions.length);
+    if (assessment.kind === "assignment") return !!assessment.prompt;
+    return false;
+  }
+
+  function isPlaceholder(item) {
+    if (!item) return true;
+    if (isLiveAssessment(item)) return false;
+    var body = item.body || { kind: "coming" };
+    var kind = body.kind || "coming";
+    if (kind === "coming" || kind === "placeholder") return true;
+    if (kind === "video") return !(body.src || body.youtube || body.vimeo);
+    if (kind === "resource" || kind === "file" || kind === "slide" || kind === "chart" || kind === "download") {
+      return !(body.href || body.src);
+    }
+    if (kind === "link") return !(body.source || body.href);
+    if (kind === "audio") return !(body.src || body.title);
+    if (kind === "true_false") return body.answer == null;
+    if (kind === "matching") return !(body.pairs && body.pairs.length);
+    if (kind === "ordering") return !(body.items && body.items.length);
+    return false;
+  }
+
+  function isTrueFalsePair(choices) {
+    if (!choices || choices.length !== 2) return false;
+    var a = String(choices[0] || "").trim().toLowerCase();
+    var b = String(choices[1] || "").trim().toLowerCase();
+    return (a === "true" || a === "false") && (b === "true" || b === "false") && a !== b;
+  }
+
+  function mixSeed(seed) {
+    var s = seed >>> 0;
+    return function () {
+      s = (s + 0x6D2B79F5) >>> 0;
+      var t = Math.imul(s ^ (s >>> 15), s | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function hashSeed(text) {
+    var h = 2166136261;
+    var s = String(text || "");
     var i;
-    for (i = 0; i < n; i += 1) if (!set[i]) return false;
+    for (i = 0; i < s.length; i += 1) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  function choiceOrder(choices, seed) {
+    var n = (choices || []).length;
+    var order = [];
+    var i;
+    var j;
+    var tmp;
+    for (i = 0; i < n; i += 1) order.push(i);
+    if (isTrueFalsePair(choices)) {
+      var yes = 0;
+      var no = 1;
+      choices.forEach(function (choice, index) {
+        var word = String(choice || "").trim().toLowerCase();
+        if (word === "true") yes = index;
+        if (word === "false") no = index;
+      });
+      return [yes, no];
+    }
+    var rand = mixSeed(typeof seed === "number" ? seed : hashSeed(seed));
+    for (i = n - 1; i > 0; i -= 1) {
+      j = Math.floor(rand() * (i + 1));
+      tmp = order[i];
+      order[i] = order[j];
+      order[j] = tmp;
+    }
+    return order;
+  }
+
+  function isOpen(set, n, items) {
+    var i;
+    for (i = 0; i < n; i += 1) {
+      if (items && isPlaceholder(items[i])) continue;
+      if (!set[i]) return false;
+    }
     return true;
+  }
+
+  function currentLiveIndex(set, items) {
+    var i;
+    var list = items || [];
+    for (i = 0; i < list.length; i += 1) {
+      if (isPlaceholder(list[i])) continue;
+      if (!set[i]) return i;
+    }
+    return -1;
+  }
+
+  function progressPair(doneList, items) {
+    var set = doneSet(doneList);
+    var total = 0;
+    var done = 0;
+    (items || []).forEach(function (item) {
+      if (isPlaceholder(item)) return;
+      total += 1;
+      if (set[item.n]) done += 1;
+    });
+    return { done: done, total: total, percent: percent(done, total) };
+  }
+
+  function chapterProgress(doneList, items) {
+    var set = doneSet(doneList);
+    var map = {};
+    (items || []).forEach(function (item) {
+      var key = item.unitIndex + ":" + item.chapterIndex;
+      if (!map[key]) map[key] = { done: 0, total: 0 };
+      if (isPlaceholder(item)) return;
+      map[key].total += 1;
+      if (set[item.n]) map[key].done += 1;
+    });
+    return map;
   }
 
   function currentIndex(set, total) {
@@ -88,8 +214,191 @@
     return a > b ? a : b;
   }
 
-  function assignmentReady(text) {
-    return String(text || "").trim().length > 0;
+  function assignmentReady(text, minChars) {
+    var value = String(text || "").trim();
+    var min = typeof minChars === "number" && minChars > 0 ? minChars : 1;
+    return value.length >= min;
+  }
+
+  function liveQuizzes(items) {
+    return (items || []).filter(function (item) {
+      var assessment = item.assessment;
+      return assessment && assessment.kind === "quiz" && assessment.status === "live"
+        && assessment.questions && assessment.questions.length;
+    });
+  }
+
+  function certificateReady(items, state) {
+    var pair = progressPair((state && state.done) || [], items || []);
+    if (!pair.total || pair.done < pair.total) return false;
+    var quizzes = liveQuizzes(items);
+    if (!quizzes.length) return true;
+    var bag = (state && state.quizzes) || {};
+    return quizzes.every(function (item) {
+      var row = bag[item.assessment.id];
+      return !!(row && row.passed === true);
+    });
+  }
+
+  function missedQuestions(questions, picks) {
+    var rows = [];
+    (questions || []).forEach(function (question, index) {
+      if (Number(picks[index]) === Number(question.answer)) return;
+      var choices = question.choices || [];
+      rows.push({
+        index: index,
+        text: question.text || "",
+        picked: choices[picks[index]] || "",
+        correct: choices[question.answer] || "",
+        explain: question.explain || ""
+      });
+    });
+    return rows;
+  }
+
+  function journalEntries(items, answers) {
+    var rows = [];
+    (items || []).forEach(function (item) {
+      if (!item.assessment || item.assessment.kind !== "assignment" || item.assessment.status !== "live") return;
+      var text = answers && answers[item.assessment.id];
+      if (!String(text || "").trim()) return;
+      rows.push({
+        id: item.assessment.id,
+        chapter: item.chapterTitle || "",
+        title: item.title || "",
+        prompt: item.assessment.prompt || "",
+        text: String(text)
+      });
+    });
+    return rows;
+  }
+
+  function languageFromLocation(pathname, search) {
+    var parts = String(pathname || "").split("/").filter(Boolean);
+    var folder = parts[0] || "";
+    if (MENU_CODES.indexOf(folder) !== -1) return folder;
+    var query = "";
+    try { query = new URLSearchParams(String(search || "")).get("lang") || ""; } catch (err) { query = ""; }
+    if (MENU_CODES.indexOf(query) !== -1) return query;
+    return "en";
+  }
+
+  function utf8ToB64(text) {
+    var bytes = new TextEncoder().encode(String(text || ""));
+    var bin = "";
+    var i;
+    for (i = 0; i < bytes.length; i += 1) bin += String.fromCharCode(bytes[i]);
+    if (typeof btoa === "function") return btoa(bin);
+    return Buffer.from(bytes).toString("base64");
+  }
+
+  function b64ToUtf8(b64) {
+    var bin = typeof atob === "function" ? atob(b64) : Buffer.from(b64, "base64").toString("binary");
+    var bytes = new Uint8Array(bin.length);
+    var i;
+    for (i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+
+  function exportCode(store) {
+    var payload = { v: 1, courses: (store && store.courses) || {} };
+    return "PTC1." + utf8ToB64(JSON.stringify(payload)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function importCode(code) {
+    var raw = String(code || "").trim();
+    if (raw.indexOf("PTC1.") === 0) raw = raw.slice(5);
+    raw = raw.replace(/\s+/g, "").replace(/-/g, "+").replace(/_/g, "/");
+    if (!raw) throw new Error("empty");
+    while (raw.length % 4) raw += "=";
+    var data = JSON.parse(b64ToUtf8(raw));
+    if (!data || typeof data !== "object") throw new Error("bad");
+    if (!data.courses || typeof data.courses !== "object") data = { v: 1, courses: data };
+    return data;
+  }
+
+  function mergeQuizzes(prev, next) {
+    var out = {};
+    prev = prev || {};
+    next = next || {};
+    Object.keys(prev).concat(Object.keys(next)).forEach(function (key) {
+      if (out[key]) return;
+      var a = prev[key] || {};
+      var b = next[key] || {};
+      out[key] = {
+        best: bestScore(a.best, b.best),
+        attempts: (Number(a.attempts) || 0) + (Number(b.attempts) || 0),
+        passed: !!(a.passed || b.passed)
+      };
+    });
+    return out;
+  }
+
+  function longerText(previous, next) {
+    var left = String(previous || "");
+    var right = String(next || "");
+    if (!right.trim()) return left;
+    if (!left.trim()) return right;
+    if (right.trim().length > left.trim().length) return right;
+    if (left.trim().length > right.trim().length) return left;
+    return right;
+  }
+
+  function mergeAnswers(previous, next) {
+    var out = {};
+    var seen = {};
+    Object.keys(previous || {}).concat(Object.keys(next || {})).forEach(function (key) { seen[key] = true; });
+    Object.keys(seen).forEach(function (key) {
+      out[key] = longerText(previous && previous[key], next && next[key]);
+    });
+    return out;
+  }
+
+  function mergeStore(current, incoming) {
+    var store = current && typeof current === "object" ? current : { courses: {} };
+    if (!store.courses) store.courses = {};
+    var courses = (incoming && incoming.courses) || {};
+    Object.keys(courses).forEach(function (id) {
+      var next = courses[id] || {};
+      var prev = store.courses[id] || {};
+      var done = {};
+      (prev.done || []).concat(next.done || []).forEach(function (n) {
+        if (typeof n === "number") done[n] = true;
+      });
+      store.courses[id] = {
+        done: Object.keys(done).map(function (n) { return Number(n); }),
+        answers: mergeAnswers(prev.answers, next.answers),
+        quizzes: mergeQuizzes(prev.quizzes, next.quizzes),
+        place: Math.max(Number(prev.place) || 0, Number(next.place) || 0),
+        name: next.name || prev.name || "",
+        guideClosed: !!(prev.guideClosed || next.guideClosed),
+        seenChapters: Object.assign({}, prev.seenChapters || {}, next.seenChapters || {}),
+        welcomed: !!(prev.welcomed || next.welcomed),
+        completedOn: prev.completedOn || next.completedOn || "",
+        certificateNumber: prev.certificateNumber || next.certificateNumber || "",
+        title: next.title || prev.title || "",
+        href: next.href || prev.href || "",
+        complete: !!(prev.complete || next.complete),
+        steps: Object.assign({}, prev.steps || {}, next.steps || {})
+      };
+    });
+    return store;
+  }
+
+  function courseList(store) {
+    var courses = (store && store.courses) || {};
+    return Object.keys(courses).map(function (id) {
+      var row = courses[id] || {};
+      var done = Array.isArray(row.done) ? row.done.length : 0;
+      return {
+        id: id,
+        title: row.title || id,
+        href: row.href || "",
+        done: done,
+        complete: !!row.complete,
+        started: !!(done || row.place || row.welcomed)
+      };
+    });
   }
 
   function quizActivities(items) {
@@ -191,7 +500,11 @@
       seenChapters: row.seenChapters || {},
       welcomed: !!row.welcomed,
       completedOn: row.completedOn || "",
-      certificateNumber: row.certificateNumber || ""
+      certificateNumber: row.certificateNumber || "",
+      title: row.title || "",
+      href: row.href || "",
+      complete: !!row.complete,
+      steps: row.steps && typeof row.steps === "object" ? row.steps : {}
     };
   }
 
@@ -248,7 +561,7 @@
       "<p class=\"cert-course\">" + esc(record.title) + " · " + esc(record.code) + "</p>" +
       "<p>" + esc(record.level) + "</p>" +
       "<p>Date · " + esc(record.dateLabel) + "</p>" +
-      "<p>Average quiz score · " + esc(String(record.average)) + "%</p>" +
+      (record.hasQuizzes === false ? "" : "<p>Average quiz score · " + esc(String(record.average)) + "%</p>") +
       "<p>Certificate number · " + esc(record.number) + "</p>" +
       "<table class=\"cert-scores\"><tbody>" + rows + "</tbody></table>" +
       "<p class=\"cert-sign\">Pentecostal Theological Consortium</p>" +
@@ -281,29 +594,37 @@
     }
     var commands = [];
     if (image && image.bytes && image.width && image.height) {
-      var maxW = image.single ? 792 * 0.36 : 792 * 0.86;
+      var maxW = image.page ? 792 * 0.92 : (image.single ? 792 * 0.36 : 792 * 0.86);
       var scale = maxW / image.width;
       var drawW = image.width * scale;
       var drawH = image.height * scale;
-      if (drawH > 78) {
+      if (!image.page && drawH > 78) {
         scale = 78 / image.height;
         drawW = image.width * scale;
         drawH = image.height * scale;
       }
+      if (image.page && drawH > 560) {
+        scale = 560 / image.height;
+        drawW = image.width * scale;
+        drawH = image.height * scale;
+      }
       var x = (792 - drawW) / 2;
+      var y = image.page ? (612 - drawH) / 2 : 500;
       commands.push(
         "q",
-        drawW.toFixed(2) + " 0 0 " + drawH.toFixed(2) + " " + x.toFixed(2) + " 500 cm",
+        drawW.toFixed(2) + " 0 0 " + drawH.toFixed(2) + " " + x.toFixed(2) + " " + y.toFixed(2) + " cm",
         "/Im1 Do",
         "Q"
       );
     }
-    commands.push("BT", "/F1 16 Tf", "64 470 Td");
-    (lines || []).forEach(function (line, index) {
-      if (index) commands.push("0 -20 Td");
-      commands.push("(" + pdfEscape(line) + ") Tj");
-    });
-    commands.push("ET");
+    if (!image || !image.page) {
+      commands.push("BT", "/F1 16 Tf", "64 470 Td");
+      (lines || []).forEach(function (line, index) {
+        if (index) commands.push("0 -20 Td");
+        commands.push("(" + pdfEscape(line) + ") Tj");
+      });
+      commands.push("ET");
+    }
     var stream = encoder.encode(commands.join("\n"));
     var objects = [];
     function add(body) { objects.push(body); return objects.length; }
@@ -377,7 +698,28 @@
     readStore: readStore,
     courseState: courseState,
     writeCourse: writeCourse,
+    writeStore: function (store) {
+      try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (err) {}
+    },
     esc: esc,
+    MENU_CODES: MENU_CODES,
+    isPlaceholder: isPlaceholder,
+    choiceOrder: choiceOrder,
+    hashSeed: hashSeed,
+    isTrueFalsePair: isTrueFalsePair,
+    longerText: longerText,
+    currentLiveIndex: currentLiveIndex,
+    progressPair: progressPair,
+    chapterProgress: chapterProgress,
+    liveQuizzes: liveQuizzes,
+    certificateReady: certificateReady,
+    missedQuestions: missedQuestions,
+    journalEntries: journalEntries,
+    languageFromLocation: languageFromLocation,
+    exportCode: exportCode,
+    importCode: importCode,
+    mergeStore: mergeStore,
+    courseList: courseList,
     certificateHtml: certificateHtml,
     pdfBytes: pdfBytes
   };

@@ -21,13 +21,107 @@
       "title": "Methods of Orality",
       "chapters": [
         {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Orientation Video",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Orientation Video",
+                "src": "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Syllabus Methods of Orality",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/syllabi/orality-syllabus.pdf",
+                "title": "Syllabus Methods of Orality",
+                "docType": "PDF",
+                "size": "227 KB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Textbook: Building on Firm Foundations",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/building-on-firm-foundations.pdf",
+                "title": "Textbook: Building on Firm Foundations",
+                "docType": "PDF",
+                "size": "13 MB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Textbook: The Core",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/the-core.pdf",
+                "title": "Textbook: The Core",
+                "docType": "PDF",
+                "size": "8.7 MB"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Video: EE Tow",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Video: EE Tow",
+                "src": "https://www.dropbox.com/s/2c5mszxuwookosa/EE-Taow.The.Mouk.Story.2008.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/orality_ee_taow_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "MOE Gospel Stories",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/gospel-stories.pdf",
+                "title": "MOE Gospel Stories",
+                "docType": "PDF",
+                "size": "251 KB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Shorthand Gospel",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/shorthand-gospel.pdf",
+                "title": "Shorthand Gospel",
+                "docType": "PDF",
+                "size": "8 KB"
+              }
+            }
+          ]
+        },
+        {
           "title": "Week 1: Firm Foundations, stories 1–6",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 1 Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 1 Class Recording",
+                "src": "https://www.dropbox.com/s/ooy0nteewbs4sgj/Methods%20of%20Orality.Week%201.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/orality_w1_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -125,10 +219,19 @@
           "title": "Week 2: Firm Foundations, stories 7–12",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 2 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 2 Video Class Recording",
+                "src": "https://www.dropbox.com/s/f2vej2vfmybsf7q/Methods%20of%20Orality.Week%202.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/orality_w2_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -226,10 +329,19 @@
           "title": "Week 3: Basis for Faith, stories 13–18",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 3 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 3 Video Class Recording",
+                "src": "https://www.dropbox.com/s/s2w7sljvyt4t99a/Methods%20of%20Orality.Week%203.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/orality_w3_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -327,10 +439,19 @@
           "title": "Week 4: Basis for Faith, stories 19–24",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 4 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 4 Video Class Recording",
+                "src": "https://www.dropbox.com/s/3gkv7gu75ciicn0/Methods%20of%20Orality.Week%204.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/orality_w4_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -428,10 +549,19 @@
           "title": "Week 5: Storytelling, stories 25–30",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 5 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 5 Video Class Recording",
+                "src": "https://www.dropbox.com/s/cxmcs4u5wgy2652/Methods%20of%20Orality.Week%205.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/orality_w5_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {
@@ -529,10 +659,19 @@
           "title": "Week 6: Storytelling, stories 31–34 and the shorthand gospel",
           "activities": [
             {
-              "type": "Reading",
-              "title": "The reading for this week is named in the course. The book text is not pasted on this page.",
+              "type": "Video",
+              "title": "Week 6 Video Class Recording",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "videoTitle": "Week 6 Video Class Recording",
+                "src": "https://www.dropbox.com/s/gi9yovthqmh8uwc/Methods%20of%20Orality.Week%206.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/orality_w6_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
               }
             },
             {

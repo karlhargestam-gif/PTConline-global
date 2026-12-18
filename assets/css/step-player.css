@@ -684,6 +684,162 @@ html[data-ms-region="US"] .step-side {
   }
 }
 
+.step-share,
+.step-port {
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 16px 0;
+}
+
+.step-share-row,
+.step-port-row,
+.step-foot-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 100%;
+  margin: 8px 0 0;
+}
+
+.step-share-row .button,
+.step-port-row .button,
+.step-foot-tools .button,
+.step-resource-open,
+#step-try-again,
+#journal-exit,
+#journal-print,
+#journal-download {
+  min-height: 44px;
+  min-width: 44px;
+  box-sizing: border-box;
+}
+
+#journal-exit {
+  padding: 8px 12px;
+  border: 1px solid #E5E5EA;
+  border-radius: 8px;
+  background: #fff;
+  color: #1D1D1F;
+  font: inherit;
+  font-weight: 700;
+}
+
+.step-port textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 88px;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px solid #E5E5EA;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.step-port ul {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-port li {
+  margin: 0 0 8px;
+}
+
+.step-side button.step-chapter-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  margin: 8px 0 0;
+  padding: 8px;
+  background: #F5F5F7;
+  color: #1D1D1F;
+  font-weight: 700;
+}
+
+.step-chapter-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: start;
+}
+
+.step-chapter-meter {
+  flex: none;
+  color: #6E6E73;
+  font-size: 0.8rem;
+}
+
+.step-chapter.is-collapsed > ol {
+  display: none;
+}
+
+.step-side button.is-locked,
+.step-side button.is-soon {
+  opacity: 1;
+  color: #1D1D1F;
+}
+
+.step-side button.is-soon .step-name {
+  color: #6E6E73;
+}
+
+.step-choice.is-right {
+  border-color: #1f6b3a;
+}
+
+.step-choice.is-wrong {
+  border-color: #d42a1b;
+}
+
+.step-missed {
+  margin: 12px 0 0;
+  padding: 0 0 0 1.2rem;
+}
+
+.step-resource-meta {
+  margin: 0;
+  color: #6E6E73;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.step-resource-frame iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 70vh;
+  margin: 12px 0 0;
+  border: 1px solid #E5E5EA;
+  border-radius: 8px;
+  background: #fff;
+}
+
+#journal-screen.cert-screen {
+  overflow: auto;
+  align-items: stretch;
+  text-align: start;
+}
+
+#journal-screen .journal-sheet {
+  box-sizing: border-box;
+  width: min(100%, 720px);
+  margin: 0 auto;
+  text-align: start;
+}
+
+.step-footer {
+  flex-wrap: wrap;
+}
+
 @media print {
   body.step-printing .site-banner,
   body.step-printing .official-bar,
@@ -702,8 +858,77 @@ html[data-ms-region="US"] .step-side {
     background: #fff;
   }
 
+  body.step-printing-journal .site-banner,
+  body.step-printing-journal .official-bar,
+  body.step-printing-journal .skip-link,
+  body.step-printing-journal .course-landing,
+  body.step-printing-journal .step-stage,
+  body.step-printing-journal .site-footer,
+  body.step-printing-journal .step-share,
+  body.step-printing-journal .step-port,
+  body.step-printing-journal #journal-screen .cert-tools {
+    display: none !important;
+  }
+
+  body.step-printing-journal #journal-screen {
+    position: static;
+    background: #fff;
+    overflow: visible;
+  }
+
   @page {
     size: landscape;
     margin: 12mm;
   }
+}
+
+.step-tf,
+.step-audio-tools,
+.step-order-row span:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.step-match {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.step-tf button,
+.step-match button,
+.step-order-row button,
+.step-audio-tools button,
+.step-audio-tools input {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.step-order {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-order-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 8px;
+}
+
+.step-audio-tools input {
+  flex: 1 1 8rem;
+}
+
+#step-pane h2:focus,
+#step-pane h3:focus,
+#step-pane .step-feedback:focus,
+#journal-screen h2:focus,
+#cert-sheet h2:focus {
+  outline: 3px solid #1D1D1F;
+  outline-offset: 3px;
 }

@@ -6,298 +6,140 @@
   "series": "PCG Minister's Study Series on PTC",
   "passMark": 80,
   "rule": "Complete all units.",
-  "completionLine": "Course completed – PCG Minister's Study Series on PTC",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
-  "coming": "Content coming",
+  "book": "Nearer to God",
   "units": [
     {
-      "title": "Unit One - Our Recognition of God",
+      "title": "Nearer to God",
       "chapters": [
         {
-          "title": "Chapter 1 - Interrupting Life as Usual",
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Nearer to God",
+              "body": {
+                "kind": "article",
+                "title": "Nearer to God",
+                "paragraphs": [
+                  "This course asks the learner to remove what produces spiritual distance and to pursue God in the power of the Holy Spirit. The textbook is Nearer to God by Dr. Wayman Ming Jr. (pcg.org/product/nearer-to-god)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1 - Interrupting Life As Usual",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 1 - Interrupting Life As Usual",
+              "title": "Chapter 1",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 1, Interrupting Life as Usual. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "excerpts": [
-                  {
-                    "credit": "A. W. Tozer, The Pursuit of God. Public domain. Project Gutenberg eBook 25141.",
-                    "heading": "Following Hard after God",
-                    "paragraphs": [
-                      "Christian theology teaches the doctrine of prevenient grace, which briefly stated means this, that before a man can seek God, God must first have sought the man.",
-                      "Before a sinful man can think a right thought of God, there must have been a work of enlightenment done within him; imperfect it may be, but a true work nonetheless, and the secret cause of all desiring and seeking and praying which may follow.",
-                      "We pursue God because, and only because, He has first put an urge within us that spurs us to the pursuit. \"No man can come to me,\" said our Lord, \"except the Father which hath sent me draw him,\" and it is by this very prevenient drawing that God takes from us every vestige of credit for the act of coming. The impulse to pursue God originates with God, but the outworking of that impulse is our following hard after Him; and all the time we are pursuing Him we are already in His hand: \"Thy right hand upholdeth me.\""
-                    ]
-                  }
-                ],
-                "scripture": [
-                  {
-                    "ref": "Exodus 3:3–4",
-                    "translation": "World English Bible",
-                    "text": "Moses said, “I will go now, and see this great sight, why the bush is not burned.” When Yahweh saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!” He said, “Here I am.”"
-                  }
+                "kind": "article",
+                "title": "Chapter 1",
+                "paragraphs": [
+                  "Read chapter 1 of Nearer to God by Dr. Wayman Ming Jr.. The book is listed at pcg.org/product/nearer-to-god."
                 ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Nearer to God: An Interview with Wayman Ming",
+              "title": "Nearer to God: An Interview with Wayman Ming",
               "body": {
                 "kind": "video",
                 "youtube": "CsZAbczVp1g",
-                "videoTitle": "Nearer to God: An Interview with Wayman Ming",
-                "by": "wearepcg"
+                "videoTitle": "Nearer to God: An Interview with Wayman Ming"
               }
             },
             {
               "type": "Article",
-              "title": "Article - When God Interrupts Your Plans",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Video",
-              "title": "Video - A Divine Interruption",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Video",
-              "title": "Spiritual Hunger",
-              "body": {
-                "kind": "video",
-                "youtube": "AfDL-N2LG1U",
-                "videoTitle": "Spiritual Hunger",
-                "by": "wearepcg"
-              }
-            },
-            {
-              "type": "Reflection Assignment",
-              "title": "Chapter 1 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "c1-reflect",
-                "status": "live",
-                "kind": "assignment",
-                "minChars": 40,
-                "prompt": "God seeks you before you seek him, and he still calls you by name when your plans are already in motion. This week, when one task is interrupted, stop for two minutes and pray “Here I am” before you pick the task up again."
-              }
-            },
-            {
-              "type": "Quiz",
-              "title": "Chapter 1 Quiz",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "c1-quiz",
-                "status": "live",
-                "kind": "quiz",
-                "passMark": 80,
-                "questions": [
-                  {
-                    "text": "What does Tozer teach a minister about the desire to seek God?",
-                    "choices": [
-                      "God gives that desire before we can take credit for it",
-                      "The desire is ours to manufacture by discipline alone",
-                      "Public success is what proves the desire is real",
-                      "A full calendar is itself the pursuit of God"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, “Following Hard after God.” The urge begins with God, and the person still answers."
-                  },
-                  {
-                    "text": "Tozer quotes the Lord: no one comes to him unless what happens?",
-                    "choices": [
-                      "The Father draws him",
-                      "He has first proved himself in ministry",
-                      "The congregation asks him to draw near",
-                      "He has removed every distraction"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, “Following Hard after God.” The drawing does not cancel the person's answer."
-                  },
-                  {
-                    "text": "What does Exodus 3:3–4 teach about an interruption?",
-                    "choices": [
-                      "Moses turned aside, and God called him by name",
-                      "A leader should keep walking so the work does not stop",
-                      "God speaks only after the task is finished",
-                      "The sight was a reason to stay on the road"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, Exodus 3:3–4, World English Bible."
-                  },
-                  {
-                    "text": "When God called from the bush, what answer fits the verse?",
-                    "choices": [
-                      "Here I am",
-                      "I will come when the flock is settled",
-                      "I already know what you require",
-                      "Let me finish what is in my hands"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, Exodus 3:3–4, World English Bible."
-                  },
-                  {
-                    "text": "A minister who receives Tozer’s teaching will give God the credit for the urge to seek him.",
-                    "choices": [
-                      "True",
-                      "False"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, “Following Hard after God.” The urge begins with God, and the person still answers."
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "title": "Chapter 2 - Find the GodFather",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Chapter 2 - Finding The GodFather",
-              "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 2, Find the GodFather. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "scripture": [
-                  {
-                    "ref": "John 17:18",
-                    "translation": "World English Bible",
-                    "text": "As you sent me into the world, even so I have sent them into the world."
-                  }
-                ]
-              }
-            },
-            {
-              "type": "Article",
-              "title": "Article - Can God Heal a Broken Heart?",
+              "title": "When God Interrupts Your Plans",
               "body": {
                 "kind": "article",
-                "title": "Into The World",
-                "author": "Dr. Wayman Ming Jr.",
-                "source": "https://www.pcg.org/resource-library/into-the-world",
+                "title": "When God Interrupts Your Plans",
                 "paragraphs": [
-                  "Into the World: When We Needed Him Most, God Showed Up",
-                  "\"For God so loved the world, that He gave His only begotten Son, that whosoever believeth in Him should not perish but have everlasting life. For God sent not His Son into the world to condemn the world; but that the world through him might be saved.” (John 3:16-17, KJV)",
-                  "I was a ten-year-old boy when I invited my best friend Ray over to my house. I had already planned it out! In my bedroom, the record-player was humming with “Jesus loves me, this I know, for the Bible tells me so...” My brothers weren’t home, so we would not be distracted, and I had already prepared a short presentation of John 3:16-17 to impact eternity.",
-                  "What an amazing moment! Right there in my bedroom, I won my first person to Christ as Ray invited Jesus into his heart. For the next couple of years, my dad and I would pick up Ray from his trailer park and bring him to our little church in Alanson, Michigan. He attended faithfully and even participated on our church Bible Quiz team. But after Ray left that day, I was jumping all over the house because I caught a microscopic glimpse of what Christ must feel every time one person changes course away from Hell toward Heaven.",
-                  "Of course, impacting eternity is so important to Christ that He, Himself, came INTO THE WORLD. God entered the fishbowl. To the atheist or agnostic, there is no opening to the fishbowl—it’s a closed system. Colored rocks and plant life and fish are already in the fishbowl, but nobody knows how they arrived. The fishbowl is closed! The universe is on its own or is nothing more than a washing machine where we are tumbling around with nowhere to go. A meaningless conglomeration of molecules that accidentally connected through random selection... Bang! Suddenly, there’s a fish! Somehow the “goo becomes you through the zoo.” But here’s the optimum question, “How did the fish get there?”",
-                  "It always amazes me how humankind tries to take God out of the equation and close the fishbowl without having an answer for the arrival of the fish.",
-                  "During the Renaissance, we tried to work God out of the picture",
-                  "During the Age of Enlightenment, we tried to reason God out of the picture.",
-                  "During the Industrial Revolution, we tried to innovate God out of the picture.",
-                  "During the Technological Revolution, we’ve tried to socialize God out of the picture.",
-                  "In every age, humankind tries to take God out of the equation, even though we all know the undeniable truth that the fish, plant life, and colored rocks occurred because of an opening in the fishbowl! God showed up! God came INTO THE WORLD.",
-                  "Now, there were serious consequences! Because God came into the world, He was placed in the hands of a deranged murder. That’s right—humankind murdered Jesus! We crucified Him on a cross. And yet, God still invited us into His family and made us heirs over everything He owned.",
-                  "Now some may take God’s great sacrifice to the extreme by saying, “Oh, God would never send anyone to Hell because He loves us too much.” But then, does it really make sense that there are no consequences for our actions in life? Suppose you or I become the victim of a horrific murder, and during the event, the murderer is also killed. As we stand before God, do you think God will say, “It doesn’t matter how you lived your life; come on into Heaven because I’m not sending anyone to Hell”? So, the murderer with blood still on his hands and you or I, who was murdered, both enter Heaven together? I don’t think so.",
-                  "God didn’t come into the world to turn a blind eye to sin. Even our kids know that there are right and wrong consequences for their actions! The truth is that God didn’t come into the world to keep everyone from Hell, but He came into the world to provide a way out of Hell.",
-                  "It’s not that God loves humankind too much to send anyone to Hell, but that He loves humankind too much to send everyone to Heaven.",
-                  "God came INTO THE WORLD to provide a way to Heaven for Ray! God showed up so we wouldn’t be abandoned on the doorstep of life to fend for ourselves, walking according to the course of this world, and dead in our trespasses and sins. When we needed Him, God showed up! When we were in crises, chaos, and confusion, God showed up! When we needed someone to enter the fishbowl, God showed up! Because He so loved the world, and desired to save the world, He came INTO THE WORLD and impacted eternity!"
-                ],
-                "credit": "Dr. Wayman Ming Jr. Pentecostal Church of God."
+                  "Read the article named for this chapter: When God Interrupts Your Plans (Christina Fox)."
+                ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Why Does God Allow Suffering and Evil?",
+              "title": "A Divine Interruption",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Video",
-              "title": "Video - God's Plan - Jeremiah 29:11",
-              "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "gfB28kAWPNM",
+                "videoTitle": "A Divine Interruption"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 2 Reflection Assignment",
+              "title": "Chapter 1 - Interrupting Life As Usual Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c2-reflect",
+                "id": "nearer-to-god-c1-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "Jesus was sent into the world, and he sends his people the same way, toward people who still need God to show up. This week, pray by name for one person outside your church and have one real conversation with them."
+                "prompt": "Answer personal reflection questions 1-3.",
+                "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter 2 Quiz",
+              "title": "Chapter 1 - Interrupting Life As Usual Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c2-quiz",
+                "id": "nearer-to-god-c1",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "John 17:18 joins Jesus’ sending to ours: as the Father sent him into the world, he sends his followers into the world.",
+                    "text": "\"Nearer to God\" focuses on responding to disaster rather than the \"why.\"",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, John 17:18, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "What does “Into the World” teach about why God came?",
+                    "text": "The ultimate example of God interrupting life as usual",
                     "choices": [
-                      "He came to save the world, not to condemn it",
-                      "He came to leave the world to manage itself",
-                      "He came only for people already inside the church",
-                      "He came to condemn the world and withdraw"
+                      "The coming of Immanuel, God with us"
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Into the World,” quoting John 3:16–17."
+                    "explain": "The coming of Immanuel, God with us"
                   },
                   {
-                    "text": "What does Ming’s account of Ray teach a minister?",
+                    "text": "Closing the distance involves",
                     "choices": [
-                      "One planned, personal conversation can turn a life toward Christ",
-                      "A minister should wait until people enter the building",
-                      "Only a public sermon can reach a friend",
-                      "Winning one person does not matter beside large goals"
+                      "Traversing a two-way street between God and us"
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Into the World.”"
+                    "explain": "Traversing a two-way street between God and us"
                   },
                   {
-                    "text": "Ming writes that God showed up when people were in crisis, chaos, and confusion.",
+                    "text": "Jeremiah 29:13 means only those who already know God can seek and find him.",
                     "choices": [
                       "True",
                       "False"
                     ],
-                    "answer": 0,
-                    "explain": "Article step, “Into the World.”"
+                    "answer": 1,
+                    "explain": "False."
                   },
                   {
-                    "text": "How should a minister live the phrase “into the world”?",
+                    "text": "The line from this chapter",
                     "choices": [
-                      "Go to people where they are, as one who has been sent",
-                      "Keep ministry inside the gathered church only",
-                      "Wait until seekers have cleaned up their lives",
-                      "Treat the world as a place to avoid"
+                      "God is eager and willing to close the distance with us if we are willing to close the distance with Him."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, John 17:18, and the article “Into the World.”"
+                    "explain": "God is eager and willing to close the distance with us if we are willing to close the distance with Him."
                   }
                 ]
               }
@@ -305,124 +147,323 @@
           ]
         },
         {
-          "title": "Chapter 3 - Follow the real Rock Star",
+          "title": "Chapter 2 - Find the Godfather",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 3 - Follow the Real Rock Star",
+              "title": "Chapter 2",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 3, Follow the real Rock Star. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "excerpts": [
-                  {
-                    "credit": "Andrew Murray, Humility: The Beauty of Holiness. Public domain. Project Gutenberg eBook 57121.",
-                    "heading": "Humility",
-                    "paragraphs": [
-                      "There are three great motives that urge us to humility. It becomes me as a creature, as a sinner, as a saint. The first we see in the heavenly hosts, in unfallen man, in Jesus as Son of Man. The second appeals to us in our fallen state, and points out the only way through which we can return to our right place as creatures. In the third we have the mystery of grace, which teaches us that, as we lose ourselves in the overwhelming greatness of redeeming love, humility becomes to us the consummation of everlasting blessedness and adoration.",
-                      "In our ordinary religious teaching, the second aspect has been too exclusively put in the foreground, so that some have even gone to the extreme of saying that we must keep sinning if we are indeed to keep humble. Others again have thought that the strength of self-condemnation is the secret of humility. And the Christian life has suffered loss, where believers have not been distinctly guided to see that, even in our relation as creatures, nothing is more natural and beautiful and blessed than to be nothing, that God may be all; or where it has not been made clear that it is not sin that humbles most, but grace, and that it is the soul, led through its sinfulness to be occupied with God in His wonderful glory as God, as Creator and Redeemer, that will truly take the lowest place before Him.",
-                      "In these meditations I have, for more than one reason, almost exclusively directed attention to the humility that becomes us as creatures. It is not only that the connection between humility and sin is so abundantly set forth in all our religious teaching, but because I believe that for the fullness of the Christian life it is indispensable that prominence be given to the other aspect. If Jesus is indeed to be our example in His lowliness, we need to understand the principles in which it was rooted, and in which we find the common ground on which we stand with Him, and in which our likeness to Him is to be attained. If we are indeed to be humble, not only before God but towards men, if humility is to be our joy, we must see that it is not only the mark of shame, because of sin, but, apart from all sin, a being clothed upon with the very beauty and blessedness of heaven and of Jesus. We shall see that just as Jesus found His glory in taking the form of a servant, so when He said to us, 'Whosoever would be first among you, shall be your servant,' He simply taught us the blessed truth that there is nothing so divine and heavenly as being the servant and helper of all. The faithful servant, who recognises his position, finds a real pleasure in supplying the wants of the master or his guests. When we see that humility is something infinitely deeper than contrition, and accept it as our participation in the life of Jesus, we shall begin to learn that it is our true nobility, and that to prove it in being servants of all is the highest fulfilment of our destiny, as men created in the image of God."
-                    ]
-                  }
-                ],
-                "scripture": [
-                  {
-                    "ref": "James 4:6",
-                    "translation": "World English Bible",
-                    "text": "But he gives more grace. Therefore it says, “God resists the proud, but gives grace to the humble.”"
-                  }
+                "kind": "article",
+                "title": "Chapter 2",
+                "paragraphs": [
+                  "Read chapter 2 of Nearer to God by Dr. Wayman Ming Jr.."
                 ]
               }
             },
             {
               "type": "Article",
-              "title": "Article - The Crisis of Christian Celebrity",
+              "title": "Can God Heal a Broken Heart?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Can God Heal a Broken Heart?",
+                "paragraphs": [
+                  "Read the article named for this chapter, and keep this order: Romans 12:2, 2 Corinthians 4:8-10, Psalm 71:20, Isaiah 41:10, Proverbs 19:21."
+                ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Pride: The Number One Killer of Ministries",
+              "title": "Why Does God Allow Suffering and Evil?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "5gcL157SlPA",
+                "videoTitle": "Why Does God Allow Suffering and Evil?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "God's Plan, Jeremiah 29:11",
+              "body": {
+                "kind": "video",
+                "youtube": "WOOiS_3tfgE",
+                "videoTitle": "God's Plan, Jeremiah 29:11"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 3 Reflection Assignment",
+              "title": "Chapter 2 - Find the Godfather Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c3-reflect",
+                "id": "nearer-to-god-c2-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "God resists the proud and gives grace to the humble, and humility belongs to you as a creature, not only after a fall. This week, before you lead a meeting, ask God for the grace he gives the humble, and let someone else receive the credit once."
+                "prompt": "Answer personal reflection questions 1-5.",
+                "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter 3 Quiz",
+              "title": "Chapter 2 - Find the Godfather Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c3-quiz",
+                "id": "nearer-to-god-c2",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "Murray says humility belongs to us as creatures, as sinners, and as saints.",
+                    "text": "When we find the GodFather",
+                    "choices": [
+                      "We exchange our pain for His presence."
+                    ],
+                    "answer": 0,
+                    "explain": "We exchange our pain for His presence."
+                  },
+                  {
+                    "text": "In suffering, people tend to lose hope.",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Murray, Humility."
+                    "explain": "True."
                   },
                   {
-                    "text": "What does James 4:6 mean for a minister’s walk?",
+                    "text": "When we can see a future",
                     "choices": [
-                      "God resists pride and gives grace to the humble",
-                      "God honors the leader who protects his reputation",
-                      "Grace comes to the minister who never admits need",
-                      "Pride is useful if it builds the church"
+                      "we can conceive a hope."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, James 4:6, World English Bible."
+                    "explain": "we can conceive a hope."
                   },
                   {
-                    "text": "Which humility does Murray keep in front of the reader in these meditations?",
+                    "text": "Who God is",
                     "choices": [
-                      "The humility that becomes us as creatures",
-                      "Humility that depends on staying in sin",
-                      "Humility as a public reputation",
-                      "Humility as silence that hides from people"
+                      "God is a loving Father who has good plans for our future and hope."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Murray, Humility."
+                    "explain": "God is a loving Father who has good plans for our future and hope."
                   },
                   {
-                    "text": "Murray names, and does not teach, the extreme claim that a person must keep sinning in order to stay humble.",
+                    "text": "Why do bad things happen?",
+                    "choices": [
+                      "Because sin exists"
+                    ],
+                    "answer": 0,
+                    "explain": "Because sin exists"
+                  },
+                  {
+                    "text": "The church's role",
+                    "choices": [
+                      "The church stops playing the crushed head and begins to play the bruised heel."
+                    ],
+                    "answer": 0,
+                    "explain": "The church stops playing the crushed head and begins to play the bruised heel."
+                  },
+                  {
+                    "text": "The church operates on the offensive rather than the defensive.",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Murray, Humility."
+                    "explain": "True."
                   },
                   {
-                    "text": "Where does Murray say creaturely humility is already seen?",
+                    "text": "Preoccupation Theology",
                     "choices": [
-                      "In the heavenly hosts, in unfallen man, and in Jesus as Son of Man",
-                      "Only after a moral failure",
-                      "Only in people who lead large churches",
-                      "Only in those who withdraw from service"
+                      "God passively watches from the sidelines, unconcerned about the details of human life",
+                      "Nothing in life occurs without God's direct involvement"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Murray, Humility."
+                    "explain": "God passively watches from the sidelines, unconcerned about the details of human life"
+                  },
+                  {
+                    "text": "Puppeteer Theology",
+                    "choices": [
+                      "God passively watches from the sidelines, unconcerned about the details of human life",
+                      "Nothing in life occurs without God's direct involvement"
+                    ],
+                    "answer": 1,
+                    "explain": "Nothing in life occurs without God's direct involvement"
+                  },
+                  {
+                    "text": "Who said God whispers and uses a megaphone to rouse a deaf world",
+                    "choices": [
+                      "C. S. Lewis"
+                    ],
+                    "answer": 0,
+                    "explain": "C. S. Lewis"
+                  },
+                  {
+                    "text": "Psalm 34:18",
+                    "choices": [
+                      "God will use the brokenhearted and crushed moments in life to help us know who He really is."
+                    ],
+                    "answer": 0,
+                    "explain": "God will use the brokenhearted and crushed moments in life to help us know who He really is."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3 - Follow the Real Rock Star",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3",
+                "paragraphs": [
+                  "Read chapter 3 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Crisis of Christian Celebrity",
+              "body": {
+                "kind": "article",
+                "title": "The Crisis of Christian Celebrity",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Crisis of Christian Celebrity."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Pride: The Number One Killer of Ministries",
+              "body": {
+                "kind": "video",
+                "youtube": "h6oM5p9pypU",
+                "videoTitle": "Pride: The Number One Killer of Ministries"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 - Follow the Real Rock Star Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal reflection questions 3-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 3 - Follow the Real Rock Star Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Christ-life",
+                    "choices": [
+                      "The Christ-life is not about religion. It is about relationship."
+                    ],
+                    "answer": 0,
+                    "explain": "The Christ-life is not about religion. It is about relationship."
+                  },
+                  {
+                    "text": "What we seek",
+                    "choices": [
+                      "Seek a personal relationship with the Lord Jesus Christ instead of one religious activity after another."
+                    ],
+                    "answer": 0,
+                    "explain": "Seek a personal relationship with the Lord Jesus Christ instead of one religious activity after another."
+                  },
+                  {
+                    "text": "The reformative work of Christ is from within.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Giving up the lead",
+                    "choices": [
+                      "Give up your preference to live as the rock star of your own life so that He might assume the lead role."
+                    ],
+                    "answer": 0,
+                    "explain": "Give up your preference to live as the rock star of your own life so that He might assume the lead role."
+                  },
+                  {
+                    "text": "In Matthew 16, Jesus identifies Peter as one stone within the collective of many stones.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Petros",
+                    "choices": [
+                      "Stone",
+                      "Rock"
+                    ],
+                    "answer": 0,
+                    "explain": "Stone"
+                  },
+                  {
+                    "text": "Petra",
+                    "choices": [
+                      "Stone",
+                      "Rock"
+                    ],
+                    "answer": 1,
+                    "explain": "Rock"
+                  },
+                  {
+                    "text": "What Jesus will build",
+                    "choices": [
+                      "He will build a body of people, not a structure."
+                    ],
+                    "answer": 0,
+                    "explain": "He will build a body of people, not a structure."
+                  },
+                  {
+                    "text": "Jesus' favorite title",
+                    "choices": [
+                      "Son of Man"
+                    ],
+                    "answer": 0,
+                    "explain": "Son of Man"
+                  },
+                  {
+                    "text": "What widens the distance",
+                    "choices": [
+                      "It stands opposed to the heart of God and widens the spiritual distance between Him and His people."
+                    ],
+                    "answer": 0,
+                    "explain": "It stands opposed to the heart of God and widens the spiritual distance between Him and His people."
+                  },
+                  {
+                    "text": "Spotlight ministry is a new problem.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
                   }
                 ]
               }
@@ -434,300 +475,143 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 4 - Download the God App",
+              "title": "Chapter 4",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 4, Download the God App. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "excerpts": [
-                  {
-                    "credit": "A. W. Tozer, The Pursuit of God. Public domain. Project Gutenberg eBook 25141.",
-                    "heading": "Apprehending God",
-                    "paragraphs": [
-                      "It was Canon Holmes, of India, who more than twenty-five years ago called attention to the inferential character of the average man's faith in God. To most people God is an inference, not a reality. He is a deduction from evidence which they consider adequate; but He remains personally unknown to the individual. \"He must be,\" they say, \"therefore we believe He is.\" Others do not go even so far as this; they know of Him only by hearsay. They have never bothered to think the matter out for themselves, but have heard about Him from others, and have put belief in Him into the back of their minds along with the various odds and ends that make up their total creed. To many others God is but an ideal, another name for goodness, or beauty, or truth; or He is law, or life, or the creative impulse back of the phenomena of existence.",
-                      "These notions about God are many and varied, but they who hold them have one thing in common: they do not know God in personal experience. The possibility of intimate acquaintance with Him has not entered their minds. While admitting His existence they do not think of Him as knowable in the sense that we know things or people.",
-                      "Christians, to be sure, go further than this, at least in theory. Their creed requires them to believe in the personality of God, and they have been taught to pray, \"Our Father, which art in heaven.\" Now personality and fatherhood carry with them the idea of the possibility of personal acquaintance. This is admitted, I say, in theory, but for millions of Christians, nevertheless, God is no more real than He is to the non-Christian. They go through life trying to love an ideal and be loyal to a mere principle."
-                    ]
-                  }
-                ],
-                "scripture": [
-                  {
-                    "ref": "Psalms 42:1–2",
-                    "translation": "World English Bible",
-                    "text": "As the deer pants for the water brooks, so my soul pants after you, God. My soul thirsts for God, for the living God. When shall I come and appear before God?"
-                  }
+                "kind": "article",
+                "title": "Chapter 4",
+                "paragraphs": [
+                  "Read chapter 4 of Nearer to God by Dr. Wayman Ming Jr.."
                 ]
               }
             },
             {
               "type": "Article",
-              "title": "Article - Moving in the Gifts and Power of the Holy Spirit",
+              "title": "Moving in the Gifts and Power of the Holy Spirit",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Video",
-              "title": "Video - Get God and Don't Let Go (Wayman Ming)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reflection Assignment",
-              "title": "Chapter 4 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "c4-reflect",
-                "status": "live",
-                "kind": "assignment",
-                "minChars": 40,
-                "prompt": "A soul that pants after God is thirsty for the living God, and a minister can speak of God and still not know him. This week, set aside twenty minutes on two days to seek God as your Father, with the phone out of reach."
-              }
-            },
-            {
-              "type": "Quiz",
-              "title": "Chapter 4 Quiz",
-              "body": {
-                "kind": "coming"
-              },
-              "assessment": {
-                "id": "c4-quiz",
-                "status": "live",
-                "kind": "quiz",
-                "passMark": 80,
-                "questions": [
-                  {
-                    "text": "What does Psalm 42 teach about a minister’s longing?",
-                    "choices": [
-                      "The soul thirsts for the living God, as a deer thirsts for water",
-                      "The longing is mainly for an easier week of ministry",
-                      "God is known only as an idea we can prove",
-                      "Thirst for God ends once a person is in ministry"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, Psalms 42:1–2, World English Bible."
-                  },
-                  {
-                    "text": "Tozer says that for most people God is an inference, not a reality they know.",
-                    "choices": [
-                      "True",
-                      "False"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, “Apprehending God.”"
-                  },
-                  {
-                    "text": "What do many notions about God have in common, in Tozer’s account?",
-                    "choices": [
-                      "The people who hold them do not know God in personal experience",
-                      "The people who hold them have already met God face to face",
-                      "Right ideas are the same thing as acquaintance",
-                      "Ministry titles prove that acquaintance"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, “Apprehending God.”"
-                  },
-                  {
-                    "text": "Why does Tozer say “Our Father, which art in heaven” matters?",
-                    "choices": [
-                      "Fatherhood means God can be known personally",
-                      "The words are only a formal opening for public prayer",
-                      "A minister says them so the congregation will be impressed",
-                      "They replace the need to draw near"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, “Apprehending God.”"
-                  },
-                  {
-                    "text": "A minister can teach about God all week and still need to seek him as someone personally knowable.",
-                    "choices": [
-                      "True",
-                      "False"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, “Apprehending God,” with Psalms 42:1–2."
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Unit Two - Our Response to God",
-      "chapters": [
-        {
-          "title": "Chapter 5 - Mind the Gaptivity",
-          "activities": [
-            {
-              "type": "Reading",
-              "title": "Chapter 5 - Mind the Gaptivity",
-              "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 5, Mind the Gaptivity. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "excerpts": [
-                  {
-                    "credit": "Brother Lawrence, The Practice of the Presence of God. Public domain. Project Gutenberg eBook 13871.",
-                    "heading": "First conversation",
-                    "paragraphs": [
-                      "The first time I saw Brother Lawrence, was upon the 3d of August, 1666. He told me that GOD had done him a singular favor, in his conversion at the age of eighteen.",
-                      "That in the winter, seeing a tree stripped of its leaves, and considering that within a little time the leaves would be renewed and after that the flowers and fruit appear, he received a high view of the Providence and Power of GOD, which has never since been effaced from his soul. That this view had perfectly set him loose from the world, and kindled in him such a love for GOD, that he could not tell whether it had increased during the more than forty years he had lived since.",
-                      "That he had been footman to M. Fieubert, the treasurer, and that he was a great awkward fellow who broke everything."
-                    ]
-                  },
-                  {
-                    "credit": "E. M. Bounds, Power Through Prayer. Public domain. Project Gutenberg eBook 65115.",
-                    "heading": "Power Through Prayer",
-                    "paragraphs": [
-                      "We are constantly on a stretch, if not on a strain, to devise new methods, new plans, new organizations to advance the Church and secure enlargement and efficiency for the Gospel. This trend of the day has a tendency to lose sight of the man or sink the man in the plan or organization. God's plan is to make much of the man, far more of him than of anything else. Men are God's method. The Church is looking for better methods; God is looking for better men. \"There was a man sent from God whose name was John.\" The dispensation that heralded and prepared the way for Christ was bound up in that man John. \"Unto us a Child is born, unto us a Son is given.\" The world's salvation comes out of that cradled Son. When Paul appeals to the personal character of the men who rooted the gospel in the world, he solves the mystery of their success. The glory and efficiency of the Gospel is staked on the men who proclaim it. When God declares that \"the eyes of the Lord run to and fro throughout the whole earth, to show Himself strong in the behalf of them whose heart is perfect toward Him,\" He declares the necessity of men and his dependence on them as a channel through which to exert His power upon the world. This vital, urgent truth is one that this age of machinery is apt to forget. The forgetting of it is as baneful on the work of God as would be the striking of the sun from his sphere. Darkness, confusion, and death would ensue.",
-                      "What the Church needs to-day is not more machinery or better, not new organizations or more and novel methods, but men whom the Holy Ghost can use—men of prayer, men mighty in prayer. The Holy Ghost does not flow through methods, but through men. He does not come on machinery, but on men. He does not anoint plans, but men—men of prayer.",
-                      "An eminent historian has said that the accidents of personal character have more to do with the revolutions of nations than either philosophic historians or democratic politicians will allow. This truth has its application in full to the gospel of Christ, the character and conduct of the followers of Christ—Christianize the world, transfigure nations and individuals. Of the preachers of the gospel it is eminently true."
-                    ]
-                  }
-                ],
-                "scripture": [
-                  {
-                    "ref": "1 Thessalonians 5:17",
-                    "translation": "World English Bible",
-                    "text": "Pray without ceasing."
-                  }
+                "kind": "article",
+                "title": "Moving in the Gifts and Power of the Holy Spirit",
+                "paragraphs": [
+                  "Read the article named for this chapter. It ends with prayer points."
                 ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Taking Off In Prayer",
+              "title": "Get God and Don't Let Go",
               "body": {
                 "kind": "video",
-                "youtube": "KaD4u5B05io",
-                "videoTitle": "Taking Off In Prayer",
-                "by": "wearepcg"
-              }
-            },
-            {
-              "type": "Article",
-              "title": "Article - Pride and Humility (C.S. Lewis Institute)",
-              "body": {
-                "kind": "stack",
-                "parts": [
-                  {
-                    "kind": "article",
-                    "title": "3 Ways to Re-Center in the New Year",
-                    "author": "Laiza Santos",
-                    "source": "https://www.pcg.org/resource-library/3-ways-to-re-center-in-the-new-year",
-                    "paragraphs": [
-                      "3 Ways to Re-Center in the New Year",
-                      "Written by Laiza Santos and Edited by Kevin King, MC Students and PCG Global Resources Interns",
-                      "As we enter 2024, it might be necessary to reevaluate and re-center into the new season. Especially if you feel like you’re carrying the weight of 2023, we want to remind you of a few disciplines that can be transformational by the power of the Holy Spirit. Below, you’ll read of three practices that can enrich your spiritual journey—Bible reading, prayer, and fasting. And through these practices, we invite you to embark on a growth process that intertwines ancient wisdom with a sort of contemporary living that is life with God.",
-                      "1) Bible Reading (Lectio Divina) Lectio Divina or “divine reading” is an approach to the Scriptures that sets us up to listen for the Word of God spoken to us in the present moment. According to Ruth Haley Barton in the book Sacred Rhythms, the practice of Lectio Divina is rooted in the belief that through the presence of the Holy Spirit, the Scripture can come alive and become an active agent in spiritual transformation.",
-                      "1. Read (lectio): Read over a selected text multiple times slowly. As you read, listen for a word or phrase that catches your attention.",
-                      "2. Reflect (meditatio): How is my life touched by this word? Ask yourself, What part of my life right now needs to hear this word? If you’re reading a narrative, ask yourself, Where am I in this scene? What do I hear as I imagine myself in the story? Could these words be addressed specifically to me? How do the dynamics of this story connect with my own life experiences? Explore thoughts, perceptions, and sensory impressions.",
-                      "3. Respond (oratio): What is my response to God based on what I have read and encountered? In silence after reading, allow your prayer to flow spontaneously from your heart as fully and as truly as you can. Pay attention to any invitation from God that calls you to act or respond in some way to the word you have heard.",
-                      "4. Rest in God (contemplatio): Read the text over once more. In this final reading, you are invited to release and return to a place of rest in God.",
-                      "5. Live it out (incarnatio): Apply the text to your own life or situation. As you emerge from this personal encounter with God and move into the company of others, resolve to carry this word with you and live it out in the context of daily activity.",
-                      "2) Prayer Even though prayer is essential and should be integrated into our daily routines, many of us struggle to engage consistently. But with some practical guidance, prayer can move from a daunting task and into a spiritually fulfilling experience. May we together participate in prayer with intentionality, and in the process may we experience greater intimacy with the divine despite the hustle and bustle of contemporary life.",
-                      "Schedule It: Incorporate prayer into your daily routine by scheduling it in your calendar. While perfection may be challenging, having prayer on your calendar increases the likelihood of consistent engagement. Leverage technology by using a computer or phone calendar to set reminders and alerts for prayer sessions. Minimize distractions by silencing your phone or switching it into airplane mode, and consider posturing yourself into an upright position to maintain focus.",
-                      "Pray with Scriptures: Utilize Scriptures in your prayers to overcome the challenge of finding the “right” words. Pray with the Psalms to spark adoration and praise or with Paul’s exhortations to seek perspective. Pray along with your morning Bible reading, or search for scriptural prayers online.",
-                      "Practice Prayer Journaling: Engage in prayer journaling to express your heart in written form. This method is especially beneficial if you communicate better through written text, and it helps maintain focus while avoiding distractions. The added advantage of prayer journaling is the ability to revisit past entries so that you can witness and appreciate God’s goodness, particularly when prayers have been answered.",
-                      "3) Fasting Embarking on a period of fasting is not merely a dietary endeavor but a spiritual journey that demands intentional connection with the God. In other words, fasting must always include prayer and praise; and in turn, it should foster gratitude for blessings received and build unwavering faith to navigate the present and future.",
-                      "More Than Food: Without incorporating intentional times of prayer and Bible study, fasting can quickly devolve into a mere dietary regimen. Allow the Spirit to fuel your soul. While fasting may not be a biblical command, it is certainly a heavenly expectation. “When you fast...” (Mt. 6:16)",
-                      "Connect Through Worship: Part of the beauty of worship, especially while fasting, involves its ability to “clear the stage” of any form of idolatry or distraction. Fasting itself is a form of worship, as it presents an opportunity to illustrate your immense desire for God above any other form of sustenance. So, prioritize your commitment to God during this period, and always end your fast with an expression of gratitude to God for His numerous blessings and guidance. In fact, you might even be able to revisit your prayer and fasting journal to reflect on answered prayers and new mercies.",
-                      "Summary:When the weight of the world feels heaviest, we can be assured of the fact that there is freedom in the presence of the Lord. There is good news for us today: We have easy access to His presence! But that truth also leaves us with an all-important question: Are we intentionally pursuing His presence?",
-                      "The disciplines discussed above represent opportunities or practices that can help us draw nearer to the Lord and ultimately live in abundance of peace and love. When we listen for the living Word of God, we experience spiritual transformation in the present moment. When we pray, we experience intimacy with God amidst the clamor of contemporary life. And when we fast, we experience spiritual abundance in a manner that outweighs any physical benefit. May these inspire and carry you into 2024."
-                    ],
-                    "credit": "Laiza Santos. Pentecostal Church of God."
-                  },
-                  {
-                    "kind": "link",
-                    "title": "Prayer as Pursuing God's Presence",
-                    "author": "Douglas Small",
-                    "source": "https://www.pcg.org/resource-library/prayer-as-pursuing-gods-presence",
-                    "note": "This article stays on pcg.org."
-                  }
-                ]
+                "youtube": "9kxRVNiVv-8",
+                "videoTitle": "Get God and Don't Let Go"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 5 Reflection Assignment",
+              "title": "Chapter 4 - Download the God App Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c5-reflect",
+                "id": "nearer-to-god-c4-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "Prayer is meant to run through the day, and God works through people of prayer rather than through better machinery. This week, keep one set time each day for Bible reading or prayer, and write one sentence afterward about what you heard."
+                "prompt": "Answer questions 3-5.",
+                "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter 5 Quiz",
+              "title": "Chapter 4 - Download the God App Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c5-quiz",
+                "id": "nearer-to-god-c4",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "What does “Pray without ceasing” ask of a minister?",
+                    "text": "When we download the God App",
                     "choices": [
-                      "A life turned toward God, not only a single meeting",
-                      "Prayer reserved for the Sunday service",
-                      "Prayer only when a crisis has already come",
-                      "Prayer as a tool for getting a plan approved"
+                      "We access God's power for the supernatural, God's power to witness, and God's power to communicate with Him and others."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 1 Thessalonians 5:17, World English Bible."
+                    "explain": "We access God's power for the supernatural, God's power to witness, and God's power to communicate with Him and others."
                   },
                   {
-                    "text": "What did the bare winter tree teach Brother Lawrence?",
+                    "text": "Why the power was given",
                     "choices": [
-                      "God’s providence and power, a view that stayed with him",
-                      "That barren seasons mean God has withdrawn",
-                      "That a minister should wait for easier conditions",
-                      "That nature is closed to the knowledge of God"
+                      "It was given to win the lost, expand the Kingdom, and turn the world upside down."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Brother Lawrence, first conversation."
+                    "explain": "It was given to win the lost, expand the Kingdom, and turn the world upside down."
                   },
                   {
-                    "text": "Bounds teaches that God makes much of the person, and that the Spirit works through people of prayer rather than through methods.",
+                    "text": "How the church was birthed",
+                    "choices": [
+                      "The proclamation of the Gospel was confirmed through signs and wonders, and the church was birthed as a supernatural people."
+                    ],
+                    "answer": 0,
+                    "explain": "The proclamation of the Gospel was confirmed through signs and wonders, and the church was birthed as a supernatural people."
+                  },
+                  {
+                    "text": "Order the key points about the Presence",
+                    "choices": [
+                      "Develop an appetite for the Spirit → Develop dependence upon the Spirit → Pray to be used by the Spirit",
+                      "Pray to be used by the Spirit → Develop dependence upon the Spirit → Develop an appetite for the Spirit",
+                      "Develop dependence upon the Spirit → Pray to be used by the Spirit → Develop an appetite for the Spirit"
+                    ],
+                    "answer": 0,
+                    "explain": "Develop an appetite for the Spirit → Develop dependence upon the Spirit → Pray to be used by the Spirit"
+                  },
+                  {
+                    "text": "Our lives and the Spirit",
+                    "choices": [
+                      "Our lives, whatever the cultural constructs and societal norms, should always be subordinate to the Spirit of God."
+                    ],
+                    "answer": 0,
+                    "explain": "Our lives, whatever the cultural constructs and societal norms, should always be subordinate to the Spirit of God."
+                  },
+                  {
+                    "text": "The lust of the flesh",
+                    "choices": [
+                      "Lock it out not only temporarily, but permanently."
+                    ],
+                    "answer": 0,
+                    "explain": "Lock it out not only temporarily, but permanently."
+                  },
+                  {
+                    "text": "Divine Sperma",
+                    "choices": [
+                      "All of the Above: the nature of God, a spiritual deposit, and a change of desires"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above: the nature of God, a spiritual deposit, and a change of desires"
+                  },
+                  {
+                    "text": "Sin and the new life",
+                    "choices": [
+                      "We are capable of sinning, but we do not have to continue to live in sin."
+                    ],
+                    "answer": 0,
+                    "explain": "We are capable of sinning, but we do not have to continue to live in sin."
+                  },
+                  {
+                    "text": "Divine access is available at all times through the Holy Spirit.",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Bounds, Power Through Prayer."
+                    "explain": "True."
                   },
                   {
-                    "text": "What does Bounds say the Church needs more than new machinery?",
+                    "text": "What the Holy Spirit is in this chapter",
                     "choices": [
-                      "Men of prayer, whom the Holy Ghost can use",
-                      "A better organizational chart",
-                      "Novel methods that replace prayer",
-                      "Plans the Spirit is asked to bless afterward"
+                      "The Holy Spirit is our God App."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Bounds, Power Through Prayer."
-                  },
-                  {
-                    "text": "What do the three practices in “3 Ways to Re-Center in the New Year” do for a minister?",
-                    "choices": [
-                      "Bible reading, prayer, and fasting make room to listen and draw near",
-                      "They replace the need for the Holy Spirit",
-                      "They are public programs for growing a crowd",
-                      "They matter only at the start of a calendar year"
-                    ],
-                    "answer": 0,
-                    "explain": "Article step, “3 Ways to Re-Center in the New Year.”"
+                    "explain": "The Holy Spirit is our God App."
                   }
                 ]
               }
@@ -735,130 +619,268 @@
           ]
         },
         {
-          "title": "Chapter 6 - Hear From Heaven",
+          "title": "Chapter 5 - Mind the Gaptivity",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 6 - Hear From Heaven",
+              "title": "Chapter 5",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 6, Hear From Heaven. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "scripture": [
-                  {
-                    "ref": "1 Samuel 3:10",
-                    "translation": "World English Bible",
-                    "text": "Yahweh came, and stood, and called as at other times, “Samuel! Samuel!” Then Samuel said, “Speak; for your servant hears.”"
-                  }
+                "kind": "article",
+                "title": "Chapter 5",
+                "paragraphs": [
+                  "Read chapter 5 of Nearer to God by Dr. Wayman Ming Jr.."
                 ]
               }
             },
             {
-              "type": "Article",
-              "title": "Article - 10 Ways to Hear God's Voice Regularly",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
               "type": "Video",
-              "title": "Video - Hearing the Voice of God Part 1",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Video",
-              "title": "Video - Hearing the Voice of God Part 2",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Video",
-              "title": "Spiritual Hearing",
+              "title": "Taking Off In Prayer",
               "body": {
                 "kind": "video",
-                "youtube": "Y9n1_Hs6xkg",
-                "videoTitle": "Spiritual Hearing",
-                "by": "wearepcg"
+                "youtube": "KaD4u5B05io",
+                "videoTitle": "Taking Off In Prayer"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Pride and Humility",
+              "body": {
+                "kind": "article",
+                "title": "Pride and Humility",
+                "paragraphs": [
+                  "Read the article named for this chapter. To put on the mind of Christ, ponder, understand, and adopt Jesus' way of thinking. His values and attitudes must become ours."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 6 Reflection Assignment",
+              "title": "Chapter 5 - Mind the Gaptivity Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c6-reflect",
+                "id": "nearer-to-god-c5-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "God calls a servant by name, and the faithful answer is to listen before leading. This week, before you speak in one meeting, pause and pray, “Speak; for your servant hears.”"
+                "prompt": "Answer the group challenge questions 1-3, and add your personal reflection.",
+                "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter 6 Quiz",
+              "title": "Chapter 5 - Mind the Gaptivity Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c6-quiz",
+                "id": "nearer-to-god-c5",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "What does 1 Samuel 3:10 show about how God addresses a servant?",
+                    "text": "The condition in 2 Chronicles 7",
                     "choices": [
-                      "Yahweh comes, stands, and calls him by name",
-                      "God sends a plan and does not draw near",
-                      "A leader should assume the message without listening",
-                      "The call is only for people who already hold office"
+                      "If my people who are called by my name",
+                      "Will humble themselves and pray and seek my face and turn from their wicked ways",
+                      "Then I will hear from heaven and forgive their sin and will heal their land"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                    "explain": "If my people who are called by my name"
                   },
                   {
-                    "text": "The verse says Yahweh called “as at other times,” so a missed call is not the end of his speaking.",
+                    "text": "The challenge in 2 Chronicles 7",
+                    "choices": [
+                      "If my people who are called by my name",
+                      "Will humble themselves and pray and seek my face and turn from their wicked ways",
+                      "Then I will hear from heaven and forgive their sin and will heal their land"
+                    ],
+                    "answer": 1,
+                    "explain": "Will humble themselves and pray and seek my face and turn from their wicked ways"
+                  },
+                  {
+                    "text": "The consequence in 2 Chronicles 7",
+                    "choices": [
+                      "If my people who are called by my name",
+                      "Will humble themselves and pray and seek my face and turn from their wicked ways",
+                      "Then I will hear from heaven and forgive their sin and will heal their land"
+                    ],
+                    "answer": 2,
+                    "explain": "Then I will hear from heaven and forgive their sin and will heal their land"
+                  },
+                  {
+                    "text": "Acts 2:17-18",
+                    "choices": [
+                      "When God heals the land, He also sends fresh waves of His breath to revive the spiritually dead and renew the spiritually weak."
+                    ],
+                    "answer": 0,
+                    "explain": "When God heals the land, He also sends fresh waves of His breath to revive the spiritually dead and renew the spiritually weak."
+                  },
+                  {
+                    "text": "Repentance and renunciation",
+                    "choices": [
+                      "We move beyond the mere expression of sorrow for our sin and develop a deep sensitivity for a holy life before the Lord."
+                    ],
+                    "answer": 0,
+                    "explain": "We move beyond the mere expression of sorrow for our sin and develop a deep sensitivity for a holy life before the Lord."
+                  },
+                  {
+                    "text": "True holiness comes when we invite God to evaluate our heart.",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                    "explain": "True."
                   },
                   {
-                    "text": "How does Samuel answer, and what does that answer mean for ministry?",
+                    "text": "Three ways to make prayer a daily discipline",
                     "choices": [
-                      "“Speak; for your servant hears” — listening comes before leading",
-                      "“I will act, then I will listen”",
-                      "“I already know the message”",
-                      "“Let the people tell me what they want”"
+                      "Write God into your daily calendar → Study the Bible → Journal",
+                      "Journal → Study the Bible → Write God into your daily calendar",
+                      "Study the Bible → Journal → Write God into your daily calendar"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                    "explain": "Write God into your daily calendar → Study the Bible → Journal"
                   },
                   {
-                    "text": "Why does the repeated name “Samuel! Samuel!” matter?",
+                    "text": "God-dependent",
                     "choices": [
-                      "God addresses the person, not only the office",
-                      "A public title is what God calls",
-                      "One announcement is all a leader should expect",
-                      "The name is a detail with no bearing on the call"
+                      "We acknowledge each day that God empowers us to do things greater than we can do on our own."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                    "explain": "We acknowledge each day that God empowers us to do things greater than we can do on our own."
                   },
                   {
-                    "text": "A minister can treat hearing God as a technique and miss that Yahweh came and stood.",
+                    "text": "Sacred cooperation",
+                    "choices": [
+                      "To close the distance, we enter a sacred cooperation with Him."
+                    ],
+                    "answer": 0,
+                    "explain": "To close the distance, we enter a sacred cooperation with Him."
+                  },
+                  {
+                    "text": "Gaptivity",
+                    "choices": [
+                      "The spiritual distance that remains after tangible expressions of His presence, a gap filled with an overload of daily activities."
+                    ],
+                    "answer": 0,
+                    "explain": "The spiritual distance that remains after tangible expressions of His presence, a gap filled with an overload of daily activities."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6 - Hear from Heaven",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6",
+                "paragraphs": [
+                  "Read chapter 6 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "10 Ways to Hear God's Voice Regularly",
+              "body": {
+                "kind": "article",
+                "title": "10 Ways to Hear God's Voice Regularly",
+                "paragraphs": [
+                  "Read the article named for this chapter, adapted from Dallas Willard, Hearing God."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Hearing the Voice of God, Part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "4UbQbn_n814",
+                "videoTitle": "Hearing the Voice of God, Part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Hearing the Voice of God, Part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "lN5C7MRGLkE",
+                "videoTitle": "Hearing the Voice of God, Part 2"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 - Hear from Heaven Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 6 - Hear from Heaven Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When Jesus made His home among us",
+                    "choices": [
+                      "He began to express His glory, His nature, to us."
+                    ],
+                    "answer": 0,
+                    "explain": "He began to express His glory, His nature, to us."
+                  },
+                  {
+                    "text": "Hearing the wrong things is called",
+                    "choices": [
+                      "Carnal-mindedness"
+                    ],
+                    "answer": 0,
+                    "explain": "Carnal-mindedness"
+                  },
+                  {
+                    "text": "From sacred cooperation to action",
+                    "choices": [
+                      "Sacred cooperation moves into active cooperation. What we hear from heaven drives us to action."
+                    ],
+                    "answer": 0,
+                    "explain": "Sacred cooperation moves into active cooperation. What we hear from heaven drives us to action."
+                  },
+                  {
+                    "text": "Revelation comes before manifestation.",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 1 Samuel 3:10, World English Bible."
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The best term for intimacy",
+                    "choices": [
+                      "Sacred Cooperation"
+                    ],
+                    "answer": 0,
+                    "explain": "Sacred Cooperation"
                   }
                 ]
               }
@@ -870,346 +892,402 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 7 - Enlist as a First Responder",
+              "title": "Chapter 7",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 7, Enlist as a First Responder. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "scripture": [
-                  {
-                    "ref": "Isaiah 6:8",
-                    "translation": "World English Bible",
-                    "text": "I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”"
-                  }
+                "kind": "article",
+                "title": "Chapter 7",
+                "paragraphs": [
+                  "Read chapter 7 of Nearer to God by Dr. Wayman Ming Jr.."
                 ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Three Steps to Finding Your Calling",
+              "title": "Three Steps to Finding Your Calling",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Finding your S.H.A.P.E.",
-              "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "TdJshEY0pTc",
+                "videoTitle": "Three Steps to Finding Your Calling"
               }
             },
             {
               "type": "Article",
-              "title": "Pursuing Your Call",
+              "title": "Finding your S.H.A.P.E.",
               "body": {
                 "kind": "article",
-                "title": "Pursuing Your Call",
-                "author": "Dan Coleman",
-                "source": "https://www.pcg.org/resource-library/pursuing-your-call",
+                "title": "Finding your S.H.A.P.E.",
                 "paragraphs": [
-                  "Pursuing Your Call",
-                  "Do you remember the first time you preached and how it felt? How many people were there? What your text and topic were? Were you excited or terrified? Both?",
-                  "When I was 19, I was invited to preach at a local youth group for the first time. After arriving for the service, the youth leader informed me that the adults would be a part of the youth service. This added to my excitement and several more butterflies in my stomach. For 20 minutes, I spoke on friendship and will never forget God’s presence during the service. And I’ll always be grateful for the youth leader and pastor who saw something in me and gave me an opportunity many years ago.",
-                  "Though all Christians are called to make disciples, God sets aside some to serve in the five-fold ministry. God does not limit Himself to a certain kind of person at a particular time of life. Often, people will limit themselves in their service to God for reasons like, “I am too young” or “I am too old,” but God does not consider such things when He calls people into His service. Think of 1 Samuel 16:7 when the Lord said to Samuel as he was looking to anoint the next king of Israel, “For the Lord does not see as man sees; for man looks at the outward appearance, but the LORD looks at the heart.",
-                  "When God first called me to preach, some were supportive, others were not. Looking back, I appreciate those who encouraged and supported God’s call on my life. Words cannot emphasize how vital gentle, persistent encouragement is for young people pursuing God’s call. No one is ever over encouraged, so encourage often! Speak it. Write a note. Send a text. Make a phone call. Let them know that you believe in them, are there to equip them and inspire them to fulfill God’s calling in their lives.",
-                  "After responding, “Here I am,” to the Lord’s calling, a fire was birthed in me. So I began to give special attention to prayer, biblical study, like-minded friends, wise counselors, developing leadership skills, accountability, and I attended a Bible institute. Pursuing God’s call brought great satisfaction and excitement unlike anything I had ever experienced.",
-                  "One of the main ways I began to grow in my calling was mentorship. Finding a good mentor is like finding a gold mine. You might be good at something, but a mentor can guide you into becoming the best you can be. Proverbs 27:17 says, “As iron sharpens iron, so a man sharpens the countenance of his friend.” The Holy Spirit is the most incredible mentor you will ever have. It is the Spirit that develops godly qualities in us. John 14:26 says, “But the Helper, the Holy Spirit, whom the Father will send in My name, He will teach you all things, and bring to your remembrance all things that I said to you.”",
-                  "The Lord will also place godly people in your life to encourage you along the journey. Those who have a servant’s heart, live a godly life, and lead by example have always inspired me. God never intends for us to live the Christian life alone. I like the following definition of mentoring that I once heard, “Someone’s hindsight can become your foresight.”",
-                  "One of my greatest mentors, whom I had never met in person, was Tommy Barnett. Early in my ministry, I joined his tape club while serving as Pastor of Glad Tidings Church in Lansing, Michigan. I looked forward to the package arriving each month. Although he was not present in person, I felt like I was receiving one-on-one time with Pastor Barnett. Cassette tapes are obsolete nowadays, but we are afforded many opportunities to become better leaders through the ministry tools of our day.",
-                  "If you are still growing in your life and ministry, you have undoubtedly discovered that this gathering process never ends. Whether you have been at this for a few years or many, you must do your part every day to fulfill the calling God has placed on you. It is up to us to fulfill 2 Timothy 2:15: “Be diligent to present yourself approved to God, a worker who does not need to be ashamed, rightly dividing the word of truth.”",
-                  "You grow as you study scripture.",
-                  "You grow as you seek Him in prayer.",
-                  "You grow through the presence of the Holy Spirit.",
-                  "You grow through the circumstances you face.",
-                  "You grow through the people you meet.",
-                  "Let your prayer be for God to continually make you into the person you need to be to fulfill your calling today and in the days ahead!",
-                  "God still calls people to preach the Good News of Jesus Christ to a world in desperate need. And still, His children are responding to His call. So, start praying that God would raise up young men and women in your congregation and community to preach!",
-                  "God still calls people. Is He calling you?"
-                ],
-                "credit": "Dan Coleman. Pentecostal Church of God."
+                  "S.H.A.P.E. is Spiritual Gifts, Heart, Abilities, Personality, and Experience."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 7 Reflection Assignment",
+              "title": "Chapter 7 - Enlist as a First Responder Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c7-reflect",
+                "id": "nearer-to-god-c7-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "The Lord’s question “Whom shall I send?” still expects an answer, and fear or age does not cancel the call. This week, pray for one person in your care by name, asking God to raise them up to speak the good news."
+                "prompt": "Answer personal evaluation questions 1-5.",
+                "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter 7 Quiz",
+              "title": "Chapter 7 - Enlist as a First Responder Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c7-quiz",
+                "id": "nearer-to-god-c7",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "What does Isaiah 6:8 ask of the one who hears?",
+                    "text": "Four ways to walk worthy of our calling",
                     "choices": [
-                      "An answer: “Here I am. Send me”",
-                      "A delay until the person feels qualified",
-                      "A plan written before God is answered",
-                      "Silence, because the call is only for someone else"
+                      "Overcome Personal Pain → Overcome Displaced Priorities → Overcome Relational Offense → Overcome Low Self-Esteem",
+                      "Overcome Low Self-Esteem → Overcome Relational Offense → Overcome Displaced Priorities → Overcome Personal Pain",
+                      "Overcome Displaced Priorities → Overcome Relational Offense → Overcome Low Self-Esteem → Overcome Personal Pain"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Isaiah 6:8, World English Bible."
+                    "explain": "Overcome Personal Pain → Overcome Displaced Priorities → Overcome Relational Offense → Overcome Low Self-Esteem"
                   },
                   {
-                    "text": "“Who will go for us?” means the call is God’s sending, not only a career the minister designs.",
+                    "text": "Where the work of the church happens",
                     "choices": [
-                      "True",
-                      "False"
+                      "Not only when we lift up the cross in the church house, but when we lift it up in the marketplace."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Isaiah 6:8, World English Bible."
+                    "explain": "Not only when we lift up the cross in the church house, but when we lift it up in the marketplace."
                   },
                   {
-                    "text": "What does Coleman teach about age and calling?",
+                    "text": "Born and born again",
                     "choices": [
-                      "“Too young” and “too old” are limits people set; God does not limit himself to one kind of person",
-                      "God calls only the young",
-                      "God calls only those with long experience",
-                      "A first sermon should wait until fear is gone"
+                      "When you were born, you received God-given abilities. When you were born again, you received a God-given calling."
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Pursuing Your Call.”"
+                    "explain": "When you were born, you received God-given abilities. When you were born again, you received a God-given calling."
                   },
                   {
-                    "text": "Coleman’s first invitation to preach came with fear as well as excitement, and he still spoke.",
+                    "text": "Old Testament calling",
                     "choices": [
-                      "True",
-                      "False"
+                      "An invitation to live in relationship with God",
+                      "A summons to serve God in a unique way and time",
+                      "A call for relationship which elicits a call for service"
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Pursuing Your Call.”"
+                    "explain": "An invitation to live in relationship with God"
                   },
                   {
-                    "text": "How does the article place preaching beside the call of every Christian?",
+                    "text": "New Testament calling",
                     "choices": [
-                      "All Christians are called to make disciples, and God also sets some apart to preach",
-                      "Preaching replaces the call to make disciples",
-                      "Only those set apart may speak of Christ",
-                      "Making disciples is for preachers alone"
+                      "An invitation to live in relationship with God",
+                      "A summons to serve God in a unique way and time",
+                      "A call for relationship which elicits a call for service"
+                    ],
+                    "answer": 1,
+                    "explain": "A summons to serve God in a unique way and time"
+                  },
+                  {
+                    "text": "Called as God's children",
+                    "choices": [
+                      "An invitation to live in relationship with God",
+                      "A summons to serve God in a unique way and time",
+                      "A call for relationship which elicits a call for service"
+                    ],
+                    "answer": 2,
+                    "explain": "A call for relationship which elicits a call for service"
+                  },
+                  {
+                    "text": "Two distractions",
+                    "choices": [
+                      "Personal agendas",
+                      "Preferences",
+                      "Personal agendas and Preferences"
+                    ],
+                    "answer": 2,
+                    "explain": "Personal agendas and Preferences"
+                  },
+                  {
+                    "text": "Availability and ability",
+                    "choices": [
+                      "God is more concerned with our availability than with our ability. He does not look only for the most talented person, although He appreciates them."
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Pursuing Your Call.”"
+                    "explain": "God is more concerned with our availability than with our ability. He does not look only for the most talented person, although He appreciates them."
                   }
                 ]
               }
             }
           ]
-        }
-      ]
-    },
-    {
-      "title": "Unit Three - Our Reflection in the World",
-      "chapters": [
+        },
         {
-          "title": "Chapter 8 - Reproduction over the production",
+          "title": "Chapter 8 - Reproduction Over the Production",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 8 - Reproduction Over the Production",
+              "title": "Chapter 8",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 8, Reproduction over the production. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "scripture": [
-                  {
-                    "ref": "Matthew 28:19–20",
-                    "translation": "World English Bible",
-                    "text": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen."
-                  }
+                "kind": "article",
+                "title": "Chapter 8",
+                "paragraphs": [
+                  "Read chapter 8 of Nearer to God by Dr. Wayman Ming Jr.."
                 ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Sharing Your Faith",
+              "title": "Sharing Your Faith",
               "body": {
                 "kind": "video",
                 "youtube": "BtWaxp_oMpg",
-                "videoTitle": "Sharing Your Faith",
-                "by": "wearepcg"
+                "videoTitle": "Sharing Your Faith"
               }
             },
             {
               "type": "Video",
-              "title": "Video - 7 Powerful Tips on How to Share Your Faith",
+              "title": "7 Powerful Tips on How to Share Your Faith",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "-EXkkBJ_HYk",
+                "videoTitle": "7 Powerful Tips on How to Share Your Faith"
               }
             },
             {
               "type": "Article",
-              "title": "Article - 4 Ways to Make Disciples",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Article",
-              "title": "Every Person a Mission",
+              "title": "4 Ways to Make Disciples",
               "body": {
                 "kind": "article",
-                "title": "Every Person a Mission",
-                "author": "Dr. Wayman Ming Jr.",
-                "source": "https://www.pcg.org/resource-library/every-person-a-mission",
+                "title": "4 Ways to Make Disciples",
                 "paragraphs": [
-                  "Every Person a Mission",
-                  "During our 2021 General Assembly, the word of the Lord went forth, declaring that we should believe for the greatest harvest we have ever seen in the Pentecostal Church of God. The mandate was clear, and missional goals were established for this decade of the 2020’s to pray, plant, and water for…",
-                  "100 Nations 10,000 Next-Gen Leaders (1,000 In U.S.) 10,000 Churches And Ministers 1,000,000 Christ Followers",
-                  "Although numbers allow us to be strategic in goal-setting and planning, the real purpose behind the numbers is to impact eternity. By reaching a nation, church, minister, next-gen leader, and Christ follower, we impact eternity. When we win one person for Christ, we change the trajectory of eternity and celebrate with the angels of Heaven.",
-                  "Personally, I believe in “every person a mission,” that each one of us is called to impact eternity in our own unique way. How that is accomplished rests in our commitment to establish intentional relationships with pre-Christians. Some of those relationships may occur through spontaneous meetings, but others may develop over the course of time.",
-                  "For me, one spontaneous meeting occurred in April when I stopped by Starbucks on my way to the International Mission Center. There I encountered a tall, muscular first responder who was dealing with unforgiveness and emotional trauma from his first divorce of thirteen years. He was struggling with his understanding of God, yet in a split second, the Lord dropped a word of knowledge into my heart that touched his life. Now, I was somewhat amused when he tried to give me money out of gratitude for our time together, but of course I declined. (That didn’t turn out so well for Gehazi, who became leprous after receiving money from Naaman!) I invited him and his family to lunch with the hope of helping them in their journey of faith. But if I had walked in and out of Starbucks without engaging this man in a conversation, I would have missed my moment to impact eternity.",
-                  "Of course, other pre-Christian relationships involve building relational equity and developing consistent communication. My relationship with my barber is a good example of this. He has been cutting my hair for over a year, and after the first couple of appointments, I started sharing my faith and praying with him before leaving. Oftentimes,I would ask if I could pray for him, but sometimes, I would just grab his hand and pray before he gave his consent. I could tell he appreciated it, so I wasn’t worried about his response after the fact. After several declined invitations to attend church with me, I invited him to attend a men’s breakfast one Saturday morning, where I happened to be the key-note speaker. He initially declined because Saturday is one of his most profitable days, but when I offered to pick him up before 9am and bring him back by 11am, he finally relented. I will never forget the tears in his eyes when I brought him back to the barbershop after the breakfast. We prayed together again, but this time, our prayer impacted eternity. Sometimes, it may take a year or even years to see the harvest come, but we must keep praying, planting, and watering.",
-                  "Right now, in social media and on television, we are constantly hearing the message: “Here a truth, there a truth, everywhere a truth, truth.” It may not be politically correct to say, but it is still biblically correct to say, “There is only one truth; and He is the way, the truth, and the life.” No one can know the truth unless he/she knows Him, and we are the ones called to share the truth.",
-                  "In pondering this decade of harvest for our PCG family, I am sensing the urgency of God’s heart. I believe that God is seeking to accelerate our missional pace to do something of eternal significance.",
-                  "“Status Quo” is the name of the cemetery where people and churches and organizations die—the place where missional movement and impacting eternity are non-existent.",
-                  "My hope and prayer, however, remains strong because I see a fire burning in our PCG family to engage in this last day harvest. After all, we don’t just have a message; we are the message. When the world is at its worst, the Church can beat its best. And here’s the good news: I believe that RIGHT NOW we are at our best because we are living as “every person a mission” and, therefore, impacting eternity."
-                ],
-                "credit": "Dr. Wayman Ming Jr. Pentecostal Church of God."
-              }
-            },
-            {
-              "type": "Article",
-              "title": "Mission Multiplied",
-              "body": {
-                "kind": "article",
-                "title": "Mission Multiplied",
-                "author": "Kelly Lineberry",
-                "source": "https://www.pcg.org/resource-library/mission-multiplied",
-                "paragraphs": [
-                  "How Our Faithfulness to Reproduce Can Yield a Big-Time Harvest",
-                  "God loves sharing mission with us. Mission is what should be, what could be, and what can be. Mission doesn’t look for excuses. It looks for accelerants. It doesn’t see the problems; it sees the possibilities. Mission looks into the future rather than in the past! Mission looks into the decade of harvest and knows the goals are attainable.",
-                  "I look at the remainder of this decade with a big smile on my face. I understand the multiplying potential of a group on mission. A penny doubled for 30 days equals over $5,300,000 and for a year equals over $68,000,000. The same can be true in ministry too! It starts out slow but ends up huge. When I see the work we are doing in church coaching, Forerunner Experience, reaching new nations and new cities, it makes me smile. When I see our potential in Messenger College, the new online credential process, and the wonderful work happening in churches, cities, districts, and the nations, my smile grows. We will see the power of multiplication and compounded efforts as each year propels us towards God’s missional goals for us.",
-                  "In his article for Latitude Ministries, Pastor Bryan Pue discusses the power of multiplication as a growth force that can dynamically impact the life of the church. But there is a distinction to be made between addition and multipliction. While addition strives to enlarge an existing congregation by adding more members, services, or programs (ex. 2+2+2+2+2+2+2+2+2+2= 20), multiplication instead aims to actually give birth to new organisms altogether—new ministers, new churches, and new congregations—which possess the capacity to also birth new organisms (ex. 2x2x2x2x2x2x2x2x2x2=1024).1 There is quite a difference between production and reproduction. Production is growing bigger apples on a tree or growing a few more apples in a tree, but reproduction is planting more apple trees and more apple orchards! Do you see our multiplication potential for the rest of this decade?",
-                  "2 Corinthians 9:10-11 says that God supplies seed for the sower and resources for all we need. He also multiplies the seed we sow and gives us a multiplied increase in fruitfulness or harvest!",
-                  "At The Life Center, where we served for many years in Kamiah, Idaho, God put a big mission in our heart. He asked us to make life better for our community. He asked us to reach people other churches weren’t reaching. We began with what we knew. We changed our church culture to be truly missional. We were building our church, our heart, and our vision for people who weren’t there yet. We talked about it, acted on it, modeled it, prayed over it, and experienced it.",
-                  "One day God put a desire in our heart for a thrift store. We talked about it in public, along with several other missional things. I mentioned it a NAPA parts store, and a few months later, I received a call from a lady who remembered that. Within a few hours we were the proud owners of Kamiah Emergency Warehouse, a local “thrift store” that had been slowly dissolving. The previous owners were aging, and they were only able to keep it open one hour a month.",
-                  "Well, in the span of just few months and with the help of some faithful servants, we began to revitalize it into a full blown, remodeled, tribute to mission. Today it is called Loving Hands Thrift and More. It is fully supported by our community and employs over 20 people with 30 more volunteers. It is a place where friends meet, loneliness is eliminated, and people are loved and prayed for. We distribute hope by the bagful, and every dollar raised goes to support the store and meet needs in the community. It is in the top five businesses for cash flow in the community, and everyone knows only God could do such a missional and marvelous thing.",
-                  "Many of our employees and volunteers weren’t saved but now are. Many of our customers and community members experience the spirit of love, which comes from the Spirit of God, and are drawn into the Kingdom.",
-                  "Mission can be multiplied in various ways. It can be a thrift store, food bank, VBS, painting a house, praying for a neighbor on the sidewalk, meeting a need, being generous, giving a hug, hosting a youth event, being part of a community organization, ministering to marriages or singles, being a resource ... or a thousand other things! Our God is so creative. The missional options are unlimited!",
-                  "1 Pue, Bryan. “Growth Force #2 – Multiplication,” Latitude Ministries. Accessed March 2024. https://www.latitudeministries.com/growth-force-2-multiplication/."
-                ],
-                "credit": "Kelly Lineberry. Pentecostal Church of God."
-              }
-            },
-            {
-              "type": "Article",
-              "title": "Into the World",
-              "body": {
-                "kind": "article",
-                "title": "Into The World",
-                "author": "Dr. Wayman Ming Jr.",
-                "source": "https://www.pcg.org/resource-library/into-the-world",
-                "paragraphs": [
-                  "Into the World: When We Needed Him Most, God Showed Up",
-                  "\"For God so loved the world, that He gave His only begotten Son, that whosoever believeth in Him should not perish but have everlasting life. For God sent not His Son into the world to condemn the world; but that the world through him might be saved.” (John 3:16-17, KJV)",
-                  "I was a ten-year-old boy when I invited my best friend Ray over to my house. I had already planned it out! In my bedroom, the record-player was humming with “Jesus loves me, this I know, for the Bible tells me so...” My brothers weren’t home, so we would not be distracted, and I had already prepared a short presentation of John 3:16-17 to impact eternity.",
-                  "What an amazing moment! Right there in my bedroom, I won my first person to Christ as Ray invited Jesus into his heart. For the next couple of years, my dad and I would pick up Ray from his trailer park and bring him to our little church in Alanson, Michigan. He attended faithfully and even participated on our church Bible Quiz team. But after Ray left that day, I was jumping all over the house because I caught a microscopic glimpse of what Christ must feel every time one person changes course away from Hell toward Heaven.",
-                  "Of course, impacting eternity is so important to Christ that He, Himself, came INTO THE WORLD. God entered the fishbowl. To the atheist or agnostic, there is no opening to the fishbowl—it’s a closed system. Colored rocks and plant life and fish are already in the fishbowl, but nobody knows how they arrived. The fishbowl is closed! The universe is on its own or is nothing more than a washing machine where we are tumbling around with nowhere to go. A meaningless conglomeration of molecules that accidentally connected through random selection... Bang! Suddenly, there’s a fish! Somehow the “goo becomes you through the zoo.” But here’s the optimum question, “How did the fish get there?”",
-                  "It always amazes me how humankind tries to take God out of the equation and close the fishbowl without having an answer for the arrival of the fish.",
-                  "During the Renaissance, we tried to work God out of the picture",
-                  "During the Age of Enlightenment, we tried to reason God out of the picture.",
-                  "During the Industrial Revolution, we tried to innovate God out of the picture.",
-                  "During the Technological Revolution, we’ve tried to socialize God out of the picture.",
-                  "In every age, humankind tries to take God out of the equation, even though we all know the undeniable truth that the fish, plant life, and colored rocks occurred because of an opening in the fishbowl! God showed up! God came INTO THE WORLD.",
-                  "Now, there were serious consequences! Because God came into the world, He was placed in the hands of a deranged murder. That’s right—humankind murdered Jesus! We crucified Him on a cross. And yet, God still invited us into His family and made us heirs over everything He owned.",
-                  "Now some may take God’s great sacrifice to the extreme by saying, “Oh, God would never send anyone to Hell because He loves us too much.” But then, does it really make sense that there are no consequences for our actions in life? Suppose you or I become the victim of a horrific murder, and during the event, the murderer is also killed. As we stand before God, do you think God will say, “It doesn’t matter how you lived your life; come on into Heaven because I’m not sending anyone to Hell”? So, the murderer with blood still on his hands and you or I, who was murdered, both enter Heaven together? I don’t think so.",
-                  "God didn’t come into the world to turn a blind eye to sin. Even our kids know that there are right and wrong consequences for their actions! The truth is that God didn’t come into the world to keep everyone from Hell, but He came into the world to provide a way out of Hell.",
-                  "It’s not that God loves humankind too much to send anyone to Hell, but that He loves humankind too much to send everyone to Heaven.",
-                  "God came INTO THE WORLD to provide a way to Heaven for Ray! God showed up so we wouldn’t be abandoned on the doorstep of life to fend for ourselves, walking according to the course of this world, and dead in our trespasses and sins. When we needed Him, God showed up! When we were in crises, chaos, and confusion, God showed up! When we needed someone to enter the fishbowl, God showed up! Because He so loved the world, and desired to save the world, He came INTO THE WORLD and impacted eternity!"
-                ],
-                "credit": "Dr. Wayman Ming Jr. Pentecostal Church of God."
+                  "Read the article named for this chapter: 4 Ways to Make Disciples (Mark Dever), from Discipling."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 8 Reflection Assignment",
+              "title": "Chapter 8 - Reproduction Over the Production Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c8-reflect",
+                "id": "nearer-to-god-c8-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "Making disciples is personal and meant to reproduce, and one person reached still changes eternity. This week, pray for one person you can actually meet, and take one step toward them."
+                "prompt": "Answer personal evaluation questions 1-5.",
+                "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter 8 Quiz",
+              "title": "Chapter 8 - Reproduction Over the Production Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c8-quiz",
+                "id": "nearer-to-god-c8",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "What does Matthew 28:19–20 make the minister’s work?",
-                    "choices": [
-                      "Make disciples, baptize, teach them to obey, with Jesus present to the end",
-                      "Gather a crowd and leave the teaching for later",
-                      "Baptize without teaching obedience",
-                      "Work as if Jesus were absent"
-                    ],
-                    "answer": 0,
-                    "explain": "Reading step, Matthew 28:19–20, World English Bible."
-                  },
-                  {
-                    "text": "What does Ming say the harvest numbers are for?",
-                    "choices": [
-                      "To impact eternity, one person at a time",
-                      "To impress other leaders with scale",
-                      "To replace personal conversations",
-                      "To count attendance and stop there"
-                    ],
-                    "answer": 0,
-                    "explain": "Article step, “Every Person a Mission.”"
-                  },
-                  {
-                    "text": "“Every person a mission” means each believer carries the message in ordinary relationships, not only from a platform.",
+                    "text": "The mandate will not change until Christ returns.",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Every Person a Mission.”"
+                    "explain": "True."
                   },
                   {
-                    "text": "What does Lineberry’s picture of multiplication teach a church?",
+                    "text": "Reproductive Christians",
                     "choices": [
-                      "Faithful reproducing grows beyond adding members to one congregation",
-                      "Adding attenders is the same as making disciples who reproduce",
-                      "A slow start means the work should be abandoned",
-                      "Methods matter more than people who multiply"
+                      "We are not commissioned only to create mission statements, but to go out and live them."
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Mission Multiplied.”"
+                    "explain": "We are not commissioned only to create mission statements, but to go out and live them."
                   },
                   {
-                    "text": "Lineberry says mission looks for possibilities and the future, not for excuses and the past.",
+                    "text": "Why God married His bride",
+                    "choices": [
+                      "Not for stimulation, but for reproduction."
+                    ],
+                    "answer": 0,
+                    "explain": "Not for stimulation, but for reproduction."
+                  },
+                  {
+                    "text": "The greatest challenge",
+                    "choices": [
+                      "Silent Christians"
+                    ],
+                    "answer": 0,
+                    "explain": "Silent Christians"
+                  },
+                  {
+                    "text": "Engle scale -8",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 0,
+                    "explain": "Awareness of a Supreme Being, no knowledge of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -7",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 1,
+                    "explain": "Initial awareness of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -6",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 2,
+                    "explain": "Awareness of the fundamentals of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -5",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 3,
+                    "explain": "Grasp of the implications of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -4",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 4,
+                    "explain": "Positive attitude toward the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -3",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 5,
+                    "explain": "Personal problem recognition"
+                  },
+                  {
+                    "text": "Engle scale -2",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 6,
+                    "explain": "Decision to act"
+                  },
+                  {
+                    "text": "Engle scale -1",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 7,
+                    "explain": "Repentance and faith in Christ"
+                  },
+                  {
+                    "text": "When the effort is no longer our own",
+                    "choices": [
+                      "We cast aside our regrets and sense of failure."
+                    ],
+                    "answer": 0,
+                    "explain": "We cast aside our regrets and sense of failure."
+                  },
+                  {
+                    "text": "Ethnos and kosmos",
+                    "choices": [
+                      "Ethnos, nation, refers to every people. Kosmos, world, refers to every place."
+                    ],
+                    "answer": 0,
+                    "explain": "Ethnos, nation, refers to every people. Kosmos, world, refers to every place."
+                  },
+                  {
+                    "text": "What Satan seeks",
+                    "choices": [
+                      "Not a physical location, but a sphere of influence."
+                    ],
+                    "answer": 0,
+                    "explain": "Not a physical location, but a sphere of influence."
+                  },
+                  {
+                    "text": "The word go involves continuous movement.",
                     "choices": [
                       "True",
                       "False"
                     ],
                     "answer": 0,
-                    "explain": "Article step, “Mission Multiplied.”"
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What receives too much attention",
+                    "choices": [
+                      "How to execute a production, rather than spiritual reproduction."
+                    ],
+                    "answer": 0,
+                    "explain": "How to execute a production, rather than spiritual reproduction."
                   }
                 ]
               }
@@ -1221,124 +1299,140 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 9 - Reflect Your Inner Jesus",
+              "title": "Chapter 9",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 9, Reflect Your Inner Jesus. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "scripture": [
-                  {
-                    "ref": "2 Corinthians 3:18",
-                    "translation": "World English Bible",
-                    "text": "But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit."
-                  },
-                  {
-                    "ref": "Philippians 2:5",
-                    "translation": "World English Bible",
-                    "text": "Have this in your mind, which was also in Christ Jesus,"
-                  }
-                ],
-                "excerpts": [
-                  {
-                    "credit": "A. W. Tozer, The Pursuit of God, The Gaze of the Soul. Public domain. Project Gutenberg eBook 25141.",
-                    "heading": "The Gaze of the Soul",
-                    "paragraphs": [
-                      "Believing, then, is directing the heart's attention to Jesus. It is lifting the mind to \"behold the Lamb of God,\" and never ceasing that beholding for the rest of our lives. At first this may be difficult, but it becomes easier as we look steadily at His wondrous Person, quietly and without strain. Distractions may hinder, but once the heart is committed to Him, after each brief excursion away from Him the attention will return again and rest upon Him like a wandering bird coming back to its window.",
-                      "I would emphasize this one committal, this one great volitional act which establishes the heart's intention to gaze forever upon Jesus. God takes this intention for our choice and makes what allowances He must for the thousand distractions which beset us in this evil world."
-                    ]
-                  }
+                "kind": "article",
+                "title": "Chapter 9",
+                "paragraphs": [
+                  "Read chapter 9 of Nearer to God by Dr. Wayman Ming Jr.."
                 ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Ignoring Your Inner Judas",
+              "title": "Ignoring Your Inner Judas",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "We2pyK-GO84",
+                "videoTitle": "Ignoring Your Inner Judas"
               }
             },
             {
               "type": "Article",
-              "title": "Article - 3 Things You Can do Today to Reflect Christ in Your Workplace",
+              "title": "3 Things You Can Do Today to Reflect Christ in Your Workplace",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "3 Things You Can Do Today to Reflect Christ in Your Workplace",
+                "paragraphs": [
+                  "Read the article named for this chapter (Johny Garner, 2017)."
+                ]
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 9 Reflection Assignment",
+              "title": "Chapter 9 - Reflect Your Inner Jesus Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c9-reflect",
+                "id": "nearer-to-god-c9-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "You become like the one you behold, and the mind you are given is the mind that was in Christ Jesus. This week, when you notice your attention has wandered, turn it back to Jesus once, on purpose, before you return to the task."
+                "prompt": "Answer personal evaluation questions 2, 3, and 5.",
+                "minChars": 40
               }
             },
             {
               "type": "Quiz",
-              "title": "Chapter 9 Quiz",
+              "title": "Chapter 9 - Reflect Your Inner Jesus Quiz",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c9-quiz",
+                "id": "nearer-to-god-c9",
                 "status": "live",
                 "kind": "quiz",
                 "passMark": 80,
                 "questions": [
                   {
-                    "text": "What does 2 Corinthians 3:18 teach about reflecting Jesus?",
+                    "text": "What God offers",
                     "choices": [
-                      "Beholding the Lord’s glory transforms us into the same image",
-                      "A minister reflects Christ by managing how he appears",
-                      "The change is finished in a single glance",
-                      "The Spirit is not part of the change"
+                      "Both His omnipresence and His manifest presence."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 2 Corinthians 3:18, World English Bible."
+                    "explain": "Both His omnipresence and His manifest presence."
                   },
                   {
-                    "text": "The verse says the change is “from glory to glory” and “from the Lord, the Spirit.”",
+                    "text": "Character",
                     "choices": [
-                      "True",
-                      "False"
+                      "Your character reflects how people think about you, remember you, and feel about you."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, 2 Corinthians 3:18, World English Bible."
+                    "explain": "Your character reflects how people think about you, remember you, and feel about you."
                   },
                   {
-                    "text": "What does Philippians 2:5 ask of a minister’s inner life?",
+                    "text": "Promises and God",
                     "choices": [
-                      "Have the mind that was also in Christ Jesus",
-                      "Keep a private mind and a public manner that do not meet",
-                      "Imitate Christ’s results without his humility",
-                      "Let the congregation decide what mind you should have"
+                      "The closer we get to our promises, the closer we get to God."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Philippians 2:5, World English Bible."
+                    "explain": "The closer we get to our promises, the closer we get to God."
                   },
                   {
-                    "text": "What does Tozer say believing is?",
+                    "text": "Precious (timios)",
                     "choices": [
-                      "Directing the heart’s attention to Jesus, and not ceasing",
-                      "A conclusion reached once and then left behind",
-                      "Attention given to Jesus only in the Sunday service",
-                      "A gaze that must be strained to be real"
+                      "All of the Above: valuable, costly, and expensive"
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Tozer, “The Gaze of the Soul.”"
+                    "explain": "All of the Above: valuable, costly, and expensive"
                   },
                   {
-                    "text": "Tozer says distractions will come, and that after them the committed heart returns to Jesus.",
+                    "text": "God will not lie or deceive",
                     "choices": [
-                      "True",
-                      "False"
+                      "His moral excellence will not allow a lie, and His goodness restrains Him from evil."
                     ],
                     "answer": 0,
-                    "explain": "Reading step, Tozer, “The Gaze of the Soul.”"
+                    "explain": "His moral excellence will not allow a lie, and His goodness restrains Him from evil."
+                  },
+                  {
+                    "text": "Glory (doxa)",
+                    "choices": [
+                      "Greatness"
+                    ],
+                    "answer": 0,
+                    "explain": "Greatness"
+                  },
+                  {
+                    "text": "The inner Judas",
+                    "choices": [
+                      "He loves to betray your generosity and your intimacy."
+                    ],
+                    "answer": 0,
+                    "explain": "He loves to betray your generosity and your intimacy."
+                  },
+                  {
+                    "text": "Judas' betrayal in John 12",
+                    "choices": [
+                      "Intimacy"
+                    ],
+                    "answer": 0,
+                    "explain": "Intimacy"
+                  },
+                  {
+                    "text": "What the inner Judas does with circumstances",
+                    "choices": [
+                      "He takes circumstances from the middle of your life and makes them seem like the end."
+                    ],
+                    "answer": 0,
+                    "explain": "He takes circumstances from the middle of your life and makes them seem like the end."
+                  },
+                  {
+                    "text": "Passion",
+                    "choices": [
+                      "In the pursuit of His presence, a personal passion emerges: to glorify the Lord in all circumstances."
+                    ],
+                    "answer": 0,
+                    "explain": "In the pursuit of His presence, a personal passion emerges: to glorify the Lord in all circumstances."
                   }
                 ]
               }
@@ -1346,54 +1440,51 @@
           ]
         },
         {
-          "title": "Chapter 10 - Cheering you on to the End",
+          "title": "Chapter 10 - Cheering You On to the End",
           "activities": [
             {
               "type": "Reading",
-              "title": "Chapter 10 - Cheering You On to the End",
+              "title": "Chapter 10",
               "body": {
-                "kind": "reading",
-                "bookLine": "Chapter 10, Cheering you on to the End. Nearer to God. Dr. Wayman Ming Jr. Chosen.",
-                "scripture": [
-                  {
-                    "ref": "2 Timothy 4:7",
-                    "translation": "World English Bible",
-                    "text": "I have fought the good fight. I have finished the course. I have kept the faith."
-                  },
-                  {
-                    "ref": "Hebrews 12:1–2",
-                    "translation": "World English Bible",
-                    "text": "Therefore let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God."
-                  }
+                "kind": "article",
+                "title": "Chapter 10",
+                "paragraphs": [
+                  "Read chapter 10 of Nearer to God by Dr. Wayman Ming Jr.. This chapter has no quiz."
                 ]
               }
             },
             {
               "type": "Article",
-              "title": "Article - What Did Paul Mean When He Said He Had Finished the Race?",
+              "title": "What Did Paul Mean When He Said He Had Finished the Race?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "What Did Paul Mean When He Said He Had Finished the Race?",
+                "paragraphs": [
+                  "Read the article named for this chapter."
+                ]
               }
             },
             {
               "type": "Video",
-              "title": "Video - Cheering You On.",
+              "title": "Cheering You On",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "c57NSfZfTP8",
+                "videoTitle": "Cheering You On"
               }
             },
             {
               "type": "Reflection Assignment",
-              "title": "Chapter 10 Reflection Assignment",
+              "title": "Chapter 10 Reflection",
               "body": {
                 "kind": "coming"
               },
               "assessment": {
-                "id": "c10-reflect",
+                "id": "nearer-to-god-c10-reflect",
                 "status": "live",
                 "kind": "assignment",
-                "minChars": 40,
-                "prompt": "Finishing the course is a matter of keeping faith while you run, with your eyes on Jesus rather than on the weight you carry. This week, name one weight you will lay aside, and keep one set time to look to Jesus in prayer."
+                "prompt": "Answer personal evaluation questions 1, 3, and 5.",
+                "minChars": 40
               }
             }
           ]

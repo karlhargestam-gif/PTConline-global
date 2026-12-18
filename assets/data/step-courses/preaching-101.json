@@ -1,6 +1,6 @@
 {
   "id": "preaching-101",
-  "code": "preaching-101",
+  "code": "L205",
   "title": "Preaching 101",
   "level": "Licensed",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,54 +10,90 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "How to Prepare Bible Messages",
-  "coming": "Content coming",
   "units": [
     {
       "title": "Preaching 101",
       "chapters": [
         {
-          "title": "Unit One - The Topical Sermon",
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Preaching 101",
+              "body": {
+                "kind": "article",
+                "title": "Preaching 101",
+                "paragraphs": [
+                  "The course walks through sermon preparation and the minister's partnership with the Holy Spirit. The textbook for this course is How to Prepare Bible Messages by James Braga. https://www.pcg.org/product/how-to-prepare-bible-messages"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 - The Topical Sermon",
           "activities": [
             {
               "type": "Reading",
               "title": "Unit 1 - The Topical Sermon",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 1 - The Topical Sermon",
+                "paragraphs": [
+                  "Read chapter 1 of How to Prepare Bible Messages by James Braga. https://www.pcg.org/product/how-to-prepare-bible-messages"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video- \"Preaching With a Prepared Heart\" (Matthew Barnett)",
+              "type": "Video",
+              "title": "Preaching With a Prepared Heart",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "pyV8mnqSO0U",
+                "videoTitle": "Preaching With a Prepared Heart"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Topical Sermons - How Do I Develop Them\"",
+              "type": "Video",
+              "title": "Topical Sermons: How Do I Develop Them?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "PXvBf7cNfro",
+                "videoTitle": "Topical Sermons: How Do I Develop Them?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Five Benefits of Faithful Preaching\"",
+              "type": "Article",
+              "title": "Five Benefits of Faithful Preaching",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Five Benefits of Faithful Preaching",
+                "paragraphs": [
+                  "Read the article named Five Benefits of Faithful Preaching, on the power of the preached word. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 1 Reflection Assignment",
+              "type": "Video",
+              "title": "Isaiah: The Way of the Holy",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "zesQ1jt17WY",
+                "videoTitle": "Isaiah: The Way of the Holy"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 1 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch the topical sermon Isaiah, The Way of the Holy, by Pastor Jon Jennings. In 250 to 300 words, name the topic, show how the message is grounded in the Bible, and name the key application.",
+                "minChars": 1250
               }
             }
           ]
@@ -69,35 +105,54 @@
               "type": "Reading",
               "title": "Unit 2 - The Textual Sermon",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 2 - The Textual Sermon",
+                "paragraphs": [
+                  "Read chapter 2 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"How to Preach Textual Sermons\"",
+              "type": "Video",
+              "title": "How to Preach Textual Sermons",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "4dCrWyb1z1w",
+                "videoTitle": "How to Preach Textual Sermons"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - The Textual Sermon",
+              "type": "Article",
+              "title": "The Textual Sermon",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Textual Sermon",
+                "paragraphs": [
+                  "Read the article on the textual sermon. It explains a textual sermon with a sentence, a theme, and amplification, using the line God is love. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 2 Reflection Assignment",
+              "type": "Video",
+              "title": "The God of What's Left",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "PngNGTB345c",
+                "videoTitle": "The God of What's Left"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 2 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch The God of What's Left by Jentezen Franklin. In 250 to 300 words, show the textual grounding, how the text was expanded, and the key application.",
+                "minChars": 1250
               }
             }
           ]
@@ -109,35 +164,61 @@
               "type": "Reading",
               "title": "Unit 3 - The Expository Sermon",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 3 - The Expository Sermon",
+                "paragraphs": [
+                  "Read chapter 3 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"What is Expositional Preaching?\"",
+              "type": "Video",
+              "title": "What Is Expositional Preaching?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "xpQkxOaDBKM",
+                "videoTitle": "What Is Expositional Preaching?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Why Expository Preaching?\"",
+              "type": "Video",
+              "title": "Why Expository Preaching?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "i4Js5rkbpJI",
+                "videoTitle": "Why Expository Preaching?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 3 Reflection Assignment",
+              "type": "Video",
+              "title": "The Anchor",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "im7DbG6kh7s",
+                "videoTitle": "The Anchor"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Video",
+              "title": "Why God Became Man",
+              "body": {
+                "kind": "video",
+                "youtube": "TgQu8HOnAfI",
+                "videoTitle": "Why God Became Man"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 3 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch The Anchor by T. D. Jakes, or Why God Became Man by Mark Dever, or both. In 250 to 300 words, show the textual grounding, the expansion, and the key application.",
+                "minChars": 1250
               }
             }
           ]
@@ -149,35 +230,61 @@
               "type": "Reading",
               "title": "Unit 4 - Homiletic Structure",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 4 - Homiletic Structure",
+                "paragraphs": [
+                  "Read chapter 4 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Structure, Structure, Structure\"",
+              "type": "Video",
+              "title": "Structure, Structure, Structure",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "zJ6bBP-DL0o",
+                "videoTitle": "Structure, Structure, Structure"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"An Effective Sermon Template\"",
+              "type": "Video",
+              "title": "An Effective Sermon Template",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "DgMlpDYtzxE",
+                "videoTitle": "An Effective Sermon Template"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"How to Write a Sermon\"",
+              "type": "Video",
+              "title": "How to Write a Sermon and Preach",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "RdIOJZYf_8A",
+                "videoTitle": "How to Write a Sermon and Preach"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Video",
+              "title": "The Power of Prayer",
+              "body": {
+                "kind": "video",
+                "youtube": "n3cQGQvVeIk",
+                "videoTitle": "The Power of Prayer"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 4 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch The Power of Prayer by Robert Morris and write down his outline.",
+                "minChars": 200
               }
             }
           ]
@@ -189,21 +296,25 @@
               "type": "Reading",
               "title": "Unit 5 - The Title",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 5 - The Title",
+                "paragraphs": [
+                  "Read chapter 5 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 5 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 5 Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Complete exercises 1 and 2 at the end of chapter 5.",
+                "minChars": 200
               }
             }
           ]
@@ -215,35 +326,43 @@
               "type": "Reading",
               "title": "Unit 6 - The Introduction",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 6 - The Introduction",
+                "paragraphs": [
+                  "Read chapter 6 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"6 Effective Ways to Start Your Sermon\"",
+              "type": "Video",
+              "title": "6 Effective Ways to Start Your Sermon",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "jpMZMk619Pw",
+                "videoTitle": "6 Effective Ways to Start Your Sermon"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"A Good Sermon Start\"",
+              "type": "Video",
+              "title": "A Good Sermon Start",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "TU0XsRqxdE8",
+                "videoTitle": "A Good Sermon Start"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 6 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 6 Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Find a sermon online from a preacher you trust. In 150 to 200 words, name the title and the preacher, the Scripture text, and how the introduction was crafted.",
+                "minChars": 750
               }
             }
           ]
@@ -255,35 +374,63 @@
               "type": "Reading",
               "title": "Unit 7 - The Proposition",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 7 - The Proposition",
+                "paragraphs": [
+                  "Read chapter 7 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - How to Write and Present a World Class Message",
+              "type": "Video",
+              "title": "Communicating for a Change: The One Thing",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Ko7XyOs0-5Y",
+                "videoTitle": "Communicating for a Change: The One Thing"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"The Big Idea\"",
+              "type": "Video",
+              "title": "How to Write and Present a World Class Message",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "0mmVmlDLgJA",
+                "videoTitle": "How to Write and Present a World Class Message"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 7 Reflection Assignment",
+              "type": "Article",
+              "title": "The Big Idea",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Big Idea",
+                "paragraphs": [
+                  "Read the article The Big Idea: The Most Important Lesson I Learned from Haddon Robinson. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Video",
+              "title": "When Life Throws You Rocks, Build an Altar and Thrive",
+              "body": {
+                "kind": "video",
+                "youtube": "3K12DpDKWdI",
+                "videoTitle": "When Life Throws You Rocks, Build an Altar and Thrive"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 7 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch When Life Throws You Rocks, Build an Altar and Thrive, by Samuel Rodriguez. In 150 to 200 words, name the big idea, how it is linked to Scripture, and whether it was conveyed.",
+                "minChars": 750
               }
             }
           ]
@@ -295,28 +442,45 @@
               "type": "Reading",
               "title": "Unit 8 - The Divisions",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 8 - The Divisions",
+                "paragraphs": [
+                  "Read chapter 8 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"Sermons that Stick\"",
+              "type": "Article",
+              "title": "Sermons That Stick",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Sermons That Stick",
+                "paragraphs": [
+                  "Read the article by Ed Stetzer. It names four moves: enter their world, open the book, pull back the curtain, and call for a response. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 8 Reflection Assignment",
+              "type": "Video",
+              "title": "Don't Forget to Remember",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "3UbHJI3OJi8",
+                "videoTitle": "Don't Forget to Remember"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 8 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch Don't Forget to Remember by Robert Madu. In 150 to 200 words, show how those four suggestions were used.",
+                "minChars": 750
               }
             }
           ]
@@ -328,42 +492,56 @@
               "type": "Reading",
               "title": "Unit 9 - The Discussion",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 9 - The Discussion",
+                "paragraphs": [
+                  "Read chapter 9 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"7 Online Sermon Preparation Resources You Need\"",
+              "type": "Article",
+              "title": "Seven Online Sermon Preparation Resources",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Seven Online Sermon Preparation Resources",
+                "paragraphs": [
+                  "Read the article that names tools such as Evernote and Precept Austin. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"How to Gather Sermon Prep Content Into Evernote\"",
+              "type": "Video",
+              "title": "How to Gather Sermon Preparation into Evernote",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "hkEPlQYt9Bc",
+                "videoTitle": "How to Gather Sermon Preparation into Evernote"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Recommended Preaching Resources",
+              "type": "Article",
+              "title": "Recommended Preaching Resources",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Recommended Preaching Resources",
+                "paragraphs": [
+                  "Read the article on recommended preaching resources, including Logos and Strong's. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 9 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 9 Reflection",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "List other sermon-preparation resources that help you. If you are new to ministry, say which of the seven online resources helped most.",
+                "minChars": 200
               }
             }
           ]
@@ -375,35 +553,54 @@
               "type": "Reading",
               "title": "Unit 10 - The Illustrations",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 10 - The Illustrations",
+                "paragraphs": [
+                  "Read chapter 10 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"4 Best Places to Find Engaging Sermon Illustrations\"",
+              "type": "Video",
+              "title": "4 Places to Find Engaging Sermon Illustrations",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "nx50SgEqrbI",
+                "videoTitle": "4 Places to Find Engaging Sermon Illustrations"
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"How to Enhance Your Preaching...\" (From Rookie Preacher)",
+              "type": "Article",
+              "title": "Showing, Not Only Telling",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Showing, Not Only Telling",
+                "paragraphs": [
+                  "Read the article How to Enhance Your Preaching by Showing, Not Just Telling. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 10 Reflection Assignment",
+              "type": "Video",
+              "title": "The Rope Illustration",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "86dsfBbZfWs",
+                "videoTitle": "The Rope Illustration"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 10 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch the rope illustration by Francis Chan. In 150 to 200 words, say what made it engaging, and how you would illustrate the brevity of life.",
+                "minChars": 750
               }
             }
           ]
@@ -415,35 +612,56 @@
               "type": "Reading",
               "title": "Unit 11 - The Application",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 11 - The Application",
+                "paragraphs": [
+                  "Read chapter 11 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"The Characteristics of Pentecostal Preaching\" Part 1",
+              "type": "Article",
+              "title": "The Characteristics of Pentecostal Preaching, Part 1",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Characteristics of Pentecostal Preaching, Part 1",
+                "paragraphs": [
+                  "Read part 1 by Steve D. Eutsler. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - Sermon Application: How Does it Work?",
+              "type": "Article",
+              "title": "Sermon Application",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Sermon Application",
+                "paragraphs": [
+                  "Read the article on how sermon application works. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 11 Reflection Assignment",
+              "type": "Video",
+              "title": "The Kind of Life That Stirs Revival",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "N_m153uk4cM",
+                "videoTitle": "The Kind of Life That Stirs Revival"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 11 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch The Kind of Life That Stirs Revival by Priscilla Shirer, and evaluate it against the eight principles in chapter 11 for making the truth relevant.",
+                "minChars": 400
               }
             }
           ]
@@ -455,35 +673,56 @@
               "type": "Reading",
               "title": "Unit 12 - The Conclusion",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 12 - The Conclusion",
+                "paragraphs": [
+                  "Read chapter 12 of How to Prepare Bible Messages by James Braga."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - How to End a Sermon Well\"",
+              "type": "Article",
+              "title": "How to End a Sermon Well",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "How to End a Sermon Well",
+                "paragraphs": [
+                  "Read the article on seven ways to finish a sermon. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Article - \"The Characteristics of Pentecostal Preaching\" Part 2",
+              "type": "Article",
+              "title": "The Characteristics of Pentecostal Preaching, Part 2",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "The Characteristics of Pentecostal Preaching, Part 2",
+                "paragraphs": [
+                  "Read part 2 by Steve D. Eutsler. The full article is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 12 Reflection Assignment",
+              "type": "Video",
+              "title": "Unlimited",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "meJ1K7z7wSY",
+                "videoTitle": "Unlimited"
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Reflection Assignment",
+              "title": "Unit 12 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-u12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Watch Unlimited by Joe Skiles Jr. In 150 to 200 words, say how the sermon concluded, how the ending connected to the text, and whether the action was clear.",
+                "minChars": 750
               }
             }
           ]
@@ -492,17 +731,17 @@
           "title": "Final Project",
           "activities": [
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Final Project",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "preaching-101-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Prepare one sermon manuscript or outline for each of the three types: topical, textual, and expository. Also prepare one recording of a sermon you preached, for review by district leadership. Describe the three outlines here, and say where the recording can be found.",
+                "minChars": 400
               }
             }
           ]

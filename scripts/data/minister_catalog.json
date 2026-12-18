@@ -1,4 +1,27 @@
 {
+  "forerunner-weeks-1-5": {
+    "description": "Weeks 1-5 address spiritual formation, a growth plan, and the opening books of the Bible. The textbook is Radical by David Platt.",
+    "book": "Radical: Taking Back Your Faith from the American Dream",
+    "author": "David Platt"
+  },
+  "forerunner-weeks-6-9": {
+    "description": "Weeks 6-9 take up basic doctrine: God, faith, Jesus, and the Holy Spirit.",
+    "book": "Radical: Taking Back Your Faith from the American Dream",
+    "author": "David Platt"
+  },
+  "forerunner-weeks-10-12": {
+    "description": "Weeks 10-12 take up Pentecostal uniqueness, the final exam, and the required essay.",
+    "book": "Radical: Taking Back Your Faith from the American Dream",
+    "author": "David Platt"
+  },
+  "forerunner-book-reviews": {
+    "description": "Chapter reviews of Radical by David Platt. Graded questions appear only where a course key was recorded.",
+    "book": "Radical: Taking Back Your Faith from the American Dream",
+    "author": "David Platt"
+  },
+  "missionary-development-path": {
+    "description": "This course introduces missionary life. Principal topics include cultural assimilation and missionary spiritual formation, departure, cultural adjustment, and ministry among the people you serve. Field appointments and the relationship to district and national missionary boards are addressed. Vaccination, travel guidelines, and a background check are required. Coursework is followed by a required 7 to 10 day on-site missions field experience. Enrollment requires an interview and approval by Global Missions."
+  },
   "nearer-to-god": {
     "description": "In this course, the learner is challenged to remove hindrances that produce spiritual distance and to pursue God passionately in the power of the Holy Spirit. Through personal prayer and reflection, learners will develop spiritual rhythms with God and nurture intimacy with Him.",
     "book": "Nearer to God",

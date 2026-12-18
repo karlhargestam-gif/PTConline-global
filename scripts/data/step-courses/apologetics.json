@@ -1,6 +1,6 @@
 {
   "id": "apologetics",
-  "code": "apologetics",
+  "code": "L202",
   "title": "Apologetics",
   "level": "Licensed",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,282 +10,613 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "I Don't Have Enough Faith to Be an Atheist",
-  "coming": "Content coming",
   "units": [
     {
       "title": "Apologetics",
       "chapters": [
         {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Apologetics",
+              "body": {
+                "kind": "article",
+                "title": "Apologetics",
+                "paragraphs": [
+                  "Believers can be equipped to share the truth of the Bible and of the natural world, with meekness and fear, ready to give a defense for the hope that is in them. The textbook for this course is I Don't Have Enough Faith to Be an Atheist by Norman Geisler and Frank Turek. https://www.pcg.org/product/i-dont-have-enough-faith-to-be-an-atheist"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "title": "Introduction",
           "activities": [
             {
-              "type": "Reading",
+              "type": "Article",
               "title": "Introduction",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Introduction",
+                "paragraphs": [
+                  "Both evolution and creation start from something that was not observed. Apologetics means a defense. Science is the study of the natural and physical world. Genesis 1:1 is treated here as the most important verse of the Bible. The textbook for this course is I Don't Have Enough Faith to Be an Atheist by Norman Geisler and Frank Turek. https://www.pcg.org/product/i-dont-have-enough-faith-to-be-an-atheist"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - What is Apologetics?",
+              "type": "Video",
+              "title": "What Is Apologetics?",
               "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "h3veHIBDKRg",
+                "videoTitle": "What Is Apologetics?"
               }
             }
           ]
         },
         {
-          "title": "Unit 1",
+          "title": "Unit 1 - Does Truth Exist?",
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 1- Does Truth Exist?",
+              "title": "Unit 1 - Does Truth Exist?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 1 - Does Truth Exist?",
+                "paragraphs": [
+                  "Read chapters 1 through 3. The lesson treats truth as something discovered rather than invented, transcultural, and unchanging, and it names three premises of atheism."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Are There No Objective Truths?",
+              "type": "Video",
+              "title": "Are There No Objective Truths?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Dk166EukC_4",
+                "videoTitle": "Are There No Objective Truths?"
               }
             },
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "SURGE",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-surge-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "After reading pages 76 through 83, write out the scientific cosmological principles of SURGE that the book uses to validate creation.",
+                "minChars": 200
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 1 Test",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is the most important verse of the Bible in this course?",
+                    "choices": [
+                      "John 3:16",
+                      "Acts 2:4",
+                      "Genesis 1:1",
+                      "Matthew 1:1"
+                    ],
+                    "answer": 2,
+                    "explain": "Genesis 1:1"
+                  },
+                  {
+                    "text": "What does apologetics mean?",
+                    "choices": [
+                      "Apologizing for what you believe",
+                      "A defense",
+                      "Searching for answers",
+                      "Giving up because you do not have the answer"
+                    ],
+                    "answer": 1,
+                    "explain": "A defense"
+                  },
+                  {
+                    "text": "What does science mean in this unit's test?",
+                    "choices": [
+                      "A collection of data to show where the world came from",
+                      "A philosophical study of nature",
+                      "The study of the natural and physical world through observation and experience",
+                      "The study of life through evolutionary methods"
+                    ],
+                    "answer": 2,
+                    "explain": "The study of the natural and physical world through observation and experience"
+                  },
+                  {
+                    "text": "What is a good answer when someone says nothing is absolute?",
+                    "choices": [
+                      "Are you absolutely sure?",
+                      "You just do not know what you are talking about.",
+                      "Where did you come up with such a foolish idea?",
+                      "Let me tell you some things that are absolute."
+                    ],
+                    "answer": 0,
+                    "explain": "Are you absolutely sure?"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Unit 2",
+          "title": "Unit 2 - Intelligent Design",
           "activities": [
             {
               "type": "Reading",
               "title": "Unit 2 - Intelligent Design",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 2 - Intelligent Design",
+                "paragraphs": [
+                  "Read chapters 4 through 6, including the teleological argument and the secular objections named in the unit."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Anthropic (Human) Concepts that support human life",
+              "type": "Reflection Assignment",
+              "title": "Anthropic constants",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-anthropic-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Give five astonishing constants from pages 98 through 102 that the book says are explained only by a designer, and write your thoughts on each.",
+                "minChars": 400
               }
             },
             {
-              "type": "Reading",
-              "title": "Article Intelligent Design by Stephen C. Meyer",
+              "type": "Article",
+              "title": "Intelligent Design",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Intelligent Design",
+                "paragraphs": [
+                  "Read the article Intelligent Design by Stephen C. Meyer, Not By Chance, National Post, December 1, 2005. An archive of the original page is at https://web.archive.org/web/20060629154945/http://www.canada.com/nationalpost/news/issuesideas/story.html?id=8f7f51f2-a196-4677-9399-46f4f17b5b61"
+                ],
+                "source": "https://www.discovery.org/c/intelligent-design/"
               }
             },
             {
-              "type": "Reading",
+              "type": "Video",
               "title": "Does God Exist: The Design Argument",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "yCGadbs4NcQ",
+                "videoTitle": "Does God Exist: The Design Argument"
               }
             },
             {
-              "type": "Reading",
-              "title": "Atheist Logic.pptx",
+              "type": "Article",
+              "title": "Atheist Logic",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Atheist Logic",
+                "paragraphs": [
+                  "This unit names the presentation Atheist Logic. The file is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Scripture Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u2scripture-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 150 to 200 words on Psalm 19:1, Isaiah 40:25-26, and Romans 1:20-22.",
+                "minChars": 750
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 2 Test",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What does the teleological argument declare?",
+                    "choices": [
+                      "Telescoping the Bible",
+                      "The highly complex design of the universe had a designer",
+                      "Argue until the claim is embraced",
+                      "It is logical to declare truth"
+                    ],
+                    "answer": 1,
+                    "explain": "The highly complex design of the universe had a designer"
+                  },
+                  {
+                    "text": "Why is evolution not scientific, in this test?",
+                    "choices": [
+                      "It is refuted by most scientists",
+                      "Darwin apologized",
+                      "Most people do not believe it",
+                      "It does not meet the requirements of the definition of science"
+                    ],
+                    "answer": 3,
+                    "explain": "It does not meet the requirements of the definition of science"
+                  },
+                  {
+                    "text": "Psalm 19:1 points to what?",
+                    "choices": [
+                      "Nature",
+                      "The Bible",
+                      "Marriage",
+                      "The Resurrection"
+                    ],
+                    "answer": 0,
+                    "explain": "Nature"
+                  },
+                  {
+                    "text": "The five astonishing constants declare what?",
+                    "choices": [
+                      "God does not change",
+                      "Jesus is Lord",
+                      "Perfect creation can only be explained by a designer",
+                      "The psalms were written by David"
+                    ],
+                    "answer": 2,
+                    "explain": "Perfect creation can only be explained by a designer"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Unit 3",
+          "title": "Unit 3 - Moral Law",
           "activities": [
             {
               "type": "Reading",
               "title": "Unit 3 - Moral Law",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 3 - Moral Law",
+                "paragraphs": [
+                  "Read chapters 7 and 8."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Blog - 4 Questions to Ask Every Atheist",
+              "type": "Article",
+              "title": "4 Questions to Ask Every Atheist",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "4 Questions to Ask Every Atheist",
+                "paragraphs": [
+                  "Read the blog by Bishop Phil L. Redding. It cites 2 Timothy 2:24-25. The full post is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - How Objective Moral Laws and Obligations Point to the Existence of God",
+              "type": "Video",
+              "title": "How Objective Moral Laws Point to God",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "tjDa8gRA7TM",
+                "videoTitle": "How Objective Moral Laws Point to God"
               }
             },
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "8 Reasons for Moral Law",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-eight-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "List the eight reasons for moral law from chapter 7.",
+                "minChars": 200
               }
             },
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Scripture Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u3scripture-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 150 to 200 words on Romans 2:14-16.",
+                "minChars": 750
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 3 Test",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is the greatest argument for God's existence in this test?",
+                    "choices": [
+                      "The law of morality",
+                      "The Bible",
+                      "The love of God",
+                      "Churches on every continent"
+                    ],
+                    "answer": 0,
+                    "explain": "The law of morality"
+                  },
+                  {
+                    "text": "What is the greatest problem faced by atheists in this test?",
+                    "choices": [
+                      "The planets are an illusion",
+                      "Crime is increasing",
+                      "If there is no God, then justice for many villains will never be served",
+                      "Jesus did not live"
+                    ],
+                    "answer": 2,
+                    "explain": "If there is no God, then justice for many villains will never be served"
+                  },
+                  {
+                    "text": "What does moral law mean here?",
+                    "choices": [
+                      "Nations' laws conform to God's",
+                      "There are universal moral laws that are self-evident",
+                      "Government accountability",
+                      "People become immoral without personal laws"
+                    ],
+                    "answer": 1,
+                    "explain": "There are universal moral laws that are self-evident"
+                  },
+                  {
+                    "text": "Why is \"If God commanded child abuse\" a poor argument?",
+                    "choices": [
+                      "The laws of nations",
+                      "Culture can align",
+                      "Child abuse is an illusion",
+                      "It is logically impossible for God to go against His nature"
+                    ],
+                    "answer": 3,
+                    "explain": "It is logically impossible for God to go against His nature"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Unit 4",
+          "title": "Unit 4 - The New Testament and the Person of Jesus",
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 4 - The New Testament as a Historical Document & The Person of Jesus Christ",
+              "title": "Unit 4",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 4",
+                "paragraphs": [
+                  "Read chapters 9 through 11. The lesson names ten non-Christian historians and a quotation from Josephus."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Video - Is the New Testament Reliable? by Sean McDowell",
+              "type": "Video",
+              "title": "Is the New Testament Reliable?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "bs4s2i_bWEw",
+                "videoTitle": "Is the New Testament Reliable?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Reasons We Know the New Testament Writers told the Truth",
+              "type": "Reflection Assignment",
+              "title": "Reasons the New Testament writers told the truth",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-writers-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "List at least six reasons we know the New Testament writers told the truth.",
+                "minChars": 200
               }
             },
             {
-              "type": "Reading",
-              "title": "Blog - \"Where is God?\"",
+              "type": "Article",
+              "title": "Where Is God?",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Where Is God?",
+                "paragraphs": [
+                  "Read the blog Where Is God? by Bishop Phil L. Redding. The full post is not on this page."
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Scripture Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u4scripture-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 150 to 200 words on Acts 18:27-28.",
+                "minChars": 750
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 4 Quiz",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "How many non-Christian historians mention Jesus within 150 years?",
+                    "choices": [
+                      "Two",
+                      "Four",
+                      "Six",
+                      "Ten"
+                    ],
+                    "answer": 3,
+                    "explain": "Ten"
+                  },
+                  {
+                    "text": "Which document has about ten times the manuscripts of the next?",
+                    "choices": [
+                      "Life of Alexander",
+                      "The New Testament",
+                      "Antiquities of the Jews",
+                      "The Iliad"
+                    ],
+                    "answer": 1,
+                    "explain": "The New Testament"
+                  },
+                  {
+                    "text": "New Testament writers confirm at least how many historically confirmed people?",
+                    "choices": [
+                      "Thirty",
+                      "Ten",
+                      "Twenty-one",
+                      "Seven"
+                    ],
+                    "answer": 0,
+                    "explain": "Thirty"
+                  },
+                  {
+                    "text": "How many years did the disciples spend with Christ?",
+                    "choices": [
+                      "One",
+                      "Two",
+                      "Three",
+                      "Thirty-three"
+                    ],
+                    "answer": 2,
+                    "explain": "Three"
+                  }
+                ]
               }
             }
           ]
         },
         {
-          "title": "Unit 5",
+          "title": "Unit 5 - The Resurrection",
           "activities": [
             {
               "type": "Reading",
               "title": "Unit 5 - The Resurrection",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 5 - The Resurrection",
+                "paragraphs": [
+                  "Read chapters 12 through 14. The lesson includes Lord, liar, or lunatic, and the excluded middle."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Gary Habermas Proves the Resurrection of Jesus (BEST 6 Reasons)",
+              "type": "Video",
+              "title": "Gary Habermas on the Resurrection",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "GcwMuoNmY7M",
+                "videoTitle": "Gary Habermas on the Resurrection"
               }
             },
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "8 Historical Facts about the Resurrection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-facts-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write eight historical facts about the resurrection from Habermas's scholarly survey in chapter 12.",
+                "minChars": 400
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 5 Test",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-u5-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In 1 Corinthians 15, if Christ is not risen, our what and what are empty?",
+                    "choices": [
+                      "Faith and preaching",
+                      "Love and devotion",
+                      "Work and grace",
+                      "Law and prosperity"
+                    ],
+                    "answer": 0,
+                    "explain": "Faith and preaching"
+                  },
+                  {
+                    "text": "What is the swoon theory?",
+                    "choices": [
+                      "A look-alike",
+                      "The disciples lied",
+                      "Jesus was alive when placed in the tomb, then came to the disciples to convince them he had risen",
+                      "A swoon form"
+                    ],
+                    "answer": 2,
+                    "explain": "Jesus was alive when placed in the tomb, then came to the disciples to convince them he had risen"
+                  },
+                  {
+                    "text": "What is Habermas's minimal-facts argument?",
+                    "choices": [
+                      "Do not talk about it",
+                      "Use the minimum evidence and stop",
+                      "The resurrection is not important",
+                      "A person can use a few facts to show the resurrection"
+                    ],
+                    "answer": 3,
+                    "explain": "A person can use a few facts to show the resurrection"
+                  }
+                ]
               }
             }
           ]
@@ -294,17 +625,17 @@
           "title": "Final Assignment",
           "activities": [
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Final Assignment",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "apologetics-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 500 to 1000 words summarizing the book. Say what strengthened your faith and what gave you new insight for defending your faith.",
+                "minChars": 2500
               }
             }
           ]

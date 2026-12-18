@@ -1,6 +1,6 @@
 {
   "id": "spiritual-leadership",
-  "code": "spiritual-leadership",
+  "code": "L204",
   "title": "Spiritual Leadership",
   "level": "Licensed",
   "series": "PCG Minister's Study Series on PTC",
@@ -10,11 +10,26 @@
   "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
   "partners": [],
   "book": "Spiritual Leadership",
-  "coming": "Content coming",
   "units": [
     {
       "title": "Spiritual Leadership",
       "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Spiritual Leadership",
+              "body": {
+                "kind": "article",
+                "title": "Spiritual Leadership",
+                "paragraphs": [
+                  "The course reflects on the leader's challenges, character, influence, and decisions, and on how leaders discover God's vision and move people onto His agenda. The textbook for this course is Spiritual Leadership by Henry and Richard Blackaby. https://www.pcg.org/product/spiritual-leadership"
+                ]
+              }
+            }
+          ]
+        },
         {
           "title": "Unit 1 - The Leader's Challenge",
           "activities": [
@@ -22,42 +37,207 @@
               "type": "Reading",
               "title": "Unit 1 - The Leader's Challenge",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 1 - The Leader's Challenge",
+                "paragraphs": [
+                  "Read chapter 1 of Spiritual Leadership by Henry and Richard Blackaby. https://www.pcg.org/product/spiritual-leadership"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Podcast - \"What is Spiritual Leadership\"",
+              "type": "Video",
+              "title": "What Is Spiritual Leadership?",
+              "body": {
+                "kind": "video",
+                "youtube": "N13vEzqobsU",
+                "videoTitle": "What Is Spiritual Leadership?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Christians Should Lead in the Workplace",
+              "body": {
+                "kind": "video",
+                "youtube": "1s9pV5cuXc4",
+                "videoTitle": "How Christians Should Lead in the Workplace"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 1 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 1, answer questions 2, 4, and 7.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - How Christians Should Lead in the Workplace (Gabe Lyons)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit 1 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 1 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which troubling dimension of leadership seems to contradict biblical teachings on humility and servanthood?",
+                    "choices": [
+                      "Team-building",
+                      "Day-to-day management",
+                      "Ambition",
+                      "Confidence"
+                    ],
+                    "answer": 2,
+                    "explain": "Ambition"
+                  },
+                  {
+                    "text": "Which biblical example demonstrates the need for true spiritual leadership?",
+                    "choices": [
+                      "David's moral failures",
+                      "Peter's unwillingness to accept Gentile converts",
+                      "Samuel's warning to Israel about the dangers of having a king",
+                      "Joseph's economic plan for Egypt during the famine"
+                    ],
+                    "answer": 2,
+                    "explain": "Samuel's warning to Israel about the dangers of having a king"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "Modern leadership and Scripture",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Many modern leadership theories are, in fact, biblical principles God has commanded throughout history.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u1-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What are the three major issues the church must address in relation to leadership?",
+                    "choices": [
+                      "Developing more leaders",
+                      "Relationship to state and federal governments",
+                      "Lack of effective leadership; Religious consumerism; Opposition"
+                    ],
+                    "answer": 2,
+                    "explain": "Lack of effective leadership; Religious consumerism; Opposition"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The need for leaders",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The complex and critical issues facing today's marketplace only increase the need for effective leaders.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u1-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of the following is not true concerning statesmen?",
+                    "choices": [
+                      "Society longs for politicians rather than statesmen",
+                      "Statesmen speak out to achieve the greater good for their people",
+                      "Statesmen promote the general good rather than regional or personal self-interest",
+                      "Statesmen can make unpopular decisions when they are called for"
+                    ],
+                    "answer": 0,
+                    "explain": "Society longs for politicians rather than statesmen"
+                  },
+                  {
+                    "text": "According to Blackaby, the greatest future challenge for leaders relating to diversity will be what?",
+                    "choices": [
+                      "Relationships to state and local governments",
+                      "Building a unified team when the worldviews of team members come from every vantage point",
+                      "Dealing with political correctness",
+                      "Decision making"
+                    ],
+                    "answer": 1,
+                    "explain": "Building a unified team when the worldviews of team members come from every vantage point"
+                  },
+                  {
+                    "text": "Which statements are true about globalization?",
+                    "choices": [
+                      "Globalization is something church leaders should avoid at all costs",
+                      "Those seeking to exert a global impact have unprecedented opportunities; Small businesses are now eyeing the world for new markets; Churches are now using technology to reach some of the remotest places on earth"
+                    ],
+                    "answer": 1,
+                    "explain": "Those seeking to exert a global impact have unprecedented opportunities; Small businesses are now eyeing the world for new markets; Churches are now using technology to reach some of the remotest places on earth"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Technology and daily life",
+              "body": {
+                "kind": "true_false",
+                "prompt": "It is becoming much more difficult for people to incorporate the latest technological advances into their lifestyle and business.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz (4)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u1-q4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In The Extreme Future, which factor is not in James Canton's top five?",
+                    "choices": [
+                      "Speed",
+                      "Complexity",
+                      "Simplicity",
+                      "Risk"
+                    ],
+                    "answer": 2,
+                    "explain": "Simplicity"
+                  }
+                ]
               }
             }
           ]
@@ -67,44 +247,155 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 2 - The Leader's Role - What Leaders Do",
+              "title": "Unit 2 - The Leader's Role",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 2 - The Leader's Role",
+                "paragraphs": [
+                  "Read chapter 2 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Spiritual Hearing\" (One Mission/One Movement Podcast)",
+              "type": "Video",
+              "title": "Spiritual Hearing",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "Y9n1_Hs6xkg",
+                "videoTitle": "Spiritual Hearing"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"How Does a Leader Know God's Will?\" (Peter Scazerro)",
+              "type": "Video",
+              "title": "How Does a Leader Know God's Will?",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "z38zShSSdtA",
+                "videoTitle": "How Does a Leader Know God's Will?"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 2 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 2 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 2, answer questions 1, 6, 10, and 11.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
+              "type": "True or false",
+              "title": "Jesus' model",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Jesus' model for leadership was based solely on his methodology rather than his obedience to the Father.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
               "title": "Unit 2 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What was Jesus' primary task concerning his disciples?",
+                    "choices": [
+                      "To teach them profound spiritual truths",
+                      "To empower them to cast out demons and heal the sick",
+                      "To bring his disciples face to face with the Father so they could have an intimate relationship with Him",
+                      "To spread his own fame across the world"
+                    ],
+                    "answer": 2,
+                    "explain": "To bring his disciples face to face with the Father so they could have an intimate relationship with Him"
+                  },
+                  {
+                    "text": "Why did Jesus choose twelve disciples?",
+                    "choices": [
+                      "It was a matter of strategy",
+                      "That is how many his Father gave him",
+                      "It was the optimal number for teaching",
+                      "It was a spiritual reference to the twelve tribes of Israel"
+                    ],
+                    "answer": 1,
+                    "explain": "That is how many his Father gave him"
+                  },
+                  {
+                    "text": "The key to Jesus' leadership was what?",
+                    "choices": [
+                      "The development of his twelve disciples",
+                      "His teaching of God's truth",
+                      "The healing of the sick and raising of the dead",
+                      "His relationship with his Father"
+                    ],
+                    "answer": 3,
+                    "explain": "His relationship with his Father"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Ordering",
+              "title": "Seven tasks of a leader",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "The spiritual leader's task is to move people",
+                  "Spiritual leaders use spiritual means",
+                  "Spiritual leaders are accountable to God",
+                  "Spiritual leaders focus on people",
+                  "Spiritual leaders influence all people, not just God's people",
+                  "Spiritual leaders work from God's agenda",
+                  "Spiritual leaders hear from God"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The word influence",
+              "body": {
+                "kind": "true_false",
+                "prompt": "According to Blackaby, influence is too broad a term to precisely describe the process of leadership.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who said, Leadership is influence, the ability of one person to influence others?",
+                    "choices": [
+                      "Warren Bennis",
+                      "John W. Gardner",
+                      "Oswald Sanders",
+                      "George Barna"
+                    ],
+                    "answer": 2,
+                    "explain": "Oswald Sanders"
+                  }
+                ]
               }
             }
           ]
@@ -114,37 +405,209 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 3 - The Leader's Preparation - How God Develops Leaders",
+              "title": "Unit 3 - The Leader's Preparation",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 3 - The Leader's Preparation",
+                "paragraphs": [
+                  "Read chapter 3 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Blog - How God Develops Leaders",
+              "type": "Article",
+              "title": "How God Develops Leaders",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "How God Develops Leaders",
+                "paragraphs": [
+                  "Read the blog How God Develops Leaders by Paul DeHaan."
+                ],
+                "source": "http://pauldehaan.blogspot.com/2017/01/spiritual-leadership-how-god-develops.html"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 3 Reflection Assignment",
+              "type": "Video",
+              "title": "Leading Yourself Well",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "7XqxdsCQh7Q",
+                "videoTitle": "Leading Yourself Well"
               }
             },
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
+              "title": "Unit 3 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 3, answer questions 1, 2, 3, and 6.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
               "title": "Unit 3 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statements are not true about Abraham's leadership journey?",
+                    "choices": [
+                      "He was an ordinary person",
+                      "He grew through failure",
+                      "He built spiritual landmarks",
+                      "He experienced God's redemption",
+                      "He obeyed God",
+                      "He took shortcuts; He refused to be God's friend"
+                    ],
+                    "answer": 5,
+                    "explain": "He took shortcuts; He refused to be God's friend"
+                  },
+                  {
+                    "text": "A biblical example of God choosing an ordinary person is the life of whom?",
+                    "choices": [
+                      "Moses",
+                      "David",
+                      "Joshua",
+                      "Abraham"
+                    ],
+                    "answer": 3,
+                    "explain": "Abraham"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Matching",
+              "title": "Phases of leadership development",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Inner life growth",
+                    "right": "Character and spiritual life develop"
+                  },
+                  {
+                    "left": "Ministry maturing",
+                    "right": "People make their earliest attempts at spiritual leadership"
+                  },
+                  {
+                    "left": "Life maturing",
+                    "right": "Leaders find opportunities in which they can be most effective"
+                  },
+                  {
+                    "left": "Afterglow or celebration",
+                    "right": "Leaders have faithfully allowed God to accomplish his will for their lives and for their organizations"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Robert Clinton's six stages",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Sovereign foundations",
+                  "Inner life growth",
+                  "Ministry maturing",
+                  "Life maturing",
+                  "Convergence",
+                  "Afterglow or celebration"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Education and God's agenda",
+              "body": {
+                "kind": "true_false",
+                "prompt": "A thoroughly educated person can be a great spiritual leader without God's agenda for that person's life and leadership.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u3-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "A great biblical example of how spiritual leaders should view strengths and weaknesses is whom?",
+                    "choices": [
+                      "David",
+                      "Moses",
+                      "Joshua",
+                      "Abraham"
+                    ],
+                    "answer": 1,
+                    "explain": "Moses"
+                  },
+                  {
+                    "text": "Leaders who refuse to develop new skills because they cling to the talents that got them here have fallen prey to what?",
+                    "choices": [
+                      "Strengths-based leadership",
+                      "Weakness-based leadership",
+                      "Lopsided leadership",
+                      "Bad leadership"
+                    ],
+                    "answer": 2,
+                    "explain": "Lopsided leadership"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The Holy Spirit's presence",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Without the Holy Spirit's presence, people may be leaders, but they are not spiritual leaders.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Six factors that form a leader",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Innate qualities",
+                  "Life experiences",
+                  "Failures",
+                  "Crises",
+                  "Personal struggles",
+                  "Success through hardship"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Born and made",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Contemporary leadership writing shows that most scholars believe leaders are both born and made.",
+                "answer": true,
+                "explain": "True."
               }
             }
           ]
@@ -156,49 +619,217 @@
               "type": "Reading",
               "title": "Unit 4 - The Leader's Vision",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 4 - The Leader's Vision",
+                "paragraphs": [
+                  "Read chapter 4 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"A Compelling Vision\" - Brian Houston",
+              "type": "Video",
+              "title": "A Compelling Vision",
+              "body": {
+                "kind": "video",
+                "youtube": "Zz4ccuURGLA",
+                "videoTitle": "A Compelling Vision"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "A Grander Vision",
+              "body": {
+                "kind": "video",
+                "youtube": "tGCCBmOTMhw",
+                "videoTitle": "A Grander Vision"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "8 Signs Your Vision Is Not Going to Catch On",
+              "body": {
+                "kind": "article",
+                "title": "8 Signs Your Vision Is Not Going to Catch On",
+                "paragraphs": [
+                  "Read the article by Carey Nieuwhof named 8 Signs Your Vision Isn't Going to Catch On. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 4 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 4, answer questions 3 and 5.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Grander Vision\" (Liz Bohannon)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Blog - \"8 Signs Your Vision Isn't Going to Catch On\" (Carey Nieuwhof)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit 4 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 4 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Blackaby lists two powerful ways to communicate vision. What are they?",
+                    "choices": [
+                      "Design media",
+                      "Long, detailed statements",
+                      "Well-produced videos",
+                      "Symbols; Stories"
+                    ],
+                    "answer": 3,
+                    "explain": "Symbols; Stories"
+                  },
+                  {
+                    "text": "A more accurate translation of vision in Proverbs 29:18 is what?",
+                    "choices": [
+                      "End goal",
+                      "Elevation of purpose",
+                      "Revelation",
+                      "Barrier"
+                    ],
+                    "answer": 2,
+                    "explain": "Revelation"
+                  },
+                  {
+                    "text": "What are two shortcomings of using organizational values to plan the future?",
+                    "choices": [
+                      "Values have no biblical basis",
+                      "Values vary too much between organizations to be reliable",
+                      "Values tend to be more restrictive than prescriptive; Values and purposes can become a substitute for God"
+                    ],
+                    "answer": 2,
+                    "explain": "Values tend to be more restrictive than prescriptive; Values and purposes can become a substitute for God"
+                  },
+                  {
+                    "text": "Why will a leader's best thinking not build the Kingdom of God?",
+                    "choices": [
+                      "Because leaders are short-sighted",
+                      "Because leaders are impatient",
+                      "Because people do not naturally think the way God does",
+                      "Because leaders are inherently flawed"
+                    ],
+                    "answer": 2,
+                    "explain": "Because people do not naturally think the way God does"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "Resources and direction",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Wise leaders allow the availability of resources to determine the direction of their organization.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u4-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statements are true about needs-based visions?",
+                    "choices": [
+                      "A needs-based vision invites a deeper relationship with Jesus",
+                      "God's assignment for a church may not include meeting every need expressed in its neighborhood; God equips each church for particular assignments; A relationship with Jesus is always a higher priority than meeting people's temporal needs"
+                    ],
+                    "answer": 1,
+                    "explain": "God's assignment for a church may not include meeting every need expressed in its neighborhood; God equips each church for particular assignments; A relationship with Jesus is always a higher priority than meeting people's temporal needs"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Copying other churches",
+              "body": {
+                "kind": "true_false",
+                "prompt": "When churches emulate other churches, it virtually eliminates the need for Christian leaders to cultivate an intimate relationship with God.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u4-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statement is not true about churches trying to duplicate their success?",
+                    "choices": [
+                      "In Scripture, God rarely worked the same way twice",
+                      "God's activity cannot be reduced to a formula",
+                      "God is more concerned about a specific task or program than relating to His people",
+                      "Organizations are locked into routines because they were effective yesterday"
+                    ],
+                    "answer": 2,
+                    "explain": "God is more concerned about a specific task or program than relating to His people"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Many wells",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Visionaries may draw from many wells.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz (4)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u4-q4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What three fundamental issues do visionary leaders understand?",
+                    "choices": [
+                      "What to do when vision fails",
+                      "Different kinds of vision",
+                      "The source of vision; How vision inspires people; How leaders communicate vision"
+                    ],
+                    "answer": 2,
+                    "explain": "The source of vision; How vision inspires people; How leaders communicate vision"
+                  }
+                ]
               }
             }
           ]
@@ -210,35 +841,188 @@
               "type": "Reading",
               "title": "Unit 5 - The Leader's Goal",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 5 - The Leader's Goal",
+                "paragraphs": [
+                  "Read chapter 5 of Spiritual Leadership by Henry and Richard Blackaby. Moving people on to God's agenda."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"3 Essentials in Developing Leaders\" (Rich Wilkerson Jr)",
+              "type": "Video",
+              "title": "3 Essentials in Developing Leaders",
+              "body": {
+                "kind": "video",
+                "youtube": "JDWLH6bV_T4",
+                "videoTitle": "3 Essentials in Developing Leaders"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 5 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 5, answer questions 3, 5, and 6.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 5 Reflection Assignment",
+              "type": "True or false",
+              "title": "God's agenda",
               "body": {
-                "kind": "coming"
+                "kind": "true_false",
+                "prompt": "God has a specific agenda for every person and organization.",
+                "answer": true,
+                "explain": "True."
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 5 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u5-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What should a spiritual leader's ultimate aspiration be for the organization?",
+                    "choices": [
+                      "To be the best leader they can be",
+                      "To glorify God",
+                      "To make the organization as successful as possible",
+                      "To become an internationally renowned organization"
+                    ],
+                    "answer": 1,
+                    "explain": "To glorify God"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Ordering",
+              "title": "Four habits that produce emerging leaders",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Leaders delegate",
+                  "Leaders give people freedom to fail",
+                  "Leaders recognize others' success",
+                  "Leaders provide encouragement and support"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 5 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u5-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What drives people to hoard leadership so no one else appears as capable?",
+                    "choices": [
+                      "Pride",
+                      "Laziness",
+                      "Insecurity",
+                      "Lack of motivation"
+                    ],
+                    "answer": 2,
+                    "explain": "Insecurity"
+                  },
+                  {
+                    "text": "A spiritual organization reaches its maximum potential only when what is true?",
+                    "choices": [
+                      "Every member knows how to clearly hear from God and is willing to respond in obedience",
+                      "The building is full and there are ample resources",
+                      "The leader reaches a personal maximum",
+                      "Leaders hear from God and only relay the message"
+                    ],
+                    "answer": 0,
+                    "explain": "Every member knows how to clearly hear from God and is willing to respond in obedience"
+                  },
+                  {
+                    "text": "The ultimate goal of spiritual leadership is what?",
+                    "choices": [
+                      "To achieve numerical results",
+                      "To put vocation before calling",
+                      "To accomplish tasks with perfection",
+                      "To take people from where they are to where God wants them to be"
+                    ],
+                    "answer": 3,
+                    "explain": "To take people from where they are to where God wants them to be"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Your best and the best",
+              "body": {
+                "kind": "true_false",
+                "prompt": "There is no difference between giving God your best and giving God the best.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 5 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u5-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "How does Max De Pree define a covenantal relationship?",
+                    "choices": [
+                      "What you do for me, I will do for you",
+                      "Blind loyalty to the leader",
+                      "A shared commitment to ideas, values, goals, and management processes",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "A shared commitment to ideas, values, goals, and management processes"
+                  },
+                  {
+                    "text": "According to Peter Senge, organizations that will excel in the future will do what?",
+                    "choices": [
+                      "Have an unlimited supply of resources",
+                      "Discover how to tap people's commitment and capacity to learn at all levels",
+                      "Require strict adherence to the top leader's mission",
+                      "Have a plurality of leaders only"
+                    ],
+                    "answer": 1,
+                    "explain": "Discover how to tap people's commitment and capacity to learn at all levels"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Results and a new leader",
+              "body": {
+                "kind": "true_false",
+                "prompt": "People want to see results when choosing a new leader.",
+                "answer": true,
+                "explain": "True."
               }
             }
           ]
@@ -250,49 +1034,204 @@
               "type": "Reading",
               "title": "Unit 6 - The Leader's Character",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 6 - The Leader's Character",
+                "paragraphs": [
+                  "Read chapter 6 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Blog - \"Does Anyone Keep Their Word?\" - Russell Hylton",
+              "type": "Article",
+              "title": "Does Anyone Keep Their Word?",
+              "body": {
+                "kind": "article",
+                "title": "Does Anyone Keep Their Word?",
+                "paragraphs": [
+                  "Read the article by Russell Hylton on keeping one's word. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Character",
+              "body": {
+                "kind": "video",
+                "youtube": "dwBrDw_GO5Y",
+                "videoTitle": "Character"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Important Is Character in Leadership?",
+              "body": {
+                "kind": "video",
+                "youtube": "i_KHGu8Lm8o",
+                "videoTitle": "How Important Is Character in Leadership?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 6 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 6, answer questions 1, 3, 6, and 7.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - Minute With Maxwell - Character (John Maxwell)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Supplemental Video - How Important is Character in Leadership? (Bobby Conway)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit 6 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 6 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u6-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Courage is what?",
+                    "choices": [
+                      "An absence of fear",
+                      "Being frightened and doing the right thing anyway",
+                      "Willingness to boldly take risks",
+                      "Strength under control"
+                    ],
+                    "answer": 1,
+                    "explain": "Being frightened and doing the right thing anyway"
+                  },
+                  {
+                    "text": "Level 5 leaders are chiefly characterized by what?",
+                    "choices": [
+                      "Charisma",
+                      "Intelligence",
+                      "Humility",
+                      "Decision-making ability"
+                    ],
+                    "answer": 2,
+                    "explain": "Humility"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "Success in God's Kingdom",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Spiritual leaders must understand what success means in God's Kingdom.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 6 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u6-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Integrity is best demonstrated during what?",
+                    "choices": [
+                      "Adversity",
+                      "Victory",
+                      "Dry seasons",
+                      "Times of refreshing"
+                    ],
+                    "answer": 0,
+                    "explain": "Adversity"
+                  },
+                  {
+                    "text": "The common factor for leaders like Finney, Moody, and Graham was what?",
+                    "choices": [
+                      "Their resolve",
+                      "Their faith",
+                      "Their submission to God",
+                      "Their charisma"
+                    ],
+                    "answer": 2,
+                    "explain": "Their submission to God"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Encountering God",
+              "body": {
+                "kind": "true_false",
+                "prompt": "You can be a spiritual leader if you are not encountering God in profound, life-changing ways.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 6 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u6-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What three signs show that God is affirming a leader?",
+                    "choices": [
+                      "The leader will have a large following",
+                      "Evident prosperity and material blessing",
+                      "God will fulfill His promises to the leader; God will vindicate the leader's reputation over time; Changed lives"
+                    ],
+                    "answer": 2,
+                    "explain": "God will fulfill His promises to the leader; God will vindicate the leader's reputation over time; Changed lives"
+                  },
+                  {
+                    "text": "Leaders influence people in two major ways. What are they?",
+                    "choices": [
+                      "What skills they possess",
+                      "How well they communicate vision",
+                      "Who they are; What they do"
+                    ],
+                    "answer": 2,
+                    "explain": "Who they are; What they do"
+                  },
+                  {
+                    "text": "Which of these is not an illegitimate source of influence in Blackaby's list?",
+                    "choices": [
+                      "Position",
+                      "Power",
+                      "Prestige",
+                      "Personality"
+                    ],
+                    "answer": 2,
+                    "explain": "Prestige"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Followers",
+              "body": {
+                "kind": "true_false",
+                "prompt": "People without followers are not leaders.",
+                "answer": true,
+                "explain": "True."
               }
             }
           ]
@@ -304,42 +1243,138 @@
               "type": "Reading",
               "title": "Unit 7 - The Leader's Influence",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 7 - The Leader's Influence",
+                "paragraphs": [
+                  "Read chapter 7 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Podcast - How to Multiply Leaders in Your Church",
+              "type": "Article",
+              "title": "How to Multiply Leaders in Your Church",
+              "body": {
+                "kind": "article",
+                "title": "How to Multiply Leaders in Your Church",
+                "paragraphs": [
+                  "Listen to Influence Podcast episode 130, George P. Wood interviewing Dave Ferguson."
+                ],
+                "source": "https://influenceresources.libsyn.com/130-how-to-multiply-leaders-in-your-church"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Becoming an Influencer",
+              "body": {
+                "kind": "video",
+                "youtube": "1O83K9u5PNw",
+                "videoTitle": "Becoming an Influencer"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 7 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 7, answer questions 4, 6, and 9.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Becoming an Influencer\" (Craig Groeschel)",
+              "type": "True or false",
+              "title": "Where a leader looks",
               "body": {
-                "kind": "coming"
+                "kind": "true_false",
+                "prompt": "Followers will look where a leader is looking.",
+                "answer": true,
+                "explain": "True."
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 7 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 7 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u7-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What are three primary ways to encourage followers?",
+                    "choices": [
+                      "Through a leader's passion",
+                      "Through a leader's integrity",
+                      "Through a leader's presence; Through a leader's words; Through personal concern for others' welfare"
+                    ],
+                    "answer": 2,
+                    "explain": "Through a leader's presence; Through a leader's words; Through personal concern for others' welfare"
+                  },
+                  {
+                    "text": "Why is a good sense of humor essential to effective leadership?",
+                    "choices": [
+                      "It shows that the leader is human",
+                      "Because leaders set the tone for their organization",
+                      "It shows that the leader is in touch with modern culture",
+                      "None of these"
+                    ],
+                    "answer": 1,
+                    "explain": "Because leaders set the tone for their organization"
+                  },
+                  {
+                    "text": "Which of the following is not a key to servant leadership?",
+                    "choices": [
+                      "It flows from the love leaders have for God and their people",
+                      "Self-knowledge",
+                      "Understanding those whom we serve",
+                      "Raw determination"
+                    ],
+                    "answer": 3,
+                    "explain": "Raw determination"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "Work habits and volunteers",
               "body": {
-                "kind": "coming"
+                "kind": "true_false",
+                "prompt": "Leaders' work habits are not particularly important to organizations that depend on volunteers.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Six reasons a spiritual leader's prayer life is critical",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Nothing of eternal significance happens apart from God",
+                  "To be a spiritual leader, one must be filled with the Holy Spirit",
+                  "Prayer brings God's wisdom",
+                  "Because God is all-powerful",
+                  "Prayer is the leader's remedy for stress",
+                  "God reveals His agenda through prayer"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Faith in the cause",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Leaders must have faith in their cause, and in the likelihood of success, or else no one else will believe.",
+                "answer": true,
+                "explain": "True."
               }
             }
           ]
@@ -351,35 +1386,140 @@
               "type": "Reading",
               "title": "Unit 8 - The Leader's Decision Making",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 8 - The Leader's Decision Making",
+                "paragraphs": [
+                  "Read chapter 8 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - 5 Secrets of Superior Decision Makers (Craig Groeschel)",
+              "type": "Video",
+              "title": "5 Secrets of Superior Decision Makers",
+              "body": {
+                "kind": "video",
+                "youtube": "PMEMwK9QcYE",
+                "videoTitle": "5 Secrets of Superior Decision Makers"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 8 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 8, answer questions 2, 3, and 4.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 8 Reflection Assignment",
+              "type": "Ordering",
+              "title": "Four steps that strengthen decision making",
               "body": {
-                "kind": "coming"
+                "kind": "ordering",
+                "items": [
+                  "Leaders evaluate their decisions",
+                  "Leaders walk closely with God",
+                  "Leaders seek God's vision",
+                  "Leaders seek God's wisdom"
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 8 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u8-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What three things must leaders do after making decisions?",
+                    "choices": [
+                      "Blame the team if the decision proves wrong",
+                      "Shrink back from future decisions until perfection is achieved",
+                      "Accept the consequences; Admit mistakes; Stand by the decisions"
+                    ],
+                    "answer": 2,
+                    "explain": "Accept the consequences; Admit mistakes; Stand by the decisions"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "History of the organization",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Knowing the history of the organization is not critical for a leader.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 8 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u8-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is a major aspect of a leader's decision making?",
+                    "choices": [
+                      "Gaining consensus from followers",
+                      "Maintaining a teachable spirit",
+                      "Striving never to make mistakes",
+                      "Assuming a defensive posture"
+                    ],
+                    "answer": 1,
+                    "explain": "Maintaining a teachable spirit"
+                  },
+                  {
+                    "text": "When seeking guidance through other believers, what should the leader do?",
+                    "choices": [
+                      "Recruit others who think like us",
+                      "Recruit people who can easily be manipulated",
+                      "Change advisors regularly",
+                      "Recruit a variety of godly counselors; Give advisors the freedom to speak directly and candidly"
+                    ],
+                    "answer": 3,
+                    "explain": "Recruit a variety of godly counselors; Give advisors the freedom to speak directly and candidly"
+                  },
+                  {
+                    "text": "Which of these is not an avenue through which the Holy Spirit reveals God's will, in Blackaby's four?",
+                    "choices": [
+                      "Prayer",
+                      "Scripture",
+                      "Intuition",
+                      "Other believers"
+                    ],
+                    "answer": 2,
+                    "explain": "Intuition"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Unable to decide",
+              "body": {
+                "kind": "true_false",
+                "prompt": "People who are unwilling or unable to make decisions are incapable of leadership.",
+                "answer": true,
+                "explain": "True."
               }
             }
           ]
@@ -391,35 +1531,154 @@
               "type": "Reading",
               "title": "Unit 9 - The Leader's Schedule",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 9 - The Leader's Schedule",
+                "paragraphs": [
+                  "Read chapter 9 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"5 Keys to Faithful Time Management\"",
+              "type": "Video",
+              "title": "5 Keys to Faithful Time Management",
+              "body": {
+                "kind": "video",
+                "youtube": "YToZFi5YyQs",
+                "videoTitle": "5 Keys to Faithful Time Management"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Monitoring Our Personal Gauges",
+              "body": {
+                "kind": "video",
+                "youtube": "tL-LGwALjRw",
+                "videoTitle": "Monitoring Our Personal Gauges"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 9 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 9, answer questions 1 through 4.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 9 Reflection Assignment",
+              "type": "Ordering",
+              "title": "Five time wasters",
               "body": {
-                "kind": "coming"
+                "kind": "ordering",
+                "items": [
+                  "Technology",
+                  "Lack of personnel",
+                  "Idle conversation",
+                  "Excessive hobbies",
+                  "Disorganization"
+                ]
               }
             },
             {
-              "type": "Reading",
+              "type": "Ordering",
+              "title": "Four things leaders schedule time for",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Unhurried time with God",
+                  "Regular, quality time with their families",
+                  "Their health",
+                  "Time for people"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Daily balance",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Balance is easy to achieve daily.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Leaders and managers",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Leaders",
+                    "right": "Must occasionally step back from day-to-day operations to gain perspective"
+                  },
+                  {
+                    "left": "Managers",
+                    "right": "Become embroiled in the daily grind of keeping the organization running"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
               "title": "Unit 9 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u9-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "One of the best-known biblical lessons on delegation occurred in the ministry of whom?",
+                    "choices": [
+                      "Joshua",
+                      "David",
+                      "Moses",
+                      "Paul"
+                    ],
+                    "answer": 2,
+                    "explain": "Moses"
+                  },
+                  {
+                    "text": "Which statement is not true concerning routines?",
+                    "choices": [
+                      "They put the most important responsibilities on the calendar",
+                      "They are as unique as the people who use them",
+                      "They guarantee that the leader will be an early riser",
+                      "They protect leaders from becoming lopsided"
+                    ],
+                    "answer": 2,
+                    "explain": "They guarantee that the leader will be an early riser"
+                  },
+                  {
+                    "text": "Executives' daily schedules primarily reveal what two things?",
+                    "choices": [
+                      "Vacations",
+                      "Priorities as a separate third item",
+                      "Activities they have chosen to do; Things they decide not to do"
+                    ],
+                    "answer": 2,
+                    "explain": "Activities they have chosen to do; Things they decide not to do"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "The same number of hours",
               "body": {
-                "kind": "coming"
+                "kind": "true_false",
+                "prompt": "The most inefficient leaders have as much time as history-making leaders.",
+                "answer": true,
+                "explain": "True."
               }
             }
           ]
@@ -431,49 +1690,143 @@
               "type": "Reading",
               "title": "Unit 10 - Leadership and Change",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 10 - Leadership and Change",
+                "paragraphs": [
+                  "Read chapter 10 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - 90 Second Leadership (An 8 Stage Process...)",
+              "type": "Video",
+              "title": "An 8-Step Process for Leading Change",
+              "body": {
+                "kind": "video",
+                "youtube": "NAsGMXSaTU0",
+                "videoTitle": "An 8-Step Process for Leading Change"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Reason You Don't Make Changes",
+              "body": {
+                "kind": "video",
+                "youtube": "AkQ4qIuYK-M",
+                "videoTitle": "The Reason You Don't Make Changes"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Change Requires a Leader",
+              "body": {
+                "kind": "video",
+                "youtube": "J5X6v7Bi4aQ",
+                "videoTitle": "Change Requires a Leader"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 10 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 10, answer questions 3, 4, and 5.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"The Reason You Don't Make Changes\" (Sam Chand)",
+              "type": "Ordering",
+              "title": "Five ways leaders resource a change",
               "body": {
-                "kind": "coming"
+                "kind": "ordering",
+                "items": [
+                  "Leaders provide ongoing encouragement for the change effort",
+                  "Leaders tell stories that undergird the change",
+                  "Leaders equip the change efforts",
+                  "Leaders must also address naysayers",
+                  "Leaders reward those who produce change"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Change Requires a Leader\" (John Maxwell)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit 10 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 10 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u10-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is a great Old Testament example of a leader attempting to change a culture?",
+                    "choices": [
+                      "Hezekiah",
+                      "Solomon",
+                      "Josiah",
+                      "Ezra"
+                    ],
+                    "answer": 2,
+                    "explain": "Josiah"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "God's direction first",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Truly spiritual leaders seek God's direction before launching changes.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Six reasons people resist change",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "People are reluctant to make personal changes",
+                  "People find it difficult to keep pace with change",
+                  "People prefer the status quo",
+                  "People naively hope things will get better",
+                  "People do not see the need for change",
+                  "People believe it is too difficult to mobilize their organization to change"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 10 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u10-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who said, Change is the function of leadership?",
+                    "choices": [
+                      "John Maxwell",
+                      "John Kotter",
+                      "Craig Groeschel",
+                      "Andy Stanley"
+                    ],
+                    "answer": 1,
+                    "explain": "John Kotter"
+                  }
+                ]
               }
             }
           ]
@@ -485,42 +1838,169 @@
               "type": "Reading",
               "title": "Unit 11 - Building Effective Teams",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 11 - Building Effective Teams",
+                "paragraphs": [
+                  "Read chapter 11 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Becoming an Ideal Team Player\" (Patrick Lencioni)",
+              "type": "Video",
+              "title": "Becoming an Ideal Team Player",
+              "body": {
+                "kind": "video",
+                "youtube": "BlWLJunHf_s",
+                "videoTitle": "Becoming an Ideal Team Player"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "5 Core Components of Great Church Teams",
+              "body": {
+                "kind": "article",
+                "title": "5 Core Components of Great Church Teams",
+                "paragraphs": [
+                  "Read the article by Dan Reiland. It says vision determines direction, structure and strategy determine the path, and the staff determine whether you get there. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 11 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 11, answer questions 1, 3, and 4.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Blog - \"5 Core Components of Great Church Teams\" (Dan Reiland)",
+              "type": "True or false",
+              "title": "If people do not grow",
               "body": {
-                "kind": "coming"
+                "kind": "true_false",
+                "prompt": "If your people do not grow under your leadership, it is their own fault.",
+                "answer": false,
+                "explain": "False."
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 11 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 11 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u11-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What three tools can give team members information in real time?",
+                    "choices": [
+                      "Facilities",
+                      "Financial resources",
+                      "Technology; Architecture; Meetings"
+                    ],
+                    "answer": 2,
+                    "explain": "Technology; Architecture; Meetings"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "A clear mission",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Teams produce their best work when their mission is clear and their efforts are focused.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Hireling, thief, and shepherd",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Hireling",
+                    "right": "Abandons the sheep at the first sign of difficulty"
+                  },
+                  {
+                    "left": "Thief",
+                    "right": "Remains with the flock only to profit at the sheep's expense"
+                  },
+                  {
+                    "left": "Shepherd",
+                    "right": "Lays down his life for the sheep"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 11 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u11-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of these is not one of the three areas of diversity Blackaby names for team members?",
+                    "choices": [
+                      "Perspective",
+                      "Skills",
+                      "Socioeconomic status",
+                      "Knowledge"
+                    ],
+                    "answer": 2,
+                    "explain": "Socioeconomic status"
+                  },
+                  {
+                    "text": "Why do some organizations fail to attract exceptional talent?",
+                    "choices": [
+                      "They do not have adequate resources",
+                      "Poor recruitment strategies",
+                      "Their leadership is unexceptional",
+                      "The organization has plateaued"
+                    ],
+                    "answer": 2,
+                    "explain": "Their leadership is unexceptional"
+                  },
+                  {
+                    "text": "Developing a dynamic, problem-solving, creative, and hardworking team begins by what?",
+                    "choices": [
+                      "Hiring highly educated people",
+                      "Hiring the right people",
+                      "Frequent team training",
+                      "High operating capital"
+                    ],
+                    "answer": 1,
+                    "explain": "Hiring the right people"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Apart from others",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The most outstanding leaders can accomplish significant tasks apart from the capable efforts of others.",
+                "answer": false,
+                "explain": "False."
               }
             }
           ]
@@ -530,51 +2010,222 @@
           "activities": [
             {
               "type": "Reading",
-              "title": "Unit 12 - The Leader's Pitfalls - What disqualifies a leader?",
+              "title": "Unit 12 - The Leader's Pitfalls",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 12 - The Leader's Pitfalls",
+                "paragraphs": [
+                  "Read chapter 12 of Spiritual Leadership by Henry and Richard Blackaby. What disqualifies a leader?"
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Christian Leaders & Pride\" (Ravi Zacharias)",
+              "type": "Video",
+              "title": "Christian Leaders and Pride",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "rLEh6sDg-oA",
+                "videoTitle": "Christian Leaders and Pride"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Balancing Home Life, Job and Ministry\" (Don Moen)",
+              "type": "Video",
+              "title": "Balancing Home Life, Job, and Ministry",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "U5Atxp_0iHY",
+                "videoTitle": "Balancing Home Life, Job, and Ministry"
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - Q&A With Beth Moore",
+              "type": "Video",
+              "title": "Questions and Answers with Beth Moore",
               "body": {
-                "kind": "coming"
+                "kind": "video",
+                "youtube": "VUijm-YwU9I",
+                "videoTitle": "Questions and Answers with Beth Moore"
               }
             },
             {
-              "type": "Reading",
-              "title": "Unit 12 Reflection Assignment",
+              "type": "Reflection Assignment",
+              "title": "Unit 12 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 12, answer questions 1, 2, 4, and 8.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 12 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u12-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which Old Testament king overstayed his mandate?",
+                    "choices": [
+                      "David",
+                      "Hezekiah",
+                      "Joash",
+                      "Uzziah"
+                    ],
+                    "answer": 1,
+                    "explain": "Hezekiah"
+                  },
+                  {
+                    "text": "Which of these is not an area of administration to which leaders should give attention?",
+                    "choices": [
+                      "Execution",
+                      "Conflict resolution",
+                      "Mundane office tasks",
+                      "Communication"
+                    ],
+                    "answer": 2,
+                    "explain": "Mundane office tasks"
+                  },
+                  {
+                    "text": "Which questions should leaders consider when setting aside time with God?",
+                    "choices": [
+                      "Will it be obvious to others?",
+                      "Is it enough?; Is it rushed?; Does that time slot face too many intrusions?"
+                    ],
+                    "answer": 1,
+                    "explain": "Is it enough?; Is it rushed?; Does that time slot face too many intrusions?"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "True or false",
+              "title": "Constructive criticism",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Constructive criticism is detrimental for a leader.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 12 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u12-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Jesus helped his disciples grow as leaders by teaching them what?",
+                    "choices": [
+                      "Time management",
+                      "Financial responsibility",
+                      "To process their circumstances",
+                      "How to cast out demons"
+                    ],
+                    "answer": 2,
+                    "explain": "To process their circumstances"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Unfair criticism",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Leaders never face unfair criticism.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Five safeguards against sexual sin",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Leaders make themselves accountable",
+                  "Leaders heed their own counsel",
+                  "Leaders consider the consequences",
+                  "Leaders develop healthy habits",
+                  "Leaders maintain a growing, healthy walk with God"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 12 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u12-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of the following are true concerning pride?",
+                    "choices": [
+                      "Pride disorients leaders",
+                      "Pride makes leaders unteachable",
+                      "Pride causes self-sufficiency",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "A casual obedience",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Pride causes leaders to believe they can be casual in their obedience to God's word.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 12 Quiz (4)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u12-q4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "According to Blackaby, the leader's worst enemy may be what?",
+                    "choices": [
+                      "Lust",
+                      "Greed",
+                      "Pride",
+                      "Lack of love"
+                    ],
+                    "answer": 2,
+                    "explain": "Pride"
+                  }
+                ]
               }
             }
           ]
@@ -586,42 +2237,126 @@
               "type": "Reading",
               "title": "Unit 13 - The Leader's Rewards",
               "body": {
-                "kind": "coming"
+                "kind": "article",
+                "title": "Unit 13 - The Leader's Rewards",
+                "paragraphs": [
+                  "Read chapter 13 of Spiritual Leadership by Henry and Richard Blackaby."
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Elijah Was a Man\" (Jack Hayford)",
+              "type": "Video",
+              "title": "Elijah Was a Man",
+              "body": {
+                "kind": "video",
+                "youtube": "t4LLIY8AWF0",
+                "videoTitle": "Elijah Was a Man"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Get God and Don't Let Go",
+              "body": {
+                "kind": "video",
+                "youtube": "9kxRVNiVv-8",
+                "videoTitle": "Get God and Don't Let Go"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 13 Reflection",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u13-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In Responding to This Material at the end of chapter 13, answer questions 1, 2, and 3.",
+                "minChars": 40
               }
             },
             {
-              "type": "Reading",
-              "title": "Supplemental Video - \"Get God and Don't Let Go\" (Wayman Ming Jr)",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "Unit 13 Reflection Assignment",
-              "body": {
-                "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
+              "type": "Quiz",
               "title": "Unit 13 Quiz",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u13-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Jesus said the leader's priority should be what?",
+                    "choices": [
+                      "Multiply other leaders",
+                      "Gain followers",
+                      "Seek first the Kingdom of God",
+                      "Seek public recognition"
+                    ],
+                    "answer": 2,
+                    "explain": "Seek first the Kingdom of God"
+                  },
+                  {
+                    "text": "Legacy is realized in which two areas?",
+                    "choices": [
+                      "Friends",
+                      "Public recognition",
+                      "Family; Life work"
+                    ],
+                    "answer": 2,
+                    "explain": "Family; Life work"
+                  }
+                ]
               }
             },
             {
-              "type": "Reading",
-              "title": "No quiz yet",
+              "type": "Ordering",
+              "title": "Three rewards of relationships",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Families",
+                  "Colleagues",
+                  "Friends"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "God's pleasure",
+              "body": {
+                "kind": "true_false",
+                "prompt": "No other compensation could equal the joy of knowing God is pleased with you and with what you have done.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 13 Quiz (2)",
               "body": {
                 "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-u13-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What three rewards of leadership are tangible, but not worthy of pursuit?",
+                    "choices": [
+                      "Knowledge",
+                      "Heaven",
+                      "Wealth; Power; Fame"
+                    ],
+                    "answer": 2,
+                    "explain": "Wealth; Power; Fame"
+                  }
+                ]
               }
             }
           ]
@@ -630,17 +2365,17 @@
           "title": "Final Project",
           "activities": [
             {
-              "type": "Reading",
+              "type": "Reflection Assignment",
               "title": "Book Review",
               "body": {
                 "kind": "coming"
-              }
-            },
-            {
-              "type": "Reading",
-              "title": "No quiz yet",
-              "body": {
-                "kind": "coming"
+              },
+              "assessment": {
+                "id": "spiritual-leadership-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 750 to 1000 words on Spiritual Leadership. Summarize the main points. Say what you gleaned, and how you will apply the principles in life and ministry.",
+                "minChars": 3750
               }
             }
           ]

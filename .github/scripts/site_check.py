@@ -1142,6 +1142,19 @@ def catalog_problems(root):
         "Mission One Eleven",
         "Messenger College",
         "Doug Petersen and Jennifer Hargestam",
+        "World Missions",
+        "Missionary Development Path",
+        "MDP101",
+        "PCG Global Missions",
+        "Forerunner",
+        "Forerunner: Weeks 1-5",
+        "Forerunner: Weeks 6-9",
+        "Forerunner: Weeks 10-12",
+        "Forerunner: Book Reviews",
+        "FXP-26b-INT1",
+        "FXP-26b-INT2",
+        "FXP-26b-INT3",
+        "FXP-26b-INT4",
     }
     english_body = (
         "Mission One Eleven courses are open to watch and study.",
@@ -1237,7 +1250,7 @@ def catalog_problems(root):
             if sentence in page:
                 problems.append(f"{rel}: catalog sentence still in English")
         for href in re.findall(r'<a class="catalog-card" href="([^"]+)"', page):
-            if not href.startswith(f"/{lang}/"):
+            if not href.startswith(f"/{lang}/") and f"lang={lang}" not in href:
                 problems.append(f"{rel}: {href} drops the language")
             check_overview(lang, href, rel)
         for href in re.findall(r'href="(/apply[^"]*)"', page):

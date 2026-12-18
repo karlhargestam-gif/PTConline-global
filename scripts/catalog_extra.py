@@ -12,6 +12,19 @@ SAME_OK = {
     "Messenger College",
     "Doug Petersen and Jennifer Hargestam",
     "English",
+    "World Missions",
+    "Missionary Development Path",
+    "MDP101",
+    "PCG Global Missions",
+    "Forerunner",
+    "Forerunner: Weeks 1-5",
+    "Forerunner: Weeks 6-9",
+    "Forerunner: Weeks 10-12",
+    "Forerunner: Book Reviews",
+    "FXP-26b-INT1",
+    "FXP-26b-INT2",
+    "FXP-26b-INT3",
+    "FXP-26b-INT4",
 }
 
 

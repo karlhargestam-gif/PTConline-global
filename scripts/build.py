@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from church_gateways import render_church_gateways  # noqa: E402
 from minister_studies import render as render_minister_studies  # noqa: E402
 from minister_studies import study_routes as minister_study_routes  # noqa: E402
+from minister_studies import _step_count, _step_outline  # noqa: E402
 from minister_copy import bundle as minister_bundle  # noqa: E402
 from course_pack import overview_strings  # noqa: E402
 from catalog_extra import (  # noqa: E402
@@ -91,6 +92,7 @@ ENGLISH_ONLY_ROUTES = {
     "resources/gods-story",
     "ecq",
     "courses/missiology/semester",
+    "verify",
 }
 # English pages that should link their locale editions in the body, not only in the hidden menu.
 EDITION_LINK_ROUTES = {
@@ -517,10 +519,11 @@ class Site:
         extra = CATALOG_EXTRA.get(english, {}).get(lang)
         if extra:
             return extra
-        if english == "6 weeks":
+        if english in ("6 weeks", "16 weeks"):
             eleven = self.phrase(lang, "11 weeks")
+            number = "6" if english == "6 weeks" else "16"
             if eleven and "11" in eleven:
-                return eleven.replace("11", "6", 1)
+                return eleven.replace("11", number, 1)
         return self.phrase(lang, english)
 
     def course_link(self, lang, href):
@@ -1340,7 +1343,7 @@ class Site:
             )
             body = (
                 f"<p>{''.join(bits)}{esc(title)}</p>"
-                f'<video src="{esc(src)}" controls preload="metadata">{track_html}</video>'
+                f'<video src="{esc(src)}" controls preload="none">{track_html}</video>'
             )
         elif href:
             bits.append(f'<a href="{esc(href)}"{anchor_attrs(href)}>{esc(title)}</a>')
@@ -1602,6 +1605,7 @@ class Site:
 </div>
 </div>
 <script src="/assets/js/cert-marks.js"></script>
+<script src="/assets/js/qrcode.js"></script>
 <script src="/assets/js/step-engine.js"></script>
 <script src="/assets/js/step-player.js"></script>
 '''
@@ -1774,6 +1778,26 @@ class Site:
             semester_href = self.semester_href(lang, query=lang in ("es", "pt"))
             semester_line = f'\n    <p><a href="{semester_href}">{esc(semester["semesterLink"][lang])}</a></p>'
         messenger_cards = "\n".join(self.card(course, lang) for course in messenger)
+        missions_href = "/minister-studies/world-missions/missionary-development-path/"
+        if lang != "en":
+            missions_href += "?lang=" + lang
+        fx_cards = []
+        for slug, label, code in (
+            ("forerunner-weeks-1-5", "Forerunner: Weeks 1-5", "FXP-26b-INT1"),
+            ("forerunner-weeks-6-9", "Forerunner: Weeks 6-9", "FXP-26b-INT2"),
+            ("forerunner-weeks-10-12", "Forerunner: Weeks 10-12", "FXP-26b-INT3"),
+            ("forerunner-book-reviews", "Forerunner: Book Reviews", "FXP-26b-INT4"),
+        ):
+            href = "/minister-studies/forerunner/" + slug + "/"
+            if lang != "en":
+                href += "?lang=" + lang
+            fx_cards.append(
+                f'<a class="catalog-card" href="{esc(href)}">\n'
+                f"<h3>{label}</h3>\n"
+                f'<ul class="card-meta"><li>Forerunner</li><li>{code}</li><li>English</li></ul>\n'
+                f'<p class="card-open">{esc(self.ui["cardOpen"][lang])}</p>\n</a>'
+            )
+        forerunner_cards = "\n".join(fx_cards)
         ptc = [course for course in self.courses if course["provider"] == "ptc"]
         ptc_block = ""
         if ptc:
@@ -1804,6 +1828,22 @@ class Site:
       <a class="button secondary" href="{esc(self.site["moeEnrollUrl"])}" target="_blank" rel="noopener noreferrer">{esc(self.ui["applyMoe"][lang])}</a>
     </div>
     <p class="hint">{esc(self.ui["moePanel"][lang])}</p>
+  </section>
+  <section class="provider-block" aria-labelledby="world-missions-heading">
+    <h2 id="world-missions-heading">World Missions</h2>
+    <div class="catalog-grid">
+      <a class="catalog-card" href="{esc(missions_href)}">
+        <h3>Missionary Development Path</h3>
+        <ul class="card-meta"><li>PCG Global Missions</li><li>MDP101</li><li>16 {esc(self.ui["weeks"][lang])}</li><li>English</li></ul>
+        <p class="card-open">{esc(self.ui["cardOpen"][lang])}</p>
+      </a>
+    </div>
+  </section>
+  <section class="provider-block" aria-labelledby="forerunner-heading">
+    <h2 id="forerunner-heading">Forerunner</h2>
+    <div class="catalog-grid">
+      {forerunner_cards}
+    </div>
   </section>
   <section class="provider-block" aria-labelledby="messenger-heading">
     <h2 id="messenger-heading">{esc(self.ui["messengerName"][lang])}</h2>
@@ -3299,6 +3339,35 @@ class Site:
                 ),
             )
 
+    def render_verify(self):
+        lang = "en"
+        title = "Certificate record"
+        description = "This page shows the name, course, date, and certificate number carried in a completion record."
+        body = '''<header class="masthead"><p class="kicker">PTC</p><h1>Certificate record</h1>
+<p class="lead">Open this page from the code on a completion record.</p></header>
+<article class="prose" id="verify-card">
+<p id="verify-status">Waiting for a completion record.</p>
+<dl class="verify-fields">
+<div><dt>Name</dt><dd id="v-name"></dd></div>
+<div><dt>Course</dt><dd id="v-course"></dd></div>
+<div><dt>Date</dt><dd id="v-date"></dd></div>
+<div><dt>Certificate number</dt><dd id="v-id"></dd></div>
+</dl>
+</article>
+<script src="/assets/js/verify.js"></script>'''
+        html = self.document(
+            lang,
+            "verify",
+            title,
+            description,
+            body,
+            self.jsonld("page", lang, "verify", title, description),
+            "course-page",
+            english_only=True,
+        )
+        html = html.replace('content="index, follow"', 'content="noindex, nofollow"', 1)
+        self.emit(self.out_path(lang, "verify"), html)
+
     def sitemap(self):
         routes = ["", "courses", "courses/messenger", "about", "about/karl-hargestam", "contact", "enroll", "apply", "privacy", "terms", "copyright", "submit", "resources/short-hand-gospel", "resources/gods-story", "disciples-making-disciples", "mission-disciples-making-mission-disciples", "start-a-mission-school", "start-a-mission-school/register", "start-a-mission-school/join", "ecq", "courses/missiology/semester", "courses/missiology/group"]
         routes.extend(f"courses/{course['id']}" for course in self.courses)
@@ -3480,6 +3549,8 @@ class Site:
             f'<a href="/minister-studies/exhorter/{query}">{esc(pack["exName"])}</a>'
             f'<a href="/minister-studies/licensed/{query}">{esc(pack["liName"])}</a>'
             f'<a href="/minister-studies/ordained/{query}">{esc(pack["orName"])}</a>'
+            f'<a href="/minister-studies/world-missions/{query}">World Missions</a>'
+            f'<a href="/minister-studies/forerunner/{query}">Forerunner</a>'
         )
         inner = indent + "  "
         lines = [
@@ -3539,6 +3610,8 @@ class Site:
             f'            {card("exhorter", pack["exName"], pack["exMark"])}\n'
             f'            {card("licensed", pack["liName"], pack["liMark"])}\n'
             f'            {card("ordained", pack["orName"], pack["orMark"])}\n'
+            f'            {card("world-missions", "World Missions", "Missionary Development Path")}\n'
+            f'            {card("forerunner", "Forerunner", "Going First")}\n'
             "          </div>\n"
             f'          <p>{esc(pack["national"])}</p>\n'
             "        </section>\n"
@@ -3679,6 +3752,21 @@ class Site:
     def patch_semester(self):
         rel = "courses/missiology/semester/index.html"
         text = (ROOT / rel).read_text(encoding="utf-8")
+        course = json.loads((ROOT / "scripts" / "data" / "step-courses" / "missiology.json").read_text(encoding="utf-8"))
+        outline = _step_outline(course)
+        total = _step_count(course)
+        start = text.find('<ol class="step-units">')
+        end = text.find("</aside>", start)
+        if start < 0 or end < 0:
+            raise SystemExit("semester outline missing")
+        text = text[:start] + outline + text[end:]
+        text = re.sub(r"(data-step-count>)0/\d+", rf"\g<1>0/{total}", text)
+        if 'src="/assets/js/course-start.js"' not in text:
+            text = text.replace(
+                '<script src="/assets/js/cert-marks.js"></script>',
+                '<script src="/assets/js/course-start.js"></script>\n<script src="/assets/js/cert-marks.js"></script>',
+                1,
+            )
         text = re.sub(
             r'(?:[ \t]*<link rel="alternate" hreflang="[^"]+" href="[^"]+">\s*)+',
             self.semester_hreflang() + "\n",
@@ -4061,7 +4149,7 @@ class Site:
             raise SystemExit("courses/index.html has no catalog body")
         hrefs = []
         main = re.search(r"<main\b[^>]*>(.*)</main>", html, flags=re.S)
-        for href in re.findall(r'href="(/(?:courses|apply)[^"]*)"', main.group(1)):
+        for href in re.findall(r'href="(/(?:courses|apply|minister-studies)[^"]*)"', main.group(1)):
             if href not in hrefs:
                 hrefs.append(href)
         packs = {}
@@ -4157,6 +4245,7 @@ class Site:
         render_church_gateways(self)
         ENGLISH_ONLY_ROUTES.update(minister_study_routes())
         render_minister_studies(self)
+        self.render_verify()
         self.sitemap()
         if self.errors:
             print("Generated files differ from the working tree:")
