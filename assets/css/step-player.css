@@ -650,8 +650,40 @@ html[data-ms-region="US"] .step-side {
     display: block;
   }
 
+  .step-bar {
+    gap: 8px;
+    padding: 8px 10px;
+  }
+
+  .step-bar strong {
+    display: none;
+  }
+
   .step-bar .step-outline-toggle {
     display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: max-content;
+    padding: 8px 12px;
+    white-space: nowrap;
+    overflow: visible;
+  }
+
+  .step-bar .step-outline-toggle span {
+    overflow: visible;
+    white-space: nowrap;
+  }
+
+  .step-bar .step-progress {
+    flex: 1 1 56px;
+    min-width: 48px;
+    max-width: 80px;
+  }
+
+  .step-countline {
+    flex: 0 0 auto;
   }
 
   .step-avatar {
@@ -989,6 +1021,16 @@ html[data-ms-region="US"] .step-side {
   outline: none;
 }
 
+#step-pane h2[tabindex="-1"]:focus,
+#step-pane h2[tabindex="-1"]:focus-visible,
+#step-pane h3[tabindex="-1"]:focus,
+#step-pane h3[tabindex="-1"]:focus-visible,
+#step-pane .step-feedback[tabindex="-1"]:focus,
+#step-pane .step-feedback[tabindex="-1"]:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
 #step-pane h2:focus-visible,
 #step-pane h3:focus-visible,
 #step-pane .step-feedback:focus-visible,
@@ -996,6 +1038,13 @@ html[data-ms-region="US"] .step-side {
 #cert-sheet h2:focus-visible {
   outline: 3px solid #1D1D1F;
   outline-offset: 3px;
+}
+
+#step-pane h2[tabindex="-1"]:focus-visible,
+#step-pane h3[tabindex="-1"]:focus-visible,
+#step-pane .step-feedback[tabindex="-1"]:focus-visible {
+  outline: none;
+  box-shadow: none;
 }
 
 .course-landing .guide-row {

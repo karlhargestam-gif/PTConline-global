@@ -1151,9 +1151,6 @@
   }
 
   function focusHeading() {
-    var coarse = false;
-    try { coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches; } catch (err) { coarse = false; }
-    if (coarse) return;
     var feedback = document.querySelector("#step-pane .step-feedback");
     var heading = document.querySelector("#step-pane h2, #step-pane h3");
     var target = feedback || heading;
