@@ -102,6 +102,7 @@
     writeSome: "Write a little more in the box, then continue.",
     needWords: "Write a little more before this step is complete.",
     openHere: "Open here",
+    openPdf: "Open PDF",
     missedTitle: "Review the questions you missed",
     correctAnswer: "The line to remember",
     journal: "My journal",
@@ -142,6 +143,7 @@
     scrub: "Position",
     resource: "This step is a file. Open it, then continue.",
     openHere: "Open here",
+    openPdf: "Open PDF",
     missedTitle: "Review the questions you missed",
     correctAnswer: "The line to remember"
   };
@@ -195,16 +197,10 @@
 
   function guideFor(item, freshChapter, extra) {
     var bits = [];
-    if (!item && !state.welcomed && state.done.length === 0 && mode === "home") {
-      bits.push(say("welcome"));
-    } else if (!item && mode === "home" && (state.done.length || state.place)) {
-      var place = items[E.currentLiveIndex(E.doneSet(state.done), items)];
-      if (place) bits.push(fill(say("welcomeBack"), { place: place.title }));
-    }
     if (item && freshChapter) bits.push(say("chapter"));
     if (item) bits.push(say(guideKey(item)));
     if (extra) bits.push(extra);
-    if (!bits.length) bits.push(item ? say(guideKey(item)) : say("welcome"));
+    if (!bits.length && item) bits.push(say(guideKey(item)));
     speak(bits.filter(Boolean).join(" "));
   }
 
@@ -370,6 +366,29 @@
     );
   }
 
+  function pdfStartPage(body, title) {
+    var raw = String((body && (body.page || body.pages)) || title || "");
+    var match = raw.match(/#page=(\d+)/i) || raw.match(/pages?\s+(\d+)/i);
+    return match ? match[1] : "";
+  }
+
+  function pdfHref(href, page) {
+    var base = String(href || "").split("#")[0];
+    return page ? base + "#page=" + page : base;
+  }
+
+  function prefersPdfCard() {
+    var ua = navigator.userAgent || "";
+    var touch = false;
+    try { touch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches; } catch (err) { touch = false; }
+    var iOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    var webkit = /AppleWebKit/i.test(ua) && !/Chrome|Chromium|CriOS|Edg|OPR|Firefox/i.test(ua);
+    if (touch || iOS || android || webkit) return true;
+    if (navigator.pdfViewerEnabled === false) return true;
+    return false;
+  }
+
   function renderResource(body) {
     var href = body.href || body.src || "";
     var docType = body.docType || body.format || "File";
@@ -377,14 +396,24 @@
     var title = body.title || href;
     var note = body.note ? "<p>" + E.esc(body.note) + "</p>" : "";
     var pdf = /\.pdf(\?|$)/i.test(href);
-    var frame = pdf
-      ? "<div class=\"step-resource-frame\"><iframe title=\"" + E.esc(title) + "\" hidden data-src=\"" + E.esc(href) + "\"></iframe>" +
-        "<button type=\"button\" class=\"button secondary step-resource-open\">" + E.esc(copy.openHere || "Open here") + "</button></div>"
+    var page = pdf ? pdfStartPage(body, title) : "";
+    var openHref = pdf ? pdfHref(href, page) : href;
+    var download = pdf
+      ? "<a class=\"step-pdf-download\" href=\"" + E.esc(href.split("#")[0]) + "\" download>" + E.esc(copy.downloadPdf || "Download PDF") + "</a>"
       : "";
+    var openBtn = pdf
+      ? "<a class=\"button\" href=\"" + E.esc(openHref) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + E.esc(copy.openPdf || "Open PDF") + "</a>"
+      : "<a class=\"button\" href=\"" + E.esc(href) + "\"" + (/^(https?:)?\/\//i.test(href) ? " target=\"_blank\" rel=\"noopener noreferrer\"" : "") + ">" + E.esc(title) + "</a>";
+    var frame = "";
+    if (pdf && !prefersPdfCard()) {
+      frame = "<div class=\"step-resource-frame\"><iframe title=\"" + E.esc(title) + "\" hidden data-src=\"" + E.esc(openHref) + "\"></iframe>" +
+        "<button type=\"button\" class=\"button secondary step-resource-open\">" + E.esc(copy.openHere || "Open here") + "</button></div>";
+    }
     return (
-      "<article class=\"step-resource\">" +
+      "<article class=\"step-resource" + (pdf ? " step-pdf-card" : "") + "\">" +
       "<p class=\"step-resource-meta\">" + E.esc(docType) + E.esc(size) + "</p>" +
-      "<p><a class=\"button\" href=\"" + E.esc(href) + "\"" + (/^(https?:)?\/\//i.test(href) || /\.pdf(\?|$)/i.test(href) ? " target=\"_blank\" rel=\"noopener noreferrer\"" : "") + ">" + E.esc(title) + "</a></p>" +
+      "<p>" + E.esc(title) + "</p>" +
+      "<p class=\"step-pdf-actions\">" + openBtn + download + "</p>" +
       note + frame + "</article>"
     );
   }
@@ -1076,10 +1105,16 @@
         shuffleNonce: 0
       };
     }
-    var chapterCount = item.chapterSize;
+    var playable = items.filter(function (row) {
+      return row.chapterTitle === item.chapterTitle && !E.isPlaceholder(row);
+    });
+    var playableIndex = 0;
+    playable.forEach(function (row, index) {
+      if (row.n === item.n) playableIndex = index;
+    });
     var label = fill(copy.stepOf, {
-      n: item.activityIndex + 1,
-      m: chapterCount,
+      n: playableIndex + 1,
+      m: playable.length || 1,
       chapter: E.chapterLabel(chapterName(item))
     });
     document.getElementById("step-pane").innerHTML =
@@ -1184,7 +1219,7 @@
         var open = stage ? stage.classList.toggle("is-outline") : false;
         toggle.setAttribute("aria-expanded", open ? "true" : "false");
         var label = toggle.querySelector("span");
-        if (label) label.textContent = open ? (copy.closeOutline || "Close outline") : (copy.outline || "Outline");
+        if (label) label.textContent = copy.outline || "Outline";
         if (open) {
           var closeBtn = document.getElementById("step-outline-close");
           if (closeBtn) closeBtn.focus();
@@ -1355,12 +1390,12 @@
     var button = document.createElement("button");
     button.type = "button";
     button.id = "step-journal";
-    button.className = "button secondary";
+    button.className = "step-foot-link";
     button.textContent = copy.journal || "My journal";
     button.addEventListener("click", showJournal);
     var offline = document.createElement("button");
     offline.type = "button";
-    offline.className = "button secondary";
+    offline.className = "step-foot-link";
     offline.id = "step-offline";
     offline.textContent = copy.saveOffline || "Save course offline";
     offline.addEventListener("click", function () {

@@ -12,7 +12,7 @@ permissions:
 jobs:
   site-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Check published text for blocked terms
@@ -30,3 +30,7 @@ jobs:
         run: node scripts/ecq_score_check.mjs
       - name: Check the step player
         run: node scripts/step_player_check.mjs
+      - name: Install Playwright for LMS UX checks
+        run: npm install --no-fund --no-audit playwright
+      - name: Check LMS start, PDF, mobile player, and US lock
+        run: node scripts/lms_ux_check.mjs

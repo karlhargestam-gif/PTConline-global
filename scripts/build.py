@@ -1461,7 +1461,7 @@ class Site:
         start = self.start_anchor(course)
         start_href = f"#{start}" if start else href_for(lang, "enroll")
         if course.get("id") == "missiology":
-            start_href = self.semester_href(lang)
+            start_href = self.semester_href(lang) + "#step-0"
         parts = [
             f'<a class="button" href="{esc(start_href)}">{esc(self.ui["startCourse"][lang])}</a>'
         ]
@@ -1568,7 +1568,7 @@ class Site:
         launch = ""
         if start_label:
             launch = (
-                '<div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
+                '<div class="course-launch">'
                 f'<button type="button" class="button start-course" id="step-start" data-progress-key="ptc-step-player-v1" '
                 f'data-course-id="{esc(course_id)}" data-continue="{esc(continue_label)}">{esc(start_label)}</button></div>'
             )
@@ -1617,8 +1617,16 @@ class Site:
             )
         if 'src="/assets/js/course-start.js"' not in page:
             shell = '<script src="/assets/js/course-start.js"></script>\n' + shell
-        if start_label and "</h1>" in page:
-            page = page.replace("</h1>", "</h1>\n" + launch, 1)
+        if start_label:
+            sub = page.find('<p class="dmd-hero-sub">')
+            if sub >= 0:
+                end = page.find("</p>", sub)
+                if end >= 0:
+                    page = page[: end + 4] + "\n" + launch + page[end + 4 :]
+                elif "</h1>" in page:
+                    page = page.replace("</h1>", "</h1>\n" + launch, 1)
+            elif "</h1>" in page:
+                page = page.replace("</h1>", "</h1>\n" + launch, 1)
             shell = shell.replace(launch, "", 1)
         return page.replace("</main>", shell + "\n</main>", 1)
 
@@ -1626,8 +1634,8 @@ class Site:
         if course.get("locked"):
             return ""
         if course["id"] == "missiology":
-            href = self.semester_href(lang, query=lang not in ("en",))
-            key = "ptc-sandbox-missiology-v1"
+            href = self.semester_href(lang, query=lang not in ("en",)) + "#step-0"
+            key = "ptc-step-player-v1"
         elif course["id"] in {"acts", "formation", "orality"}:
             href = "#section-0"
             key = "ptc-step-player-v1"
@@ -1638,7 +1646,6 @@ class Site:
         cont = self.ui["continueCourse"][lang]
         return (
             '<div class="course-launch">'
-            '<img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
             f'<a class="button start-course" href="{esc(href)}" data-progress-key="{esc(key)}" '
             f'data-course-id="{esc(course["id"])}" '
             f'data-continue="{esc(cont)}">{esc(start)}</a>'
@@ -1700,8 +1707,8 @@ class Site:
 <header class="masthead">
   <p class="kicker">{esc(self.provider_name(course["provider"], lang))}</p>
   <h1>{esc(title)}</h1>
-  {self.course_launch(course, lang)}
-  <p class="lead">{esc(description)}</p>{self.one_chance_line(course, lang)}
+  <p class="lead">{esc(description)}</p>
+  {self.course_launch(course, lang)}{self.one_chance_line(course, lang)}
   <dl class="course-meta">
     <div><dt>{esc(self.ui["provider"][lang])}</dt><dd>{esc(self.provider_name(course["provider"], lang))}</dd></div>
     <div><dt>{esc(self.ui["length"][lang])}</dt><dd>{esc(self.length_text(course, lang))}</dd></div>
@@ -3005,9 +3012,9 @@ class Site:
                 '<header class="masthead">'
                 '<p class="kicker">PCG Global Missions</p>'
                 f'<h1>{esc(text["title"])}</h1>'
-                f'<div class="course-launch"><img src="/assets/brand/guide.svg" width="72" height="88" alt="">'
-                f'<a class="button start-course" href="{esc(self.semester_href(lang, query=lang not in ("en",)))}">{esc(text.get("take") or "Take the course")}</a></div>'
                 f'<p class="lead">{esc(text["lead"])}</p>'
+                f'<div class="course-launch">'
+                f'<a class="button start-course" href="{esc(self.semester_href(lang, query=lang not in ("en",)))}#step-0">{esc(text.get("take") or "Take the course")}</a></div>'
                 f'<p>{esc(text["partnership"])}</p>'
                 "</header>"
                 '<article class="prose">'

@@ -4,11 +4,11 @@ window.MOE_COURSE = {
   partners: [
     { name: "Mission One Eleven", logo: "mission-one-eleven" }
   ],
-  coreBytesLabel: "8.7 MB",
+  coreBytesLabel: "2.1 MB",
   readMinutes: 60,
   materials: [
     { id: "syllabus", title: { en: "Missiology of Unreached People Groups Class Syllabus", es: "Programa del curso: Misiología de los grupos étnicos no alcanzados", pt: "Programa do curso: Missiologia dos povos não alcançados" }, href: "/assets/syllabi/missiology-syllabus.pdf", size: "230 KB" },
-    { id: "core", title: { en: "Textbook: The Core", es: "Libro de texto: The Core", pt: "Livro-texto: The Core" }, href: "/assets/resources/the-core.pdf", size: "8.7 MB" },
+    { id: "core", title: { en: "Textbook: The Core", es: "Libro de texto: The Core", pt: "Livro-texto: The Core" }, href: "/assets/resources/the-core.pdf", size: "2.1 MB" },
     { id: "assignment", title: { en: "Textbook: The Assignment", es: "Libro de texto: The Assignment", pt: "Livro-texto: The Assignment" }, href: "/assets/resources/the-assignment.pdf", size: "1.4 MB" },
     { id: "workbook", title: { en: "Textbook: The Assignment Workbook", es: "Libro de texto: The Assignment Workbook", pt: "Livro-texto: The Assignment Workbook" }, href: "/assets/resources/the-assignment-workbook.pdf", size: "519 KB" },
     { id: "stories", title: { en: "Gospel Stories", es: "Historias del evangelio", pt: "Histórias do evangelho" }, href: "/assets/resources/gospel-stories.pdf", size: "251 KB", recommended: true },

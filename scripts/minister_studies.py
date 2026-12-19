@@ -653,21 +653,17 @@ def _step_course_page(site, level, course_id, title, textbook, step):
 {_crumbs([("/" + level_path(level["id"]), level["name"])])}
 <p class="course-level" data-ms="{prefix}Name">{esc(level["name"])}</p>
 <h1>{esc(title)}</h1>
-<div class="guide-row">
-<div class="step-avatar"><img src="/assets/brand/guide.svg" width="72" height="88" alt=""></div>
-<div class="speech"><p class="step-guide-line" aria-live="polite"></p><button type="button" class="step-guide-dismiss">Dismiss</button></div>
-</div>
+{_us_gate()}
+{desc}
+<p class="course-start-row"><button type="button" class="button start-course" id="step-start" data-progress-key="ptc-step-player-v1" data-course-id="{esc(course_id)}" data-continue="Continue where you left off">Start course</button></p>
 <div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span class="step-progress-bar"></span></div>
 <p class="step-progress-label"><span data-progress-label>0%</span> <span data-step-count></span></p>
-<p class="course-start-row"><button type="button" class="button start-course" id="step-start" data-progress-key="ptc-step-player-v1" data-course-id="{esc(course_id)}" data-continue="Continue where you left off">Start course</button></p>
 <a href="#unit-1" hidden></a>
 <div class="course-facts">
-{desc}
 {book_line}
 {book}
 <p data-ms="completionRules">Completion rules. {esc(step.get("rule") or "Complete all units.")}</p>
 {_national()}
-{_us_gate()}
 </div>
 </article>
 <div class="step-stage" id="step-stage" hidden>

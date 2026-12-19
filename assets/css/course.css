@@ -96,10 +96,7 @@
 }
 
 .course-launch img {
-  width: 72px;
-  height: 88px;
-  flex: none;
-  object-fit: contain;
+  display: none;
 }
 
 .course-launch .button,
@@ -733,23 +730,55 @@ a.button.secondary,
 .step-port {
   box-sizing: border-box;
   max-width: 100%;
-  margin: 16px 0;
+  margin: 10px 0 0;
+}
+
+.step-share-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
 }
 
 .step-share-row,
 .step-port-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 6px 10px;
   max-width: 100%;
-  margin: 8px 0 0;
+  margin: 0;
 }
 
+.step-share-link,
 .step-share-row .button,
-.step-port-row .button {
-  min-height: 44px;
-  min-width: 44px;
+.step-port-row .button,
+.step-port-row .step-share-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: 36px;
+  min-width: 0;
+  padding: 4px 10px;
+  border: 1px solid #E5E5EA;
+  border-radius: 999px;
+  background: #fff;
+  color: #6E6E73;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
   box-sizing: border-box;
+  cursor: pointer;
+}
+
+.step-share-link:hover,
+.step-share-link:focus-visible {
+  color: #1D1D1F;
+  border-color: #C7C7CC;
+  text-decoration: none;
 }
 
 .step-port textarea {
