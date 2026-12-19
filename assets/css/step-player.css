@@ -4,6 +4,11 @@ body.step-course {
   color: #1D1D1F;
 }
 
+body.step-open .course-landing,
+body.step-open .site-footer {
+  display: none !important;
+}
+
 body.step-course .ms-lang-fold,
 body.step-course .footer-langs {
   display: none !important;
@@ -615,26 +620,20 @@ html[data-ms-region="US"] .ms-us-gate {
 }
 
 html[data-ms-region="US"] #step-stage {
-  position: static;
-  display: block !important;
-  background: transparent;
+  display: none !important;
 }
 
 html[data-ms-region="US"] .guide-row,
 html[data-ms-region="US"] .step-bar,
 html[data-ms-region="US"] .step-main,
 html[data-ms-region="US"] #step-start,
+html[data-ms-region="US"] .course-start-row,
 html[data-ms-region="US"] .step-outline-close {
   display: none !important;
 }
 
 html[data-ms-region="US"] .step-side {
-  display: block !important;
-  position: static;
-  width: 100%;
-  max-width: 760px;
-  margin: 0 auto;
-  border: 0;
+  display: none !important;
 }
 
 @media (max-width: 819px) {
@@ -696,9 +695,26 @@ html[data-ms-region="US"] .step-side {
 .step-foot-tools {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 6px 10px;
   max-width: 100%;
   margin: 8px 0 0;
+}
+
+.step-share {
+  margin: 10px 0 0;
+}
+
+.step-foot-link {
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #6E6E73;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .step-share-row .button,
@@ -812,6 +828,8 @@ html[data-ms-region="US"] .step-side {
   text-transform: uppercase;
 }
 
+[hidden] { display: none !important; }
+
 .step-resource-frame iframe {
   display: block;
   width: 100%;
@@ -821,6 +839,45 @@ html[data-ms-region="US"] .step-side {
   border: 1px solid #E5E5EA;
   border-radius: 8px;
   background: #fff;
+}
+
+.step-resource-frame iframe[hidden],
+.button[hidden],
+.step-resource-open[hidden] {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+}
+
+.step-pdf-card {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid #E5E5EA;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.step-pdf-card .button {
+  width: auto;
+}
+
+.step-pdf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+
+.step-pdf-download {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #6E6E73;
+  font-weight: 600;
 }
 
 #journal-screen.cert-screen {
@@ -929,6 +986,97 @@ html[data-ms-region="US"] .step-side {
 #step-pane .step-feedback:focus,
 #journal-screen h2:focus,
 #cert-sheet h2:focus {
+  outline: none;
+}
+
+#step-pane h2:focus-visible,
+#step-pane h3:focus-visible,
+#step-pane .step-feedback:focus-visible,
+#journal-screen h2:focus-visible,
+#cert-sheet h2:focus-visible {
   outline: 3px solid #1D1D1F;
   outline-offset: 3px;
+}
+
+.course-landing .guide-row {
+  display: none;
+}
+
+.course-landing .ms-desc {
+  margin: 8px 0 12px;
+  color: #6E6E73;
+}
+
+html[data-ms-region="US"] .course-landing .step-progress,
+html[data-ms-region="US"] .course-landing .step-progress-label {
+  display: none !important;
+}
+
+.step-share-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.step-share-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: 36px;
+  padding: 4px 10px;
+  border: 1px solid #E5E5EA;
+  border-radius: 999px;
+  background: #fff;
+  color: #6E6E73;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+@media (max-width: 819px) {
+  .step-footer {
+    display: grid;
+    grid-template-columns: minmax(88px, auto) minmax(0, 1fr);
+    align-items: center;
+    gap: 6px 8px;
+    max-height: 120px;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+  }
+
+  .step-footer .button {
+    width: auto;
+    min-height: 44px;
+    padding: 8px 12px;
+  }
+
+  .step-foot-tools {
+    grid-column: 1 / -1;
+    margin: 0;
+    gap: 12px;
+  }
+
+  .step-foot-tools .button,
+  .step-foot-tools button {
+    width: auto;
+    min-height: 28px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #6E6E73;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .step-read {
+    padding: 16px 16px 28px;
+  }
+
+  .step-choice {
+    scroll-margin-bottom: 16px;
+  }
 }

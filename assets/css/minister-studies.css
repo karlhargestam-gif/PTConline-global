@@ -16,6 +16,21 @@ html[data-ms-region="US"] .ms-us-gate {
   display: block;
 }
 
+html[data-ms-region="US"] .course-landing .step-progress,
+html[data-ms-region="US"] .course-landing .step-progress-label,
+html[data-ms-region="US"] .course-landing .ms-desc {
+  display: none !important;
+}
+
+.course-landing .ms-us-gate {
+  margin: 12px 0 0;
+}
+
+.course-landing .ms-desc {
+  margin: 8px 0 0;
+  color: #6E6E73;
+}
+
 html[data-ms-region="US"] #lesson,
 html[data-ms-region="US"] #sandbox-app {
   display: none !important;

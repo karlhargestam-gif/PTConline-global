@@ -30,7 +30,10 @@
     });
   }
 
-  window.ptcRefreshStart = refresh;
+  window.ptcRefreshStart = function (pack) {
+    refresh(pack);
+    refreshMissiologyLinks();
+  };
 
   function readStore() {
     if (window.StepEngine) return window.StepEngine.readStore();
@@ -128,6 +131,23 @@
     return url + "#step-0";
   }
 
+  function missiologyResumeHref(href) {
+    var base = String(href || "").split("#")[0];
+    var place = 0;
+    try {
+      var state = JSON.parse(localStorage.getItem("ptc-step-player-v1") || "null");
+      var row = state && state.courses && state.courses.missiology;
+      if (row && typeof row.place === "number" && row.place >= 0) place = row.place;
+    } catch (err) {}
+    return base + "#step-" + place;
+  }
+
+  function refreshMissiologyLinks() {
+    document.querySelectorAll('a.start-course[href*="missiology/semester"]').forEach(function (link) {
+      link.setAttribute("href", missiologyResumeHref(link.getAttribute("href")));
+    });
+  }
+
   function messengerHref(shareUrl) {
     var link = encodeURIComponent(shareUrl);
     var phone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
@@ -153,14 +173,12 @@
     box.innerHTML =
       "<p class=\"step-share-label\">" + (labels.shareCourse || "Share this course") + "</p>" +
       "<p class=\"step-share-row\">" +
-      "<a class=\"button\" data-share=\"messenger\" href=\"" + messengerHref(shareUrl) + "\">Messenger</a>" +
-      "<a class=\"button secondary\" data-share=\"whatsapp\" href=\"https://wa.me/?text=" + encodeURIComponent(shareUrl) + "\">WhatsApp</a>" +
-      "<button type=\"button\" class=\"button secondary\" data-share=\"copy\">Copy link</button>" +
+      "<a class=\"step-share-link\" data-share=\"messenger\" href=\"" + messengerHref(shareUrl) + "\">Messenger</a>" +
+      "<a class=\"step-share-link\" data-share=\"whatsapp\" href=\"https://wa.me/?text=" + encodeURIComponent(shareUrl) + "\">WhatsApp</a>" +
+      "<button type=\"button\" class=\"step-share-link\" data-share=\"copy\">Copy link</button>" +
+      "<button type=\"button\" class=\"step-share-link\" data-port=\"open\">" + (labels.myCourses || "My courses") + "</button>" +
       "</p>" +
       "<p class=\"step-share-note\" data-share-note hidden role=\"status\"></p>" +
-      "<p class=\"step-port-row\">" +
-      "<button type=\"button\" class=\"button secondary\" data-port=\"open\">" + (labels.myCourses || "My courses") + "</button>" +
-      "</p>" +
       "<div class=\"step-port\" data-course-port hidden>" +
       "<h2>My courses</h2>" +
       "<ul data-course-list></ul>" +
@@ -176,9 +194,20 @@
       "</p>" +
       "<p data-port-status role=\"status\"></p>" +
       "</div>";
-    var heading = host.querySelector("h1");
-    if (heading && heading.parentNode === host) host.insertBefore(box, heading.nextSibling);
-    else host.insertBefore(box, host.firstChild);
+    var start = document.querySelector(".course-start-row, .course-launch, .start-course");
+    var usGates = document.querySelectorAll(".ms-us-gate");
+    var anchor = null;
+    if (document.documentElement.getAttribute("data-ms-region") === "US" && usGates.length) {
+      anchor = usGates[usGates.length - 1];
+    } else if (start) {
+      anchor = start.classList.contains("start-course") ? (start.closest(".course-launch, .course-start-row") || start) : start;
+    }
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
+    else {
+      var heading = host.querySelector("h1");
+      if (heading && heading.parentNode === host) host.insertBefore(box, heading.nextSibling);
+      else host.insertBefore(box, host.firstChild);
+    }
 
     var note = box.querySelector("[data-share-note]");
     box.querySelector("[data-share=\"copy\"]").addEventListener("click", function () {
@@ -282,10 +311,12 @@
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function () {
       refresh(null);
+      refreshMissiologyLinks();
       installCourseTools();
     });
   } else {
     refresh(null);
+    refreshMissiologyLinks();
     installCourseTools();
   }
 })();
