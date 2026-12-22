@@ -1,0 +1,122 @@
+{
+  "weeksCount": 6,
+  "weeks": [
+    {
+      "n": 1,
+      "title": "The Assignment",
+      "duration": "2:00:53",
+      "videoTitle": "Week 1 Class Recording",
+      "videoSrc": "https://www.dropbox.com/s/stiiuic5omhlo2v/Missiology%20of%20Unreached.Week%201.mp4?raw=1",
+      "discussion": "Discussion: The Assignment",
+      "readings": [
+        "Read: Textbook: The Core, pages 7–28",
+        "Read: Textbook: The Assignment, chapters 1–3",
+        "Read: Textbook: The Assignment Workbook, chapters 1–2"
+      ],
+      "extras": [
+        "GSEC presentation, 2016"
+      ],
+      "questions": [
+        "The syllabus lists Week One reading from The Core as which pages?",
+        "How long does the syllabus say to plan for reading for each class session?"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Open Heaven",
+      "duration": "1:59:24",
+      "videoTitle": "Week 2 Class Recording",
+      "videoSrc": "https://www.dropbox.com/s/kz0g45hn9rxwqw8/Missiology%20of%20Unreached.Week%202.mp4?raw=1",
+      "discussion": "Discussion: Open Heaven",
+      "readings": [
+        "Read: Textbook: The Core, pages 29–40",
+        "Read: Textbook: The Assignment, chapters 4–6",
+        "Read: Textbook: The Assignment Workbook, chapters 3–4"
+      ],
+      "extras": [
+        "Gospel Map Talk"
+      ],
+      "questions": [
+        "Week Two reading from The Core is which pages?",
+        "Which video does the syllabus say to watch before class in Week Two?"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Jesus Satisfied",
+      "duration": "1:24:47",
+      "videoTitle": "Week 3 Class Recording",
+      "videoSrc": "https://www.dropbox.com/s/mfoybj0hagyf5p4/Missiology%20of%20Unreached.Week%203.mp4?raw=1",
+      "discussion": "Discussion: Jesus Satisfied",
+      "readings": [
+        "Read: Textbook: The Core, pages 41–50",
+        "Read: Textbook: The Assignment, chapters 7–9",
+        "Read: Textbook: The Assignment Workbook, chapters 5–6",
+        "Read: “Unreached People Groups” and Developing an AGWM Strategy for Response"
+      ],
+      "extras": [],
+      "questions": [
+        "Which reading does Week Three add besides The Core, The Assignment, and the workbook?"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Unfinished Assignment",
+      "duration": "2:22:25",
+      "videoTitle": "Week 4 Class Recording",
+      "videoSrc": "https://www.dropbox.com/s/g94rpsu09a2dkvl/Missiology%20of%20Unreached.Week%204.mp4?raw=1",
+      "discussion": "Discussion: Unfinished Assignment",
+      "readings": [
+        "Read: Textbook: The Core, pages 51–62",
+        "Read: Textbook: The Assignment, chapters 10–12",
+        "Read: Textbook: The Assignment Workbook, chapters 7–8"
+      ],
+      "extras": [
+        "UPG/UUPG Review"
+      ],
+      "questions": [
+        "The syllabus limit for the critical website review is:"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Gospel Basics",
+      "duration": "1:33:04",
+      "videoTitle": "Week 5 Class Recording",
+      "videoSrc": "https://www.dropbox.com/s/bedvs527j1lm704/Missiology%20of%20Unreached.Week%205.mp4?raw=1",
+      "discussion": "Discussion: Gospel Basics",
+      "readings": [
+        "Read: Textbook: The Core, pages 63–76",
+        "Read: Textbook: The Assignment, chapters 13–14",
+        "Read: Textbook: The Assignment Workbook, chapters 9–10"
+      ],
+      "extras": [
+        "Short Essay",
+        "Telling My Story"
+      ],
+      "questions": [
+        "Which question does the Week Five short essay ask you to answer?"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "He Will Lead",
+      "duration": "1:15:40",
+      "videoTitle": "Week 6 Class Recording",
+      "videoSrc": "https://www.dropbox.com/s/11rwbtto4y3ek3z/Missiology%20of%20Unreached.Week%206.mp4?raw=1",
+      "discussion": "Discussion: He Will Lead",
+      "readings": [
+        "Read: Textbook: The Core, pages 77–88",
+        "Read: Textbook: The Assignment, chapter 15",
+        "Read: Textbook: The Assignment Workbook, chapters 11–12"
+      ],
+      "extras": [
+        "Final Paper"
+      ],
+      "questions": [
+        "The syllabus says the final essay is not to exceed:",
+        "The final paper starts from this statement in the syllabus. What does it ask next?"
+      ]
+    }
+  ]
+}

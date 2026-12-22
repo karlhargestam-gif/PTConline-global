@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#332D26">
+<meta name="theme-color" content="#ffffff">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 <meta name="robots" content="index, follow">
@@ -23,6 +23,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/lang-picker.css">
 <link rel="stylesheet" href="/assets/css/course.css">
 {{hreflang}}
 {{jsonld}}

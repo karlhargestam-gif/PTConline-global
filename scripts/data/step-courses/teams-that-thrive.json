@@ -1,0 +1,1123 @@
+{
+  "id": "teams-that-thrive",
+  "code": "O306",
+  "title": "Teams That Thrive",
+  "level": "Ordained",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Teams That Thrive",
+  "units": [
+    {
+      "title": "Teams That Thrive",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Teams That Thrive",
+              "body": {
+                "kind": "article",
+                "title": "Teams That Thrive",
+                "paragraphs": [
+                  "The course studies why leadership teams fail and the disciplines of teams that thrive. The textbook for this course is Teams That Thrive by Ryan Hartwig and Warren Bird."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 1",
+                "paragraphs": [
+                  "Read chapter 1. The textbook for this course is Teams That Thrive by Ryan Hartwig and Warren Bird. It is listed with the church resources at https://www.pcg.org/resources"
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "7 Purposes",
+              "body": {
+                "kind": "article",
+                "title": "7 Purposes",
+                "paragraphs": [
+                  "Read the article by Damazio on seven purposes. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Chapter 1 podcast",
+              "body": {
+                "kind": "audio",
+                "title": "Chapter 1 podcast",
+                "note": "This chapter names a podcast. A playable file is not on this page. Listen when you have the recording, then continue."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2",
+                "paragraphs": [
+                  "Read chapter 2."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Chapter 2, first video",
+              "body": {
+                "kind": "video",
+                "youtube": "WWlSjnYqYWA",
+                "videoTitle": "Chapter 2, first video"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Chapter 2, second video",
+              "body": {
+                "kind": "video",
+                "youtube": "Jpcr2GX4S-A",
+                "videoTitle": "Chapter 2, second video"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer reflection and discussion questions 1, 2, 3, and 6 at the end of chapter 2.",
+                "minChars": 200
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-u1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Great teams are primarily advisers to the top person, who makes the decisions.",
+                    "choices": [
+                      "Myth",
+                      "Reality"
+                    ],
+                    "answer": 0,
+                    "explain": "Myth"
+                  },
+                  {
+                    "text": "Trust is built in the trenches as the team works together, especially on major initiatives and hard decisions.",
+                    "choices": [
+                      "Myth",
+                      "Reality"
+                    ],
+                    "answer": 1,
+                    "explain": "Reality"
+                  },
+                  {
+                    "text": "Senior teams are created by drawing a circle around the top positions on the organizational chart.",
+                    "choices": [
+                      "Myth",
+                      "Reality"
+                    ],
+                    "answer": 0,
+                    "explain": "Myth"
+                  },
+                  {
+                    "text": "Shorter meetings are better than longer meetings.",
+                    "choices": [
+                      "Myth",
+                      "Reality"
+                    ],
+                    "answer": 0,
+                    "explain": "Myth"
+                  },
+                  {
+                    "text": "The best teams continually work on improvement as a team.",
+                    "choices": [
+                      "Myth",
+                      "Reality"
+                    ],
+                    "answer": 1,
+                    "explain": "Reality"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Types of teams",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Organic or informal",
+                    "right": "Many people have access to the pastor, and all of them feel they influence the big picture"
+                  },
+                  {
+                    "left": "Fluid",
+                    "right": "The leadership team changes from month to month, and sometimes day to day"
+                  },
+                  {
+                    "left": "Inner circle",
+                    "right": "The pastor has a small kitchen cabinet that makes decisions"
+                  },
+                  {
+                    "left": "Family based",
+                    "right": "Two or more family members are heavily involved in top-tier leadership"
+                  },
+                  {
+                    "left": "Senior pastor and executive pastor",
+                    "right": "The top leaders run the show"
+                  },
+                  {
+                    "left": "Ceremonial",
+                    "right": "The right people have the right titles, but they never decide the big questions"
+                  },
+                  {
+                    "left": "Leader's support group",
+                    "right": "The word team is used without truly functioning as one"
+                  },
+                  {
+                    "left": "Thriving leadership team",
+                    "right": "Together the team truly leads the church"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-u1-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of the following is true of leadership teams?",
+                    "choices": [
+                      "They shape culture",
+                      "They direct the mission",
+                      "They establish the vision",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "When teams fail",
+              "body": {
+                "kind": "true_false",
+                "prompt": "When leadership teams fail to reach their potential, the churches ignore the team and begin to thrive.",
+                "answer": false,
+                "explain": "False."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3",
+                "paragraphs": [
+                  "Read chapter 3."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Five Teamwork Verses",
+              "body": {
+                "kind": "article",
+                "title": "Five Teamwork Verses",
+                "paragraphs": [
+                  "Read the article on five teamwork verses. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Twelve Benefits",
+              "body": {
+                "kind": "article",
+                "title": "Twelve Benefits",
+                "paragraphs": [
+                  "Read the article by David Mathis. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Is the Difference Between Elders and Deacons?",
+              "body": {
+                "kind": "video",
+                "youtube": "w8dO2DghzwY",
+                "videoTitle": "What Is the Difference Between Elders and Deacons?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Church Governance: Guarding the Gate, Part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "hYQmma4Srw0",
+                "videoTitle": "Church Governance: Guarding the Gate, Part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Church Governance: Guarding the Gate, Part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "HpGpPeg-vfI",
+                "videoTitle": "Church Governance: Guarding the Gate, Part 2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Church Governance: Guarding the Gate, Part 3",
+              "body": {
+                "kind": "video",
+                "youtube": "HEe5Rj7MsLc",
+                "videoTitle": "Church Governance: Guarding the Gate, Part 3"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Ephesians 4:11-16. In 250 to 300 words, how does this passage instruct the church on why and how to lead as a team?",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4",
+                "paragraphs": [
+                  "Read chapter 4, Passing Fad or Here to Stay? Ten practical reasons for leadership teams."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Surprising Member Missing from Your Executive Team",
+              "body": {
+                "kind": "article",
+                "title": "The Surprising Member Missing from Your Executive Team",
+                "paragraphs": [
+                  "The article says executive teams often lack a role that watches the people they serve. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "A Culture of Shared Leadership",
+              "body": {
+                "kind": "video",
+                "youtube": "7B9bwhc3K7I",
+                "videoTitle": "A Culture of Shared Leadership"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Patrick Lencioni on Teamwork",
+              "body": {
+                "kind": "video",
+                "youtube": "iJTtlKV-bhQ",
+                "videoTitle": "Patrick Lencioni on Teamwork"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In 250 to 300 words, where in the Bible do you see the power of shared leadership? Give specific examples.",
+                "minChars": 1250
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The Trinity",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The Trinity provides a great example of team leadership.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-u2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which passage best shows how the body of Christ can function as a team?",
+                    "choices": [
+                      "Romans 8",
+                      "Matthew 5",
+                      "1 Corinthians 12",
+                      "Ephesians 4"
+                    ],
+                    "answer": 2,
+                    "explain": "1 Corinthians 12"
+                  },
+                  {
+                    "text": "Which is true of the biblical idea of team-based leadership?",
+                    "choices": [
+                      "Teams are ends in themselves",
+                      "Teams are means to ends",
+                      "Teams are mandates",
+                      "Teams are inconsistent with the New Testament"
+                    ],
+                    "answer": 1,
+                    "explain": "Teams are means to ends"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "New Testament terms",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Episkopos",
+                    "right": "Overseer"
+                  },
+                  {
+                    "left": "Presbyteros",
+                    "right": "Elder or elders"
+                  },
+                  {
+                    "left": "Diakonos",
+                    "right": "Servant, minister, or deacon"
+                  },
+                  {
+                    "left": "Poimen",
+                    "right": "Shepherd"
+                  },
+                  {
+                    "left": "Hegoumenos",
+                    "right": "Leader"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Any form of governance",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Teams can function in any form of church governance.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Forms of church governance",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Episcopal",
+                    "right": "Each local church is under a hierarchy of leaders"
+                  },
+                  {
+                    "left": "Presbyterian",
+                    "right": "Each local church is led by elders elected from the congregation"
+                  },
+                  {
+                    "left": "Congregational",
+                    "right": "Each local church is autonomous, with a democratic structure"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Ten benefits of team leadership",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Greater productivity",
+                  "Less stress and pressure on the lead pastor",
+                  "Greater leadership development",
+                  "More creativity and innovation",
+                  "Better decision making",
+                  "More safety and accountability",
+                  "Less loneliness",
+                  "Greater joy and satisfaction among team members",
+                  "Greater trust among the congregation",
+                  "Better organizational leadership"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-u2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statements are true of single-leader approaches?",
+                    "choices": [
+                      "A working group is not really a single-leader approach",
+                      "None of these are true",
+                      "It can become a benevolent dictatorship; When a single leader makes a mistake, the church can suffer dramatically; A pure work group is another name for a leader's support group"
+                    ],
+                    "answer": 2,
+                    "explain": "It can become a benevolent dictatorship; When a single leader makes a mistake, the church can suffer dramatically; A pure work group is another name for a leader's support group"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5",
+                "paragraphs": [
+                  "Read chapter 5, eight common reasons teams fail."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "5 Principles for Managing Ministry Conflict",
+              "body": {
+                "kind": "article",
+                "title": "5 Principles for Managing Ministry Conflict",
+                "paragraphs": [
+                  "Read the article by Jeff Iorg. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "3 Keys to Effective Communication",
+              "body": {
+                "kind": "article",
+                "title": "3 Keys to Effective Communication",
+                "paragraphs": [
+                  "Read the article on communication within a church staff. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "7 Secrets of Effective Team Communication",
+              "body": {
+                "kind": "video",
+                "youtube": "r3QOULEhypA",
+                "videoTitle": "7 Secrets of Effective Team Communication"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In 250 to 300 words, which communication practices on your team are unhealthy, and what practical steps would address them?",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6",
+                "paragraphs": [
+                  "Read chapter 6, the collaborative disciplines of teams that thrive."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "4 Leadership Personalities",
+              "body": {
+                "kind": "article",
+                "title": "4 Leadership Personalities",
+                "paragraphs": [
+                  "Read the article on four personalities needed on a church team. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In the What We've Learned section of chapter 6, what surprised you most? In 200 to 250 words, name the surprise and why it stood out.",
+                "minChars": 1000
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Teams that thrive",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Teams that thrive truly and effectively lead their churches.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Eight reasons teams fail",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Everything is a priority, so nothing is",
+                  "Lack of team leadership skill and understanding",
+                  "No inspiration or model for becoming a great team",
+                  "Undisciplined efforts",
+                  "Absence of godly character among the team",
+                  "Confusion over the team's purpose",
+                  "Overreliance on the lead pastor",
+                  "Dysfunctional team communication"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-u3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which is true about communication on high-performing teams?",
+                    "choices": [
+                      "They see communication as human interaction",
+                      "Communication creates and shares meaning",
+                      "Communication constructs social realities",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Disciplines of teams that thrive",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Discipline 1",
+                    "right": "Focus on purpose, the invisible leader of the team"
+                  },
+                  {
+                    "left": "Discipline 2",
+                    "right": "Leverage differences in team membership"
+                  },
+                  {
+                    "left": "Discipline 3",
+                    "right": "Rely on inspiration more than control"
+                  },
+                  {
+                    "left": "Discipline 4",
+                    "right": "Intentionally structure the leadership process"
+                  },
+                  {
+                    "left": "Discipline 5",
+                    "right": "Build a culture of continuous collaboration"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 7",
+                "paragraphs": [
+                  "Read chapter 7, Focus on Purpose. There is no quiz for this chapter."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Inspire Your Team",
+              "body": {
+                "kind": "video",
+                "youtube": "KpEEaGPj6bk",
+                "videoTitle": "How to Inspire Your Team"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 7 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "At the end of chapter 7 there are seven questions. Choose the one most relevant to your leadership and answer it in 250 to 300 words.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 8",
+                "paragraphs": [
+                  "Read chapter 8, Leverage Differences in Team Membership. Due to the extensive reading, take the articles one at a time."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Working with Strong Personalities, Part 1",
+              "body": {
+                "kind": "article",
+                "title": "Working with Strong Personalities, Part 1",
+                "paragraphs": [
+                  "Read Paul Utnage's first article. It is aimed at people who are not the senior leader. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Tsunami Leaders, Part 2",
+              "body": {
+                "kind": "article",
+                "title": "Tsunami Leaders, Part 2",
+                "paragraphs": [
+                  "Read the second article. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Working in Healthy Ways with Strong Leaders, Part 3",
+              "body": {
+                "kind": "article",
+                "title": "Working in Healthy Ways with Strong Leaders, Part 3",
+                "paragraphs": [
+                  "Read the third article. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 8 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "At the end of chapter 8 there are eight questions. Choose the one most relevant to you and answer it in 250 to 300 words.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 9",
+                "paragraphs": [
+                  "Read chapter 9, Rely on Inspiration More Than Control."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Boost Staff Productivity",
+              "body": {
+                "kind": "video",
+                "youtube": "F3cQa53pF-s",
+                "videoTitle": "How to Boost Staff Productivity"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Secret to Creating a Highly Motivated Team",
+              "body": {
+                "kind": "article",
+                "title": "The Secret to Creating a Highly Motivated Team",
+                "paragraphs": [
+                  "Read the article by Carey Nieuwhof. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "At the end of chapter 9 there are eight questions. Choose the one most relevant to you and answer it in 250 to 300 words.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 10",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 10",
+                "paragraphs": [
+                  "Read chapter 10, Intentionally Structure Your Decision-Making Process."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Who Makes Church Decisions?",
+              "body": {
+                "kind": "article",
+                "title": "Who Makes Church Decisions?",
+                "paragraphs": [
+                  "Read the article. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Church Governance: Doing the Right Things",
+              "body": {
+                "kind": "video",
+                "youtube": "XyypfMbN-70",
+                "videoTitle": "Church Governance: Doing the Right Things"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 10 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer question 5 at the end of chapter 10 in 250 to 300 words.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 11",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 11",
+                "paragraphs": [
+                  "Read the second part of discipline 4."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Process of Decision Making",
+              "body": {
+                "kind": "video",
+                "youtube": "d7BrKnXUQco",
+                "videoTitle": "The Process of Decision Making"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 11 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "At the end of chapter 11 there are eight questions. Choose the one most relevant to you and answer it in 250 to 300 words.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 12",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 12",
+                "paragraphs": [
+                  "Read chapter 12, Build a Culture of Collaboration."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "4 Keys to Healthy Team Collaboration",
+              "body": {
+                "kind": "article",
+                "title": "4 Keys to Healthy Team Collaboration",
+                "paragraphs": [
+                  "Read the article. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Ideal Team Player Self-Assessment",
+              "body": {
+                "kind": "article",
+                "title": "Ideal Team Player Self-Assessment",
+                "paragraphs": [
+                  "This chapter names the Ideal Team Player self-assessment. The file is not on this page. Use the questions in the reflection."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 12 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-c12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Take the Ideal Team Player self-assessment. How did you score in humble, hungry, and smart? In the lowest area, which question stood out, and how can you grow there?",
+                "minChars": 200
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 13",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 13",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 13",
+                "paragraphs": [
+                  "Read chapter 13, six ways to avoid sabotaging your team."
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "The Narcissistic Leader",
+              "body": {
+                "kind": "audio",
+                "title": "The Narcissistic Leader",
+                "note": "This chapter names The Influence Podcast episode The Narcissistic Leader. A playable file is not on this page. Listen when you have the recording, then read the article."
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Six Mistakes That Can Undermine Leadership",
+              "body": {
+                "kind": "article",
+                "title": "Six Mistakes That Can Undermine Leadership",
+                "paragraphs": [
+                  "Read the article. The full article is not on this page."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 14",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 14",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 14",
+                "paragraphs": [
+                  "Read chapter 14, Catalyze Your Team's Growth."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Get Reliable Church Volunteers",
+              "body": {
+                "kind": "video",
+                "youtube": "8oAdr3hppAg",
+                "videoTitle": "How to Get Reliable Church Volunteers"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Communication Tools for Church Meetings",
+              "body": {
+                "kind": "article",
+                "title": "Communication Tools for Church Meetings",
+                "paragraphs": [
+                  "Read the article. The full article is not on this page."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Team Assessment or Book Review",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "teams-that-thrive-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Choose one. If you lead a team, work through the team self-assessment with them and write 250 to 300 words on what you will focus on as a leader. The assessment file is named in the course; if you do not have it, use option 2. Or write a 500 to 750 word review of Teams That Thrive. Name what helped you most, and list three to five priorities for developing teams.",
+                "minChars": 1250
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

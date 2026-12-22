@@ -1,0 +1,459 @@
+.ms-body {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0 var(--gutter) 1rem;
+}
+
+.ms-us-gate {
+  display: none;
+}
+
+html[data-ms-region="US"] .course-launch,
+html[data-ms-region="US"] .start-course { display: none !important; }
+
+html[data-ms-region="US"] .ms-us-gate {
+  display: block;
+}
+
+html[data-ms-region="US"] .course-landing .step-progress,
+html[data-ms-region="US"] .course-landing .step-progress-label,
+html[data-ms-region="US"] .course-landing .ms-desc {
+  display: none !important;
+}
+
+.course-landing .ms-us-gate {
+  margin: 12px 0 0;
+}
+
+.course-landing .ms-desc {
+  margin: 8px 0 0;
+  color: #6E6E73;
+}
+
+html[data-ms-region="US"] #lesson,
+html[data-ms-region="US"] #sandbox-app {
+  display: none !important;
+}
+
+header.masthead {
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 40rem;
+  padding: var(--space-section) var(--gutter);
+  overflow-wrap: anywhere;
+}
+
+.ms-panel {
+  overflow-wrap: anywhere;
+}
+
+header.masthead h1 {
+  font-size: var(--fs-lg);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
+}
+
+html.ms-lang .ms-us {
+  display: none;
+}
+
+#sandbox-app .timeline,
+.ms-outline.timeline {
+  padding-left: 48px;
+  max-width: 100%;
+}
+
+.ms-desc,
+.ms-book,
+.ms-outline,
+.ms-activities,
+#lesson-title {
+  overflow-wrap: anywhere;
+}
+
+.ms-desc,
+#lesson .guide-card {
+  scroll-margin-top: 168px;
+}
+
+.ms-unit {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ms-unit[aria-current="true"] {
+  color: #d42a1b;
+}
+
+#lesson {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0 var(--gutter) 2.5rem;
+}
+
+#lesson[hidden] {
+  display: none;
+}
+
+#lesson .guide-step {
+  width: min(128px, 40vw);
+  margin: 0 auto 4px;
+}
+
+#lesson .guide-card {
+  margin: 0 0 8px;
+  padding: 8px 14px 0;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+}
+
+#lesson .guide-card p {
+  text-align: start;
+}
+
+#lesson .tour-list {
+  margin: 0 0 12px;
+  padding-left: 1.2rem;
+}
+
+#lesson .status-pill,
+.ms-unit .status-pill {
+  display: block;
+  width: fit-content;
+  margin: 6px 0 0;
+  font-weight: 600;
+}
+
+#lesson-activities[hidden] {
+  display: none;
+}
+
+#lesson-activities li {
+  margin: 0 0 6px;
+}
+
+.ms-activities {
+  margin: 8px 0 0;
+  padding-left: 1.2rem;
+}
+
+.ms-book-title,
+.ms-book-author {
+  font-weight: 700;
+}
+
+#sandbox-app .map-card a.ms-card {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.ms-lang-fold {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 8px var(--gutter) 0;
+}
+
+.ms-lang-fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #E5E5EA;
+  border-radius: 8px;
+  background: #fff;
+  color: #1D1D1F;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ms-lang-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.ms-langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 8px 0 0;
+}
+
+.ms-langs a[lang="km"],
+.lang-current[lang="km"],
+.ms-lang-current[lang="km"] {
+  font-family: "Noto Sans Khmer", "Open Sans", sans-serif;
+}
+
+.ms-langs a[lang="dz"],
+.lang-current[lang="dz"],
+.ms-lang-current[lang="dz"] {
+  font-family: "Noto Serif Tibetan", "Open Sans", sans-serif;
+}
+
+@media (min-width: 720px) {
+  .ms-lang-fold > summary {
+    display: none;
+  }
+}
+
+.ms-lang-group,
+.ms-tribal-note,
+.ms-lang-break {
+  flex: 1 0 100%;
+  margin: 4px 0 0;
+  color: #6E6E73;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ms-lang-group {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 8px 0 0;
+  color: #1D1D1F;
+  font-weight: 500;
+}
+
+.ms-lang-break {
+  height: 0;
+  margin: 6px 0 2px;
+  border-top: 1px solid #D2D2D7;
+}
+
+.ms-tribal-note {
+  font-weight: 600;
+  color: #1D1D1F;
+}
+
+.ms-langs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 12px;
+  border: 1px solid #E5E5EA;
+  border-radius: 8px;
+  color: #1D1D1F;
+  text-decoration: none;
+}
+
+.ms-langs a[aria-current="true"] {
+  background: #111111;
+  color: #fff;
+}
+
+.ms-kicker {
+  margin: 0 0 0.4rem;
+  color: #b81f12;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ms-crumbs {
+  margin: 0 0 0.8rem;
+}
+
+header.masthead a,
+.ms-panel a,
+.ms-crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.nam-callout {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  margin: 1.25rem 0 0;
+  padding: 16px;
+  background: #F5F5F7;
+  border: 1px solid #E5E5EA;
+  border-radius: 10px;
+}
+
+.nam-callout h2 {
+  margin: 0.15rem 0 0.5rem;
+  color: #1D1D1F;
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.018em;
+  line-height: 1.2;
+}
+
+.nam-callout .nam-kicker {
+  margin: 0;
+  color: #6E6E73;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.nam-callout p {
+  margin: 0.55rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.nam-callout .nam-note { color: #6E6E73; }
+
+.nam-callout .nam-langs,
+.nam-callout .nam-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0.75rem 0 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+header.masthead .nam-callout a {
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid #D2D2D7;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #1D1D1F;
+  font-weight: 500;
+  padding: 8px 14px;
+  text-decoration: none;
+  white-space: normal;
+}
+
+header.masthead .nam-callout a.nam-mission {
+  border: 0;
+  background: transparent;
+  color: #d42a1b;
+  padding: 8px 0;
+}
+
+.nam-callout a:focus-visible {
+  outline: 3px solid #1D1D1F;
+  outline-offset: 2px;
+}
+
+.ms-panel {
+  box-sizing: border-box;
+  margin: 0 auto 1.5rem;
+  max-width: 40rem;
+  padding: 0 var(--gutter) 0.5rem;
+}
+
+.ms-panel h2 {
+  margin-top: 0;
+}
+
+.ms-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ms-panel a.ms-card {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  margin: 0 0 8px;
+  padding: 12px 14px;
+  border: 1px solid #E5E5EA;
+  border-radius: 8px;
+  background: #fff;
+  color: #1D1D1F;
+  text-decoration: none;
+}
+
+.ms-card small {
+  color: #6E6E73;
+  font-size: 0.85rem;
+}
+
+.ms-go,
+.ms-stepper button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ms-go {
+  background: #d42a1b;
+  color: #fff;
+}
+
+.ms-stepper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 1rem;
+}
+
+.ms-stepper button {
+  border: 1px solid #E5E5EA;
+  background: #fff;
+  color: #1D1D1F;
+}
+
+.ms-stepper button[aria-current="step"] {
+  background: #111111;
+  color: #fff;
+}
+
+.ms-slot,
+#slot-body {
+  margin: 0 0 0.6rem;
+  padding: 14px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.ms-guide {
+  color: #6E6E73;
+}
+
+.ms-go:focus-visible,
+.ms-stepper button:focus-visible,
+.ms-card:focus-visible {
+  outline: 3px solid #d42a1b;
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .ms-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+

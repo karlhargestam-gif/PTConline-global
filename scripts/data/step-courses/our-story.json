@@ -1,0 +1,821 @@
+{
+  "id": "our-story",
+  "code": "L207",
+  "title": "Our Story",
+  "level": "Licensed",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Our Story",
+  "units": [
+    {
+      "title": "Our Story",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Our Story",
+              "body": {
+                "kind": "article",
+                "title": "Our Story",
+                "paragraphs": [
+                  "From Chicago in 1919 to the centennial in 2019, the course traces the people, events, and ministries that have shaped the Pentecostal Church of God. The textbook for this course is Our Story by Aaron Wilson and John Mallinak. https://www.pcg.org/product/our-story"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Introduction - Where We Are Now",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "100 Years and Counting",
+              "body": {
+                "kind": "article",
+                "title": "100 Years and Counting",
+                "paragraphs": [
+                  "From the beginnings in Chicago in 1919 to the centennial in 2019, Our Story traces the people, events, and ministries that have shaped the Pentecostal Church of God. The textbook for this course is Our Story by Aaron Wilson and John Mallinak. https://www.pcg.org/product/our-story"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Centennial Recap, Irving, Texas, 2019",
+              "body": {
+                "kind": "video",
+                "youtube": "h1iHdze5Ea4",
+                "videoTitle": "Centennial Recap, Irving, Texas, 2019"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 - Early Pentecostal History",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The Birth of Pentecostalism",
+              "body": {
+                "kind": "article",
+                "title": "The Birth of Pentecostalism",
+                "paragraphs": [
+                  "Read chapters 1 through 4. The unit quotes Allan Anderson and Bishop Wayman Ming Jr."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Azusa Street Revival",
+              "body": {
+                "kind": "video",
+                "youtube": "lp-rjyDVrGU",
+                "videoTitle": "The Azusa Street Revival"
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Harvey Cox",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Harvey Cox observed that the Pentecostal movement seems to thrive not only on opposition, but also on division.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Test",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which controversy led the Assemblies of God to adopt a doctrinal statement and paved the way for the 1919 Chicago meeting?",
+                    "choices": [
+                      "The Keswick controversy",
+                      "Dispensationalism",
+                      "The Oneness controversy",
+                      "Divisions over sanctification"
+                    ],
+                    "answer": 2,
+                    "explain": "The Oneness controversy"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Doctrinal statements",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Early Pentecostal leaders were generally opposed to doctrinal statements.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Early Pentecostal leaders",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "A. J. Tomlinson",
+                    "right": "Church of God"
+                  },
+                  {
+                    "left": "C. H. Mason",
+                    "right": "Church of God in Christ"
+                  },
+                  {
+                    "left": "E. N. Bell",
+                    "right": "Assemblies of God"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Tongues and foreign fields",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Many early Pentecostals felt that tongues were for preaching in foreign languages on foreign fields.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Test (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u1-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who was the primary proponent of the finished-work teaching?",
+                    "choices": [
+                      "Charles Parham",
+                      "William Seymour",
+                      "William H. Durham",
+                      "John C. Sinclair"
+                    ],
+                    "answer": 2,
+                    "explain": "William H. Durham"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Azusa without criticism",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The Azusa Street revival continued without excesses or criticism.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Test (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u1-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who was the student of Charles Parham who became the catalyst for Azusa Street?",
+                    "choices": [
+                      "William J. Seymour",
+                      "Evan Roberts",
+                      "Agnes Ozman",
+                      "R. G. Spurling Jr."
+                    ],
+                    "answer": 0,
+                    "explain": "William J. Seymour"
+                  },
+                  {
+                    "text": "Who founded Bethel Bible College in Topeka, where Agnes Ozman spoke in tongues on December 31, 1900?",
+                    "choices": [
+                      "William J. Seymour",
+                      "R. G. Spurling Jr.",
+                      "Charles Parham",
+                      "Frank Bartleman"
+                    ],
+                    "answer": 2,
+                    "explain": "Charles Parham"
+                  },
+                  {
+                    "text": "Who taught that the Bible fits distinct periods, or dispensations, of time?",
+                    "choices": [
+                      "A. B. Simpson",
+                      "John Darby",
+                      "Alexander Dowie",
+                      "Asa Mahan"
+                    ],
+                    "answer": 1,
+                    "explain": "John Darby"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 - The Early Years",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The Birth and Early Growth of the Pentecostal Church of God",
+              "body": {
+                "kind": "article",
+                "title": "The Birth and Early Growth of the Pentecostal Church of God",
+                "paragraphs": [
+                  "Read chapters 5 through 8, covering 1919 to 1946."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "PCG Documentary: Five Eras",
+              "body": {
+                "kind": "video",
+                "youtube": "UIFn1jsQzzg",
+                "videoTitle": "PCG Documentary: Five Eras"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Under which leader did the national youth ministry begin to flourish?",
+                    "choices": [
+                      "Ida Tribbett",
+                      "Fern Bruce",
+                      "Violet McClure",
+                      "Idabeth McDole"
+                    ],
+                    "answer": 1,
+                    "explain": "Fern Bruce"
+                  },
+                  {
+                    "text": "Under which general superintendent did the number of districts double, with a sharp rise in missionaries, in the 1940s?",
+                    "choices": [
+                      "M. F. Coughran",
+                      "Alfred L. Worth",
+                      "J. W. May",
+                      "R. Dennis Heard"
+                    ],
+                    "answer": 2,
+                    "explain": "J. W. May"
+                  },
+                  {
+                    "text": "Which year saw the first formation of districts?",
+                    "choices": [
+                      "1928",
+                      "1930",
+                      "1937",
+                      "1942"
+                    ],
+                    "answer": 1,
+                    "explain": "1930"
+                  },
+                  {
+                    "text": "To which city did the national headquarters move in the mid-1930s?",
+                    "choices": [
+                      "Ottumwa, Iowa",
+                      "Joplin, Missouri",
+                      "Kansas City, Missouri",
+                      "Chicago, Illinois"
+                    ],
+                    "answer": 2,
+                    "explain": "Kansas City, Missouri"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The Ottumwa years",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The Ottumwa years were marked by often severe financial difficulties.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The 1928 convention saw the birth of which ministry?",
+                    "choices": [
+                      "The Pentecostal Ladies Auxiliary",
+                      "The Pentecostal Young People's Association",
+                      "World Missions",
+                      "Indian Missions"
+                    ],
+                    "answer": 1,
+                    "explain": "The Pentecostal Young People's Association"
+                  },
+                  {
+                    "text": "Who was the first general chairman to serve for a significant span of time?",
+                    "choices": [
+                      "Rik Fields",
+                      "A. D. McClure",
+                      "John C. Sinclair",
+                      "Eli DePriest"
+                    ],
+                    "answer": 0,
+                    "explain": "Rik Fields"
+                  },
+                  {
+                    "text": "Which leader, elected general secretary in 1927, began the Pentecostal Messenger?",
+                    "choices": [
+                      "Eli DePriest",
+                      "John B. Huffman",
+                      "Alpha D. McClure",
+                      "C. F. Clere"
+                    ],
+                    "answer": 2,
+                    "explain": "Alpha D. McClure"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Offices from the 1922 meeting",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "John B. Huffman",
+                    "right": "General chairman"
+                  },
+                  {
+                    "left": "James Gillespie",
+                    "right": "Treasurer"
+                  },
+                  {
+                    "left": "George C. Brinkman",
+                    "right": "Secretary"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u2-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which long-held position was adopted by the Pentecostal Assemblies of the USA at the 1921 general convention?",
+                    "choices": [
+                      "Keeping the Sabbath",
+                      "Sanctification as a second work",
+                      "Divorce and remarriage for clergy",
+                      "Premillennial dispensationalism"
+                    ],
+                    "answer": 2,
+                    "explain": "Divorce and remarriage for clergy"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 - Growth and Development",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 3 - Growth and Development",
+              "body": {
+                "kind": "article",
+                "title": "Unit 3 - Growth and Development",
+                "paragraphs": [
+                  "Read chapters 9 through 11, covering 1946 to 2017."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Our Story, Centennial Opener",
+              "body": {
+                "kind": "video",
+                "youtube": "1b53W0m7I24",
+                "videoTitle": "Our Story, Centennial Opener"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which initiative seeks forward movement for a second-century Pentecostal Church of God?",
+                    "choices": [
+                      "Strategy 2000",
+                      "One Mission - One Movement",
+                      "Forerunner",
+                      "Ministry Intensives"
+                    ],
+                    "answer": 1,
+                    "explain": "One Mission - One Movement"
+                  },
+                  {
+                    "text": "In what year did the General Convention vote to move the international headquarters to Bedford, Texas?",
+                    "choices": [
+                      "2001",
+                      "2005",
+                      "2007",
+                      "2011"
+                    ],
+                    "answer": 3,
+                    "explain": "2011"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "General superintendents from 1975",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Roy Chappell",
+                  "James Gee",
+                  "Phil Redding",
+                  "Charles Mosier",
+                  "Charles Scott",
+                  "Lloyd Naten",
+                  "Wayman C. Ming Jr."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u3-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When was the first uniform credentialing process adopted?",
+                    "choices": [
+                      "1975",
+                      "1977",
+                      "1979",
+                      "1981"
+                    ],
+                    "answer": 2,
+                    "explain": "1979"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The 5 percent program",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The 5 percent program, established in 1975, was the first significant support for national offices from the churches.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u3-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who was elected general superintendent in 1953 and served 22 years?",
+                    "choices": [
+                      "R. Dennis Heard",
+                      "M. F. Coughran",
+                      "C. Don Burke",
+                      "William McGinthia"
+                    ],
+                    "answer": 0,
+                    "explain": "R. Dennis Heard"
+                  },
+                  {
+                    "text": "The Pentecostal Ladies Auxiliary was established in what year?",
+                    "choices": [
+                      "1949",
+                      "1951",
+                      "1955",
+                      "1957"
+                    ],
+                    "answer": 3,
+                    "explain": "1957"
+                  },
+                  {
+                    "text": "Which movement was rejected by the General Board in 1950?",
+                    "choices": [
+                      "The Voice of Healing movement",
+                      "The charismatic renewal",
+                      "The Latter Rain movement",
+                      "Wings of Healing"
+                    ],
+                    "answer": 2,
+                    "explain": "The Latter Rain movement"
+                  },
+                  {
+                    "text": "Who was elected general superintendent in 1949 and oversaw the move to Joplin?",
+                    "choices": [
+                      "J. W. May",
+                      "M. F. Coughran",
+                      "H. T. Owens",
+                      "K. R. Camp"
+                    ],
+                    "answer": 1,
+                    "explain": "M. F. Coughran"
+                  },
+                  {
+                    "text": "Which ministry was established at the 1949 General Convention?",
+                    "choices": [
+                      "World Missions",
+                      "Home Missions",
+                      "Indian Missions",
+                      "The Pentecostal Ladies Auxiliary"
+                    ],
+                    "answer": 2,
+                    "explain": "Indian Missions"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 - Missions and Ministries",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Unit 4 - Missions and Ministries",
+              "body": {
+                "kind": "article",
+                "title": "Unit 4 - Missions and Ministries",
+                "paragraphs": [
+                  "Read chapters 12 through 17."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Influential Women",
+              "body": {
+                "kind": "video",
+                "youtube": "T03TbsSmnR8",
+                "videoTitle": "Influential Women"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In 1983 the General Board began merging Southern Bible College and Evangelical Christian College under what name?",
+                    "choices": [
+                      "Pentecostal Bible College",
+                      "Oklahoma Bible Institute",
+                      "Messenger College",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "Messenger College"
+                  },
+                  {
+                    "text": "Who founded Southern Bible College in Houston?",
+                    "choices": [
+                      "Idabeth McDole",
+                      "Worden McDonald",
+                      "Elmer Moon",
+                      "Clyde Belin"
+                    ],
+                    "answer": 1,
+                    "explain": "Worden McDonald"
+                  },
+                  {
+                    "text": "What was the first sustained program of higher education in the Pentecostal Church of God?",
+                    "choices": [
+                      "Southern Bible College",
+                      "Evangelical Christian College",
+                      "Messenger College",
+                      "Pentecostal Bible Institute"
+                    ],
+                    "answer": 3,
+                    "explain": "Pentecostal Bible Institute"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Schools in the first minutes",
+              "body": {
+                "kind": "true_false",
+                "prompt": "To organize and conduct schools of religious instruction was the second purpose in the minutes of the first organizational meeting.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Hispanic missions",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Hispanic missions in the Pentecostal Church of God have been full of change since the beginning.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-u4-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which director of Indian Missions served 46 years?",
+                    "choices": [
+                      "C. Don Burke",
+                      "Albert Neal",
+                      "James James",
+                      "Terry Rowland"
+                    ],
+                    "answer": 0,
+                    "explain": "C. Don Burke"
+                  },
+                  {
+                    "text": "Which of these is not a function of the National Missions department?",
+                    "choices": [
+                      "Community emergency response teams",
+                      "A civilian chaplain's ministry",
+                      "Inner-city ministries",
+                      "Pastoral care"
+                    ],
+                    "answer": 3,
+                    "explain": "Pastoral care"
+                  },
+                  {
+                    "text": "Who was the first full-time national director of Home Missions and Evangelism?",
+                    "choices": [
+                      "James Gee",
+                      "E. L. Redding",
+                      "H. O. Pat Wilson",
+                      "John Norvell"
+                    ],
+                    "answer": 2,
+                    "explain": "H. O. Pat Wilson"
+                  },
+                  {
+                    "text": "Two ministers who contributed greatly to early church planting were whom?",
+                    "choices": [
+                      "A. D. McClure",
+                      "John B. Huffman",
+                      "John O. Thomas; Floyd Webb"
+                    ],
+                    "answer": 2,
+                    "explain": "John O. Thomas; Floyd Webb"
+                  },
+                  {
+                    "text": "Two vital parts of Virgil Kincaid's vision for World Missions are what?",
+                    "choices": [
+                      "Disaster relief",
+                      "The LFM program",
+                      "Strategy 2000",
+                      "Continental conferences; Veritas International School of Theology"
+                    ],
+                    "answer": 3,
+                    "explain": "Continental conferences; Veritas International School of Theology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 - In Conclusion",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Where We Are Going",
+              "body": {
+                "kind": "article",
+                "title": "Where We Are Going",
+                "paragraphs": [
+                  "Read chapters 18 and 19 and the epilogue. This unit has no quiz."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "A Second-Century Pentecostal Church of God",
+              "body": {
+                "kind": "video",
+                "youtube": "3Zx3PeGevxA",
+                "videoTitle": "A Second-Century Pentecostal Church of God"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Book Review",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "our-story-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 750 to 1000 words on Our Story. Summarize the main points. Say how the story of the Pentecostal Church of God affected you, and how your view of the church changed.",
+                "minChars": 3750
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

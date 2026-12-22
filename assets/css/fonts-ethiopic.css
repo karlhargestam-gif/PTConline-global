@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "Noto Sans Ethiopic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-ethiopic-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans Ethiopic";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-ethiopic-700.woff2") format("woff2");
+}
+html[lang="am"] body,
+html[lang="am"] h1,
+html[lang="am"] h2,
+html[lang="am"] h3,
+html[lang="am"] button,
+html[lang="am"] input,
+html[lang="am"] select,
+html[lang="am"] textarea {
+  font-family: "Noto Sans Ethiopic", "Open Sans", sans-serif;
+}
+
+html[lang="am"] .official-bar,
+html[lang="am"] .lang-picker-button,
+html[lang="am"] .lang-menu,
+html[lang="am"] .lang-menu-help,
+html[lang="am"] .site-banner,
+html[lang="am"] .site-footer,
+html[lang="am"] .footer {
+  font-family: "Noto Sans Ethiopic", "Open Sans", sans-serif;
+}

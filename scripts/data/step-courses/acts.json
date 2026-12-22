@@ -1,0 +1,752 @@
+{
+  "level": "Open courseware",
+  "series": "Mission One Eleven",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "oneChanceLine": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+  "partners": [
+    {
+      "name": "Mission One Eleven",
+      "logo": "mission-one-eleven"
+    }
+  ],
+  "coming": "Content coming",
+  "id": "acts",
+  "code": "acts",
+  "title": "Book of Acts",
+  "units": [
+    {
+      "title": "Book of Acts",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Orientation Video",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Orientation Video",
+                "src": "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Syllabus",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/syllabi/acts-syllabus.pdf",
+                "title": "Syllabus",
+                "docType": "PDF",
+                "size": "196 KB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Acts of the Holy Spirit",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/acts-of-the-holy-spirit.pdf",
+                "title": "Acts of the Holy Spirit",
+                "docType": "PDF",
+                "size": "10 MB"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 1: Acts 1–2",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 1 Video Class Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 1 Video Class Recording",
+                "src": "https://www.dropbox.com/s/oglojlmzgdmsopn/Book%20of%20Acts.Week%201.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w1_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w1_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w1_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 1 and 2 again. Where does the Holy Spirit send witnesses, and what is your answer to that call?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1: Acts 1–2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What does Jesus tell the disciples to wait for in Acts 1:4–5?",
+                    "choices": [
+                      "The baptism in the Holy Spirit, which the Father promised",
+                      "A second water baptism by John",
+                      "A temple rebuilt in Jerusalem",
+                      "A sign that they should leave and never speak"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 1:4–5. John baptized with water. Jesus says they will be baptized in the Holy Spirit. The person still waits and then receives.",
+                    "source": "Acts 1:4–5, World English Bible. Syllabus week 1, chapters 1–2."
+                  },
+                  {
+                    "text": "Acts 1:8 says the Holy Spirit comes upon them so that they will be what?",
+                    "choices": [
+                      "Witnesses in Jerusalem, Judea, Samaria, and to the ends of the earth",
+                      "Silent until a king gives permission",
+                      "Witnesses only inside one city",
+                      "Finished with the assignment"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 1:8. The Spirit gives power, and the witness goes outward. The person still goes.",
+                    "source": "Acts 1:8, World English Bible."
+                  },
+                  {
+                    "text": "What happened when they were filled with the Holy Spirit in Acts 2:4?",
+                    "choices": [
+                      "They began to speak with other languages",
+                      "They were told the Spirit would not speak",
+                      "They left the promise for a later century",
+                      "They were filled and then stayed silent"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 2:4. They were all filled with the Holy Spirit and began to speak with other languages, as the Spirit gave them utterance.",
+                    "source": "Acts 2:4, World English Bible."
+                  },
+                  {
+                    "text": "Peter tells the crowd to repent and be baptized. What does Acts 2:41 say the people did first?",
+                    "choices": [
+                      "They received his word",
+                      "They were saved by the water apart from the word",
+                      "They refused the name of Jesus and were still added",
+                      "They waited until the apostles earned it for them"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 2:41. Those who received the word were baptized. Receiving the word comes first. The water follows belief. It is not named as the thing that saves.",
+                    "source": "Acts 2:41 and Acts 4:12, World English Bible."
+                  },
+                  {
+                    "text": "Acts 4:12, in the same opening story of the church, says people must be saved through what?",
+                    "choices": [
+                      "The name of Jesus, and no other name",
+                      "The skill of the speaker",
+                      "Membership in a city that already believes",
+                      "A sacrifice the hearer brings"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 4:12. There is no other name under heaven, given among men, by which we must be saved.",
+                    "source": "Acts 4:12, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 2: Acts 3–4",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 2 Video Class Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 2 Video Class Recording",
+                "src": "https://www.dropbox.com/s/1v2eol6eym6ablg/Book%20of%20Acts.Week%202.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w2_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w2_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w2_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 3 and 4. Where are you tempted to take credit for what Jesus did, and what will you say instead?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 2: Acts 3–4 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "At the temple gate, what does Peter say he does not have, and in whose name does he speak?",
+                    "choices": [
+                      "No silver or gold; he speaks in the name of Jesus Christ of Nazareth",
+                      "No name to call on; he trusts the crowd",
+                      "No need of Jesus, because the man can rise alone",
+                      "Silver enough to buy the healing"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 3:6. Peter has no silver or gold. He tells the man to walk in the name of Jesus Christ of Nazareth.",
+                    "source": "Acts 3:6, World English Bible. Syllabus week 2, chapters 3–4."
+                  },
+                  {
+                    "text": "When the crowd stares, what does Peter refuse to take as the cause?",
+                    "choices": [
+                      "His own power or godliness",
+                      "The name of Jesus",
+                      "The God of Abraham, Isaac, and Jacob",
+                      "Faith in the name of Jesus"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 3:12–16. Peter turns their eyes off the apostles and onto Jesus. The man was made strong by faith in Jesus' name.",
+                    "source": "Acts 3:12–16, World English Bible."
+                  },
+                  {
+                    "text": "Acts 4:12 is Peter's answer to the council. Salvation is in whom?",
+                    "choices": [
+                      "Jesus alone",
+                      "The council",
+                      "The gate of the temple",
+                      "The apostles' courage apart from Jesus"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 4:12. There is salvation in no one else.",
+                    "source": "Acts 4:12, World English Bible."
+                  },
+                  {
+                    "text": "After they prayed, Acts 4:31 says the place was shaken and they were filled with the Holy Spirit. What did they do next?",
+                    "choices": [
+                      "They spoke the word of God with boldness",
+                      "They agreed to stop speaking the name",
+                      "They left the word for someone more able",
+                      "They decided the Spirit had finished his work"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 4:31. The Spirit fills them, and they still speak. The person answers by speaking the word.",
+                    "source": "Acts 4:31, World English Bible."
+                  },
+                  {
+                    "text": "Acts 4:19–20. When they are ordered to be silent, what do Peter and John say?",
+                    "choices": [
+                      "They must listen to God, and they cannot stop speaking what they have seen and heard",
+                      "They will speak only if the council agrees",
+                      "They have seen nothing worth telling",
+                      "The name of Jesus is for the apostles alone"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 4:19–20. They had seen and heard. The order to be silent did not cancel their answer.",
+                    "source": "Acts 4:19–20, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 3: Acts 5–7",
+          "activities": [
+            {
+              "type": "Resource",
+              "title": "Week 3 Reading",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/acts-of-the-holy-spirit.pdf",
+                "title": "Acts of the Holy Spirit",
+                "docType": "PDF",
+                "size": "10 MB"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 7:54–60. Stephen saw Jesus and still prayed for the people who killed him. Where do you need to answer with that same mercy?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 3: Acts 5–7 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When the council orders them to stop, what does Peter answer in Acts 5:29?",
+                    "choices": [
+                      "We must obey God rather than men",
+                      "We will obey men and leave God for later",
+                      "The gospel has already reached every nation",
+                      "Suffering means the call was a mistake"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 5:29. The council commands silence. Peter says they must obey God. The person still chooses whom to obey.",
+                    "source": "Acts 5:29, World English Bible. Syllabus week 3, chapters 5–7."
+                  },
+                  {
+                    "text": "After they are beaten, Acts 5:41 says they left rejoicing because of what?",
+                    "choices": [
+                      "They were counted worthy to suffer dishonor for the Name",
+                      "The beating had ended the assignment",
+                      "The council had joined them",
+                      "They would not have to speak again"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 5:41. Suffering for the Name did not make them quit.",
+                    "source": "Acts 5:41, World English Bible."
+                  },
+                  {
+                    "text": "Stephen, full of the Holy Spirit, looks up in Acts 7:55 and sees what?",
+                    "choices": [
+                      "The glory of God, and Jesus standing at the right hand of God",
+                      "A closed heaven",
+                      "Only the council",
+                      "A reason to curse the people"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 7:55. The Spirit fills Stephen, and he sees Jesus at the right hand of God.",
+                    "source": "Acts 7:55, World English Bible."
+                  },
+                  {
+                    "text": "What does Stephen ask as he is dying in Acts 7:60?",
+                    "choices": [
+                      "Lord, do not hold this sin against them",
+                      "Lord, pay them back at once",
+                      "Lord, I was wrong to speak",
+                      "Lord, close the witness at Jerusalem"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 7:60. Stephen prays for the people who are killing him. He still answers with mercy.",
+                    "source": "Acts 7:60, World English Bible."
+                  },
+                  {
+                    "text": "Acts 6:8–10 says Stephen did great wonders, and the people who argued with him could not withstand what?",
+                    "choices": [
+                      "The wisdom and the Spirit by which he spoke",
+                      "A written speech he refused to give",
+                      "The council's permission",
+                      "His silence"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 6:10. The wisdom and the Spirit are what they could not withstand.",
+                    "source": "Acts 6:8–10, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 4: Acts 8–9",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 4 Video Class Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 4 Video Class Recording",
+                "src": "https://www.dropbox.com/s/qc1rimgc296mw0t/Book%20of%20Acts.Week%204.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w4_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w4_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w4_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 9:1–19. Saul had opposed the church, and Jesus still called him by name. What will you do with a call you did not expect?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 4: Acts 8–9 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Philip meets the Ethiopian at the Scripture in Isaiah. Acts 8:35 says Philip began from that Scripture and told him what?",
+                    "choices": [
+                      "The good news about Jesus",
+                      "A rule that water comes before the word",
+                      "That the passage has no meaning",
+                      "That only a priest in Jerusalem may explain it"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 8:35. Philip preaches Jesus from the Scripture. The man believes, and baptism follows. The text puts Jesus first.",
+                    "source": "Acts 8:35, World English Bible. Syllabus week 4, chapters 8–9."
+                  },
+                  {
+                    "text": "On the Damascus road, what does the voice say when Saul asks who is speaking?",
+                    "choices": [
+                      "I am Jesus, whom you persecute",
+                      "I am a prophet you have not met",
+                      "Your zeal is already the call",
+                      "Stop, because the nations are finished"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 9:5. Saul is still the one who asks, and Jesus answers by name.",
+                    "source": "Acts 9:4–5, World English Bible."
+                  },
+                  {
+                    "text": "Ananias is sent to Saul. Acts 9:17 says Saul is to be filled with whom?",
+                    "choices": [
+                      "The Holy Spirit",
+                      "A plan he invents alone",
+                      "The approval of the men he had arrested",
+                      "Silence about the name of Jesus"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 9:17. Ananias lays hands on him so that he may regain his sight and be filled with the Holy Spirit. Saul still receives.",
+                    "source": "Acts 9:17, World English Bible."
+                  },
+                  {
+                    "text": "Acts 9:15. The Lord tells Ananias that Saul is a chosen vessel to carry his name where?",
+                    "choices": [
+                      "Before nations and kings, and the children of Israel",
+                      "Only back to the road, and no farther",
+                      "Nowhere, because Saul had persecuted the church",
+                      "To one household and then to stop"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 9:15. The call reaches a man who had been an enemy. He still has to go.",
+                    "source": "Acts 9:15, World English Bible."
+                  },
+                  {
+                    "text": "Acts 8:4. Those who were scattered by the persecution did what?",
+                    "choices": [
+                      "They went about preaching the word",
+                      "They agreed the word would stay in Jerusalem",
+                      "They waited for persecution to end before speaking",
+                      "They preached only where they already felt safe"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 8:4. Scattering did not stop the word. They went and preached.",
+                    "source": "Acts 8:1–4, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 5: Acts 10–11",
+          "activities": [
+            {
+              "type": "Resource",
+              "title": "Week 5 Reading",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/acts-of-the-holy-spirit.pdf",
+                "title": "Acts of the Holy Spirit",
+                "docType": "PDF",
+                "size": "10 MB"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 10. Peter had to be persuaded to go to Cornelius. Where is God asking you to go to someone you had kept at a distance?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5: Acts 10–11 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In Cornelius's house, what does Peter say God has shown him?",
+                    "choices": [
+                      "God shows no partiality. In every nation, the person who fears him and does what is right is acceptable to him",
+                      "The good news is only for one nation",
+                      "A Gentile must become a Jew before God will hear",
+                      "Peter should not enter the house"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 10:34–35. Peter had not wanted to go. He still went, and he says God shows no partiality.",
+                    "source": "Acts 10:34–35, World English Bible. Syllabus week 5, chapters 10–11."
+                  },
+                  {
+                    "text": "When did the Holy Spirit fall on the people who heard Peter?",
+                    "choices": [
+                      "While Peter was still speaking, before they were baptized in water",
+                      "Only after a long proof of their goodness",
+                      "Only after they had built a synagogue",
+                      "The Spirit did not come to Gentiles"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 10:44–48. The Holy Spirit fell on all who heard the word. They spoke in other languages. Water baptism came after. The Spirit was given to those who believed.",
+                    "source": "Acts 10:44–48, World English Bible."
+                  },
+                  {
+                    "text": "Acts 11:17. When the Jerusalem believers criticize Peter, what does he say he could not do?",
+                    "choices": [
+                      "Stand in God's way, after God gave them the same gift",
+                      "Tell them the name of Jesus",
+                      "Admit that he himself had gone",
+                      "Let Gentiles hear a single sentence"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 11:17. God gave the same gift. Peter says he could not stand in God's way. The people had believed.",
+                    "source": "Acts 11:15–18, World English Bible."
+                  },
+                  {
+                    "text": "What did the believers in Jerusalem do when they heard that the Gentiles had also received the word?",
+                    "choices": [
+                      "They glorified God",
+                      "They closed the door again",
+                      "They said the Spirit had made a mistake",
+                      "They sent Peter back to undo the baptism"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 11:18. They glorified God, because he had also granted repentance to the Gentiles. Repentance is still the person's answer.",
+                    "source": "Acts 11:18, World English Bible."
+                  },
+                  {
+                    "text": "Acts 10:43. Peter says that everyone who believes in Jesus receives what?",
+                    "choices": [
+                      "Remission of sins through his name",
+                      "Remission through a nation's pedigree",
+                      "Remission only if they never needed to repent",
+                      "A promise that belief is unnecessary"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 10:43. The prophets witness that through his name everyone who believes in him receives remission of sins.",
+                    "source": "Acts 10:43, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 6: Acts 12–13",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 6 Video Class Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 6 Video Class Recording",
+                "src": "https://www.dropbox.com/s/elvdg0z2iq913su/Book%20of%20Acts.Week%206.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/acts_w6_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w6_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/acts_w6_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Read Acts 13:1–3. The Holy Spirit named Barnabas and Saul, and the church sent them. Who are you being asked to set apart and send?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 6: Acts 12–13 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "acts-w6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In Acts 12, the church is praying while Peter is in prison. What does the angel do?",
+                    "choices": [
+                      "He wakes Peter and brings him out past the guards",
+                      "He tells the church to stop praying",
+                      "He leaves Peter for Herod to decide",
+                      "He ends the mission of the church"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 12:5–11. The church prayed earnestly. The angel brought Peter out. Peter still had to get up and follow.",
+                    "source": "Acts 12:5–11, World English Bible. Syllabus week 6, chapters 12–13."
+                  },
+                  {
+                    "text": "In Antioch, while they minister and fast, what does the Holy Spirit say?",
+                    "choices": [
+                      "Set apart Barnabas and Saul for the work to which I have called them",
+                      "Keep both men in Antioch and send no one",
+                      "The nations have already heard",
+                      "Only one of them may pray"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 13:2. The Holy Spirit calls. The church still fasts, prays, lays hands on them, and sends them.",
+                    "source": "Acts 13:2–3, World English Bible."
+                  },
+                  {
+                    "text": "Acts 13:47. Paul quotes the Lord. What has God set his servant to be?",
+                    "choices": [
+                      "A light to the nations, so that salvation reaches the uttermost parts of the earth",
+                      "A light for one household only",
+                      "A judge who refuses the Gentiles",
+                      "A messenger who stays home"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 13:47. The word Paul quotes sends the light to the nations. They still sail.",
+                    "source": "Acts 13:47, World English Bible."
+                  },
+                  {
+                    "text": "When some refuse the word, what do Paul and Barnabas do in Acts 13:46?",
+                    "choices": [
+                      "They say they are turning to the Gentiles, because the Gentiles will listen",
+                      "They stop speaking altogether",
+                      "They agree the word was only for people who already believed",
+                      "They return the call to Antioch as finished"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 13:46–48. Some refuse. Others believe. The person still answers, and the messengers still go on.",
+                    "source": "Acts 13:46–48, World English Bible."
+                  },
+                  {
+                    "text": "Acts 13:52 says the disciples were filled with joy and with whom?",
+                    "choices": [
+                      "The Holy Spirit",
+                      "Fear that canceled the journey",
+                      "A decision to speak no further",
+                      "Confidence in their own plans alone"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 13:52. Joy and the Holy Spirit remain with the disciples after opposition.",
+                    "source": "Acts 13:52, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

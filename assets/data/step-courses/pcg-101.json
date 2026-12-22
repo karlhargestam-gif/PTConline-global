@@ -1,0 +1,873 @@
+{
+  "id": "pcg-101",
+  "code": "E108",
+  "title": "PCG 101",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "PCG General Bylaws",
+  "units": [
+    {
+      "title": "PCG 101",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "PCG 101",
+              "body": {
+                "kind": "article",
+                "title": "PCG 101",
+                "paragraphs": [
+                  "This course is a broad overview of the history, core doctrines, and values of the Pentecostal Church of God."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Introduction",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Introduction",
+              "body": {
+                "kind": "article",
+                "title": "Introduction",
+                "paragraphs": [
+                  "This overview is for new and transferring ministers. The path is Historical Perspective, then Essential, Moral, Missional, Strategic, and Legal Values, then the final project. Each section quiz must be passed. The General Bylaws are named at pcg.org/product/pcg-general-bylaws."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Our Mission",
+              "body": {
+                "kind": "article",
+                "title": "Our Mission",
+                "paragraphs": [
+                  "Our mission: \"To impact eternity by the power of the Spirit.\" Why we exist: \"To proclaim Bible truth in real-time Pentecostal power.\" The method is Pursuing His Presence and exalting the Lord, contending for mission and evangelizing the world, growing the movement and edifying the church. How: \"We live as One Mission—One Movement.\""
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "2020 General Bylaws",
+              "body": {
+                "kind": "article",
+                "title": "2020 General Bylaws",
+                "paragraphs": [
+                  "This section names the 2020 General Bylaws. The file is not on this page."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Historical Perspective",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Historical Perspective",
+              "body": {
+                "kind": "article",
+                "title": "Historical Perspective",
+                "paragraphs": [
+                  "Read the Bylaws, pages 85-93, watch the video, and take the quiz."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "PCG Documentary - 5 Eras (Condensed)",
+              "body": {
+                "kind": "video",
+                "youtube": "Yl8Tc2uz7M0",
+                "videoTitle": "PCG Documentary - 5 Eras (Condensed)"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Our Story",
+              "body": {
+                "kind": "article",
+                "title": "Our Story",
+                "paragraphs": [
+                  "Chicago: multicultural inclusivity and women in ministry. Ottumwa: evangelistic strategy and multigenerational influence. Kansas City: missional increase and ministry training. Joplin: organizational consolidation and ministry resourcing. DFW: global connectedness and unity in mission. The book is listed at pcg.org/product/our-story."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Historical Perspective Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pcg-101-historical",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Year founded",
+                    "choices": [
+                      "1919"
+                    ],
+                    "answer": 0,
+                    "explain": "1919"
+                  },
+                  {
+                    "text": "First organizational meeting",
+                    "choices": [
+                      "Chicago"
+                    ],
+                    "answer": 0,
+                    "explain": "Chicago"
+                  },
+                  {
+                    "text": "Origin of Pentecostalism",
+                    "choices": [
+                      "Parham",
+                      "Seymour",
+                      "Parham and Seymour"
+                    ],
+                    "answer": 2,
+                    "explain": "Parham and Seymour"
+                  },
+                  {
+                    "text": "Azusa Street city",
+                    "choices": [
+                      "Los Angeles"
+                    ],
+                    "answer": 0,
+                    "explain": "Los Angeles"
+                  },
+                  {
+                    "text": "Formal organization was widely embraced.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Chicago",
+                    "choices": [
+                      "1919-1927",
+                      "1928-1933",
+                      "1933-1950",
+                      "1951-2011",
+                      "2011-Present"
+                    ],
+                    "answer": 0,
+                    "explain": "1919-1927"
+                  },
+                  {
+                    "text": "Ottumwa",
+                    "choices": [
+                      "1919-1927",
+                      "1928-1933",
+                      "1933-1950",
+                      "1951-2011",
+                      "2011-Present"
+                    ],
+                    "answer": 1,
+                    "explain": "1928-1933"
+                  },
+                  {
+                    "text": "Kansas City",
+                    "choices": [
+                      "1919-1927",
+                      "1928-1933",
+                      "1933-1950",
+                      "1951-2011",
+                      "2011-Present"
+                    ],
+                    "answer": 2,
+                    "explain": "1933-1950"
+                  },
+                  {
+                    "text": "Joplin",
+                    "choices": [
+                      "1919-1927",
+                      "1928-1933",
+                      "1933-1950",
+                      "1951-2011",
+                      "2011-Present"
+                    ],
+                    "answer": 3,
+                    "explain": "1951-2011"
+                  },
+                  {
+                    "text": "Dallas-Fort Worth",
+                    "choices": [
+                      "1919-1927",
+                      "1928-1933",
+                      "1933-1950",
+                      "1951-2011",
+                      "2011-Present"
+                    ],
+                    "answer": 4,
+                    "explain": "2011-Present"
+                  },
+                  {
+                    "text": "Chicago era key ideas",
+                    "choices": [
+                      "All of the Above: missional movement, multicultural inclusivity, and women in ministry"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above: missional movement, multicultural inclusivity, and women in ministry"
+                  },
+                  {
+                    "text": "Youth ministries developed in",
+                    "choices": [
+                      "the Ottumwa era"
+                    ],
+                    "answer": 0,
+                    "explain": "the Ottumwa era"
+                  },
+                  {
+                    "text": "Districts, ministers, and churches doubled in",
+                    "choices": [
+                      "the Kansas City era"
+                    ],
+                    "answer": 0,
+                    "explain": "the Kansas City era"
+                  },
+                  {
+                    "text": "Order the General Bishops",
+                    "choices": [
+                      "Heard → Chappell → Gee → Redding → Mosier → Scott → Wayman Ming Jr.",
+                      "Wayman Ming Jr. → Scott → Mosier → Redding → Gee → Chappell → Heard",
+                      "Chappell → Gee → Redding → Mosier → Scott → Wayman Ming Jr. → Heard"
+                    ],
+                    "answer": 0,
+                    "explain": "Heard → Chappell → Gee → Redding → Mosier → Scott → Wayman Ming Jr."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Essential Values",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Essential Values",
+              "body": {
+                "kind": "article",
+                "title": "Essential Values",
+                "paragraphs": [
+                  "Read the Bylaws, pages 35-39, watch the video, and take the quiz."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Why is Sound Doctrine so Important?",
+              "body": {
+                "kind": "video",
+                "youtube": "Sa2J2S9QyaI",
+                "videoTitle": "Why is Sound Doctrine so Important?"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Essential Values Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pcg-101-essential",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Scripture named for the moral-agent teaching",
+                    "choices": [
+                      "2 Peter 2:20-22"
+                    ],
+                    "answer": 0,
+                    "explain": "2 Peter 2:20-22"
+                  },
+                  {
+                    "text": "Order the doctrine of the church",
+                    "choices": [
+                      "Built upon the foundation of Jesus Christ → is the body of our Lord → Christ is the head → Its earthly constituents are all true believers, born again of the Spirit",
+                      "Its earthly constituents are all true believers, born again of the Spirit → Christ is the head → is the body of our Lord → Built upon the foundation of Jesus Christ",
+                      "is the body of our Lord → Christ is the head → Its earthly constituents are all true believers, born again of the Spirit → Built upon the foundation of Jesus Christ"
+                    ],
+                    "answer": 0,
+                    "explain": "Built upon the foundation of Jesus Christ → is the body of our Lord → Christ is the head → Its earthly constituents are all true believers, born again of the Spirit"
+                  },
+                  {
+                    "text": "Water baptism is optional.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "What is not true of Spirit baptism",
+                    "choices": [
+                      "It comes prior to the new birth"
+                    ],
+                    "answer": 0,
+                    "explain": "It comes prior to the new birth"
+                  },
+                  {
+                    "text": "Sanctification is progressive.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Divine healing",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Order the resurrection of the just",
+                    "choices": [
+                      "the dead in Christ rise first → we who are alive are caught up with them → following the tribulation Jesus returns as King → Jesus reigns 1,000 years with the saints",
+                      "Jesus reigns 1,000 years with the saints → following the tribulation Jesus returns as King → we who are alive are caught up with them → the dead in Christ rise first",
+                      "we who are alive are caught up with them → following the tribulation Jesus returns as King → Jesus reigns 1,000 years with the saints → the dead in Christ rise first"
+                    ],
+                    "answer": 0,
+                    "explain": "the dead in Christ rise first → we who are alive are caught up with them → following the tribulation Jesus returns as King → Jesus reigns 1,000 years with the saints"
+                  },
+                  {
+                    "text": "What is not true of the Lord's coming",
+                    "choices": [
+                      "It is post-tribulational"
+                    ],
+                    "answer": 0,
+                    "explain": "It is post-tribulational"
+                  },
+                  {
+                    "text": "Hell is real and eternal.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Tithing scriptures named together",
+                    "choices": [
+                      "Hebrews 7:8, Malachi 3:7-11, Hebrews 7:2, and 1 Corinthians 9:7-11"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrews 7:8, Malachi 3:7-11, Hebrews 7:2, and 1 Corinthians 9:7-11"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Moral Values",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Moral Values",
+              "body": {
+                "kind": "article",
+                "title": "Moral Values",
+                "paragraphs": [
+                  "Read the Bylaws, pages 39-44, read the article, and take the quiz."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "7 Qualifications of Biblical Leadership",
+              "body": {
+                "kind": "article",
+                "title": "7 Qualifications of Biblical Leadership",
+                "paragraphs": [
+                  "Read the article named for this section: 7 Qualifications of Biblical Leadership (Tony Morgan)."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Moral Values Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pcg-101-moral",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Christian Affirmations are for",
+                    "choices": [
+                      "All the members of the Pentecostal Church of God"
+                    ],
+                    "answer": 0,
+                    "explain": "All the members of the Pentecostal Church of God"
+                  },
+                  {
+                    "text": "Order the principles of moral behavior",
+                    "choices": [
+                      "love of God in Christ is central → worth of persons → the church protects the vulnerable → personal responsibility → freedom for the oppressed and the captive → marriage of a natural-born man and woman is foundational → faithfulness to covenants",
+                      "faithfulness to covenants → marriage of a natural-born man and woman is foundational → freedom for the oppressed and the captive → personal responsibility → the church protects the vulnerable → worth of persons → love of God in Christ is central",
+                      "worth of persons → the church protects the vulnerable → personal responsibility → freedom for the oppressed and the captive → marriage of a natural-born man and woman is foundational → faithfulness to covenants → love of God in Christ is central"
+                    ],
+                    "answer": 0,
+                    "explain": "love of God in Christ is central → worth of persons → the church protects the vulnerable → personal responsibility → freedom for the oppressed and the captive → marriage of a natural-born man and woman is foundational → faithfulness to covenants"
+                  },
+                  {
+                    "text": "Human sexuality statements",
+                    "choices": [
+                      "All of the Above are true"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above are true"
+                  },
+                  {
+                    "text": "Homosexuality is incompatible with ministry.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "When divorced and remarried credentials may be considered",
+                    "choices": [
+                      "divorce prior to salvation; divorce for fornication by the former spouse; an unbeliever departs"
+                    ],
+                    "answer": 0,
+                    "explain": "divorce prior to salvation; divorce for fornication by the former spouse; an unbeliever departs"
+                  },
+                  {
+                    "text": "Ministers are accountable to",
+                    "choices": [
+                      "their respective district board"
+                    ],
+                    "answer": 0,
+                    "explain": "their respective district board"
+                  },
+                  {
+                    "text": "Order the accountability procedure",
+                    "choices": [
+                      "The District Executive Committee meets with the accuser, the accused, then both → decide whether accusations become formal charges → an Investigation Team is formed",
+                      "an Investigation Team is formed → decide whether accusations become formal charges → The District Executive Committee meets with the accuser, the accused, then both",
+                      "decide whether accusations become formal charges → an Investigation Team is formed → The District Executive Committee meets with the accuser, the accused, then both"
+                    ],
+                    "answer": 0,
+                    "explain": "The District Executive Committee meets with the accuser, the accused, then both → decide whether accusations become formal charges → an Investigation Team is formed"
+                  },
+                  {
+                    "text": "The body developing accusation and discipline policies",
+                    "choices": [
+                      "General Board"
+                    ],
+                    "answer": 0,
+                    "explain": "General Board"
+                  },
+                  {
+                    "text": "The body adopting the policies and procedures",
+                    "choices": [
+                      "General Convention"
+                    ],
+                    "answer": 0,
+                    "explain": "General Convention"
+                  },
+                  {
+                    "text": "Ministers leaving a debt",
+                    "choices": [
+                      "District Board"
+                    ],
+                    "answer": 0,
+                    "explain": "District Board"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Missional Values",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Missional Values",
+              "body": {
+                "kind": "article",
+                "title": "Missional Values",
+                "paragraphs": [
+                  "Read the Bylaws, pages 45-56, read the article, and take the quiz."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Defining One Mission—One Movement",
+              "body": {
+                "kind": "article",
+                "title": "Defining One Mission—One Movement",
+                "paragraphs": [
+                  "Read the article named for this section: Defining One Mission—One Movement (Bishop Ming), ten prophetic declarations."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Missional Values Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pcg-101-missional",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Full-time ministry years for ordination",
+                    "choices": [
+                      "1"
+                    ],
+                    "answer": 0,
+                    "explain": "1"
+                  },
+                  {
+                    "text": "Time to transfer credentials",
+                    "choices": [
+                      "30 days"
+                    ],
+                    "answer": 0,
+                    "explain": "30 days"
+                  },
+                  {
+                    "text": "A district may refuse a transfer when there are no charges.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Order the credentials",
+                    "choices": [
+                      "Exhorter → License → Ordination",
+                      "Ordination → License → Exhorter",
+                      "License → Ordination → Exhorter"
+                    ],
+                    "answer": 0,
+                    "explain": "Exhorter → License → Ordination"
+                  },
+                  {
+                    "text": "Minimum time as an Exhorter",
+                    "choices": [
+                      "1 year"
+                    ],
+                    "answer": 0,
+                    "explain": "1 year"
+                  },
+                  {
+                    "text": "Wait from Licensed to Ordination",
+                    "choices": [
+                      "2 years"
+                    ],
+                    "answer": 0,
+                    "explain": "2 years"
+                  },
+                  {
+                    "text": "Applicants may be denied even if the criteria are met.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Who elects ministry leaders",
+                    "choices": [
+                      "General Board"
+                    ],
+                    "answer": 0,
+                    "explain": "General Board"
+                  },
+                  {
+                    "text": "Order the ministries",
+                    "choices": [
+                      "Global Missions → National Missions → American Indian Ministries → Ministerial Development → Military Chaplaincy → Youth Ministries → Women's Ministries → Senior Adult Ministries",
+                      "Senior Adult Ministries → Women's Ministries → Youth Ministries → Military Chaplaincy → Ministerial Development → American Indian Ministries → National Missions → Global Missions",
+                      "National Missions → American Indian Ministries → Ministerial Development → Military Chaplaincy → Youth Ministries → Women's Ministries → Senior Adult Ministries → Global Missions"
+                    ],
+                    "answer": 0,
+                    "explain": "Global Missions → National Missions → American Indian Ministries → Ministerial Development → Military Chaplaincy → Youth Ministries → Women's Ministries → Senior Adult Ministries"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Strategic Values",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Strategic Values",
+              "body": {
+                "kind": "article",
+                "title": "Strategic Values",
+                "paragraphs": [
+                  "Read the Bylaws, pages 56-65, and take the quiz."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Strategic Values Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pcg-101-strategic",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "President of the corporation",
+                    "choices": [
+                      "General Bishop"
+                    ],
+                    "answer": 0,
+                    "explain": "General Bishop"
+                  },
+                  {
+                    "text": "What is not a General Bishop requirement",
+                    "choices": [
+                      "elected by a simple majority"
+                    ],
+                    "answer": 0,
+                    "explain": "elected by a simple majority"
+                  },
+                  {
+                    "text": "Corporate secretary",
+                    "choices": [
+                      "General Secretary"
+                    ],
+                    "answer": 0,
+                    "explain": "General Secretary"
+                  },
+                  {
+                    "text": "Assistant General Bishops",
+                    "choices": [
+                      "6"
+                    ],
+                    "answer": 0,
+                    "explain": "6"
+                  },
+                  {
+                    "text": "Managing directors",
+                    "choices": [
+                      "General Board"
+                    ],
+                    "answer": 0,
+                    "explain": "General Board"
+                  },
+                  {
+                    "text": "1-15 churches",
+                    "choices": [
+                      "District Bishop",
+                      "Bishop and either the Secretary or a Presbyter",
+                      "Bishop, Secretary, and Presbyter"
+                    ],
+                    "answer": 0,
+                    "explain": "District Bishop"
+                  },
+                  {
+                    "text": "16-25 churches",
+                    "choices": [
+                      "District Bishop",
+                      "Bishop and either the Secretary or a Presbyter",
+                      "Bishop, Secretary, and Presbyter"
+                    ],
+                    "answer": 1,
+                    "explain": "Bishop and either the Secretary or a Presbyter"
+                  },
+                  {
+                    "text": "25 or more churches",
+                    "choices": [
+                      "District Bishop",
+                      "Bishop and either the Secretary or a Presbyter",
+                      "Bishop, Secretary, and Presbyter"
+                    ],
+                    "answer": 2,
+                    "explain": "Bishop, Secretary, and Presbyter"
+                  },
+                  {
+                    "text": "Who is not on the General Council",
+                    "choices": [
+                      "Ministry Directors"
+                    ],
+                    "answer": 0,
+                    "explain": "Ministry Directors"
+                  },
+                  {
+                    "text": "The General Council serves as the Credential Review and Finance Committee.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "District Bishop qualifications differ from the General Bishop's.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "What is true of local churches",
+                    "choices": [
+                      "They elect their own pastors and adopt their own government, hold emergency powers, and include a dissolution clause"
+                    ],
+                    "answer": 0,
+                    "explain": "They elect their own pastors and adopt their own government, hold emergency powers, and include a dissolution clause"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Legal Values",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Legal Values",
+              "body": {
+                "kind": "article",
+                "title": "Legal Values",
+                "paragraphs": [
+                  "Read the Bylaws, pages 66-70, and take the quiz."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Legal Values Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pcg-101-legal",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who sets the Convention location and date",
+                    "choices": [
+                      "General Board"
+                    ],
+                    "answer": 0,
+                    "explain": "General Board"
+                  },
+                  {
+                    "text": "Who has voice and vote",
+                    "choices": [
+                      "Credentialed ministers, spouses of deceased ministers, church delegates, and two national leaders per nation"
+                    ],
+                    "answer": 0,
+                    "explain": "Credentialed ministers, spouses of deceased ministers, church delegates, and two national leaders per nation"
+                  },
+                  {
+                    "text": "Absentee or proxy ballots are used.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The highest ruling body",
+                    "choices": [
+                      "General Convention"
+                    ],
+                    "answer": 0,
+                    "explain": "General Convention"
+                  },
+                  {
+                    "text": "The vote to amend the bylaws",
+                    "choices": [
+                      "a two-thirds majority"
+                    ],
+                    "answer": 0,
+                    "explain": "a two-thirds majority"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "2020 Mission for a Decade of Harvest",
+              "body": {
+                "kind": "article",
+                "title": "2020 Mission for a Decade of Harvest",
+                "paragraphs": [
+                  "Bishop Ming names four imperatives: Global Expansion, the Minister's Credential System, the Financial Solutions Plan, and Church Multiplication Ministry."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Final Project",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pcg-101-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 350-500 word summary on your role in \"One Mission, One Movement\": modeling winning the lost and equipping the found.",
+                "minChars": 1750
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

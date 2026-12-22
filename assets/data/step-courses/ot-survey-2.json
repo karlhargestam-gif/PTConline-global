@@ -1,0 +1,2117 @@
+{
+  "id": "ot-survey-2",
+  "code": "E102",
+  "title": "Old Testament Survey Pt 2",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Old Testament Survey 2",
+  "units": [
+    {
+      "title": "Old Testament Survey Pt 2",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Old Testament Survey Pt 2",
+              "body": {
+                "kind": "article",
+                "title": "Old Testament Survey Pt 2",
+                "paragraphs": [
+                  "This course surveys Old Testament writings from Job to Malachi. The textbook is Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association (pcg.org/resources)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1 - Psalms of Lament and Praise",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 1",
+                "paragraphs": [
+                  "Read chapter 1 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Bible Explained: Psalms",
+              "body": {
+                "kind": "video",
+                "youtube": "L6NSw20AkJQ",
+                "videoTitle": "The Bible Explained: Psalms"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Way of Lament",
+              "body": {
+                "kind": "article",
+                "title": "The Way of Lament",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Way of Lament (Christina Fox)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Psalms",
+              "body": {
+                "kind": "video",
+                "youtube": "j9phNEaPrv8",
+                "videoTitle": "Psalms"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What are the Psalms of Praise?",
+              "body": {
+                "kind": "article",
+                "title": "What are the Psalms of Praise?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What are the Psalms of Praise?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 1 - Psalms of Lament and Praise Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words on one theme from this chapter.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2 - Special Themes in the Psalms",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2",
+                "paragraphs": [
+                  "Read chapter 2 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Art of Biblical Poetry",
+              "body": {
+                "kind": "video",
+                "youtube": "q9yp1ZXbsEg",
+                "videoTitle": "The Art of Biblical Poetry"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Book of Psalms",
+              "body": {
+                "kind": "video",
+                "youtube": "dpny22k_7uk",
+                "videoTitle": "Book of Psalms"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Penitential Psalms",
+              "body": {
+                "kind": "article",
+                "title": "Penitential Psalms",
+                "paragraphs": [
+                  "Read the article named for this chapter: Penitential Psalms."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Which Psalms Predict Jesus?",
+              "body": {
+                "kind": "article",
+                "title": "Which Psalms Predict Jesus?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Which Psalms Predict Jesus?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 - Special Themes in the Psalms Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words on one theme from this chapter.",
+                "minChars": 1250
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 2 - Special Themes in the Psalms Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Order the special themes",
+                    "choices": [
+                      "Historical → Imprecatory → Confession/Penitence → Wisdom → Royal → Messianic",
+                      "Messianic → Royal → Wisdom → Confession/Penitence → Imprecatory → Historical",
+                      "Imprecatory → Confession/Penitence → Wisdom → Royal → Messianic → Historical"
+                    ],
+                    "answer": 0,
+                    "explain": "Historical → Imprecatory → Confession/Penitence → Wisdom → Royal → Messianic"
+                  },
+                  {
+                    "text": "The Psalms are a work of systematic theology.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The ascent hymns are",
+                    "choices": [
+                      "Psalms 120-134"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalms 120-134"
+                  },
+                  {
+                    "text": "Order the lament structure",
+                    "choices": [
+                      "invocation → lament → petition → confession of trust → vow of praise",
+                      "vow of praise → confession of trust → petition → lament → invocation",
+                      "lament → petition → confession of trust → vow of praise → invocation"
+                    ],
+                    "answer": 0,
+                    "explain": "invocation → lament → petition → confession of trust → vow of praise"
+                  },
+                  {
+                    "text": "Wisdom psalms",
+                    "choices": [
+                      "1, 37, 49, 73",
+                      "2, 45, 72, 96-99",
+                      "78, 105, 106",
+                      "23, 63, 91"
+                    ],
+                    "answer": 0,
+                    "explain": "1, 37, 49, 73"
+                  },
+                  {
+                    "text": "Royal psalms",
+                    "choices": [
+                      "1, 37, 49, 73",
+                      "2, 45, 72, 96-99",
+                      "78, 105, 106",
+                      "23, 63, 91"
+                    ],
+                    "answer": 1,
+                    "explain": "2, 45, 72, 96-99"
+                  },
+                  {
+                    "text": "Historical psalms",
+                    "choices": [
+                      "1, 37, 49, 73",
+                      "2, 45, 72, 96-99",
+                      "78, 105, 106",
+                      "23, 63, 91"
+                    ],
+                    "answer": 2,
+                    "explain": "78, 105, 106"
+                  },
+                  {
+                    "text": "Trust psalms",
+                    "choices": [
+                      "1, 37, 49, 73",
+                      "2, 45, 72, 96-99",
+                      "78, 105, 106",
+                      "23, 63, 91"
+                    ],
+                    "answer": 3,
+                    "explain": "23, 63, 91"
+                  },
+                  {
+                    "text": "Later singers lack the author's context.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The number of divisions",
+                    "choices": [
+                      "5"
+                    ],
+                    "answer": 0,
+                    "explain": "5"
+                  },
+                  {
+                    "text": "The forms of the Psalms",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The Psalms are only for corporate worship.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The Hebrew name",
+                    "choices": [
+                      "Tehillim"
+                    ],
+                    "answer": 0,
+                    "explain": "Tehillim"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3 - Wisdom (Job, Ecclesiastes)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3",
+                "paragraphs": [
+                  "Read chapter 3 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Job",
+              "body": {
+                "kind": "video",
+                "youtube": "xQwnH8th_fs",
+                "videoTitle": "Job"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ecclesiastes",
+              "body": {
+                "kind": "video",
+                "youtube": "lrsQ1tc-2wk",
+                "videoTitle": "Ecclesiastes"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Bible Explained: Ecclesiastes",
+              "body": {
+                "kind": "video",
+                "youtube": "mCrtxkeQE_8",
+                "videoTitle": "The Bible Explained: Ecclesiastes"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Ecclesiastes",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Ecclesiastes",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Ecclesiastes."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Book of Job",
+              "body": {
+                "kind": "article",
+                "title": "Book of Job",
+                "paragraphs": [
+                  "Read the article named for this chapter: Book of Job (Insight for Living)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 - Wisdom (Job, Ecclesiastes) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "On pages 29 and 32, write 150-200 words on one theme from each book.",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4 - Instructional Wisdom (Proverbs, Song of Solomon)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4",
+                "paragraphs": [
+                  "Read chapter 4 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Proverbs",
+              "body": {
+                "kind": "video",
+                "youtube": "AzmYV8GNAIM",
+                "videoTitle": "Proverbs"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Proverbs in Their Place",
+              "body": {
+                "kind": "article",
+                "title": "Proverbs in Their Place",
+                "paragraphs": [
+                  "Read the article named for this chapter: Proverbs in Their Place (Nielson, Gospel Coalition)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Song of Songs",
+              "body": {
+                "kind": "video",
+                "youtube": "4KC7xE4fgOw",
+                "videoTitle": "Song of Songs"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Song of Solomon Overview",
+              "body": {
+                "kind": "article",
+                "title": "Song of Solomon Overview",
+                "paragraphs": [
+                  "Read the article named for this chapter: Song of Solomon Overview (Insight for Living)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 - Instructional Wisdom (Proverbs, Song of Solomon) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "On pages 38 and 41, write one theme for each book.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 4 - Instructional Wisdom (Proverbs, Song of Solomon) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Song of Solomon is read as",
+                    "choices": [
+                      "love in monogamous marriage"
+                    ],
+                    "answer": 0,
+                    "explain": "love in monogamous marriage"
+                  },
+                  {
+                    "text": "Proverbs differs from the Torah in format.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "\"The Preacher\"",
+                    "choices": [
+                      "Solomon"
+                    ],
+                    "answer": 0,
+                    "explain": "Solomon"
+                  },
+                  {
+                    "text": "The Hebrew title",
+                    "choices": [
+                      "Qoheleth"
+                    ],
+                    "answer": 0,
+                    "explain": "Qoheleth"
+                  },
+                  {
+                    "text": "Job 1-3",
+                    "choices": [
+                      "motives",
+                      "guilty?",
+                      "wisdom",
+                      "innocence claim",
+                      "Elihu",
+                      "God's power",
+                      "restoration"
+                    ],
+                    "answer": 0,
+                    "explain": "motives"
+                  },
+                  {
+                    "text": "Job 4-27",
+                    "choices": [
+                      "motives",
+                      "guilty?",
+                      "wisdom",
+                      "innocence claim",
+                      "Elihu",
+                      "God's power",
+                      "restoration"
+                    ],
+                    "answer": 1,
+                    "explain": "guilty?"
+                  },
+                  {
+                    "text": "Job 28",
+                    "choices": [
+                      "motives",
+                      "guilty?",
+                      "wisdom",
+                      "innocence claim",
+                      "Elihu",
+                      "God's power",
+                      "restoration"
+                    ],
+                    "answer": 2,
+                    "explain": "wisdom"
+                  },
+                  {
+                    "text": "Job 29-31",
+                    "choices": [
+                      "motives",
+                      "guilty?",
+                      "wisdom",
+                      "innocence claim",
+                      "Elihu",
+                      "God's power",
+                      "restoration"
+                    ],
+                    "answer": 3,
+                    "explain": "innocence claim"
+                  },
+                  {
+                    "text": "Job 32-37",
+                    "choices": [
+                      "motives",
+                      "guilty?",
+                      "wisdom",
+                      "innocence claim",
+                      "Elihu",
+                      "God's power",
+                      "restoration"
+                    ],
+                    "answer": 4,
+                    "explain": "Elihu"
+                  },
+                  {
+                    "text": "Job 38:1-42:6",
+                    "choices": [
+                      "motives",
+                      "guilty?",
+                      "wisdom",
+                      "innocence claim",
+                      "Elihu",
+                      "God's power",
+                      "restoration"
+                    ],
+                    "answer": 5,
+                    "explain": "God's power"
+                  },
+                  {
+                    "text": "Job 42:7-17",
+                    "choices": [
+                      "motives",
+                      "guilty?",
+                      "wisdom",
+                      "innocence claim",
+                      "Elihu",
+                      "God's power",
+                      "restoration"
+                    ],
+                    "answer": 6,
+                    "explain": "restoration"
+                  },
+                  {
+                    "text": "What sets biblical wisdom apart",
+                    "choices": [
+                      "fear of the Lord"
+                    ],
+                    "answer": 0,
+                    "explain": "fear of the Lord"
+                  },
+                  {
+                    "text": "Practical wisdom belongs in the marketplace.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Reflective wisdom ignores the big questions.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Shades of meaning",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5 - Understanding and Interpreting the Prophets",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5",
+                "paragraphs": [
+                  "Read chapter 5 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Old Testament Prophecy Explained",
+              "body": {
+                "kind": "video",
+                "youtube": "Iq1FTzujiZI",
+                "videoTitle": "Old Testament Prophecy Explained"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "How the Minor Prophets Help Us Enjoy Jesus",
+              "body": {
+                "kind": "article",
+                "title": "How the Minor Prophets Help Us Enjoy Jesus",
+                "paragraphs": [
+                  "Read the article named for this chapter: How the Minor Prophets Help Us Enjoy Jesus."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "How to Read the Major Prophets Devotionally",
+              "body": {
+                "kind": "article",
+                "title": "How to Read the Major Prophets Devotionally",
+                "paragraphs": [
+                  "Read the article named for this chapter: How to Read the Major Prophets Devotionally (McKinley)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 - Understanding and Interpreting the Prophets Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words on page 51.",
+                "minChars": 1250
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 5 - Understanding and Interpreting the Prophets Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Prophecy is always about the future.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Commandment 1, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 0,
+                    "explain": "Jeremiah 2:10-11, 13"
+                  },
+                  {
+                    "text": "Commandment 2, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 1,
+                    "explain": "Hosea 8:4, 6"
+                  },
+                  {
+                    "text": "Commandment 3, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 2,
+                    "explain": "Jeremiah 5:12; Amos 5:21, 23-24"
+                  },
+                  {
+                    "text": "Commandment 4, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 3,
+                    "explain": "Jeremiah 17:24; Amos 8:5"
+                  },
+                  {
+                    "text": "Commandment 5, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 4,
+                    "explain": "Ezekiel 22:7; Micah 7:5-6"
+                  },
+                  {
+                    "text": "Commandment 6, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 5,
+                    "explain": "Habakkuk 1:2-4"
+                  },
+                  {
+                    "text": "Commandment 7, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 6,
+                    "explain": "Jeremiah 5:7-8; Amos 2:7"
+                  },
+                  {
+                    "text": "Commandment 8, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 7,
+                    "explain": "Isaiah 1:23; 10:1-2"
+                  },
+                  {
+                    "text": "Commandment 9, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 8,
+                    "explain": "Jeremiah 9:3-6; Hosea 10:4"
+                  },
+                  {
+                    "text": "Commandment 10, prophetic charge",
+                    "choices": [
+                      "Jeremiah 2:10-11, 13",
+                      "Hosea 8:4, 6",
+                      "Jeremiah 5:12; Amos 5:21, 23-24",
+                      "Jeremiah 17:24; Amos 8:5",
+                      "Ezekiel 22:7; Micah 7:5-6",
+                      "Habakkuk 1:2-4",
+                      "Jeremiah 5:7-8; Amos 2:7",
+                      "Isaiah 1:23; 10:1-2",
+                      "Jeremiah 9:3-6; Hosea 10:4",
+                      "Isaiah 56:11; Amos 4:1; 8:4-6"
+                    ],
+                    "answer": 9,
+                    "explain": "Isaiah 56:11; Amos 4:1; 8:4-6"
+                  },
+                  {
+                    "text": "Which of these is not a title for a prophet",
+                    "choices": [
+                      "All are titles"
+                    ],
+                    "answer": 0,
+                    "explain": "All are titles"
+                  },
+                  {
+                    "text": "The key identifier of a prophet",
+                    "choices": [
+                      "God filled them with His Spirit and spoke through them"
+                    ],
+                    "answer": 0,
+                    "explain": "God filled them with His Spirit and spoke through them"
+                  },
+                  {
+                    "text": "Women served as prophets.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6 - Early Prophets from Israel (Hosea, Amos, Jonah)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6",
+                "paragraphs": [
+                  "Read chapter 6 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Hosea",
+              "body": {
+                "kind": "video",
+                "youtube": "kE6SZ1ogOVU",
+                "videoTitle": "Hosea"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Hosea",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Hosea",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Hosea."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Amos",
+              "body": {
+                "kind": "video",
+                "youtube": "mGgWaPGpGz4",
+                "videoTitle": "Amos"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Minor Prophets: Amos",
+              "body": {
+                "kind": "article",
+                "title": "Minor Prophets: Amos",
+                "paragraphs": [
+                  "Read the article named for this chapter: Minor Prophets: Amos (John Ahn)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jonah",
+              "body": {
+                "kind": "video",
+                "youtube": "dLIabZc0O4c",
+                "videoTitle": "Jonah"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Was Jonah Truly Swallowed by a Whale?",
+              "body": {
+                "kind": "article",
+                "title": "Was Jonah Truly Swallowed by a Whale?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Was Jonah Truly Swallowed by a Whale?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 - Early Prophets from Israel (Hosea, Amos, Jonah) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the chapter questions on pages 55, 58, and 61.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 6 - Early Prophets from Israel (Hosea, Amos, Jonah) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The three charges",
+                    "choices": [
+                      "no knowledge of the Lord, no covenant love, and no truth"
+                    ],
+                    "answer": 0,
+                    "explain": "no knowledge of the Lord, no covenant love, and no truth"
+                  },
+                  {
+                    "text": "Hosea's wife",
+                    "choices": [
+                      "Gomer"
+                    ],
+                    "answer": 0,
+                    "explain": "Gomer"
+                  },
+                  {
+                    "text": "Amos was formally trained.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The city in Jonah",
+                    "choices": [
+                      "Nineveh"
+                    ],
+                    "answer": 0,
+                    "explain": "Nineveh"
+                  },
+                  {
+                    "text": "The conqueror in 722 BC",
+                    "choices": [
+                      "Assyria"
+                    ],
+                    "answer": 0,
+                    "explain": "Assyria"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7 - Early Prophets from Judah (Isaiah, Micah)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 7",
+                "paragraphs": [
+                  "Read chapter 7 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Isaiah 1-39",
+              "body": {
+                "kind": "video",
+                "youtube": "d0A6Uchb1F8",
+                "videoTitle": "Isaiah 1-39"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Isaiah 40-66",
+              "body": {
+                "kind": "video",
+                "youtube": "_TzdEPuqgQg",
+                "videoTitle": "Isaiah 40-66"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Isaiah",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Isaiah",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Isaiah."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Micah",
+              "body": {
+                "kind": "video",
+                "youtube": "MFEUEcylwLc",
+                "videoTitle": "Micah"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Micah",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Micah",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Micah."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 7 - Early Prophets from Judah (Isaiah, Micah) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the chapter questions on pages 66 and 72.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 7 - Early Prophets from Judah (Isaiah, Micah) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c7",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The key term",
+                    "choices": [
+                      "Servant"
+                    ],
+                    "answer": 0,
+                    "explain": "Servant"
+                  },
+                  {
+                    "text": "Isaiah 1-6",
+                    "choices": [
+                      "Isaiah 1-6",
+                      "Isaiah 7-12",
+                      "Isaiah 13-27",
+                      "Isaiah 28-39",
+                      "Isaiah 40-48",
+                      "Isaiah 49-55",
+                      "Isaiah 56-66"
+                    ],
+                    "answer": 0,
+                    "explain": "Isaiah 1-6"
+                  },
+                  {
+                    "text": "Isaiah 7-12",
+                    "choices": [
+                      "Isaiah 1-6",
+                      "Isaiah 7-12",
+                      "Isaiah 13-27",
+                      "Isaiah 28-39",
+                      "Isaiah 40-48",
+                      "Isaiah 49-55",
+                      "Isaiah 56-66"
+                    ],
+                    "answer": 1,
+                    "explain": "Isaiah 7-12"
+                  },
+                  {
+                    "text": "Isaiah 13-27",
+                    "choices": [
+                      "Isaiah 1-6",
+                      "Isaiah 7-12",
+                      "Isaiah 13-27",
+                      "Isaiah 28-39",
+                      "Isaiah 40-48",
+                      "Isaiah 49-55",
+                      "Isaiah 56-66"
+                    ],
+                    "answer": 2,
+                    "explain": "Isaiah 13-27"
+                  },
+                  {
+                    "text": "Isaiah 28-39",
+                    "choices": [
+                      "Isaiah 1-6",
+                      "Isaiah 7-12",
+                      "Isaiah 13-27",
+                      "Isaiah 28-39",
+                      "Isaiah 40-48",
+                      "Isaiah 49-55",
+                      "Isaiah 56-66"
+                    ],
+                    "answer": 3,
+                    "explain": "Isaiah 28-39"
+                  },
+                  {
+                    "text": "Isaiah 40-48",
+                    "choices": [
+                      "Isaiah 1-6",
+                      "Isaiah 7-12",
+                      "Isaiah 13-27",
+                      "Isaiah 28-39",
+                      "Isaiah 40-48",
+                      "Isaiah 49-55",
+                      "Isaiah 56-66"
+                    ],
+                    "answer": 4,
+                    "explain": "Isaiah 40-48"
+                  },
+                  {
+                    "text": "Isaiah 49-55",
+                    "choices": [
+                      "Isaiah 1-6",
+                      "Isaiah 7-12",
+                      "Isaiah 13-27",
+                      "Isaiah 28-39",
+                      "Isaiah 40-48",
+                      "Isaiah 49-55",
+                      "Isaiah 56-66"
+                    ],
+                    "answer": 5,
+                    "explain": "Isaiah 49-55"
+                  },
+                  {
+                    "text": "Isaiah 56-66",
+                    "choices": [
+                      "Isaiah 1-6",
+                      "Isaiah 7-12",
+                      "Isaiah 13-27",
+                      "Isaiah 28-39",
+                      "Isaiah 40-48",
+                      "Isaiah 49-55",
+                      "Isaiah 56-66"
+                    ],
+                    "answer": 6,
+                    "explain": "Isaiah 56-66"
+                  },
+                  {
+                    "text": "The son of Hezekiah",
+                    "choices": [
+                      "Manasseh"
+                    ],
+                    "answer": 0,
+                    "explain": "Manasseh"
+                  },
+                  {
+                    "text": "Order Micah's message",
+                    "choices": [
+                      "power → new leadership → people must come to God",
+                      "people must come to God → new leadership → power",
+                      "new leadership → people must come to God → power"
+                    ],
+                    "answer": 0,
+                    "explain": "power → new leadership → people must come to God"
+                  },
+                  {
+                    "text": "Micah",
+                    "choices": [
+                      "750-700 BC",
+                      "740-680 BC"
+                    ],
+                    "answer": 0,
+                    "explain": "750-700 BC"
+                  },
+                  {
+                    "text": "Isaiah",
+                    "choices": [
+                      "750-700 BC",
+                      "740-680 BC"
+                    ],
+                    "answer": 1,
+                    "explain": "740-680 BC"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8 - Late Pre-Exilic Prophets (Joel, Nahum, Habakkuk, Zephaniah)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 8",
+                "paragraphs": [
+                  "Read chapter 8 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Joel",
+              "body": {
+                "kind": "video",
+                "youtube": "zQLazbgz90c",
+                "videoTitle": "Joel"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "This is That Spoken by the Prophet Joel",
+              "body": {
+                "kind": "article",
+                "title": "This is That Spoken by the Prophet Joel",
+                "paragraphs": [
+                  "Read the article named for this chapter: This is That Spoken by the Prophet Joel."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Nahum",
+              "body": {
+                "kind": "video",
+                "youtube": "Y30DanA5EhU",
+                "videoTitle": "Nahum"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Nahum Overview",
+              "body": {
+                "kind": "article",
+                "title": "Nahum Overview",
+                "paragraphs": [
+                  "Read the article named for this chapter: Nahum Overview (Insight for Living)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Habakkuk",
+              "body": {
+                "kind": "video",
+                "youtube": "OPMaRqGJPUU",
+                "videoTitle": "Habakkuk"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Habakkuk",
+              "body": {
+                "kind": "article",
+                "title": "Habakkuk",
+                "paragraphs": [
+                  "Read the article named for this chapter: Habakkuk (Insight for Living)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Zephaniah",
+              "body": {
+                "kind": "video",
+                "youtube": "oFZknKPNvz8",
+                "videoTitle": "Zephaniah"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Zephaniah",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Zephaniah",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Zephaniah."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 8 - Late Pre-Exilic Prophets (Joel, Nahum, Habakkuk, Zephaniah) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "On pages 78, 80, 82, and 84, write 100-150 words for each book.",
+                "minChars": 2000
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 8 - Late Pre-Exilic Prophets (Joel, Nahum, Habakkuk, Zephaniah) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c8",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Joel does not balance judgment with hope.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Joel 1:1-2:17",
+                    "choices": [
+                      "Joel 1:1-2:17",
+                      "Joel 2:18-32",
+                      "Joel 3:1-17",
+                      "Joel 3:18-21"
+                    ],
+                    "answer": 0,
+                    "explain": "Joel 1:1-2:17"
+                  },
+                  {
+                    "text": "Joel 2:18-32",
+                    "choices": [
+                      "Joel 1:1-2:17",
+                      "Joel 2:18-32",
+                      "Joel 3:1-17",
+                      "Joel 3:18-21"
+                    ],
+                    "answer": 1,
+                    "explain": "Joel 2:18-32"
+                  },
+                  {
+                    "text": "Joel 3:1-17",
+                    "choices": [
+                      "Joel 1:1-2:17",
+                      "Joel 2:18-32",
+                      "Joel 3:1-17",
+                      "Joel 3:18-21"
+                    ],
+                    "answer": 2,
+                    "explain": "Joel 3:1-17"
+                  },
+                  {
+                    "text": "Joel 3:18-21",
+                    "choices": [
+                      "Joel 1:1-2:17",
+                      "Joel 2:18-32",
+                      "Joel 3:1-17",
+                      "Joel 3:18-21"
+                    ],
+                    "answer": 3,
+                    "explain": "Joel 3:18-21"
+                  },
+                  {
+                    "text": "Habakkuk is a prophetic Job.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Zephaniah's theme",
+                    "choices": [
+                      "Day of the Lord"
+                    ],
+                    "answer": 0,
+                    "explain": "Day of the Lord"
+                  },
+                  {
+                    "text": "Nahum's name means",
+                    "choices": [
+                      "Comfort"
+                    ],
+                    "answer": 0,
+                    "explain": "Comfort"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9 - Late Pre-Exilic Prophets (Jeremiah, Lamentations, Obadiah)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 9",
+                "paragraphs": [
+                  "Read chapter 9 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jeremiah",
+              "body": {
+                "kind": "video",
+                "youtube": "RSK36cHbrk0",
+                "videoTitle": "Jeremiah"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Bible Explained: Jeremiah",
+              "body": {
+                "kind": "video",
+                "youtube": "TVdLahnSY3o",
+                "videoTitle": "The Bible Explained: Jeremiah"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Lamentations",
+              "body": {
+                "kind": "video",
+                "youtube": "p8GDFPdaQZQ",
+                "videoTitle": "Lamentations"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Lamentations",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Lamentations",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Lamentations."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Obadiah",
+              "body": {
+                "kind": "video",
+                "youtube": "i4ogCrEoG5s",
+                "videoTitle": "Obadiah"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Obadiah Overview",
+              "body": {
+                "kind": "article",
+                "title": "Obadiah Overview",
+                "paragraphs": [
+                  "Read the article named for this chapter: Obadiah Overview (Insight for Living)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 - Late Pre-Exilic Prophets (Jeremiah, Lamentations, Obadiah) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the chapter questions on pages 90-94.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 9 - Late Pre-Exilic Prophets (Jeremiah, Lamentations, Obadiah) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c9",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The nation in Obadiah",
+                    "choices": [
+                      "Edom"
+                    ],
+                    "answer": 0,
+                    "explain": "Edom"
+                  },
+                  {
+                    "text": "Order Lamentations",
+                    "choices": [
+                      "grief → day of anger → prayer → siege → plea for restoration",
+                      "plea for restoration → siege → prayer → day of anger → grief",
+                      "day of anger → prayer → siege → plea for restoration → grief"
+                    ],
+                    "answer": 0,
+                    "explain": "grief → day of anger → prayer → siege → plea for restoration"
+                  },
+                  {
+                    "text": "The power behind Judah's fall",
+                    "choices": [
+                      "God's"
+                    ],
+                    "answer": 0,
+                    "explain": "God's"
+                  },
+                  {
+                    "text": "Jeremiah 30-33 is called",
+                    "choices": [
+                      "the book of comfort"
+                    ],
+                    "answer": 0,
+                    "explain": "the book of comfort"
+                  },
+                  {
+                    "text": "Jeremiah 1-20",
+                    "choices": [
+                      "Jeremiah 1-20",
+                      "Jeremiah 21-29",
+                      "Jeremiah 30-33",
+                      "Jeremiah 34-45",
+                      "Jeremiah 40-45",
+                      "Jeremiah 46-51",
+                      "Jeremiah 52"
+                    ],
+                    "answer": 0,
+                    "explain": "Jeremiah 1-20"
+                  },
+                  {
+                    "text": "Jeremiah 21-29",
+                    "choices": [
+                      "Jeremiah 1-20",
+                      "Jeremiah 21-29",
+                      "Jeremiah 30-33",
+                      "Jeremiah 34-45",
+                      "Jeremiah 40-45",
+                      "Jeremiah 46-51",
+                      "Jeremiah 52"
+                    ],
+                    "answer": 1,
+                    "explain": "Jeremiah 21-29"
+                  },
+                  {
+                    "text": "Jeremiah 30-33",
+                    "choices": [
+                      "Jeremiah 1-20",
+                      "Jeremiah 21-29",
+                      "Jeremiah 30-33",
+                      "Jeremiah 34-45",
+                      "Jeremiah 40-45",
+                      "Jeremiah 46-51",
+                      "Jeremiah 52"
+                    ],
+                    "answer": 2,
+                    "explain": "Jeremiah 30-33"
+                  },
+                  {
+                    "text": "Jeremiah 34-45",
+                    "choices": [
+                      "Jeremiah 1-20",
+                      "Jeremiah 21-29",
+                      "Jeremiah 30-33",
+                      "Jeremiah 34-45",
+                      "Jeremiah 40-45",
+                      "Jeremiah 46-51",
+                      "Jeremiah 52"
+                    ],
+                    "answer": 3,
+                    "explain": "Jeremiah 34-45"
+                  },
+                  {
+                    "text": "Jeremiah 40-45",
+                    "choices": [
+                      "Jeremiah 1-20",
+                      "Jeremiah 21-29",
+                      "Jeremiah 30-33",
+                      "Jeremiah 34-45",
+                      "Jeremiah 40-45",
+                      "Jeremiah 46-51",
+                      "Jeremiah 52"
+                    ],
+                    "answer": 4,
+                    "explain": "Jeremiah 40-45"
+                  },
+                  {
+                    "text": "Jeremiah 46-51",
+                    "choices": [
+                      "Jeremiah 1-20",
+                      "Jeremiah 21-29",
+                      "Jeremiah 30-33",
+                      "Jeremiah 34-45",
+                      "Jeremiah 40-45",
+                      "Jeremiah 46-51",
+                      "Jeremiah 52"
+                    ],
+                    "answer": 5,
+                    "explain": "Jeremiah 46-51"
+                  },
+                  {
+                    "text": "Jeremiah 52",
+                    "choices": [
+                      "Jeremiah 1-20",
+                      "Jeremiah 21-29",
+                      "Jeremiah 30-33",
+                      "Jeremiah 34-45",
+                      "Jeremiah 40-45",
+                      "Jeremiah 46-51",
+                      "Jeremiah 52"
+                    ],
+                    "answer": 6,
+                    "explain": "Jeremiah 52"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 10 - Exilic Prophet (Ezekiel)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 10",
+                "paragraphs": [
+                  "Read chapter 10 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ezekiel 1-33",
+              "body": {
+                "kind": "video",
+                "youtube": "R-CIPu1nko8",
+                "videoTitle": "Ezekiel 1-33"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ezekiel 34-48",
+              "body": {
+                "kind": "video",
+                "youtube": "SDeCWW_Bnyw",
+                "videoTitle": "Ezekiel 34-48"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Bible Explained: Ezekiel",
+              "body": {
+                "kind": "video",
+                "youtube": "EfIJsnuzHCk",
+                "videoTitle": "The Bible Explained: Ezekiel"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Why Study Ezekiel?",
+              "body": {
+                "kind": "article",
+                "title": "Why Study Ezekiel?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Why Study Ezekiel? (Lawrence)."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Ezekiel",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Ezekiel",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Ezekiel."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 10 - Exilic Prophet (Ezekiel) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words on page 101.",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 11 - Exilic Prophet (Daniel)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 11",
+                "paragraphs": [
+                  "Read chapter 11 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Daniel",
+              "body": {
+                "kind": "video",
+                "youtube": "9cSC9uobtPM",
+                "videoTitle": "Daniel"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Bible Explained: Daniel",
+              "body": {
+                "kind": "video",
+                "youtube": "xtrK2GnZyVg",
+                "videoTitle": "The Bible Explained: Daniel"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Daniel in the Critics' Den",
+              "body": {
+                "kind": "article",
+                "title": "Daniel in the Critics' Den",
+                "paragraphs": [
+                  "Read the article named for this chapter: Daniel in the Critics' Den."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Daniel Overview",
+              "body": {
+                "kind": "article",
+                "title": "Daniel Overview",
+                "paragraphs": [
+                  "Read the article named for this chapter: Daniel Overview (Insight for Living)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 11 - Exilic Prophet (Daniel) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 250-300 words on page 108.",
+                "minChars": 1250
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 11 - Exilic Prophet (Daniel) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c11",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Order Daniel",
+                    "choices": [
+                      "wisdom in Babylon → kingdoms destroyed → furnace → rules over kings → Babylon ends → lions",
+                      "lions → Babylon ends → rules over kings → furnace → kingdoms destroyed → wisdom in Babylon",
+                      "kingdoms destroyed → furnace → rules over kings → Babylon ends → lions → wisdom in Babylon"
+                    ],
+                    "answer": 0,
+                    "explain": "wisdom in Babylon → kingdoms destroyed → furnace → rules over kings → Babylon ends → lions"
+                  },
+                  {
+                    "text": "The languages of Daniel",
+                    "choices": [
+                      "Hebrew and Aramaic"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrew and Aramaic"
+                  },
+                  {
+                    "text": "New Testament writers were unfamiliar with Ezekiel.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Ezekiel 1-3",
+                    "choices": [
+                      "Ezekiel 1-3",
+                      "Ezekiel 4-24",
+                      "Ezekiel 25-32",
+                      "Ezekiel 33-48"
+                    ],
+                    "answer": 0,
+                    "explain": "Ezekiel 1-3"
+                  },
+                  {
+                    "text": "Ezekiel 4-24",
+                    "choices": [
+                      "Ezekiel 1-3",
+                      "Ezekiel 4-24",
+                      "Ezekiel 25-32",
+                      "Ezekiel 33-48"
+                    ],
+                    "answer": 1,
+                    "explain": "Ezekiel 4-24"
+                  },
+                  {
+                    "text": "Ezekiel 25-32",
+                    "choices": [
+                      "Ezekiel 1-3",
+                      "Ezekiel 4-24",
+                      "Ezekiel 25-32",
+                      "Ezekiel 33-48"
+                    ],
+                    "answer": 2,
+                    "explain": "Ezekiel 25-32"
+                  },
+                  {
+                    "text": "Ezekiel 33-48",
+                    "choices": [
+                      "Ezekiel 1-3",
+                      "Ezekiel 4-24",
+                      "Ezekiel 25-32",
+                      "Ezekiel 33-48"
+                    ],
+                    "answer": 3,
+                    "explain": "Ezekiel 33-48"
+                  },
+                  {
+                    "text": "How many years into the exile",
+                    "choices": [
+                      "5"
+                    ],
+                    "answer": 0,
+                    "explain": "5"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 12 - Post-Exilic Prophets (Haggai, Zechariah, Malachi)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 12",
+                "paragraphs": [
+                  "Read chapter 12 of Old Testament Survey: Part 2 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Destruction and Reconstruction of the Temple",
+              "body": {
+                "kind": "article",
+                "title": "Destruction and Reconstruction of the Temple",
+                "paragraphs": [
+                  "Read the article named for this chapter: Destruction and Reconstruction of the Temple (Eskenazi)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Haggai",
+              "body": {
+                "kind": "video",
+                "youtube": "juPvv_xcX-U",
+                "videoTitle": "Haggai"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Haggai",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Haggai",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Haggai."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Zechariah",
+              "body": {
+                "kind": "video",
+                "youtube": "_106IfO6Kc0",
+                "videoTitle": "Zechariah"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Zechariah Overview",
+              "body": {
+                "kind": "article",
+                "title": "Zechariah Overview",
+                "paragraphs": [
+                  "Read the article named for this chapter: Zechariah Overview (Insight for Living)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Malachi",
+              "body": {
+                "kind": "video",
+                "youtube": "HPGShWZ4Jvk",
+                "videoTitle": "Malachi"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Summary of Malachi",
+              "body": {
+                "kind": "article",
+                "title": "Summary of Malachi",
+                "paragraphs": [
+                  "Read the article named for this chapter: Summary of Malachi."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Post-Exilic Prophets",
+              "body": {
+                "kind": "article",
+                "title": "Post-Exilic Prophets",
+                "paragraphs": [
+                  "Read the article named for this chapter: Post-Exilic Prophets: Unfolding of Biblical Eschatology."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 12 - Post-Exilic Prophets (Haggai, Zechariah, Malachi) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-c12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the chapter questions on pages 111-117. This chapter has no quiz.",
+                "minChars": 40
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Final Project",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-2-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 350-500 word essay on new learnings, a moment that stood out, your favorite section, and how you will apply it.",
+                "minChars": 1750
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

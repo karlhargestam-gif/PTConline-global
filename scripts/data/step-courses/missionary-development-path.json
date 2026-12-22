@@ -1,0 +1,3350 @@
+{
+  "id": "missionary-development-path",
+  "code": "MDP101",
+  "title": "Missionary Development Path",
+  "level": "World Missions",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "",
+  "units": [
+    {
+      "title": "Missionary Development Path",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Missionary Development Path",
+              "body": {
+                "kind": "article",
+                "title": "Missionary Development Path",
+                "paragraphs": [
+                  "This course introduces missionary life. Principal topics include cultural assimilation and missionary spiritual formation, departure, cultural adjustment, and ministry among the people you serve. Field appointments and the relationship to district and national missionary boards are addressed. Vaccination, travel guidelines, and a background check are required. Coursework is followed by a required 7 to 10 day on-site missions field experience. Enrollment requires an interview and approval by Global Missions."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 1 - Shaping a Heart of Missions",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week One Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week One Overview",
+                "paragraphs": [
+                  "Week one is orientation and an introduction to missions. The welcome letter is not on this page. Ryan Warren is the course advisor."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Lesson One: Orientation and Introduction to Missions, part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "hf6ihVyd-6s",
+                "videoTitle": "Lesson One: Orientation and Introduction to Missions, part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Director Virgil Kincaid: The Changing Scene and the Heart of God",
+              "body": {
+                "kind": "video",
+                "youtube": "jT_q9-el6uk",
+                "videoTitle": "Director Virgil Kincaid: The Changing Scene and the Heart of God"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "The heart of God",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w1-heart-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In your own words, what is the heart of God?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Lesson Two: Introduction to Missions, part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "hOKtHYL4khM",
+                "videoTitle": "Lesson Two: Introduction to Missions, part 2"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Matthew 28:1-20",
+              "body": {
+                "kind": "article",
+                "title": "Matthew 28:1-20",
+                "paragraphs": [
+                  "Read Matthew 28:1-20 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 1 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 1 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Alain Tanoh, Ivory Coast",
+              "body": {
+                "kind": "video",
+                "youtube": "Fnv6TDIFH4s",
+                "videoTitle": "Missionary Insight: Alain Tanoh, Ivory Coast"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Unceasing Prayer",
+              "body": {
+                "kind": "video",
+                "youtube": "YMS5QNI4ABU",
+                "videoTitle": "Unceasing Prayer"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "I Want a Rock Right Now",
+              "body": {
+                "kind": "video",
+                "youtube": "8gYVJwrfl3U",
+                "videoTitle": "I Want a Rock Right Now"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Rick Warren on Missions",
+              "body": {
+                "kind": "article",
+                "title": "Rick Warren on Missions",
+                "paragraphs": [
+                  "Read the Barna conversation with Rick Warren on missions. The article is on the linked page."
+                ],
+                "source": "https://www.barna.com/research/cpw-warren/"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Book of Jonah",
+              "body": {
+                "kind": "video",
+                "youtube": "dLIabZc0O4c",
+                "videoTitle": "The Book of Jonah"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "For the Sake of the Call - Steven Curtis Chapman",
+              "body": {
+                "kind": "audio",
+                "title": "For the Sake of the Call - Steven Curtis Chapman",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 2 - Biblical Fundraising",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Two Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Two Overview",
+                "paragraphs": [
+                  "Week two is biblical fundraising."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Spirituality of Fundraising and Biblical Methods, part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "qyx5V0X5ndY",
+                "videoTitle": "The Spirituality of Fundraising and Biblical Methods, part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Director Virgil Kincaid: Engaging Culture and the Heart of the Mission",
+              "body": {
+                "kind": "video",
+                "youtube": "NSK90H8snM0",
+                "videoTitle": "Director Virgil Kincaid: Engaging Culture and the Heart of the Mission"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "The heart of the Mission",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w2-mission-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In your own words, what is the heart of the Mission?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Approaches to Fundraising and Responses to Donors, part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "HcbGQY0qmOc",
+                "videoTitle": "Approaches to Fundraising and Responses to Donors, part 2"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Action Steps for Fundraising",
+              "body": {
+                "kind": "article",
+                "title": "Action Steps for Fundraising",
+                "paragraphs": [
+                  "A plan makes the difference in raising support. Consider these questions. Have you budgeted for this trip yet? How much do you need to raise? What church do you currently attend? Do you have a good relationship with members of this congregation and with the pastor? What can you start doing now? What is the goal at the end of every week or month? When are you looking to start?"
+                ]
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "2 Corinthians 8 and 9",
+              "body": {
+                "kind": "article",
+                "title": "2 Corinthians 8 and 9",
+                "paragraphs": [
+                  "Read 2 Corinthians 8 and 9 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 2 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 2 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Stewardship and Fundraising, session 1",
+              "body": {
+                "kind": "video",
+                "youtube": "gAmK4d7s0bs",
+                "videoTitle": "Stewardship and Fundraising, session 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Stewardship and Fundraising, session 2",
+              "body": {
+                "kind": "video",
+                "youtube": "4gbYFLL5BRg",
+                "videoTitle": "Stewardship and Fundraising, session 2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Stewardship and Fundraising, session 3",
+              "body": {
+                "kind": "video",
+                "youtube": "uM1RD-9XNm8",
+                "videoTitle": "Stewardship and Fundraising, session 3"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missional Formation: Radical Minimum Standard",
+              "body": {
+                "kind": "video",
+                "youtube": "F0ScXH319co",
+                "videoTitle": "Missional Formation: Radical Minimum Standard"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Missional Formation guide",
+              "body": {
+                "kind": "article",
+                "title": "Missional Formation guide",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Follow You - Leeland and Brandon Heath",
+              "body": {
+                "kind": "audio",
+                "title": "Follow You - Leeland and Brandon Heath",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 3 - Method of Biblical Fundraising",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Three Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Three Overview",
+                "paragraphs": [
+                  "Week three continues the method of biblical fundraising."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Director Virgil Kincaid: The Great Commission",
+              "body": {
+                "kind": "video",
+                "youtube": "TSg2UCr-gaM",
+                "videoTitle": "Director Virgil Kincaid: The Great Commission"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "ME 1, ME 2, and ME 3",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w3-me-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Describe the evangelism terms ME 1, ME 2, and ME 3.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Presentations on Missions",
+              "body": {
+                "kind": "video",
+                "youtube": "EUQif48etjs",
+                "videoTitle": "Assignment Guide: Presentations on Missions"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Devotional One",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w3-dev-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a devotional with these parts: Title, Verse, Theme, Outline, The Desired Effect, and Prayer Points.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Kent and Jody Brown: Evangelism, part 1",
+              "body": {
+                "kind": "article",
+                "title": "Kent and Jody Brown: Evangelism, part 1",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Les Melton, Guatemala",
+              "body": {
+                "kind": "video",
+                "youtube": "Kqf_cUaTSBM",
+                "videoTitle": "Missionary Insight: Les Melton, Guatemala"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Missions Presentation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w3-talk-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Post your presentation on an accessible platform and share the link here, or describe the file you would submit for review.",
+                "minChars": 80
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Matthew 7:21-27",
+              "body": {
+                "kind": "article",
+                "title": "Matthew 7:21-27",
+                "paragraphs": [
+                  "Read Matthew 7:21-27 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 3 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 3 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "God Is the Change Agent",
+              "body": {
+                "kind": "video",
+                "youtube": "G6dj7YleD50",
+                "videoTitle": "God Is the Change Agent"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 4 - Through Spiritual Disciplines",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Four Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Four Overview",
+                "paragraphs": [
+                  "Week four is spiritual disciplines for missions."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Utilizing Spiritual Disciplines for the Benefit of Missions",
+              "body": {
+                "kind": "video",
+                "youtube": "c7BWTQInkVo",
+                "videoTitle": "Utilizing Spiritual Disciplines for the Benefit of Missions"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Spiritual Health Reflection",
+              "body": {
+                "kind": "article",
+                "title": "Spiritual Health Reflection",
+                "paragraphs": [
+                  "Take the spiritual health reflection on the linked page."
+                ],
+                "source": "https://www.practicingtheway.org/reflection"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Disciplines Response",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w4-disc-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Share what you discovered. Name three areas you currently do well, and three areas you need to work on.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Beautiful Are the Feet of Those Who Bring Good News",
+              "body": {
+                "kind": "video",
+                "youtube": "TUJyp5tiTFs",
+                "videoTitle": "How Beautiful Are the Feet of Those Who Bring Good News"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Lynnea Martines",
+              "body": {
+                "kind": "video",
+                "youtube": "uFRIIA9oAHA",
+                "videoTitle": "Missionary Insight: Lynnea Martines"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Psalm 19 and Psalm 91",
+              "body": {
+                "kind": "article",
+                "title": "Psalm 19 and Psalm 91",
+                "paragraphs": [
+                  "Read Psalm 19 and Psalm 91 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 4 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 4 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Dying to Self",
+              "body": {
+                "kind": "video",
+                "youtube": "l-jpc1pU-_w",
+                "videoTitle": "Dying to Self"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Spiritual Transformation Resources",
+              "body": {
+                "kind": "article",
+                "title": "Spiritual Transformation Resources",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "The Change - Steven Curtis Chapman",
+              "body": {
+                "kind": "audio",
+                "title": "The Change - Steven Curtis Chapman",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 5 - The Global Church",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Five Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Five Overview",
+                "paragraphs": [
+                  "Week five is the global church."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Influence and the Global Mindset",
+              "body": {
+                "kind": "video",
+                "youtube": "zy84Y3tvpns",
+                "videoTitle": "Influence and the Global Mindset"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Pop Quiz 1",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When does eternal life begin, according to the lecture?",
+                    "choices": [
+                      "After we die",
+                      "When we are born",
+                      "It already has",
+                      "When we are born again"
+                    ],
+                    "answer": 2,
+                    "explain": "It already has"
+                  },
+                  {
+                    "text": "Where is the Great Commission found in the Bible?",
+                    "choices": [
+                      "Matthew 28:18-20"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:18-20"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Responding to support",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq1-pledges-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "How should you respond to pledges, donations, offerings, gifts, sponsorship, and support?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the three fundraising questions in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "What do I have?",
+                  "What can I give?",
+                  "Who do I know?"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Finish the sentence from Nouwen. Fundraising offers other people an ___ to participate in our ___ and ___.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "opportunity",
+                  "vision",
+                  "mission"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Pop Quiz 1 (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq1-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which verse teaches that feet can be beautiful?",
+                    "choices": [
+                      "Ephesians 1:22",
+                      "Psalm 18:33",
+                      "Ezekiel 1:7",
+                      "Isaiah 52:7",
+                      "John 13:14"
+                    ],
+                    "answer": 3,
+                    "explain": "Isaiah 52:7"
+                  },
+                  {
+                    "text": "Where does missions start?",
+                    "choices": [
+                      "Here",
+                      "There",
+                      "Everywhere",
+                      "Across the street",
+                      "Around the world"
+                    ],
+                    "answer": 0,
+                    "explain": "Here"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "The Mission and missions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq1-diff-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What is the difference between \"The Mission\" and missions?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Acts 1:8 names the places of witness. Put them in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Jerusalem",
+                  "Judea",
+                  "Samaria",
+                  "the ends of the earth"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "God sends three. Put them in the order of the sentence: Missions is the dynamic relationship between God and the world.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Himself",
+                  "his Son",
+                  "his church"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Devotional Two",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w5-dev-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a devotional with these parts: Title, Verse, Theme, Outline, The Desired Effect, and Prayer Points.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Looking at the Global Church",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w5-church-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Name the continent, the country, and the church or organization. Why this country or area? Explain what they are doing.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Missionary Insight: Ryan Warren on Expectations",
+              "body": {
+                "kind": "article",
+                "title": "Missionary Insight: Ryan Warren on Expectations",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Revelation 7:9-10 and 1 Corinthians 12",
+              "body": {
+                "kind": "article",
+                "title": "Revelation 7:9-10 and 1 Corinthians 12",
+                "paragraphs": [
+                  "Read Revelation 7:9-10 and 1 Corinthians 12 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 5 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 5 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Missions in Review",
+              "body": {
+                "kind": "article",
+                "title": "Missions in Review",
+                "paragraphs": [
+                  "Read the Barna review of missions. The article is on the linked page."
+                ],
+                "source": "https://www.barna.com/research/missions-evangelism/"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Evangelism and Missions",
+              "body": {
+                "kind": "video",
+                "youtube": "tdqz2DCkisQ",
+                "videoTitle": "Evangelism and Missions"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "World Needs Jesus - River Valley Worship",
+              "body": {
+                "kind": "audio",
+                "title": "World Needs Jesus - River Valley Worship",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 6 - Jesus and Culture",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Six Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Six Overview",
+                "paragraphs": [
+                  "Week six is Jesus and culture."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Reading Scripture through Eastern Eyes",
+              "body": {
+                "kind": "video",
+                "youtube": "qwFZGk6PD0g",
+                "videoTitle": "Reading Scripture through Eastern Eyes"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Experiencing Culture through the Word",
+              "body": {
+                "kind": "video",
+                "youtube": "7bGSOOfzktM",
+                "videoTitle": "Assignment Guide: Experiencing Culture through the Word"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Understanding the Culture through Scripture",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w6-culture-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "For a first, second, and third verse, write the verse and the cultural insights you see.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Preliminary Sermon Thoughts",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w6-sermon-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Have you ever had the opportunity to speak, teach, or preach? If so, share about that experience. What was the sermon you attended this week about? Share about a sermon that affected you most. How have these lessons shown up in your life? What do you want to share if you are given the opportunity?",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Walter Nutt, Bolivia",
+              "body": {
+                "kind": "video",
+                "youtube": "YW0H2fm8AqY",
+                "videoTitle": "Missionary Insight: Walter Nutt, Bolivia"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "John 15 and 1 Corinthians 9",
+              "body": {
+                "kind": "article",
+                "title": "John 15 and 1 Corinthians 9",
+                "paragraphs": [
+                  "Read John 15 and 1 Corinthians 9 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 6 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 6 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Jesus Stuff: Secret Place",
+              "body": {
+                "kind": "video",
+                "youtube": "4PzNBwD4Eec",
+                "videoTitle": "The Jesus Stuff: Secret Place"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Jesus Stuff guide",
+              "body": {
+                "kind": "article",
+                "title": "The Jesus Stuff guide",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Scripture as a Cross-Cultural Experience",
+              "body": {
+                "kind": "video",
+                "youtube": "zt9v_ontY2U",
+                "videoTitle": "Scripture as a Cross-Cultural Experience"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Hosanna - Live from the Temple Mount",
+              "body": {
+                "kind": "audio",
+                "title": "Hosanna - Live from the Temple Mount",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 7 - Gospel Perspectives",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Seven Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Seven Overview",
+                "paragraphs": [
+                  "Week seven is gospel perspectives."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The 3D Gospel",
+              "body": {
+                "kind": "video",
+                "youtube": "JoIhtgdB7KU",
+                "videoTitle": "The 3D Gospel"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Devotional Three",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w7-dev-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a devotional with these parts: Title, Verse, Theme, Outline, The Desired Effect, and Prayer Points.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Sermon Topic",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w7-topic-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What would you like to speak about? How would this be personally applied? What made you choose this topic?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Beginning the Sermon Outline",
+              "body": {
+                "kind": "video",
+                "youtube": "R5F6udgO8Lk",
+                "videoTitle": "Assignment Guide: Beginning the Sermon Outline"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Acts 16",
+              "body": {
+                "kind": "article",
+                "title": "Acts 16",
+                "paragraphs": [
+                  "Read Acts 16 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 7 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 7 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Rethinking Our Relationship with the Bible",
+              "body": {
+                "kind": "video",
+                "youtube": "wK0WGniMPCU",
+                "videoTitle": "Rethinking Our Relationship with the Bible"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Pastors See Missions as a Mandate",
+              "body": {
+                "kind": "article",
+                "title": "Pastors See Missions as a Mandate",
+                "paragraphs": [
+                  "Read the Barna article. It is on the linked page."
+                ],
+                "source": "https://www.barna.com/research/missions-mandate/"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Driven by Love - The Circuit Riders",
+              "body": {
+                "kind": "article",
+                "title": "Driven by Love - The Circuit Riders",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 8 - Hot and Cold Cultures, Part 1",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Eight Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Eight Overview",
+                "paragraphs": [
+                  "Week eight is hot and cold cultures, part 1."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Timing, Planning, and Flexibility, part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "rfPIcVoA2AI",
+                "videoTitle": "Timing, Planning, and Flexibility, part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Timing, Planning, and Flexibility, part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "qofmPJTJrYI",
+                "videoTitle": "Timing, Planning, and Flexibility, part 2"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week One",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week One?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week Two",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week Two?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week Three",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week Three?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week Four",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week Four?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week Five",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week Five?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week Six",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week Six?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week Seven",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week Seven?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week Eight",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-mid-8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What did we discuss in week Eight?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Documentary Analysis",
+              "body": {
+                "kind": "video",
+                "youtube": "mMTQbAHgJTc",
+                "videoTitle": "Assignment Guide: Documentary Analysis"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Charlene Melton, Guatemala",
+              "body": {
+                "kind": "video",
+                "youtube": "mMYWnOYmBf0",
+                "videoTitle": "Missionary Insight: Charlene Melton, Guatemala"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Cultural Assimilation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w8-assim-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "How would you define cultural assimilation in your own words?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Luke 14:25-35",
+              "body": {
+                "kind": "article",
+                "title": "Luke 14:25-35",
+                "paragraphs": [
+                  "Read Luke 14:25-35 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 8 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 8 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Foreign to Familiar",
+              "body": {
+                "kind": "article",
+                "title": "Foreign to Familiar",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Mismo Dios (Same God) - Elevation Worship",
+              "body": {
+                "kind": "audio",
+                "title": "Mismo Dios (Same God) - Elevation Worship",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 9 - Hot and Cold Cultures, Part 2",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Nine Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Nine Overview",
+                "paragraphs": [
+                  "Week nine is hot-climate and cold-climate cultures."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Hot-Climate and Cold-Climate Cultures",
+              "body": {
+                "kind": "video",
+                "youtube": "ZH6xPVNgQoE",
+                "videoTitle": "Hot-Climate and Cold-Climate Cultures"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Devotional Four",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w9-dev-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a devotional with these parts: Title, Verse, Theme, Outline, The Desired Effect, and Prayer Points.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Intercultural Interview",
+              "body": {
+                "kind": "video",
+                "youtube": "niAiPjLIuQM",
+                "videoTitle": "Assignment Guide: Intercultural Interview"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Climate-Culture Assessment",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w9-climate-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Who did you speak with? For each pair, say which side you heard and how you came to that conclusion: relational or task-oriented; direct or indirect communication; group identity or individualism; inclusion or privacy; low context or high context.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Luke 9:16-27",
+              "body": {
+                "kind": "article",
+                "title": "Luke 9:16-27",
+                "paragraphs": [
+                  "Read Luke 9:16-27 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 9 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 9 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Training Faith",
+              "body": {
+                "kind": "video",
+                "youtube": "EIghOzIZFkE",
+                "videoTitle": "Training Faith"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "La Bondad de Dios - Gateway Worship Español",
+              "body": {
+                "kind": "audio",
+                "title": "La Bondad de Dios - Gateway Worship Español",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 10 - Accepting and Giving Hospitality",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Ten Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Ten Overview",
+                "paragraphs": [
+                  "Week ten is accepting and giving hospitality."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Accepting Hospitality",
+              "body": {
+                "kind": "video",
+                "youtube": "4sdC5E5n-VE",
+                "videoTitle": "Assignment Guide: Accepting Hospitality"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Pop Quiz 2",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When does eternal life begin, according to the lecture?",
+                    "choices": [
+                      "After we die",
+                      "When we are born",
+                      "It already has",
+                      "When we are born again"
+                    ],
+                    "answer": 2,
+                    "explain": "It already has"
+                  },
+                  {
+                    "text": "Where is the Great Commission found in the Bible?",
+                    "choices": [
+                      "Matthew 28:18-20"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:18-20"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Responding to support",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq2-pledges-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "How should you respond to pledges, donations, offerings, gifts, sponsorship, and support?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Match each part of a global mindset.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Open-mindedness",
+                    "right": "Be aware of your own cultural preferences"
+                  },
+                  {
+                    "left": "Understanding",
+                    "right": "Recognize that other cultures will have different values"
+                  },
+                  {
+                    "left": "Curiosity",
+                    "right": "Develop a strategy to learn and adapt to different cultural styles"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the three fundraising questions in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "What do I have?",
+                  "What can I give?",
+                  "Who do I know?"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Finish the sentence from Nouwen. Fundraising offers other people an ___ to participate in our ___ and ___.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "opportunity",
+                  "vision",
+                  "mission"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Pop Quiz 2 (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which verse teaches that feet can be beautiful?",
+                    "choices": [
+                      "Ephesians 1:22",
+                      "Psalm 18:33",
+                      "Ezekiel 1:7",
+                      "Isaiah 52:7",
+                      "John 13:14"
+                    ],
+                    "answer": 3,
+                    "explain": "Isaiah 52:7"
+                  },
+                  {
+                    "text": "In week one, which book of the Bible did we use?",
+                    "choices": [
+                      "Luke",
+                      "Jonah",
+                      "Isaiah",
+                      "Hosea",
+                      "2 Kings",
+                      "Acts",
+                      "Matthew"
+                    ],
+                    "answer": 1,
+                    "explain": "Jonah"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Guilt and justice. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Courtroom"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Lawgiver and judge"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Lawbreaking"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Sacrifice"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Forgiveness"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Truth"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Fear and power. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Combat"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Ruler and creator"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Idolatry"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Conqueror"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Peace and freedom"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Power"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Honor and shame. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Community"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Father and patron"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Disloyalty"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Mediator"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Honor and face"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Community"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Match each region with the gospel presentation named in the lesson.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Guilt and justice",
+                    "right": "Americans and Europe"
+                  },
+                  {
+                    "left": "Honor and shame",
+                    "right": "The Middle East and Asia"
+                  },
+                  {
+                    "left": "Fear and power",
+                    "right": "Africa"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "The Mission and missions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq2-diff-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What is the difference between \"The Mission\" and missions?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Acts 1:8 names the places of witness. Put them in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Jerusalem",
+                  "Judea",
+                  "Samaria",
+                  "the ends of the earth"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "God sends three. Put them in the order of the sentence: Missions is the dynamic relationship between God and the world.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Himself",
+                  "his Son",
+                  "his church"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Offering Hospitality",
+              "body": {
+                "kind": "video",
+                "youtube": "9gD1SJQSIu4",
+                "videoTitle": "Assignment Guide: Offering Hospitality"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Hospitality Assignment",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w10-host-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Where are you located? Who is your intended audience? What type of event would you plan? Write the plan for hospitality.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Sermon Outline",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w10-outline-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Submit the sermon outline as you have prepared it. A template is not required.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Doug Copp",
+              "body": {
+                "kind": "video",
+                "youtube": "r0lW5Yb19No",
+                "videoTitle": "Missionary Insight: Doug Copp"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Acts 1-2",
+              "body": {
+                "kind": "article",
+                "title": "Acts 1-2",
+                "paragraphs": [
+                  "Read Acts 1 and 2 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 10 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 10 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Who Is the Minister Here",
+              "body": {
+                "kind": "article",
+                "title": "Who Is the Minister Here",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Become Excellent. Be Unreasonable.",
+              "body": {
+                "kind": "article",
+                "title": "Become Excellent. Be Unreasonable.",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Obedience - The Circuit Riders",
+              "body": {
+                "kind": "article",
+                "title": "Obedience - The Circuit Riders",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 11 - Private Communication",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Eleven Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Eleven Overview",
+                "paragraphs": [
+                  "Week eleven is private communication."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Private Communication",
+              "body": {
+                "kind": "video",
+                "youtube": "RGA_fCVPZOM",
+                "videoTitle": "Private Communication"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Devotional Five",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w11-dev-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a devotional with these parts: Title, Verse, Theme, Outline, The Desired Effect, and Prayer Points.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Conversational Evangelism",
+              "body": {
+                "kind": "video",
+                "youtube": "NAMAPhR80Wk",
+                "videoTitle": "Assignment Guide: Conversational Evangelism"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Conversation Starters",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w11-ten-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Compile a list of ten questions that would help start conversations with strangers.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Kent and Jody Brown, Spain",
+              "body": {
+                "kind": "video",
+                "youtube": "eG6Gs7DCwE8",
+                "videoTitle": "Missionary Insight: Kent and Jody Brown, Spain"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Kent and Jody Brown: Evangelism, part 2",
+              "body": {
+                "kind": "article",
+                "title": "Kent and Jody Brown: Evangelism, part 2",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "1 Corinthians 2",
+              "body": {
+                "kind": "article",
+                "title": "1 Corinthians 2",
+                "paragraphs": [
+                  "Read 1 Corinthians 2 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 11 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 11 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Face-to-Face Gospel and The Death of Distance",
+              "body": {
+                "kind": "article",
+                "title": "The Face-to-Face Gospel and The Death of Distance",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Philemon: What Is Paul Doing?",
+              "body": {
+                "kind": "video",
+                "youtube": "EAejvnV5PxU",
+                "videoTitle": "Philemon: What Is Paul Doing?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Fear of Man",
+              "body": {
+                "kind": "video",
+                "youtube": "odqKjhCwWu8",
+                "videoTitle": "The Fear of Man"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "I Speak Jesus - Bethel Music",
+              "body": {
+                "kind": "audio",
+                "title": "I Speak Jesus - Bethel Music",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 12 - Public Communication",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Twelve Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Twelve Overview",
+                "paragraphs": [
+                  "Week twelve is public communication."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Crafting the Sermon",
+              "body": {
+                "kind": "video",
+                "youtube": "7Odo3TmaY4A",
+                "videoTitle": "Crafting the Sermon"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Sermon",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w12-sermon-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Submit your sermon. You may share a video link, or tell the instructor how you will deliver the recording.",
+                "minChars": 80
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Exodus 4 and Acts 4",
+              "body": {
+                "kind": "article",
+                "title": "Exodus 4 and Acts 4",
+                "paragraphs": [
+                  "Read Exodus 4 and Acts 4 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 12 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 12 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Do the Work of an Evangelist",
+              "body": {
+                "kind": "video",
+                "youtube": "_Q_YFr94p0Y",
+                "videoTitle": "Do the Work of an Evangelist"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Know Your Crowd",
+              "body": {
+                "kind": "video",
+                "youtube": "UfJcj46K8L8",
+                "videoTitle": "Know Your Crowd"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Know Your Message",
+              "body": {
+                "kind": "video",
+                "youtube": "pVa_VyCcMnk",
+                "videoTitle": "Know Your Message"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Preaching the Gospel: What Is the Gospel",
+              "body": {
+                "kind": "video",
+                "youtube": "EMRd84DoTqQ",
+                "videoTitle": "Preaching the Gospel: What Is the Gospel"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Tell the World - Hillsong Worship",
+              "body": {
+                "kind": "audio",
+                "title": "Tell the World - Hillsong Worship",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 13 - Spiritual Gifting",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Thirteen Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Thirteen Overview",
+                "paragraphs": [
+                  "Week thirteen is spiritual gifting."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Devotional Six",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w13-dev-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a devotional with these parts: Title, Verse, Theme, Outline, The Desired Effect, and Prayer Points.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Spiritual Gifting",
+              "body": {
+                "kind": "video",
+                "youtube": "0uLhaq5hcsU",
+                "videoTitle": "Spiritual Gifting"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Spiritual Gifts Assessment",
+              "body": {
+                "kind": "article",
+                "title": "Spiritual Gifts Assessment",
+                "paragraphs": [
+                  "Take the spiritual gifts assessment on the linked page."
+                ],
+                "source": "https://spiritualgiftsassessment.org/quiz"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Discover Your Calling",
+              "body": {
+                "kind": "article",
+                "title": "Discover Your Calling",
+                "paragraphs": [
+                  "Take the spiritual gift assessment on the linked page."
+                ],
+                "source": "https://spiritualgiftstest.com/"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Assignment Guide: Spiritual Gifting Application",
+              "body": {
+                "kind": "video",
+                "youtube": "JhJrL-nDZZ4",
+                "videoTitle": "Assignment Guide: Spiritual Gifting Application"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Spiritual Gifting: Application",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w13-gifts-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Do you think the assessments were correct? If not, what did you expect? How would you apply your gifting?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: David Parkman, Philippines",
+              "body": {
+                "kind": "video",
+                "youtube": "j9V4HYiHk9w",
+                "videoTitle": "Missionary Insight: David Parkman, Philippines"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "1 Corinthians 13-14",
+              "body": {
+                "kind": "article",
+                "title": "1 Corinthians 13-14",
+                "paragraphs": [
+                  "Read 1 Corinthians 13 and 14 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 13 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 13 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Colossians: The Maturity You Long For",
+              "body": {
+                "kind": "video",
+                "youtube": "y8bx27rRZB0",
+                "videoTitle": "Colossians: The Maturity You Long For"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Who You Talking To?",
+              "body": {
+                "kind": "video",
+                "youtube": "XZ5rkA8GcDs",
+                "videoTitle": "Who You Talking To?"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "All the Poor and Powerless - All Sons and Daughters",
+              "body": {
+                "kind": "audio",
+                "title": "All the Poor and Powerless - All Sons and Daughters",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 14 - Teamwork and Conflict Resolution",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Fourteen Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Fourteen Overview",
+                "paragraphs": [
+                  "Week fourteen is teamwork and conflict resolution."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Excellence and Team Work",
+              "body": {
+                "kind": "video",
+                "youtube": "_0cbWH6cMnk",
+                "videoTitle": "Excellence and Team Work"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Pop Quiz 3",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When does eternal life begin, according to the lecture?",
+                    "choices": [
+                      "After we die",
+                      "When we are born",
+                      "It already has",
+                      "When we are born again"
+                    ],
+                    "answer": 2,
+                    "explain": "It already has"
+                  },
+                  {
+                    "text": "Where is the Great Commission found in the Bible?",
+                    "choices": [
+                      "Matthew 28:18-20"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:18-20"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the hot-climate and cold-climate pairs in the order from the lesson.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Relational",
+                  "Task-oriented",
+                  "Indirect communication",
+                  "Direct communication",
+                  "Group identity",
+                  "Individualism",
+                  "Inclusion",
+                  "Privacy",
+                  "Low context",
+                  "High context"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Responding to support",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq3-pledges-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "How should you respond to pledges, donations, offerings, gifts, sponsorship, and support?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Match each part of a global mindset.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Open-mindedness",
+                    "right": "Be aware of your own cultural preferences"
+                  },
+                  {
+                    "left": "Understanding",
+                    "right": "Recognize that other cultures will have different values"
+                  },
+                  {
+                    "left": "Curiosity",
+                    "right": "Develop a strategy to learn and adapt to different cultural styles"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Pop Quiz 3 (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq3-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of these is not a step for the question, What do I have?",
+                    "choices": [
+                      "Look at the books",
+                      "Live below your means",
+                      "Examine the essentials",
+                      "Build a budget"
+                    ],
+                    "answer": 2,
+                    "explain": "Examine the essentials"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the three fundraising questions in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "What do I have?",
+                  "What can I give?",
+                  "Who do I know?"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Finish the sentence from Nouwen. Fundraising offers other people an ___ to participate in our ___ and ___.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "opportunity",
+                  "vision",
+                  "mission"
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Guilt and justice. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Courtroom"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Lawgiver and judge"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Lawbreaking"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Sacrifice"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Forgiveness"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Truth"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Fear and power. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Combat"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Ruler and creator"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Idolatry"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Conqueror"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Peace and freedom"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Power"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "What people remember",
+              "body": {
+                "kind": "true_false",
+                "prompt": "People may forget what you said, but they will remember how you made them feel.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the areas of private communication in order, from most accessible to least accessible.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "With yourself",
+                  "With leaders",
+                  "With others",
+                  "With strangers"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Guatemala at night",
+              "body": {
+                "kind": "true_false",
+                "prompt": "It is not okay to go out alone at night while in Guatemala.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The next appointment",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The next step after a mission-extended trip is a resident missionary position.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Pop Quiz 3 (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq3-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Where does missions start?",
+                    "choices": [
+                      "Here",
+                      "There",
+                      "Everywhere",
+                      "Across the street",
+                      "Around the world"
+                    ],
+                    "answer": 0,
+                    "explain": "Here"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Match each region with the gospel presentation named in the lesson.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Guilt and justice",
+                    "right": "Americans and Europe"
+                  },
+                  {
+                    "left": "Honor and shame",
+                    "right": "The Middle East and Asia"
+                  },
+                  {
+                    "left": "Fear and power",
+                    "right": "Africa"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the phases of this curriculum in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Shaping a Heart of Missions",
+                  "Building a Global Mindset",
+                  "Cultivating Hands of Compassion"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "The Mission and missions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-pq3-diff-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What is the difference between \"The Mission\" and missions?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Acts 1:8 names the places of witness. Put them in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Jerusalem",
+                  "Judea",
+                  "Samaria",
+                  "the ends of the earth"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "God sends three. Put them in the order of the sentence: Missions is the dynamic relationship between God and the world.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Himself",
+                  "his Son",
+                  "his church"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Conflict Resolution",
+              "body": {
+                "kind": "video",
+                "youtube": "oCrSl8_RcTo",
+                "videoTitle": "Conflict Resolution"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Conflict Responses",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w14-conflict-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The lesson gives six conflict scenarios. For each one, write how you would handle the problem. The scenario text is in the lesson, not on this page.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "1 John 4 and Ephesians 4:17-5:2",
+              "body": {
+                "kind": "article",
+                "title": "1 John 4 and Ephesians 4:17-5:2",
+                "paragraphs": [
+                  "Read 1 John 4 and Ephesians 4:17 through 5:2 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Week 14 lesson",
+              "body": {
+                "kind": "article",
+                "title": "Week 14 lesson",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Conflict Resolution, part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "_NWoev-HBiw",
+                "videoTitle": "Conflict Resolution, part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Conflict Resolution, part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "_65TFsfu5ZY",
+                "videoTitle": "Conflict Resolution, part 2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Resolve Conflict and Restore Relationship",
+              "body": {
+                "kind": "video",
+                "youtube": "I1udN6OShf4",
+                "videoTitle": "How to Resolve Conflict and Restore Relationship"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Get Over It",
+              "body": {
+                "kind": "video",
+                "youtube": "l_jqWujFuJo",
+                "videoTitle": "Get Over It"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "How Miscommunication Happens",
+              "body": {
+                "kind": "article",
+                "title": "How Miscommunication Happens",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "I Get Overwhelmed - Abbie Gamboa",
+              "body": {
+                "kind": "audio",
+                "title": "I Get Overwhelmed - Abbie Gamboa",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 15 - Practical Guideline",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Fifteen Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Fifteen Overview",
+                "paragraphs": [
+                  "Week fifteen is a practical guideline."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Practical Guideline",
+              "body": {
+                "kind": "video",
+                "youtube": "aJ9CljsH5HY",
+                "videoTitle": "Practical Guideline"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Devotional Seven",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-w15-dev-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a devotional with these parts: Title, Verse, Theme, Outline, The Desired Effect, and Prayer Points.",
+                "minChars": 750
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Missionary Insight: Kim Mullins",
+              "body": {
+                "kind": "video",
+                "youtube": "ktwgJL7xg5Y",
+                "videoTitle": "Missionary Insight: Kim Mullins"
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Jonah 1-3",
+              "body": {
+                "kind": "article",
+                "title": "Jonah 1-3",
+                "paragraphs": [
+                  "Read Jonah 1-3 in the ESV. The passage text is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Leadership Lesson",
+              "body": {
+                "kind": "video",
+                "youtube": "99F9WAYTSNY",
+                "videoTitle": "Leadership Lesson"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Demonstrating the Gospel",
+              "body": {
+                "kind": "article",
+                "title": "Demonstrating the Gospel",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Expository Apologetics 101",
+              "body": {
+                "kind": "video",
+                "youtube": "L9PCOZ8CNAI",
+                "videoTitle": "Expository Apologetics 101"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Packing tips, 1",
+              "body": {
+                "kind": "article",
+                "title": "Packing tips, 1",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Packing tips, 2",
+              "body": {
+                "kind": "article",
+                "title": "Packing tips, 2",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Packing tips, 3",
+              "body": {
+                "kind": "article",
+                "title": "Packing tips, 3",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Packing tips, 4",
+              "body": {
+                "kind": "article",
+                "title": "Packing tips, 4",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Everything's in Your Hands - Mission House",
+              "body": {
+                "kind": "audio",
+                "title": "Everything's in Your Hands - Mission House",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 16 - Contextualization of the Practicum",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week Sixteen Overview",
+              "body": {
+                "kind": "article",
+                "title": "Week Sixteen Overview",
+                "paragraphs": [
+                  "Week sixteen is contextualization of the practicum and the course conclusion."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Course Conclusion: Contextualization and Review",
+              "body": {
+                "kind": "video",
+                "youtube": "sFJIxGm_Oc4",
+                "videoTitle": "Course Conclusion: Contextualization and Review"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Final Exam",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-final-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Where is the Great Commission found in the Bible?",
+                    "choices": [
+                      "Matthew 28:18-20"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:18-20"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the five rules for the practicum in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Flexibility",
+                  "Champion speak",
+                  "Curiosity with humility",
+                  "Be aware of your surroundings",
+                  "Communicate, communicate, communicate"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the hot-climate and cold-climate pairs in the order from the lesson.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Relational",
+                  "Task-oriented",
+                  "Indirect communication",
+                  "Direct communication",
+                  "Group identity",
+                  "Individualism",
+                  "Inclusion",
+                  "Privacy",
+                  "Low context",
+                  "High context"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Responding to support",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-final-pledges-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "How should you respond to pledges, donations, offerings, gifts, sponsorship, and support?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Match each part of a global mindset.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Open-mindedness",
+                    "right": "Be aware of your own cultural preferences"
+                  },
+                  {
+                    "left": "Understanding",
+                    "right": "Recognize that other cultures will have different values"
+                  },
+                  {
+                    "left": "Curiosity",
+                    "right": "Develop a strategy to learn and adapt to different cultural styles"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Final Exam (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-final-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of these is not a step for the question, What do I have?",
+                    "choices": [
+                      "Look at the books",
+                      "Live below your means",
+                      "Examine the essentials",
+                      "Build a budget"
+                    ],
+                    "answer": 2,
+                    "explain": "Examine the essentials"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Guatemala at night",
+              "body": {
+                "kind": "true_false",
+                "prompt": "It is not okay to go out alone at night while in Guatemala.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the three fundraising questions in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "What do I have?",
+                  "What can I give?",
+                  "Who do I know?"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Finish the sentence from Nouwen. Fundraising offers other people an ___ to participate in our ___ and ___.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "opportunity",
+                  "vision",
+                  "mission"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Final Exam (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-final-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which verse teaches that feet can be beautiful?",
+                    "choices": [
+                      "Ephesians 1:22",
+                      "Psalm 18:33",
+                      "Ezekiel 1:7",
+                      "Isaiah 52:7",
+                      "John 13:14"
+                    ],
+                    "answer": 3,
+                    "explain": "Isaiah 52:7"
+                  },
+                  {
+                    "text": "What is the most important trait to adhere to?",
+                    "choices": [
+                      "Flexibility"
+                    ],
+                    "answer": 0,
+                    "explain": "Flexibility"
+                  },
+                  {
+                    "text": "In week one, which book of the Bible did we use?",
+                    "choices": [
+                      "Luke",
+                      "Jonah",
+                      "Isaiah",
+                      "Hosea",
+                      "2 Kings",
+                      "Acts",
+                      "Matthew"
+                    ],
+                    "answer": 1,
+                    "explain": "Jonah"
+                  },
+                  {
+                    "text": "In one word, what was the documentary about?",
+                    "choices": [
+                      "rats"
+                    ],
+                    "answer": 0,
+                    "explain": "rats"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Guilt and justice. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Courtroom"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Lawgiver and judge"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Lawbreaking"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Sacrifice"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Forgiveness"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Truth"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Fear and power. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Combat"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Ruler and creator"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Idolatry"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Conqueror"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Peace and freedom"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Power"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Honor and shame. Match each term.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Metaphor",
+                    "right": "Community"
+                  },
+                  {
+                    "left": "God",
+                    "right": "Father and patron"
+                  },
+                  {
+                    "left": "Sin",
+                    "right": "Disloyalty"
+                  },
+                  {
+                    "left": "Christ",
+                    "right": "Mediator"
+                  },
+                  {
+                    "left": "Salvation",
+                    "right": "Honor and face"
+                  },
+                  {
+                    "left": "Mission",
+                    "right": "Community"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "What people remember",
+              "body": {
+                "kind": "true_false",
+                "prompt": "People may forget what you said, but they will remember how you made them feel.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the areas of private communication in order, from most accessible to least accessible.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "With yourself",
+                  "With leaders",
+                  "With others",
+                  "With strangers"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Paul's work",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Paul worked night and day so that he might not be a burden to those to whom he proclaimed the gospel of God.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The next appointment",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The next step after a mission-extended trip is a resident missionary position.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Final Exam (4)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-final-q4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Where does missions start?",
+                    "choices": [
+                      "Here",
+                      "There",
+                      "Everywhere",
+                      "Across the street",
+                      "Around the world"
+                    ],
+                    "answer": 0,
+                    "explain": "Here"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Match each region with the gospel presentation named in the lesson.",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Guilt and justice",
+                    "right": "Americans and Europe"
+                  },
+                  {
+                    "left": "Honor and shame",
+                    "right": "The Middle East and Asia"
+                  },
+                  {
+                    "left": "Fear and power",
+                    "right": "Africa"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Put the phases of this curriculum in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Shaping a Heart of Missions",
+                  "Building a Global Mindset",
+                  "Cultivating Hands of Compassion"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "The Mission and missions",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "missionary-development-path-final-diff-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "What is the difference between \"The Mission\" and missions?",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Acts 1:8 names the places of witness. Put them in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Jerusalem",
+                  "Judea",
+                  "Samaria",
+                  "the ends of the earth"
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "God sends three. Put them in the order of the sentence: Missions is the dynamic relationship between God and the world.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Himself",
+                  "his Son",
+                  "his church"
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Great Are You Lord - All Sons and Daughters",
+              "body": {
+                "kind": "audio",
+                "title": "Great Are You Lord - All Sons and Daughters",
+                "note": "This song is named in the course. A playable file is not on this page."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Travel and Evangelism Resources",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "General group information for Guatemala",
+              "body": {
+                "kind": "article",
+                "title": "General group information for Guatemala",
+                "paragraphs": [
+                  "This lesson file is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Walking Out Evangelism",
+              "body": {
+                "kind": "video",
+                "youtube": "GbOM2-a9TFI",
+                "videoTitle": "Walking Out Evangelism"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Start Conversations",
+              "body": {
+                "kind": "video",
+                "youtube": "4EgWXFZWRHc",
+                "videoTitle": "How to Start Conversations"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Conversational Evangelism",
+              "body": {
+                "kind": "video",
+                "youtube": "HP0ueLwVB94",
+                "videoTitle": "Conversational Evangelism"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

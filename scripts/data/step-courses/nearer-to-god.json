@@ -1,0 +1,1495 @@
+{
+  "id": "nearer-to-god",
+  "code": "E107",
+  "title": "Nearer to God",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Nearer to God",
+  "units": [
+    {
+      "title": "Nearer to God",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Nearer to God",
+              "body": {
+                "kind": "article",
+                "title": "Nearer to God",
+                "paragraphs": [
+                  "This course asks the learner to remove what produces spiritual distance and to pursue God in the power of the Holy Spirit. The textbook is Nearer to God by Dr. Wayman Ming Jr. (pcg.org/product/nearer-to-god)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1 - Interrupting Life As Usual",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 1",
+                "paragraphs": [
+                  "Read chapter 1 of Nearer to God by Dr. Wayman Ming Jr.. The book is listed at pcg.org/product/nearer-to-god."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Nearer to God: An Interview with Wayman Ming",
+              "body": {
+                "kind": "video",
+                "youtube": "CsZAbczVp1g",
+                "videoTitle": "Nearer to God: An Interview with Wayman Ming"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "When God Interrupts Your Plans",
+              "body": {
+                "kind": "article",
+                "title": "When God Interrupts Your Plans",
+                "paragraphs": [
+                  "Read the article named for this chapter: When God Interrupts Your Plans (Christina Fox)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "A Divine Interruption",
+              "body": {
+                "kind": "video",
+                "youtube": "gfB28kAWPNM",
+                "videoTitle": "A Divine Interruption"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 1 - Interrupting Life As Usual Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal reflection questions 1-3.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 1 - Interrupting Life As Usual Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "\"Nearer to God\" focuses on responding to disaster rather than the \"why.\"",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The ultimate example of God interrupting life as usual",
+                    "choices": [
+                      "The coming of Immanuel, God with us"
+                    ],
+                    "answer": 0,
+                    "explain": "The coming of Immanuel, God with us"
+                  },
+                  {
+                    "text": "Closing the distance involves",
+                    "choices": [
+                      "Traversing a two-way street between God and us"
+                    ],
+                    "answer": 0,
+                    "explain": "Traversing a two-way street between God and us"
+                  },
+                  {
+                    "text": "Jeremiah 29:13 means only those who already know God can seek and find him.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The line from this chapter",
+                    "choices": [
+                      "God is eager and willing to close the distance with us if we are willing to close the distance with Him."
+                    ],
+                    "answer": 0,
+                    "explain": "God is eager and willing to close the distance with us if we are willing to close the distance with Him."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2 - Find the Godfather",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2",
+                "paragraphs": [
+                  "Read chapter 2 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Can God Heal a Broken Heart?",
+              "body": {
+                "kind": "article",
+                "title": "Can God Heal a Broken Heart?",
+                "paragraphs": [
+                  "Read the article named for this chapter, and keep this order: Romans 12:2, 2 Corinthians 4:8-10, Psalm 71:20, Isaiah 41:10, Proverbs 19:21."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Why Does God Allow Suffering and Evil?",
+              "body": {
+                "kind": "video",
+                "youtube": "5gcL157SlPA",
+                "videoTitle": "Why Does God Allow Suffering and Evil?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "God's Plan, Jeremiah 29:11",
+              "body": {
+                "kind": "video",
+                "youtube": "WOOiS_3tfgE",
+                "videoTitle": "God's Plan, Jeremiah 29:11"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 - Find the Godfather Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal reflection questions 1-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 2 - Find the Godfather Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When we find the GodFather",
+                    "choices": [
+                      "We exchange our pain for His presence."
+                    ],
+                    "answer": 0,
+                    "explain": "We exchange our pain for His presence."
+                  },
+                  {
+                    "text": "In suffering, people tend to lose hope.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "When we can see a future",
+                    "choices": [
+                      "we can conceive a hope."
+                    ],
+                    "answer": 0,
+                    "explain": "we can conceive a hope."
+                  },
+                  {
+                    "text": "Who God is",
+                    "choices": [
+                      "God is a loving Father who has good plans for our future and hope."
+                    ],
+                    "answer": 0,
+                    "explain": "God is a loving Father who has good plans for our future and hope."
+                  },
+                  {
+                    "text": "Why do bad things happen?",
+                    "choices": [
+                      "Because sin exists"
+                    ],
+                    "answer": 0,
+                    "explain": "Because sin exists"
+                  },
+                  {
+                    "text": "The church's role",
+                    "choices": [
+                      "The church stops playing the crushed head and begins to play the bruised heel."
+                    ],
+                    "answer": 0,
+                    "explain": "The church stops playing the crushed head and begins to play the bruised heel."
+                  },
+                  {
+                    "text": "The church operates on the offensive rather than the defensive.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Preoccupation Theology",
+                    "choices": [
+                      "God passively watches from the sidelines, unconcerned about the details of human life",
+                      "Nothing in life occurs without God's direct involvement"
+                    ],
+                    "answer": 0,
+                    "explain": "God passively watches from the sidelines, unconcerned about the details of human life"
+                  },
+                  {
+                    "text": "Puppeteer Theology",
+                    "choices": [
+                      "God passively watches from the sidelines, unconcerned about the details of human life",
+                      "Nothing in life occurs without God's direct involvement"
+                    ],
+                    "answer": 1,
+                    "explain": "Nothing in life occurs without God's direct involvement"
+                  },
+                  {
+                    "text": "Who said God whispers and uses a megaphone to rouse a deaf world",
+                    "choices": [
+                      "C. S. Lewis"
+                    ],
+                    "answer": 0,
+                    "explain": "C. S. Lewis"
+                  },
+                  {
+                    "text": "Psalm 34:18",
+                    "choices": [
+                      "God will use the brokenhearted and crushed moments in life to help us know who He really is."
+                    ],
+                    "answer": 0,
+                    "explain": "God will use the brokenhearted and crushed moments in life to help us know who He really is."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3 - Follow the Real Rock Star",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3",
+                "paragraphs": [
+                  "Read chapter 3 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Crisis of Christian Celebrity",
+              "body": {
+                "kind": "article",
+                "title": "The Crisis of Christian Celebrity",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Crisis of Christian Celebrity."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Pride: The Number One Killer of Ministries",
+              "body": {
+                "kind": "video",
+                "youtube": "h6oM5p9pypU",
+                "videoTitle": "Pride: The Number One Killer of Ministries"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 - Follow the Real Rock Star Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal reflection questions 3-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 3 - Follow the Real Rock Star Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Christ-life",
+                    "choices": [
+                      "The Christ-life is not about religion. It is about relationship."
+                    ],
+                    "answer": 0,
+                    "explain": "The Christ-life is not about religion. It is about relationship."
+                  },
+                  {
+                    "text": "What we seek",
+                    "choices": [
+                      "Seek a personal relationship with the Lord Jesus Christ instead of one religious activity after another."
+                    ],
+                    "answer": 0,
+                    "explain": "Seek a personal relationship with the Lord Jesus Christ instead of one religious activity after another."
+                  },
+                  {
+                    "text": "The reformative work of Christ is from within.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Giving up the lead",
+                    "choices": [
+                      "Give up your preference to live as the rock star of your own life so that He might assume the lead role."
+                    ],
+                    "answer": 0,
+                    "explain": "Give up your preference to live as the rock star of your own life so that He might assume the lead role."
+                  },
+                  {
+                    "text": "In Matthew 16, Jesus identifies Peter as one stone within the collective of many stones.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Petros",
+                    "choices": [
+                      "Stone",
+                      "Rock"
+                    ],
+                    "answer": 0,
+                    "explain": "Stone"
+                  },
+                  {
+                    "text": "Petra",
+                    "choices": [
+                      "Stone",
+                      "Rock"
+                    ],
+                    "answer": 1,
+                    "explain": "Rock"
+                  },
+                  {
+                    "text": "What Jesus will build",
+                    "choices": [
+                      "He will build a body of people, not a structure."
+                    ],
+                    "answer": 0,
+                    "explain": "He will build a body of people, not a structure."
+                  },
+                  {
+                    "text": "Jesus' favorite title",
+                    "choices": [
+                      "Son of Man"
+                    ],
+                    "answer": 0,
+                    "explain": "Son of Man"
+                  },
+                  {
+                    "text": "What widens the distance",
+                    "choices": [
+                      "It stands opposed to the heart of God and widens the spiritual distance between Him and His people."
+                    ],
+                    "answer": 0,
+                    "explain": "It stands opposed to the heart of God and widens the spiritual distance between Him and His people."
+                  },
+                  {
+                    "text": "Spotlight ministry is a new problem.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4 - Download the God App",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4",
+                "paragraphs": [
+                  "Read chapter 4 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Moving in the Gifts and Power of the Holy Spirit",
+              "body": {
+                "kind": "article",
+                "title": "Moving in the Gifts and Power of the Holy Spirit",
+                "paragraphs": [
+                  "Read the article named for this chapter. It ends with prayer points."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Get God and Don't Let Go",
+              "body": {
+                "kind": "video",
+                "youtube": "9kxRVNiVv-8",
+                "videoTitle": "Get God and Don't Let Go"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 - Download the God App Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 3-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 4 - Download the God App Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When we download the God App",
+                    "choices": [
+                      "We access God's power for the supernatural, God's power to witness, and God's power to communicate with Him and others."
+                    ],
+                    "answer": 0,
+                    "explain": "We access God's power for the supernatural, God's power to witness, and God's power to communicate with Him and others."
+                  },
+                  {
+                    "text": "Why the power was given",
+                    "choices": [
+                      "It was given to win the lost, expand the Kingdom, and turn the world upside down."
+                    ],
+                    "answer": 0,
+                    "explain": "It was given to win the lost, expand the Kingdom, and turn the world upside down."
+                  },
+                  {
+                    "text": "How the church was birthed",
+                    "choices": [
+                      "The proclamation of the Gospel was confirmed through signs and wonders, and the church was birthed as a supernatural people."
+                    ],
+                    "answer": 0,
+                    "explain": "The proclamation of the Gospel was confirmed through signs and wonders, and the church was birthed as a supernatural people."
+                  },
+                  {
+                    "text": "Order the key points about the Presence",
+                    "choices": [
+                      "Develop an appetite for the Spirit → Develop dependence upon the Spirit → Pray to be used by the Spirit",
+                      "Pray to be used by the Spirit → Develop dependence upon the Spirit → Develop an appetite for the Spirit",
+                      "Develop dependence upon the Spirit → Pray to be used by the Spirit → Develop an appetite for the Spirit"
+                    ],
+                    "answer": 0,
+                    "explain": "Develop an appetite for the Spirit → Develop dependence upon the Spirit → Pray to be used by the Spirit"
+                  },
+                  {
+                    "text": "Our lives and the Spirit",
+                    "choices": [
+                      "Our lives, whatever the cultural constructs and societal norms, should always be subordinate to the Spirit of God."
+                    ],
+                    "answer": 0,
+                    "explain": "Our lives, whatever the cultural constructs and societal norms, should always be subordinate to the Spirit of God."
+                  },
+                  {
+                    "text": "The lust of the flesh",
+                    "choices": [
+                      "Lock it out not only temporarily, but permanently."
+                    ],
+                    "answer": 0,
+                    "explain": "Lock it out not only temporarily, but permanently."
+                  },
+                  {
+                    "text": "Divine Sperma",
+                    "choices": [
+                      "All of the Above: the nature of God, a spiritual deposit, and a change of desires"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above: the nature of God, a spiritual deposit, and a change of desires"
+                  },
+                  {
+                    "text": "Sin and the new life",
+                    "choices": [
+                      "We are capable of sinning, but we do not have to continue to live in sin."
+                    ],
+                    "answer": 0,
+                    "explain": "We are capable of sinning, but we do not have to continue to live in sin."
+                  },
+                  {
+                    "text": "Divine access is available at all times through the Holy Spirit.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What the Holy Spirit is in this chapter",
+                    "choices": [
+                      "The Holy Spirit is our God App."
+                    ],
+                    "answer": 0,
+                    "explain": "The Holy Spirit is our God App."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5 - Mind the Gaptivity",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5",
+                "paragraphs": [
+                  "Read chapter 5 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Taking Off In Prayer",
+              "body": {
+                "kind": "video",
+                "youtube": "KaD4u5B05io",
+                "videoTitle": "Taking Off In Prayer"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Pride and Humility",
+              "body": {
+                "kind": "article",
+                "title": "Pride and Humility",
+                "paragraphs": [
+                  "Read the article named for this chapter. To put on the mind of Christ, ponder, understand, and adopt Jesus' way of thinking. His values and attitudes must become ours."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 - Mind the Gaptivity Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the group challenge questions 1-3, and add your personal reflection.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 5 - Mind the Gaptivity Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The condition in 2 Chronicles 7",
+                    "choices": [
+                      "If my people who are called by my name",
+                      "Will humble themselves and pray and seek my face and turn from their wicked ways",
+                      "Then I will hear from heaven and forgive their sin and will heal their land"
+                    ],
+                    "answer": 0,
+                    "explain": "If my people who are called by my name"
+                  },
+                  {
+                    "text": "The challenge in 2 Chronicles 7",
+                    "choices": [
+                      "If my people who are called by my name",
+                      "Will humble themselves and pray and seek my face and turn from their wicked ways",
+                      "Then I will hear from heaven and forgive their sin and will heal their land"
+                    ],
+                    "answer": 1,
+                    "explain": "Will humble themselves and pray and seek my face and turn from their wicked ways"
+                  },
+                  {
+                    "text": "The consequence in 2 Chronicles 7",
+                    "choices": [
+                      "If my people who are called by my name",
+                      "Will humble themselves and pray and seek my face and turn from their wicked ways",
+                      "Then I will hear from heaven and forgive their sin and will heal their land"
+                    ],
+                    "answer": 2,
+                    "explain": "Then I will hear from heaven and forgive their sin and will heal their land"
+                  },
+                  {
+                    "text": "Acts 2:17-18",
+                    "choices": [
+                      "When God heals the land, He also sends fresh waves of His breath to revive the spiritually dead and renew the spiritually weak."
+                    ],
+                    "answer": 0,
+                    "explain": "When God heals the land, He also sends fresh waves of His breath to revive the spiritually dead and renew the spiritually weak."
+                  },
+                  {
+                    "text": "Repentance and renunciation",
+                    "choices": [
+                      "We move beyond the mere expression of sorrow for our sin and develop a deep sensitivity for a holy life before the Lord."
+                    ],
+                    "answer": 0,
+                    "explain": "We move beyond the mere expression of sorrow for our sin and develop a deep sensitivity for a holy life before the Lord."
+                  },
+                  {
+                    "text": "True holiness comes when we invite God to evaluate our heart.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Three ways to make prayer a daily discipline",
+                    "choices": [
+                      "Write God into your daily calendar → Study the Bible → Journal",
+                      "Journal → Study the Bible → Write God into your daily calendar",
+                      "Study the Bible → Journal → Write God into your daily calendar"
+                    ],
+                    "answer": 0,
+                    "explain": "Write God into your daily calendar → Study the Bible → Journal"
+                  },
+                  {
+                    "text": "God-dependent",
+                    "choices": [
+                      "We acknowledge each day that God empowers us to do things greater than we can do on our own."
+                    ],
+                    "answer": 0,
+                    "explain": "We acknowledge each day that God empowers us to do things greater than we can do on our own."
+                  },
+                  {
+                    "text": "Sacred cooperation",
+                    "choices": [
+                      "To close the distance, we enter a sacred cooperation with Him."
+                    ],
+                    "answer": 0,
+                    "explain": "To close the distance, we enter a sacred cooperation with Him."
+                  },
+                  {
+                    "text": "Gaptivity",
+                    "choices": [
+                      "The spiritual distance that remains after tangible expressions of His presence, a gap filled with an overload of daily activities."
+                    ],
+                    "answer": 0,
+                    "explain": "The spiritual distance that remains after tangible expressions of His presence, a gap filled with an overload of daily activities."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6 - Hear from Heaven",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6",
+                "paragraphs": [
+                  "Read chapter 6 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "10 Ways to Hear God's Voice Regularly",
+              "body": {
+                "kind": "article",
+                "title": "10 Ways to Hear God's Voice Regularly",
+                "paragraphs": [
+                  "Read the article named for this chapter, adapted from Dallas Willard, Hearing God."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Hearing the Voice of God, Part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "4UbQbn_n814",
+                "videoTitle": "Hearing the Voice of God, Part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Hearing the Voice of God, Part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "lN5C7MRGLkE",
+                "videoTitle": "Hearing the Voice of God, Part 2"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 - Hear from Heaven Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 6 - Hear from Heaven Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "When Jesus made His home among us",
+                    "choices": [
+                      "He began to express His glory, His nature, to us."
+                    ],
+                    "answer": 0,
+                    "explain": "He began to express His glory, His nature, to us."
+                  },
+                  {
+                    "text": "Hearing the wrong things is called",
+                    "choices": [
+                      "Carnal-mindedness"
+                    ],
+                    "answer": 0,
+                    "explain": "Carnal-mindedness"
+                  },
+                  {
+                    "text": "From sacred cooperation to action",
+                    "choices": [
+                      "Sacred cooperation moves into active cooperation. What we hear from heaven drives us to action."
+                    ],
+                    "answer": 0,
+                    "explain": "Sacred cooperation moves into active cooperation. What we hear from heaven drives us to action."
+                  },
+                  {
+                    "text": "Revelation comes before manifestation.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The best term for intimacy",
+                    "choices": [
+                      "Sacred Cooperation"
+                    ],
+                    "answer": 0,
+                    "explain": "Sacred Cooperation"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7 - Enlist as a First Responder",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 7",
+                "paragraphs": [
+                  "Read chapter 7 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Three Steps to Finding Your Calling",
+              "body": {
+                "kind": "video",
+                "youtube": "TdJshEY0pTc",
+                "videoTitle": "Three Steps to Finding Your Calling"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Finding your S.H.A.P.E.",
+              "body": {
+                "kind": "article",
+                "title": "Finding your S.H.A.P.E.",
+                "paragraphs": [
+                  "S.H.A.P.E. is Spiritual Gifts, Heart, Abilities, Personality, and Experience."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 7 - Enlist as a First Responder Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal evaluation questions 1-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 7 - Enlist as a First Responder Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c7",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Four ways to walk worthy of our calling",
+                    "choices": [
+                      "Overcome Personal Pain → Overcome Displaced Priorities → Overcome Relational Offense → Overcome Low Self-Esteem",
+                      "Overcome Low Self-Esteem → Overcome Relational Offense → Overcome Displaced Priorities → Overcome Personal Pain",
+                      "Overcome Displaced Priorities → Overcome Relational Offense → Overcome Low Self-Esteem → Overcome Personal Pain"
+                    ],
+                    "answer": 0,
+                    "explain": "Overcome Personal Pain → Overcome Displaced Priorities → Overcome Relational Offense → Overcome Low Self-Esteem"
+                  },
+                  {
+                    "text": "Where the work of the church happens",
+                    "choices": [
+                      "Not only when we lift up the cross in the church house, but when we lift it up in the marketplace."
+                    ],
+                    "answer": 0,
+                    "explain": "Not only when we lift up the cross in the church house, but when we lift it up in the marketplace."
+                  },
+                  {
+                    "text": "Born and born again",
+                    "choices": [
+                      "When you were born, you received God-given abilities. When you were born again, you received a God-given calling."
+                    ],
+                    "answer": 0,
+                    "explain": "When you were born, you received God-given abilities. When you were born again, you received a God-given calling."
+                  },
+                  {
+                    "text": "Old Testament calling",
+                    "choices": [
+                      "An invitation to live in relationship with God",
+                      "A summons to serve God in a unique way and time",
+                      "A call for relationship which elicits a call for service"
+                    ],
+                    "answer": 0,
+                    "explain": "An invitation to live in relationship with God"
+                  },
+                  {
+                    "text": "New Testament calling",
+                    "choices": [
+                      "An invitation to live in relationship with God",
+                      "A summons to serve God in a unique way and time",
+                      "A call for relationship which elicits a call for service"
+                    ],
+                    "answer": 1,
+                    "explain": "A summons to serve God in a unique way and time"
+                  },
+                  {
+                    "text": "Called as God's children",
+                    "choices": [
+                      "An invitation to live in relationship with God",
+                      "A summons to serve God in a unique way and time",
+                      "A call for relationship which elicits a call for service"
+                    ],
+                    "answer": 2,
+                    "explain": "A call for relationship which elicits a call for service"
+                  },
+                  {
+                    "text": "Two distractions",
+                    "choices": [
+                      "Personal agendas",
+                      "Preferences",
+                      "Personal agendas and Preferences"
+                    ],
+                    "answer": 2,
+                    "explain": "Personal agendas and Preferences"
+                  },
+                  {
+                    "text": "Availability and ability",
+                    "choices": [
+                      "God is more concerned with our availability than with our ability. He does not look only for the most talented person, although He appreciates them."
+                    ],
+                    "answer": 0,
+                    "explain": "God is more concerned with our availability than with our ability. He does not look only for the most talented person, although He appreciates them."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8 - Reproduction Over the Production",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 8",
+                "paragraphs": [
+                  "Read chapter 8 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Sharing Your Faith",
+              "body": {
+                "kind": "video",
+                "youtube": "BtWaxp_oMpg",
+                "videoTitle": "Sharing Your Faith"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "7 Powerful Tips on How to Share Your Faith",
+              "body": {
+                "kind": "video",
+                "youtube": "-EXkkBJ_HYk",
+                "videoTitle": "7 Powerful Tips on How to Share Your Faith"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "4 Ways to Make Disciples",
+              "body": {
+                "kind": "article",
+                "title": "4 Ways to Make Disciples",
+                "paragraphs": [
+                  "Read the article named for this chapter: 4 Ways to Make Disciples (Mark Dever), from Discipling."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 8 - Reproduction Over the Production Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal evaluation questions 1-5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 8 - Reproduction Over the Production Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c8",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The mandate will not change until Christ returns.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Reproductive Christians",
+                    "choices": [
+                      "We are not commissioned only to create mission statements, but to go out and live them."
+                    ],
+                    "answer": 0,
+                    "explain": "We are not commissioned only to create mission statements, but to go out and live them."
+                  },
+                  {
+                    "text": "Why God married His bride",
+                    "choices": [
+                      "Not for stimulation, but for reproduction."
+                    ],
+                    "answer": 0,
+                    "explain": "Not for stimulation, but for reproduction."
+                  },
+                  {
+                    "text": "The greatest challenge",
+                    "choices": [
+                      "Silent Christians"
+                    ],
+                    "answer": 0,
+                    "explain": "Silent Christians"
+                  },
+                  {
+                    "text": "Engle scale -8",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 0,
+                    "explain": "Awareness of a Supreme Being, no knowledge of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -7",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 1,
+                    "explain": "Initial awareness of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -6",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 2,
+                    "explain": "Awareness of the fundamentals of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -5",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 3,
+                    "explain": "Grasp of the implications of the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -4",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 4,
+                    "explain": "Positive attitude toward the Gospel"
+                  },
+                  {
+                    "text": "Engle scale -3",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 5,
+                    "explain": "Personal problem recognition"
+                  },
+                  {
+                    "text": "Engle scale -2",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 6,
+                    "explain": "Decision to act"
+                  },
+                  {
+                    "text": "Engle scale -1",
+                    "choices": [
+                      "Awareness of a Supreme Being, no knowledge of the Gospel",
+                      "Initial awareness of the Gospel",
+                      "Awareness of the fundamentals of the Gospel",
+                      "Grasp of the implications of the Gospel",
+                      "Positive attitude toward the Gospel",
+                      "Personal problem recognition",
+                      "Decision to act",
+                      "Repentance and faith in Christ"
+                    ],
+                    "answer": 7,
+                    "explain": "Repentance and faith in Christ"
+                  },
+                  {
+                    "text": "When the effort is no longer our own",
+                    "choices": [
+                      "We cast aside our regrets and sense of failure."
+                    ],
+                    "answer": 0,
+                    "explain": "We cast aside our regrets and sense of failure."
+                  },
+                  {
+                    "text": "Ethnos and kosmos",
+                    "choices": [
+                      "Ethnos, nation, refers to every people. Kosmos, world, refers to every place."
+                    ],
+                    "answer": 0,
+                    "explain": "Ethnos, nation, refers to every people. Kosmos, world, refers to every place."
+                  },
+                  {
+                    "text": "What Satan seeks",
+                    "choices": [
+                      "Not a physical location, but a sphere of influence."
+                    ],
+                    "answer": 0,
+                    "explain": "Not a physical location, but a sphere of influence."
+                  },
+                  {
+                    "text": "The word go involves continuous movement.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What receives too much attention",
+                    "choices": [
+                      "How to execute a production, rather than spiritual reproduction."
+                    ],
+                    "answer": 0,
+                    "explain": "How to execute a production, rather than spiritual reproduction."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9 - Reflect Your Inner Jesus",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 9",
+                "paragraphs": [
+                  "Read chapter 9 of Nearer to God by Dr. Wayman Ming Jr.."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ignoring Your Inner Judas",
+              "body": {
+                "kind": "video",
+                "youtube": "We2pyK-GO84",
+                "videoTitle": "Ignoring Your Inner Judas"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "3 Things You Can Do Today to Reflect Christ in Your Workplace",
+              "body": {
+                "kind": "article",
+                "title": "3 Things You Can Do Today to Reflect Christ in Your Workplace",
+                "paragraphs": [
+                  "Read the article named for this chapter (Johny Garner, 2017)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 - Reflect Your Inner Jesus Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal evaluation questions 2, 3, and 5.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 9 - Reflect Your Inner Jesus Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c9",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What God offers",
+                    "choices": [
+                      "Both His omnipresence and His manifest presence."
+                    ],
+                    "answer": 0,
+                    "explain": "Both His omnipresence and His manifest presence."
+                  },
+                  {
+                    "text": "Character",
+                    "choices": [
+                      "Your character reflects how people think about you, remember you, and feel about you."
+                    ],
+                    "answer": 0,
+                    "explain": "Your character reflects how people think about you, remember you, and feel about you."
+                  },
+                  {
+                    "text": "Promises and God",
+                    "choices": [
+                      "The closer we get to our promises, the closer we get to God."
+                    ],
+                    "answer": 0,
+                    "explain": "The closer we get to our promises, the closer we get to God."
+                  },
+                  {
+                    "text": "Precious (timios)",
+                    "choices": [
+                      "All of the Above: valuable, costly, and expensive"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above: valuable, costly, and expensive"
+                  },
+                  {
+                    "text": "God will not lie or deceive",
+                    "choices": [
+                      "His moral excellence will not allow a lie, and His goodness restrains Him from evil."
+                    ],
+                    "answer": 0,
+                    "explain": "His moral excellence will not allow a lie, and His goodness restrains Him from evil."
+                  },
+                  {
+                    "text": "Glory (doxa)",
+                    "choices": [
+                      "Greatness"
+                    ],
+                    "answer": 0,
+                    "explain": "Greatness"
+                  },
+                  {
+                    "text": "The inner Judas",
+                    "choices": [
+                      "He loves to betray your generosity and your intimacy."
+                    ],
+                    "answer": 0,
+                    "explain": "He loves to betray your generosity and your intimacy."
+                  },
+                  {
+                    "text": "Judas' betrayal in John 12",
+                    "choices": [
+                      "Intimacy"
+                    ],
+                    "answer": 0,
+                    "explain": "Intimacy"
+                  },
+                  {
+                    "text": "What the inner Judas does with circumstances",
+                    "choices": [
+                      "He takes circumstances from the middle of your life and makes them seem like the end."
+                    ],
+                    "answer": 0,
+                    "explain": "He takes circumstances from the middle of your life and makes them seem like the end."
+                  },
+                  {
+                    "text": "Passion",
+                    "choices": [
+                      "In the pursuit of His presence, a personal passion emerges: to glorify the Lord in all circumstances."
+                    ],
+                    "answer": 0,
+                    "explain": "In the pursuit of His presence, a personal passion emerges: to glorify the Lord in all circumstances."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 10 - Cheering You On to the End",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 10",
+                "paragraphs": [
+                  "Read chapter 10 of Nearer to God by Dr. Wayman Ming Jr.. This chapter has no quiz."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What Did Paul Mean When He Said He Had Finished the Race?",
+              "body": {
+                "kind": "article",
+                "title": "What Did Paul Mean When He Said He Had Finished the Race?",
+                "paragraphs": [
+                  "Read the article named for this chapter."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Cheering You On",
+              "body": {
+                "kind": "video",
+                "youtube": "c57NSfZfTP8",
+                "videoTitle": "Cheering You On"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 10 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "nearer-to-god-c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer personal evaluation questions 1, 3, and 5.",
+                "minChars": 40
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

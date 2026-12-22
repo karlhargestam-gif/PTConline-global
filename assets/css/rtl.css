@@ -1,0 +1,14 @@
+/* Mirrors pages whose language is written right to left. */
+html[dir="rtl"] .lang-menu {
+  right: auto;
+  left: 0;
+}
+
+html[dir="rtl"] .resources-menu[open] .resources-panel {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .gospel-card:has(input:checked) {
+  box-shadow: inset -4px 0 0 var(--brand, #d42a1b);
+}

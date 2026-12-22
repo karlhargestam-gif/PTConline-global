@@ -104,7 +104,8 @@ assert.doesNotMatch(story.paragraphs[0], /\d+(?:\.\d+)?%/);
 assert.equal(content.ui.inviteHref, "https://www.pcgmission.org/come-over-and-help-us/");
 assert.equal(content.ui.inviteTodo, undefined);
 assert.doesNotMatch(read("content/ecq.json") + read("assets/js/ecq.js"), /This stays off until the Come over and help us form is live/);
-assert.match(content.steps.find((step) => step.id === "check").notice[0], /a reflection tool, not a validated assessment/);
+assert.match(content.steps.find((step) => step.id === "check").notice[0], /This is a reflection tool from PCG Global Missions for your church and team/);
+assert.doesNotMatch(content.steps.find((step) => step.id === "check").notice[0], /validated assessment|will not certify/);
 
 const bundled = [
   read("content/ecq.json"),

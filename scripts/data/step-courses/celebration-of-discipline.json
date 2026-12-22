@@ -1,0 +1,2054 @@
+{
+  "id": "celebration-of-discipline",
+  "code": "L206",
+  "title": "Celebration of Discipline",
+  "level": "Licensed",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Celebration of Discipline",
+  "units": [
+    {
+      "title": "Celebration of Discipline",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Celebration of Discipline",
+              "body": {
+                "kind": "article",
+                "title": "Celebration of Discipline",
+                "paragraphs": [
+                  "The course explores the inward, outward, and corporate disciplines and how personal and corporate growth serve the life and mission of the church. The textbook for this course is Celebration of Discipline by Richard Foster. https://www.pcg.org/product/celebration-of-discipline"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Introduction",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "First Things First",
+              "body": {
+                "kind": "article",
+                "title": "First Things First",
+                "paragraphs": [
+                  "Foster warns against a doctrine of instant satisfaction and calls for deep people. Psalm 42:1-2 and verse 7 frame the longing. The textbook for this course is Celebration of Discipline by Richard Foster. https://www.pcg.org/product/celebration-of-discipline"
+                ]
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "How to Ruthlessly Eliminate Hurry",
+              "body": {
+                "kind": "audio",
+                "title": "How to Ruthlessly Eliminate Hurry",
+                "note": "This is a podcast page, not a file on this page.",
+                "href": "https://influencemagazine.com/Practice/How-to-Ruthlessly-Eliminate-Hurry-from-Your-Life-and-Ministry",
+                "linkTitle": "Open the episode"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1 - The Spiritual Disciplines",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 1",
+                "paragraphs": [
+                  "Read chapter 1. Avoid legalism, and keep the focus on Christ."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Pursuing Spiritual Growth",
+              "body": {
+                "kind": "video",
+                "youtube": "FlmUUGwtmDY",
+                "videoTitle": "Pursuing Spiritual Growth"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 1 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across these passages: Psalm 42; Psalm 51; Romans 7:13-25; Philippians 3:1-16; Proverbs 6:16-19; Romans 6:5-14; Ephesians 6:10-20.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The disciplines and grace",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The disciplines let us place ourselves before God so that He can transform us and we can receive His grace.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Willpower and ingrained sin",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Willpower will always succeed in dealing with deeply ingrained habits of sin.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 1 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What two difficulties face a person who wants to explore the spiritual disciplines?",
+                    "choices": [
+                      "Psychological",
+                      "Physical",
+                      "Philosophical; Practical"
+                    ],
+                    "answer": 2,
+                    "explain": "Philosophical; Practical"
+                  },
+                  {
+                    "text": "What is the primary purpose of the disciplines?",
+                    "choices": [
+                      "Spiritual growth",
+                      "Knowledge of Scripture",
+                      "Wisdom",
+                      "Leadership development"
+                    ],
+                    "answer": 0,
+                    "explain": "Spiritual growth"
+                  },
+                  {
+                    "text": "What is the keynote of the disciplines?",
+                    "choices": [
+                      "A serious walk with Jesus",
+                      "Righteousness",
+                      "Hard work",
+                      "Joy"
+                    ],
+                    "answer": 3,
+                    "explain": "Joy"
+                  },
+                  {
+                    "text": "The spiritual disciplines are for whom?",
+                    "choices": [
+                      "Only the most mature believers",
+                      "Everyone",
+                      "New believers only",
+                      "Pastors and church leaders only"
+                    ],
+                    "answer": 1,
+                    "explain": "Everyone"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2 - Meditation",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2 - The Discipline of Meditation",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2 - The Discipline of Meditation",
+                "paragraphs": [
+                  "Read chapter 2."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Is It Biblical to Meditate?",
+              "body": {
+                "kind": "article",
+                "title": "Is It Biblical to Meditate?",
+                "paragraphs": [
+                  "This chapter names an article on biblical meditation. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Exodus 24:15-18; Exodus 33:11; Exodus 20:18-19; Psalm 1:1-3; 1 Kings 19:9-18; Acts 10:9-20; 2 Corinthians 12:1-4.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Passive or active",
+              "body": {
+                "kind": "true_false",
+                "prompt": "When meditating, we should always be passive observers rather than active participants.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Foster lists three things that are critical in preparing for meditation. What are they?",
+                    "choices": [
+                      "Appearance",
+                      "Inner strength",
+                      "Time; Place; Posture"
+                    ],
+                    "answer": 2,
+                    "explain": "Time; Place; Posture"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Enter for ourselves",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Meditation calls us to enter the living presence of God for ourselves.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 2 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of these is not one of the misconceptions about meditation in chapter 2?",
+                    "choices": [
+                      "It is the same as Eastern mysticism",
+                      "It has never been practiced by Christians",
+                      "It is too complicated",
+                      "It is a religious form of psychological manipulation"
+                    ],
+                    "answer": 1,
+                    "explain": "It has never been practiced by Christians"
+                  },
+                  {
+                    "text": "Which writer likened meditation to a familiar friendship with Jesus?",
+                    "choices": [
+                      "John Wesley",
+                      "Augustine",
+                      "Thomas a Kempis",
+                      "Martin Luther"
+                    ],
+                    "answer": 2,
+                    "explain": "Thomas a Kempis"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Hearing God's voice",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Christian meditation is the ability to hear God's voice.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 2 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c2-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of these reflect the Hebrew idea of meditation?",
+                    "choices": [
+                      "Listening to God's word",
+                      "Reflecting on God's works",
+                      "Rehearsing God's deeds",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3 - Prayer",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3 - The Discipline of Prayer",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3 - The Discipline of Prayer",
+                "paragraphs": [
+                  "Read chapter 3, including five misconceptions about prayer."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Why Bother Praying?",
+              "body": {
+                "kind": "video",
+                "youtube": "V7UrAQ2vN2w",
+                "videoTitle": "Why Bother Praying?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Matthew 6:5-15; Psalm 103; Psalm 51; Psalm 150; Matthew 26:36-46; James 5:13-18; Mark 9:14-29.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Waiting to feel like it",
+              "body": {
+                "kind": "true_false",
+                "prompt": "We should always wait until we feel like praying before we pray for others.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "According to the textbook, which of these should be prayed for regularly?",
+                    "choices": [
+                      "Marriages",
+                      "The pastor and the services of worship",
+                      "Children",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "Ideas, pictures, and words avail nothing in prayer unless they proceed from what?",
+                    "choices": [
+                      "A pure mind",
+                      "The Holy Spirit",
+                      "A childlike faith",
+                      "Unwavering boldness"
+                    ],
+                    "answer": 1,
+                    "explain": "The Holy Spirit"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Imagination as manipulation",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Using the imagination in prayer means conjuring what is not so, or telling God what to do.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 3 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c3-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What activity of the mind opens the door for faith?",
+                    "choices": [
+                      "Remembering",
+                      "Repentance",
+                      "Determination",
+                      "Imagination"
+                    ],
+                    "answer": 3,
+                    "explain": "Imagination"
+                  },
+                  {
+                    "text": "What is the necessary prelude to intercession?",
+                    "choices": [
+                      "An uncluttered mind",
+                      "A pure heart",
+                      "Listening to God",
+                      "A right attitude"
+                    ],
+                    "answer": 2,
+                    "explain": "Listening to God"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Prayer at the center",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Of all the spiritual disciplines, prayer is the most central because it ushers us into communion with the Father.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4 - Fasting",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4 - The Discipline of Fasting",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4 - The Discipline of Fasting",
+                "paragraphs": [
+                  "Read chapter 4, including fasting from people, media, and a consumer culture."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Happens in the Unseen World When We Fast and Pray",
+              "body": {
+                "kind": "video",
+                "youtube": "wckWsKr7-78",
+                "videoTitle": "What Happens in the Unseen World When We Fast and Pray"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Luke 4:1-13; Isaiah 58:1-7; Daniel 10:1-14; Nehemiah 1:4-11; Esther 4:12-17; Acts 13:1-3; Acts 14:19-23.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The realm of fasting",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The major work of scriptural fasting is in the realm of the Spirit.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Practical steps into fasting",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "A partial fast of 24 hours, from lunch to lunch",
+                  "A normal fast of 24 hours",
+                  "A 36-hour fast, three meals",
+                  "A fast of three to seven days"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 4 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statement is not true about the purpose of fasting?",
+                    "choices": [
+                      "Fasting must center on God",
+                      "Fasting reveals the things that control us",
+                      "Fasting reminds us that we are sustained by our daily food",
+                      "Fasting helps us keep our balance in life"
+                    ],
+                    "answer": 2,
+                    "explain": "Fasting reminds us that we are sustained by our daily food"
+                  },
+                  {
+                    "text": "What was Jesus' intention in his teaching on fasting?",
+                    "choices": [
+                      "To reject fasting",
+                      "To restore proper fasting",
+                      "To create a rigid system",
+                      "To show how difficult a relationship with God is"
+                    ],
+                    "answer": 1,
+                    "explain": "To restore proper fasting"
+                  },
+                  {
+                    "text": "Which types of fasting are found in Scripture?",
+                    "choices": [
+                      "A partial fast; A normal fast; An absolute fast; A corporate or public fast"
+                    ],
+                    "answer": 0,
+                    "explain": "A partial fast; A normal fast; An absolute fast; A corporate or public fast"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Abstaining from food",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Throughout Scripture, fasting refers to abstaining from food for spiritual purposes.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5 - Study",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5 - The Discipline of Study",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5 - The Discipline of Study",
+                "paragraphs": [
+                  "Read chapter 5."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Study the Bible: Observation",
+              "body": {
+                "kind": "video",
+                "youtube": "hxMhGxtwdmY",
+                "videoTitle": "How to Study the Bible: Observation"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Study the Bible: Interpretation",
+              "body": {
+                "kind": "video",
+                "youtube": "iSGl3itj3k8",
+                "videoTitle": "How to Study the Bible: Interpretation"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Study the Bible: Application",
+              "body": {
+                "kind": "video",
+                "youtube": "Eas4FiBT_ZM",
+                "videoTitle": "How to Study the Bible: Application"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Proverbs 1:1-9 and 23:12, 23; James 1:5; Hebrews 4:11-13; 2 Timothy 3:16-17; Philippians 4:8-9; Colossians 3:1-17; Luke 10:38-42; Ezra 7:10; James 1:19-25; Acts 17 and 19:8-10; Proverbs 24:30-34.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Study and joy",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Study has no capacity to produce joy.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 5 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c5-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Foster's study of non-verbal books is the observation of reality in what?",
+                    "choices": [
+                      "Technology",
+                      "Things; Events; Actions"
+                    ],
+                    "answer": 1,
+                    "explain": "Things; Events; Actions"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Rushing to application",
+              "body": {
+                "kind": "true_false",
+                "prompt": "When studying Scripture, it is best to rush to what it means for me and bypass what it means.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Three intrinsic rules for studying books",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Understanding the book",
+                    "right": "What is the author saying?"
+                  },
+                  {
+                    "left": "Interpreting the book",
+                    "right": "What does the author mean?"
+                  },
+                  {
+                    "left": "Evaluating the book",
+                    "right": "Is the author right or wrong?"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Steps of study",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Repetition",
+                  "Concentration",
+                  "Comprehension",
+                  "Reflection"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 5 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c5-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Study is what?",
+                    "choices": [
+                      "Devotional",
+                      "Analytical"
+                    ],
+                    "answer": 1,
+                    "explain": "Analytical"
+                  },
+                  {
+                    "text": "Through careful attention to reality, study moves which part of the person?",
+                    "choices": [
+                      "The heart",
+                      "The mind",
+                      "The soul",
+                      "The body"
+                    ],
+                    "answer": 1,
+                    "explain": "The mind"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6 - Simplicity",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6 - The Discipline of Simplicity",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6 - The Discipline of Simplicity",
+                "paragraphs": [
+                  "Read chapter 6."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "One Ministry, Two Kingdoms",
+              "body": {
+                "kind": "article",
+                "title": "One Ministry, Two Kingdoms",
+                "paragraphs": [
+                  "Read the article by Paul Tripp on Matthew 6:19-34 and four principles about treasure. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Matthew 6:19-34; Genesis 15; Leviticus 25:8-12; Matthew 5:33-37; James 5:12; Amos 5:11-15, 24; Luke 4:16-21; Luke 12:13-34.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 6 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c6-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "How many controlling principles does Foster suggest for the outward expression of simplicity?",
+                    "choices": [
+                      "3",
+                      "6",
+                      "10",
+                      "1"
+                    ],
+                    "answer": 2,
+                    "explain": "10"
+                  },
+                  {
+                    "text": "What three inner attitudes can release us from anxiety?",
+                    "choices": [
+                      "I am entitled to all that I can obtain",
+                      "As God's children we have a right to material wealth",
+                      "Receive what we have as a gift from God; Know that it is God's business to care for what we have; Our goods should be available to others"
+                    ],
+                    "answer": 2,
+                    "explain": "Receive what we have as a gift from God; Know that it is God's business to care for what we have; Our goods should be available to others"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Outward simplicity and anxiety",
+              "body": {
+                "kind": "true_false",
+                "prompt": "A person can be developing an outward lifestyle of simplicity and still be filled with anxiety.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 6 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c6-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The central point of simplicity is what?",
+                    "choices": [
+                      "Selling every possession",
+                      "Inward prosperity against outward prosperity",
+                      "To seek the Kingdom of God and the righteousness of His Kingdom first",
+                      "Acquiring possessions to give to the church"
+                    ],
+                    "answer": 2,
+                    "explain": "To seek the Kingdom of God and the righteousness of His Kingdom first"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Asceticism",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Asceticism and simplicity are mutually compatible.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 6 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c6-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Aramaic term for wealth is what?",
+                    "choices": [
+                      "Adonai",
+                      "Rabboni",
+                      "Mammon",
+                      "Theos"
+                    ],
+                    "answer": 2,
+                    "explain": "Mammon"
+                  },
+                  {
+                    "text": "What does Thomas Kelly call inward focus and unity?",
+                    "choices": [
+                      "Self-realization",
+                      "The Divine Center",
+                      "The earnest of the Spirit",
+                      "The voice of God"
+                    ],
+                    "answer": 1,
+                    "explain": "The Divine Center"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Inward and outward",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The Christian discipline of simplicity is an inward reality that results in an outward lifestyle.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7 - Solitude",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7 - The Discipline of Solitude",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 7 - The Discipline of Solitude",
+                "paragraphs": [
+                  "Read chapter 7. Isolation is not the same thing as solitude."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Solitude and Silence",
+              "body": {
+                "kind": "video",
+                "youtube": "vQ_oiJiQQ2U",
+                "videoTitle": "Solitude and Silence"
+              }
+            },
+            {
+              "type": "Audio",
+              "title": "Finding Your Desert Rhythm",
+              "body": {
+                "kind": "audio",
+                "title": "Finding Your Desert Rhythm",
+                "note": "This chapter names the podcast Finding Your Desert Rhythm by Pete Scazzero. A playable file is not on this page."
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 7 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across James 3:1-12; Luke 23:6-9; Matthew 6:5-6; Luke 5:16; Psalm 8; Jeremiah 20:7-18; Matthew 26:36-46; Matthew 27:32-50; Matthew 9:35-38; Matthew 23:37.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 7 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c7-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which 16th-century writer spoke of the dark night of the soul?",
+                    "choices": [
+                      "Martin Luther",
+                      "John Calvin",
+                      "St. John of the Cross",
+                      "Erasmus"
+                    ],
+                    "answer": 2,
+                    "explain": "St. John of the Cross"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The purpose of the dark night",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The purpose of the dark night of the soul is to punish and afflict us rather than bring release.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 7 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c7-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statements are true concerning the tongue?",
+                    "choices": [
+                      "It plays no role in ongoing spiritual formation",
+                      "It is our most powerful weapon of manipulation; It is a thermometer, giving our spiritual temperature; It is a thermostat, regulating our spiritual temperature"
+                    ],
+                    "answer": 1,
+                    "explain": "It is our most powerful weapon of manipulation; It is a thermometer, giving our spiritual temperature; It is a thermostat, regulating our spiritual temperature"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Silence and solitude",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Without silence there is no solitude.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Loneliness and solitude",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Loneliness",
+                    "right": "Inner emptiness"
+                  },
+                  {
+                    "left": "Solitude",
+                    "right": "Inner fulfillment"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8 - Submission",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8 - The Discipline of Submission",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 8 - The Discipline of Submission",
+                "paragraphs": [
+                  "Read chapter 8."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Humble Yourself, Then Submit",
+              "body": {
+                "kind": "video",
+                "youtube": "nvIZqEn1DWQ",
+                "videoTitle": "Humble Yourself, Then Submit"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Far Does Submission to Spiritual Leaders Go?",
+              "body": {
+                "kind": "video",
+                "youtube": "tWaaAtHEvKM",
+                "videoTitle": "How Far Does Submission to Spiritual Leaders Go?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 8 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Mark 8:34; John 12:24-26; Philippians 2:1-11; Genesis 22:1-19; Galatians 2:19-21; Matthew 5:38-48; Ephesians 5:21-6:9; 1 Peter 3:1-9; Romans 13:1-10; Acts 4:13-20; Acts 5:27-29; Acts 16:35-39.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 8 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c8-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Spiritual authority is marked by what two things?",
+                    "choices": [
+                      "Determination",
+                      "Charisma",
+                      "Compassion; Power"
+                    ],
+                    "answer": 2,
+                    "explain": "Compassion; Power"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Seven acts of submission",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "To the Triune God",
+                  "To the Scripture",
+                  "To our family",
+                  "To our neighbors and those we meet in daily life",
+                  "To the believing community, the body of Christ",
+                  "To the broken and despised",
+                  "To the world"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 8 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c8-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Submission reaches the end of its tether when it becomes what?",
+                    "choices": [
+                      "Destructive",
+                      "Lazy and lethargic",
+                      "A means to an end",
+                      "None of these"
+                    ],
+                    "answer": 0,
+                    "explain": "Destructive"
+                  },
+                  {
+                    "text": "Luther's term Haustafel, house-table, is rooted in which Scripture?",
+                    "choices": [
+                      "Mark 8:34",
+                      "Ephesians 5:21",
+                      "Acts 5:29",
+                      "1 Peter 2:13-14"
+                    ],
+                    "answer": 1,
+                    "explain": "Ephesians 5:21"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Jesus' life and death",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Jesus' life",
+                    "right": "The cross-life of submission and service"
+                  },
+                  {
+                    "left": "Jesus' death",
+                    "right": "The cross-death of conquest by suffering"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Self-denial",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Self-denial is the same thing as self-contempt.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 8 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c8-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The touchstone of a biblical understanding of submission is which verse?",
+                    "choices": [
+                      "Mark 8:34",
+                      "Philippians 2",
+                      "1 Peter 2:21-23",
+                      "Ephesians 5:21"
+                    ],
+                    "answer": 0,
+                    "explain": "Mark 8:34"
+                  },
+                  {
+                    "text": "The biblical teaching on submission focuses primarily on what?",
+                    "choices": [
+                      "The viability of the leader",
+                      "Placing our lives under the control of the leader",
+                      "The spirit with which we view other people",
+                      "Hierarchical relationships"
+                    ],
+                    "answer": 2,
+                    "explain": "The spirit with which we view other people"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Freedom",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Freedom in submission is the ability to lay down the burden of always needing to get our own way.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9 - Service",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9 - The Discipline of Service",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 9 - The Discipline of Service",
+                "paragraphs": [
+                  "Read chapter 9, including Mark 10:45 and 2 Corinthians 8:5."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "A Seasoned Server",
+              "body": {
+                "kind": "article",
+                "title": "A Seasoned Server",
+                "paragraphs": [
+                  "Read the article by Russell Hylton. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Matthew 20:20-28; John 13:1-17; Exodus 21:2, 5-6; 1 Corinthians 9:19; Colossians 3:23-25; Romans 12:9-13; Matthew 25:31-39; Luke 10:29-37.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 9 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c9-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The risen Christ beckons us to the ministry of what?",
+                    "choices": [
+                      "Spiritual gifts",
+                      "The towel",
+                      "The prophetic",
+                      "Bible exposition"
+                    ],
+                    "answer": 1,
+                    "explain": "The towel"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Nine characteristics of serving",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "The service of hiddenness",
+                  "The service of small things",
+                  "The service of charity",
+                  "The service of being served",
+                  "The service of common courtesy",
+                  "The service of hospitality",
+                  "The service of listening",
+                  "The service of bearing one another's burdens",
+                  "The service of sharing the word of life"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Still in charge",
+              "body": {
+                "kind": "true_false",
+                "prompt": "When we choose to be a servant, we hold on to the right to still be in charge.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Three lusts",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Lust of the flesh",
+                    "right": "The failure to discipline natural human passions"
+                  },
+                  {
+                    "left": "Lust of the eyes",
+                    "right": "The tendency to be captivated by outward show"
+                  },
+                  {
+                    "left": "Pride of life",
+                    "right": "Pretentious egoism"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "External rewards",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Self-righteous service requires external rewards.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 9 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c9-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statements are true regarding service?",
+                    "choices": [
+                      "It lets us do away with every sense of leadership and authority",
+                      "It lets us demonstrate our gifts to the world",
+                      "It enables us to say no to the world's games of promotion and authority; It abolishes our need for a pecking order"
+                    ],
+                    "answer": 2,
+                    "explain": "It enables us to say no to the world's games of promotion and authority; It abolishes our need for a pecking order"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 10 - Confession",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10 - The Discipline of Confession",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 10 - The Discipline of Confession",
+                "paragraphs": [
+                  "Read chapter 10."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Confessing Sin to Someone Besides God",
+              "body": {
+                "kind": "video",
+                "youtube": "zc7rQ7f8pt0",
+                "videoTitle": "Confessing Sin to Someone Besides God"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 10 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Isaiah 59:1-9; Romans 3:10-18; Jeremiah 31:34; Matthew 26:28; Ephesians 1:7; 1 John 1:5-10; 2 Timothy 1:8-10; 1 Timothy 2:5; 1 John 2:1; Luke 15:11-24; Matthew 16:19; Matthew 18:18; John 20:23; James 5:13-16.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 10 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c10-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Foster gives three counsels for receiving a confession. What are they?",
+                    "choices": [
+                      "Having no sin in our own life before receiving the confession",
+                      "Be prepared with an answer for every question",
+                      "Learning to live under the cross; Discipline ourselves to be quiet; Pray for the person, and do not only counsel"
+                    ],
+                    "answer": 2,
+                    "explain": "Learning to live under the cross; Discipline ourselves to be quiet; Pray for the person, and do not only counsel"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Three counsels for giving a confession",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "An examination of conscience",
+                  "Sorrow",
+                  "A determination to avoid sin"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The confessional",
+              "body": {
+                "kind": "true_false",
+                "prompt": "According to Foster, there are certain advantages to the confessional, or the sacrament of penance.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 10 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c10-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who said that our brother hears the confession of our sins in Christ's stead?",
+                    "choices": [
+                      "Bernard of Clairvaux",
+                      "John Calvin",
+                      "Dietrich Bonhoeffer",
+                      "Augustine"
+                    ],
+                    "answer": 2,
+                    "explain": "Dietrich Bonhoeffer"
+                  },
+                  {
+                    "text": "Which statements are true?",
+                    "choices": [
+                      "Confession is a grace but not a discipline",
+                      "We are totally alone in our sin",
+                      "The Bible views salvation as both an event and a process; Jesus Christ is the one mediator between God and man; We are commanded to confess our sins to one another"
+                    ],
+                    "answer": 2,
+                    "explain": "The Bible views salvation as both an event and a process; Jesus Christ is the one mediator between God and man; We are commanded to confess our sins to one another"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Golgotha",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Golgotha was a result of God's great desire to forgive, not His reluctance.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 11 - Worship",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11 - The Discipline of Worship",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 11 - The Discipline of Worship",
+                "paragraphs": [
+                  "Read chapter 11."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Holy Spirit Worship",
+              "body": {
+                "kind": "video",
+                "youtube": "3RDx5CyayBs",
+                "videoTitle": "Holy Spirit Worship"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "About Worship",
+              "body": {
+                "kind": "video",
+                "youtube": "FV60Alhv-mw",
+                "videoTitle": "About Worship"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 11 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across John 4:19-24; John 6:52-58 and 6:63; Ephesians 5:18-20; Colossians 3:16-17; Isaiah 6:1-8; Psalm 96; Psalm 148; Revelation 5:6-14.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 11 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c11-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Worship begins in holy expectancy and ends in holy what?",
+                    "choices": [
+                      "Power",
+                      "Anointing",
+                      "Obedience",
+                      "Glory"
+                    ],
+                    "answer": 2,
+                    "explain": "Obedience"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Seven steps into worship",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Learn to practice the presence of God daily",
+                  "Have many different experiences of worship",
+                  "Find ways to prepare for the gathered experience of worship",
+                  "Be willing to be gathered in the power of the Lord",
+                  "Cultivate holy dependency",
+                  "Absorb distractions with gratitude",
+                  "Learn to offer a sacrifice of worship"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 11 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c11-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of these should be laid on the altar of worship?",
+                    "choices": [
+                      "Body; Mind; Spirit; Emotions"
+                    ],
+                    "answer": 0,
+                    "explain": "Body; Mind; Spirit; Emotions"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Human leadership",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Human leadership in worship is not important.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 11 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c11-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who is the only leader of genuine worship?",
+                    "choices": [
+                      "The pastor",
+                      "The designated worship leader",
+                      "Jesus",
+                      "The choir director"
+                    ],
+                    "answer": 2,
+                    "explain": "Jesus"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Divine initiative",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Worship is the human response to the divine initiative.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 12 - Guidance",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12 - The Discipline of Guidance",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 12 - The Discipline of Guidance",
+                "paragraphs": [
+                  "Read chapter 12."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Are You Hearing?",
+              "body": {
+                "kind": "video",
+                "youtube": "MWcuCKoi7RM",
+                "videoTitle": "What Are You Hearing?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 12 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Hebrews 11; Genesis 24:1-21; Isaiah 1:17-20; Proverbs 3:5-6; John 14:6; John 16:13; Acts 10:1-35; Acts 16:6-10; 2 Corinthians 2:12; Acts 21:8-14; Romans 8:14, 28-30.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Hindering leaders",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Hard-hearted and stiff-necked people can hinder Spirit-inspired leaders.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 12 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c12-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The most menacing danger for corporate guidance is what?",
+                    "choices": [
+                      "Lack of accountability",
+                      "Manipulation and control by leaders",
+                      "Rejection of the Holy Spirit",
+                      "Having a plurality of counselors"
+                    ],
+                    "answer": 1,
+                    "explain": "Manipulation and control by leaders"
+                  },
+                  {
+                    "text": "Which statements are true about spiritual direction?",
+                    "choices": [
+                      "It should come only from the Holy Spirit, and human guidance is unnecessary",
+                      "It is concerned with the whole person and the interrelationship of all of life; It is first born out of natural, spontaneous human relationships; If you cannot listen to your brother, you cannot listen to the Holy Spirit"
+                    ],
+                    "answer": 1,
+                    "explain": "It is concerned with the whole person and the interrelationship of all of life; It is first born out of natural, spontaneous human relationships; If you cannot listen to your brother, you cannot listen to the Holy Spirit"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "No history",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Spiritual directors have no rooting in the history of Christianity.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 12 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c12-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which group has shown that business decisions can be made under a corporate leading of the Holy Spirit?",
+                    "choices": [
+                      "The Methodists",
+                      "The Pentecostals",
+                      "The Quakers",
+                      "The Mennonites"
+                    ],
+                    "answer": 2,
+                    "explain": "The Quakers"
+                  },
+                  {
+                    "text": "What two things did St. Francis of Assisi demonstrate that drove the early Franciscan movement?",
+                    "choices": [
+                      "Humble piety",
+                      "A vow of poverty",
+                      "Radical holiness",
+                      "Evangelistic fervor; Mystical contemplation"
+                    ],
+                    "answer": 3,
+                    "explain": "Evangelistic fervor; Mystical contemplation"
+                  },
+                  {
+                    "text": "Which passages show hearing God's voice corporately for guidance?",
+                    "choices": [
+                      "Romans 12:1-8",
+                      "Isaiah 53",
+                      "Exodus 20:19; Acts 13:1-3; Acts 15"
+                    ],
+                    "answer": 2,
+                    "explain": "Exodus 20:19; Acts 13:1-3; Acts 15"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Individual and corporate",
+              "body": {
+                "kind": "true_false",
+                "prompt": "According to Foster, individual guidance must yield to corporate guidance.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 13 - Celebration",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 13 - The Discipline of Celebration",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 13 - The Discipline of Celebration",
+                "paragraphs": [
+                  "Read chapter 13."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Taking Happy Back",
+              "body": {
+                "kind": "video",
+                "youtube": "4ssIGhDFePw",
+                "videoTitle": "Taking Happy Back"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Celebration Is a Spiritual Discipline",
+              "body": {
+                "kind": "article",
+                "title": "Celebration Is a Spiritual Discipline",
+                "paragraphs": [
+                  "Read the 2014 article by Dorothy Greco. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 13 Scripture Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c13-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 100 to 150 words across Exodus 15:1-2, 20-21; 2 Samuel 6:12-19; Psalm 103; Psalm 150; Luke 19:35-40; John 12:12-19; Acts 3:1-10; Revelation 19:1-8.",
+                "minChars": 500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 13 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c13-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of these are corporate disciplines? There are four.",
+                    "choices": [
+                      "Submission",
+                      "Prayer",
+                      "Service",
+                      "Confession; Worship; Guidance; Celebration"
+                    ],
+                    "answer": 3,
+                    "explain": "Confession; Worship; Guidance; Celebration"
+                  },
+                  {
+                    "text": "Which of these are outward disciplines? There are four.",
+                    "choices": [
+                      "Fasting",
+                      "Worship",
+                      "Meditation",
+                      "Simplicity; Solitude; Submission; Service"
+                    ],
+                    "answer": 3,
+                    "explain": "Simplicity; Solitude; Submission; Service"
+                  },
+                  {
+                    "text": "Which of these are inward disciplines? There are four.",
+                    "choices": [
+                      "Guidance",
+                      "Solitude",
+                      "Celebration",
+                      "Meditation; Prayer; Fasting; Study"
+                    ],
+                    "answer": 3,
+                    "explain": "Meditation; Prayer; Fasting; Study"
+                  },
+                  {
+                    "text": "Which of the following is not a practice of celebration?",
+                    "choices": [
+                      "Singing, dancing, and shouting",
+                      "Laughing",
+                      "Using the imagination",
+                      "All of these are practices of celebration"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these are practices of celebration"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Four benefits of celebration",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "It saves us from taking ourselves too seriously",
+                  "It can be an antidote for a periodic sadness that constricts the heart",
+                  "It can give us perspective",
+                  "It tends toward more celebration"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 13 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-c13-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which statements are true concerning joy?",
+                    "choices": [
+                      "God's desire is to bypass our misery and get us straight to joy",
+                      "Scripture commands us to celebrate the presence of evil",
+                      "Without obedience, joy is hollow and artificial; Joy is the end result of the spiritual disciplines functioning in our lives; Scripture commands a spirit of thanksgiving in every situation"
+                    ],
+                    "answer": 2,
+                    "explain": "Without obedience, joy is hollow and artificial; Joy is the end result of the spiritual disciplines functioning in our lives; Scripture commands a spirit of thanksgiving in every situation"
+                  },
+                  {
+                    "text": "In the Christian life, what alone produces genuine joy?",
+                    "choices": [
+                      "Victory over the enemy",
+                      "Confessing Scripture",
+                      "Obedience",
+                      "External circumstances"
+                    ],
+                    "answer": 2,
+                    "explain": "Obedience"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The heart of the way",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Celebration is at the heart of the way of Christ.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Book Review",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "celebration-of-discipline-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 750 to 1000 words on Celebration of Discipline. Summarize the main points, what you gleaned, and how you will apply it.",
+                "minChars": 3750
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

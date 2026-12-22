@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "Noto Sans Thai";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-thai-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans Thai";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-thai-700.woff2") format("woff2");
+}
+html[lang="th"] body,
+html[lang="th"] h1,
+html[lang="th"] h2,
+html[lang="th"] h3,
+html[lang="th"] button,
+html[lang="th"] input,
+html[lang="th"] select,
+html[lang="th"] textarea {
+  font-family: "Noto Sans Thai", "Open Sans", sans-serif;
+}
+
+html[lang="th"] .official-bar,
+html[lang="th"] .lang-picker-button,
+html[lang="th"] .lang-menu,
+html[lang="th"] .lang-menu-help,
+html[lang="th"] .site-banner,
+html[lang="th"] .site-footer,
+html[lang="th"] .footer {
+  font-family: "Noto Sans Thai", "Open Sans", sans-serif;
+}

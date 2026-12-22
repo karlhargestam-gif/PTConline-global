@@ -1,5 +1,29 @@
 {
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": ["/((?!assets/|api/|favicon.ico|apple-touch-icon.png|icon-|robots.txt|sitemap.xml|sw\\.js).*)"]
+  },
   "redirects": [
+    {
+      "source": "/sandbox/missiology",
+      "destination": "/courses/missiology/semester",
+      "permanent": true
+    },
+    {
+      "source": "/sandbox/missiology/",
+      "destination": "/courses/missiology/semester",
+      "permanent": true
+    },
+    {
+      "source": "/sign-up",
+      "destination": "/apply/",
+      "permanent": true
+    },
+    {
+      "source": "/sign-up/",
+      "destination": "/apply/",
+      "permanent": true
+    },
     {
       "source": "/:path(.*)",
       "has": [{ "type": "host", "value": "www.ptconline.global" }],

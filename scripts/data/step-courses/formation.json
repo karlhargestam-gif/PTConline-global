@@ -1,0 +1,767 @@
+{
+  "level": "Open courseware",
+  "series": "Mission One Eleven",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "oneChanceLine": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+  "partners": [
+    {
+      "name": "Mission One Eleven",
+      "logo": "mission-one-eleven"
+    }
+  ],
+  "coming": "Content coming",
+  "id": "formation",
+  "code": "formation",
+  "title": "Spiritual Formation in a Missional Context",
+  "units": [
+    {
+      "title": "Spiritual Formation in a Missional Context",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Orientation Video",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Orientation Video",
+                "src": "https://www.dropbox.com/s/ocbeb795lqkazli/MOE%20Orientation%202021.mp4?raw=1"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Syllabus Spiritual Formation in a Missional Context",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/spiritual-formation-syllabus.pdf",
+                "title": "Syllabus Spiritual Formation in a Missional Context",
+                "docType": "PDF",
+                "size": "189 KB"
+              }
+            },
+            {
+              "type": "Resource",
+              "title": "Textbook: Following Jesus",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/following-jesus.pdf",
+                "title": "Textbook: Following Jesus",
+                "docType": "PDF",
+                "size": "718 KB"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 1: Counting the Cost",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 1 Class Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 1 Class Recording",
+                "src": "https://www.dropbox.com/s/5gwtji9pzqu206j/SF.Week%201%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w1_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w1_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w1_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: What is a disciple, and what does following Jesus look like? Read John 13 and John 21, and write your answer.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 1: Counting the Cost Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In John 13, what does Jesus do before he tells the disciples to follow his example?",
+                    "choices": [
+                      "He washes their feet",
+                      "He asks them to earn their place first",
+                      "He sends them away until they feel worthy",
+                      "He refuses to serve"
+                    ],
+                    "answer": 0,
+                    "explain": "John 13:4–15. The Lord washes their feet and says they should do as he has done. The syllabus week 1 says to read John 13.",
+                    "source": "John 13:4–15, World English Bible. Formation syllabus, week 1."
+                  },
+                  {
+                    "text": "After Peter denies him, what does Jesus ask three times in John 21?",
+                    "choices": [
+                      "Do you love me?",
+                      "Will you explain why you are qualified?",
+                      "Have you finished the work without me?",
+                      "Will you pretend the denial did not happen?"
+                    ],
+                    "answer": 0,
+                    "explain": "John 21:15–17. Jesus asks Peter if he loves him, and he tells him to feed the sheep. Peter still answers. Failure did not end the call.",
+                    "source": "John 21:15–17, World English Bible. Formation syllabus, week 1."
+                  },
+                  {
+                    "text": "In Luke 18:9–14, who goes home justified?",
+                    "choices": [
+                      "The tax collector who asked God for mercy",
+                      "The Pharisee who listed his good works",
+                      "Neither, because both had earned it",
+                      "The one who trusted his fasting"
+                    ],
+                    "answer": 0,
+                    "explain": "Luke 18:13–14. The tax collector said, 'God, be merciful to me, a sinner.' Jesus says that man went home justified. Works did not justify the Pharisee.",
+                    "source": "Luke 18:9–14, World English Bible. Formation syllabus, week 1."
+                  },
+                  {
+                    "text": "John 15:5. Apart from Jesus, the disciple can do what?",
+                    "choices": [
+                      "Nothing",
+                      "Enough, if the effort is sincere",
+                      "The work, and then invite Jesus in",
+                      "Whatever the crowd applauds"
+                    ],
+                    "answer": 0,
+                    "explain": "John 15:5. The branch bears fruit only as it abides in the vine. The person still abides.",
+                    "source": "John 15:5, World English Bible. Formation syllabus, week 1."
+                  },
+                  {
+                    "text": "John 14:23. The person who loves Jesus does what?",
+                    "choices": [
+                      "Keeps his word, and the Father and the Son make their home with that person",
+                      "Keeps a list of works and needs no word",
+                      "Waits until love is no longer asked",
+                      "Replaces the word with a private plan"
+                    ],
+                    "answer": 0,
+                    "explain": "John 14:23. Love answers by keeping his word. The keeping does not replace the love. It follows it.",
+                    "source": "John 14:23, World English Bible. Formation syllabus, week 1."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 2: A Responder",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 2 Video Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 2 Video Recording",
+                "src": "https://www.dropbox.com/s/o0ky0szun2ckepg/SF.Week%202%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w2_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w2_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w2_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: Have you felt disqualified by a personal failure? Read John 21 and write what Jesus did with Peter's failure.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 2: A Responder Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "In John 21, Peter had failed. What does he still get to do?",
+                    "choices": [
+                      "Answer Jesus and feed his sheep",
+                      "Leave the sheep because of the denial",
+                      "Wait until the failure is forgotten by everyone",
+                      "Replace Jesus as the shepherd"
+                    ],
+                    "answer": 0,
+                    "explain": "John 21:15–17. Jesus does not leave Peter in the denial. Peter still says, 'You know that I love you.'",
+                    "source": "John 21:15–17, World English Bible. Formation syllabus, week 2."
+                  },
+                  {
+                    "text": "Acts 2:14. On the day of Pentecost, what does Peter do?",
+                    "choices": [
+                      "He stands up and speaks the word to the crowd",
+                      "He hides because he had denied Jesus",
+                      "He tells the crowd the promise is not for them",
+                      "He refuses to name Jesus"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 2:14–36. The same Peter who failed now testifies. The syllabus week 2 points to Acts 2.",
+                    "source": "Acts 2:14–41, World English Bible."
+                  },
+                  {
+                    "text": "Acts 4:19–20. Ordered to stop, Peter and John say they cannot stop speaking about what?",
+                    "choices": [
+                      "What they have seen and heard",
+                      "A message they invented",
+                      "The council's praise",
+                      "A reason to be silent"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 4:19–20. They had seen and heard Jesus. They still choose to speak.",
+                    "source": "Acts 4:19–20, World English Bible. Formation syllabus, week 2."
+                  },
+                  {
+                    "text": "Acts 10. What does Peter do when the Lord sends him to Cornelius, a Gentile?",
+                    "choices": [
+                      "He goes, and he preaches Jesus",
+                      "He refuses because Cornelius is outside Israel",
+                      "He sends someone else and stays home",
+                      "He tells Cornelius the Spirit will not come"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 10:23–43. Peter goes into the house and preaches. The Holy Spirit falls on those who hear. Peter still had to go.",
+                    "source": "Acts 10, World English Bible. Formation syllabus, week 2."
+                  },
+                  {
+                    "text": "Nehemiah 1. When Nehemiah hears that Jerusalem's wall is broken, what does he do?",
+                    "choices": [
+                      "He weeps, fasts, and prays, and he confesses the sin of the people",
+                      "He decides the news is not his concern",
+                      "He blames the remnant and does nothing",
+                      "He asks for a call with no prayer"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 1:4–11. He responds to the need by praying first. The syllabus assigns the book of Nehemiah this week.",
+                    "source": "Nehemiah 1:4–11, World English Bible. Formation syllabus, week 2."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 3: Nehemiah",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 3 Video Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 3 Video Recording",
+                "src": "https://www.dropbox.com/s/cwzkrc5k78271vh/SF.Week%203%20Video.W21.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w3_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w3_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w3_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: How did Nehemiah respond to the need, and what needs around you is God asking you to see?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 3: Nehemiah Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Nehemiah 2:4–5. When the king asks what he wants, what has Nehemiah just done, and what does he ask?",
+                    "choices": [
+                      "He prays, and he asks to go rebuild the city of his fathers",
+                      "He asks the king to forget Jerusalem",
+                      "He leaves without a word",
+                      "He says the wall is someone else's work"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 2:4–5. He prays to the God of heaven and then asks the king for leave to rebuild. He still speaks the request.",
+                    "source": "Nehemiah 2:1–8, World English Bible. Formation syllabus, week 3."
+                  },
+                  {
+                    "text": "What does Nehemiah do before he tells anyone his plan?",
+                    "choices": [
+                      "He inspects the broken walls at night",
+                      "He announces a project he has not looked at",
+                      "He waits for the need to repair itself",
+                      "He returns to the king's table and stays"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 2:11–18. He looks at the ruin, then he tells the people, and they strengthen their hands for the good work.",
+                    "source": "Nehemiah 2:11–18, World English Bible."
+                  },
+                  {
+                    "text": "Nehemiah 2:18. How do the people answer when they hear that the hand of God is on the work?",
+                    "choices": [
+                      "They say, 'Let us rise up and build'",
+                      "They say the wall is not their concern",
+                      "They leave the city",
+                      "They ask Nehemiah to build it alone"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 2:18. God's good hand is named, and the people still rise up and build.",
+                    "source": "Nehemiah 2:18, World English Bible."
+                  },
+                  {
+                    "text": "Nehemiah 4:9. When the enemies plot against the builders, what do the people do?",
+                    "choices": [
+                      "They pray and set a watch",
+                      "They stop praying and trust the watch alone",
+                      "They take the wall down",
+                      "They agree the opposition is a reason to quit"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 4:9. Prayer and a watch go together. They still answer the threat by staying at the work.",
+                    "source": "Nehemiah 4:7–9, World English Bible."
+                  },
+                  {
+                    "text": "The syllabus asks how this book relates to peoples who have not heard. Nehemiah's city was in ruins and no one had repaired it. What does he treat that ruin as?",
+                    "choices": [
+                      "A need he will pray about and then go to meet",
+                      "News he can ignore because he is comfortable in the palace",
+                      "A wall someone else has already finished",
+                      "A reason to stay silent before the king"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 1–2. The ruin is the need in front of him. He prays, asks, and goes. The person still responds.",
+                    "source": "Nehemiah 1–2, World English Bible. Formation syllabus, week 3 discussion."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 4: God's Provision",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 4 Class Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 4 Class Recording",
+                "src": "https://www.dropbox.com/s/mj3jonsxh9tj0a8/SF.Week%204%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w4_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w4_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w4_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks you to read Hebrews 11 and answer: Where will you put your faith, and can you answer the call without it?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 4: God's Provision Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "John 13 and Luke 22 show Jesus at the table. What does he take up before the cross?",
+                    "choices": [
+                      "A towel, and he serves",
+                      "A crown he demands from the disciples",
+                      "A refusal to touch their need",
+                      "A place above them that they must earn for him"
+                    ],
+                    "answer": 0,
+                    "explain": "John 13:4–5. The syllabus week 4 asks what it means for Jesus to lead with a towel. He rises from supper, lays aside his outer garment, and washes their feet.",
+                    "source": "John 13:4–15, World English Bible. Formation syllabus, week 4."
+                  },
+                  {
+                    "text": "1 Peter 5:5. God resists the proud and gives grace to whom?",
+                    "choices": [
+                      "The humble",
+                      "The person who will not bend",
+                      "Only the person who never needed grace",
+                      "The one who boasts of his own work"
+                    ],
+                    "answer": 0,
+                    "explain": "1 Peter 5:5. Humility is the posture that receives grace. Pride resists the grace.",
+                    "source": "1 Peter 5:5, World English Bible. Formation syllabus, week 4."
+                  },
+                  {
+                    "text": "Philippians 2:5–8. What mind does Paul say the church should have?",
+                    "choices": [
+                      "The mind of Christ, who took the form of a servant and became obedient to death",
+                      "The mind that grasps a reputation",
+                      "The mind that will not stoop",
+                      "The mind that sends others and never goes"
+                    ],
+                    "answer": 0,
+                    "explain": "Philippians 2:5–8. Jesus did not cling to his privilege. He humbled himself. The believer is told to have that mind.",
+                    "source": "Philippians 2:5–8, World English Bible."
+                  },
+                  {
+                    "text": "Nehemiah 2:8. Nehemiah says the king granted his requests because of what?",
+                    "choices": [
+                      "The good hand of his God upon him",
+                      "Nehemiah's rank alone",
+                      "A bribe",
+                      "The enemies' kindness"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 2:8. Favor is named as God's hand. Nehemiah still asked.",
+                    "source": "Nehemiah 2:4–8, World English Bible. Formation syllabus, week 4."
+                  },
+                  {
+                    "text": "Hebrews 11:6. Without faith it is impossible to do what?",
+                    "choices": [
+                      "Please God",
+                      "Read the promise and ignore it",
+                      "Earn God's pleasure by effort with no trust",
+                      "Replace faith with a plan"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrews 11:6. The one who comes to God must believe that he is, and that he rewards those who seek him. The person still believes.",
+                    "source": "Hebrews 11:6, World English Bible. Formation syllabus, week 4."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 5: Follow Me: The Call",
+          "activities": [
+            {
+              "type": "Resource",
+              "title": "Readings: Week 5",
+              "body": {
+                "kind": "resource",
+                "href": "/assets/resources/following-jesus.pdf",
+                "title": "Textbook: Following Jesus",
+                "docType": "PDF",
+                "size": "718 KB"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus asks: Read Matthew 4. What was Jesus' response to the enemy, and what will yours be when the call is opposed?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 5: Follow Me: The Call Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Nehemiah 4 and 6. How does the opposition change?",
+                    "choices": [
+                      "From ridicule, to a plotted attack, to a lure to come down off the wall, to a hired accusation",
+                      "It ends as soon as the work begins",
+                      "It never touches the builders",
+                      "It comes only from inside Nehemiah's prayer"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 4:1–8 and 6:1–13. The enemies mock, then plot, then say 'come down,' then hire a prophet to frighten him. Nehemiah stays at the work.",
+                    "source": "Nehemiah 4 and 6, World English Bible. Formation syllabus, week 5."
+                  },
+                  {
+                    "text": "Matthew 4. How does Jesus answer the tempter?",
+                    "choices": [
+                      "With the Scripture: It is written",
+                      "By agreeing to one of the offers",
+                      "By proving himself without a word",
+                      "By turning the stones into bread"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 4:4, 4:7, and 4:10. Three times Jesus answers, 'It is written,' and then he tells the tempter to go.",
+                    "source": "Matthew 4:1–11, World English Bible. Formation syllabus, week 5."
+                  },
+                  {
+                    "text": "The syllabus points to Acts 16:25. Who does that verse say prayed and sang in the jail?",
+                    "choices": [
+                      "Paul and Silas",
+                      "Peter and Silas",
+                      "The jailer alone",
+                      "No one, until the doors opened"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 16:25. The syllabus line says 'Peter and Silas.' The verse names Paul and Silas. About midnight they prayed and sang, and the prisoners heard them.",
+                    "source": "Acts 16:25, World English Bible."
+                  },
+                  {
+                    "text": "Nehemiah 6:3. When he is invited to come down and negotiate, what does he answer?",
+                    "choices": [
+                      "I am doing a great work, and I cannot come down",
+                      "The wall can wait",
+                      "I will leave the work for a safer city",
+                      "The enemies may finish it"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 6:3. He names the work and refuses to come down. He still chooses.",
+                    "source": "Nehemiah 6:1–3, World English Bible."
+                  },
+                  {
+                    "text": "Nehemiah 8. After the wall is up, what does he gather the people to hear?",
+                    "choices": [
+                      "The book of the law, read and explained",
+                      "A new law he wrote to replace Scripture",
+                      "Nothing, because the building was enough",
+                      "Only the list of enemies"
+                    ],
+                    "answer": 0,
+                    "explain": "Nehemiah 8:1–8. Ezra reads the law, and the Levites give the sense. The building is not left without the word.",
+                    "source": "Nehemiah 8:1–8, World English Bible. Formation syllabus, week 5, Nehemiah 7–13."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 6: Spiritual Warfare",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Week 6 Class Recording",
+              "body": {
+                "kind": "video",
+                "videoTitle": "Week 6 Class Recording",
+                "src": "https://www.dropbox.com/s/loo58zpuo5nyxl8/SF.Week%206%20Video.F20.mp4?raw=1",
+                "tracks": [
+                  {
+                    "src": "/assets/subtitles/formation_w6_en.vtt",
+                    "srclang": "en",
+                    "label": "English"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w6_es.vtt",
+                    "srclang": "es",
+                    "label": "Español"
+                  },
+                  {
+                    "src": "/assets/subtitles/formation_w6_pt.vtt",
+                    "srclang": "pt",
+                    "label": "Português"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "The syllabus names this week Spiritual Warfare and asks for a missionary report, not a scored answer. Read Ephesians 6:10–18 and write where you need to stand, and what you will pray.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 6: Spiritual Warfare Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "formation-w6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Matthew 4:10. Jesus' last word to the tempter is what?",
+                    "choices": [
+                      "Go away. You shall worship the Lord your God, and you shall serve him only",
+                      "I will take the kingdoms if the terms are kind",
+                      "Worship is a small thing",
+                      "The Scripture does not speak to this"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 4:10. The week is named Spiritual Warfare. The syllabus already sends the reader to Matthew 4. Jesus refuses the offer and names worship of God alone.",
+                    "source": "Matthew 4:10, World English Bible. Formation syllabus, week 6 subject, and week 5 reading of Matthew 4."
+                  },
+                  {
+                    "text": "Ephesians 6:11. Paul tells the church to put on the whole armor of God so that they can do what?",
+                    "choices": [
+                      "Stand against the devil's schemes",
+                      "Avoid the battle by never standing",
+                      "Trust their own strength",
+                      "Fight as if the enemy were only flesh and blood"
+                    ],
+                    "answer": 0,
+                    "explain": "Ephesians 6:11–12. The struggle is not against flesh and blood. The week is named Spiritual Warfare, and this is the passage that says so.",
+                    "source": "Ephesians 6:11–12, World English Bible."
+                  },
+                  {
+                    "text": "Ephesians 6:17. What is the Spirit's sword?",
+                    "choices": [
+                      "The word of God",
+                      "A person's anger",
+                      "Silence about Jesus",
+                      "A plan with no Scripture"
+                    ],
+                    "answer": 0,
+                    "explain": "Ephesians 6:17. The sword of the Spirit is the word of God. Jesus used that word in Matthew 4.",
+                    "source": "Ephesians 6:17, World English Bible."
+                  },
+                  {
+                    "text": "James 4:7. What two steps does the verse put together?",
+                    "choices": [
+                      "Submit to God, and resist the devil",
+                      "Resist God, and submit to the devil",
+                      "Submit to no one",
+                      "Resist, with no surrender to God"
+                    ],
+                    "answer": 0,
+                    "explain": "James 4:7. Submit to God. Resist the devil, and he will flee. The person still submits and still resists.",
+                    "source": "James 4:7, World English Bible."
+                  },
+                  {
+                    "text": "Ephesians 6:18. The armor is worn with what ongoing work?",
+                    "choices": [
+                      "Prayer in the Spirit, for all the saints",
+                      "A decision that prayer is optional",
+                      "Silence toward other believers",
+                      "Confidence that the battle is already ignored"
+                    ],
+                    "answer": 0,
+                    "explain": "Ephesians 6:18. Prayer is part of the stand. The person still prays.",
+                    "source": "Ephesians 6:18, World English Bible."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

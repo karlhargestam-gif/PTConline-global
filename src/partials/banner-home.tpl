@@ -2,14 +2,17 @@
           <a class="banner-brand" href="{{home_href}}" aria-label="{{name}}">
             <span class="banner-name">Theological Consortium</span>
           </a>
-          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav">Explore</button>
-          <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}">
-            <a href="{{courses_href}}">{{courses_label}}</a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav" data-chrome="explore">{{explore_label}}</button>
+          <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}" data-chrome-aria="primary">
+            <a href="{{courses_href}}" data-chrome="courses" data-chrome-href="coursesHref">{{courses_label}}</a>
+            <a class="studies-top" href="{{studies_href}}">{{studies_label}}</a>
+            <a href="{{school_href}}">{{school_label}}</a>
             <a href="{{submit_href}}">{{submit_label}}</a>
             <a href="{{pcg_url}}" target="_blank" rel="noopener noreferrer">{{pcg_label}}</a>
             <details class="resources-menu">
               <summary>{{resources_label}}</summary>
               <div class="resources-panel">
+                <a href="{{studies_href}}">{{studies_label}}</a>
                 <a class="nav-dmd" href="{{dmd_href}}">{{dmd_label}}</a>
                 <a class="nav-gospel" href="{{gospel_href}}">{{gospel_label}}</a>
                 <a class="nav-cq" href="{{cq_href}}">{{cq_label}}</a>
@@ -17,7 +20,7 @@
               </div>
             </details>
           </nav>
-          <span class="lang-switch" aria-label="Language">{{lang_switch}}</span>
+          {{lang_switch}}
           <a class="give-button" href="https://www.pcgmission.org/give/" target="_blank" rel="noopener noreferrer">GIVE</a>
           <script>
             (function () {
@@ -44,4 +47,5 @@
               if (mobileResources.addEventListener) mobileResources.addEventListener("change", syncResources);
             })();
           </script>
+          <script src="/assets/js/lang-picker.js" defer></script>
         </header>

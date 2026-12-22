@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ceb">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>PH Gateway — Prototype · Mission School Hubs</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],display:['"Plus Jakarta Sans"','sans-serif']},colors:{navy:{950:'#0A1324',900:'#0F1E3A',800:'#172C52',700:'#213D70'},gold:{400:'#FBBF24',500:'#F59E0B'},messenger:'#0084FF',brandred:{600:'#DC2626',700:'#B91C1C'}}}}}
+</script>
+<style>
+.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none}
+.phone-scroll{scroll-behavior:smooth}
+button{min-height:36px}
+.copybox{white-space:pre-wrap;word-break:break-word}
+/* Fallback styling so the frame, hero and red CTA hold even if the Tailwind CDN is unreachable */
+.hidden{display:none!important}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:#e2e8f0}
+#phoneFrame{max-width:440px;width:100%;background:#f8fafc;margin:0 auto}
+.navy-hero{background:linear-gradient(135deg,#0A1324 0%,#0F1E3A 55%,#172C52 100%)!important;color:#fff!important}
+.red-btn{background:#DC2626!important;color:#fff!important}
+.red-btn:hover{background:#B91C1C!important}
+.msg-btn{background:#0084FF!important;color:#fff!important}
+.navy-btn{background:#0F1E3A!important;color:#fff!important}
+</style>
+</head>
+<body class="bg-slate-200 text-slate-900 min-h-screen flex flex-col items-center justify-start sm:py-6 selection:bg-amber-200">
+
+<!-- Preview control bar -->
+<div class="w-full max-w-[440px] bg-navy-950 text-white px-4 py-2.5 sm:rounded-t-2xl flex items-center justify-between gap-2 text-xs border-b border-slate-800 z-40">
+  <div class="flex items-center gap-2 truncate min-w-0">
+    <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+    <span class="text-slate-300 font-medium truncate" id="urlPreviewLabel">ptconline.global/c/ekklesia/</span>
+  </div>
+  <div class="flex items-center gap-1.5 shrink-0">
+    <label for="churchSelector" class="text-slate-400 sr-only">Church</label>
+    <select id="churchSelector" onchange="switchChurch(this.value)" class="bg-navy-800 text-amber-300 font-semibold text-xs rounded-lg px-2 py-2 border border-navy-700 focus:outline-none focus:ring-1 focus:ring-amber-400 cursor-pointer max-w-[190px]">
+      <option value="ekklesia">Ekklesia — CDO</option>
+      <option value="pcgami">PCGAMI — National</option>
+      <option value="lagat">BCC — Davao (Lagat)</option>
+    </select>
+  </div>
+</div>
+
+<div id="phoneFrame" class="relative w-full max-w-[440px] bg-slate-50 sm:rounded-b-[2.25rem] shadow-2xl border-x border-b border-slate-300 overflow-hidden flex flex-col h-[calc(100vh-42px)] sm:h-[860px]">
+
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 px-3 py-2 flex items-center justify-between gap-2 shadow-sm">
+    <div class="flex items-center gap-1.5 min-w-0">
+      <div class="w-8 h-8 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center font-display font-extrabold text-xs shrink-0" id="churchInitials">EK</div>
+      <span class="text-xs font-bold text-navy-900 truncate" id="stickyChurchName">Ekklesia Mission School</span>
+    </div>
+    <div role="group" aria-label="Language" class="inline-flex bg-slate-100 p-0.5 rounded-xl border border-slate-200 shrink-0">
+      <button type="button" onclick="setLang('ceb')" id="btn-lang-ceb" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-white shadow-sm">Bisaya</button>
+      <button type="button" onclick="setLang('fil')" id="btn-lang-fil" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600">Tagalog</button>
+      <button type="button" onclick="setLang('en')" id="btn-lang-en" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600">English</button>
+    </div>
+  </header>
+
+  <main id="mainScroll" class="flex-1 overflow-y-auto phone-scroll pb-28 space-y-5">
+
+    <!-- HERO -->
+    <section class="navy-hero bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white px-4 pt-5 pb-6 rounded-b-3xl shadow-md relative overflow-hidden">
+      <div class="absolute -right-12 -top-12 w-44 h-44 rounded-full bg-amber-500/10 blur-2xl pointer-events-none"></div>
+      <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-3 py-1 mb-3">
+        <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+        <span class="text-[11px] font-semibold tracking-wide text-amber-200 uppercase" id="umbrellaTitle">Mga Tinun-an Hangtod sa Kinatumyan sa Yuta</span>
+      </div>
+      <h1 class="font-display text-[22px] font-extrabold leading-snug" id="heroChurchTitle">Ekklesia Mission School</h1>
+      <p class="text-xs text-slate-300 font-medium mt-0.5" id="heroSubBrand">Mission Cells &amp; Mission School · Cagayan de Oro</p>
+      <p class="text-[11px] text-slate-400 mt-1 hidden" id="fellowshipLine">Ekklesia is one of our fellowshipping churches</p>
+
+      <div class="mt-4 bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3.5">
+        <div class="flex items-center gap-2.5 mb-2">
+          <div class="w-10 h-10 rounded-full bg-amber-400 text-navy-950 font-display font-extrabold text-sm flex items-center justify-center shrink-0 shadow" id="pastorAvatar">EG</div>
+          <div>
+            <p class="text-xs font-bold text-white" id="pastorName">Pastor Eyan Galvez</p>
+            <p class="text-[11px] text-amber-300" id="pastorRole">Lead Pastor • Cagayan de Oro</p>
+          </div>
+        </div>
+        <p class="text-xs leading-relaxed text-slate-100 italic" id="pastorWelcomeText"></p>
+      </div>
+
+      <!-- RED primary button: straight into training -->
+      <div class="mt-4 space-y-2.5">
+        <button type="button" onclick="openLessonModal()" class="red-btn w-full bg-brandred-600 hover:bg-brandred-700 active:scale-[0.99] text-white font-display font-extrabold text-sm py-3.5 px-4 rounded-2xl text-center shadow-lg transition flex items-center justify-center gap-2" id="heroPrimaryBtn">
+          <span aria-hidden="true">▶</span><span id="heroPrimaryBtnText">Sugdi ang Libre nga Training — Leksyon 1</span>
+        </button>
+        <p class="text-[11px] text-center text-slate-300" id="heroPrimaryNote">Libre · Walay form · Direkta sa imong pinulongan</p>
+      </div>
+    </section>
+
+    <!-- PCGAMI DIRECTORY (only for national page) -->
+    <section id="directorySection" class="px-4 hidden">
+      <div class="bg-white rounded-2xl border-2 border-navy-900/10 p-4 shadow-sm">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-navy-700 bg-slate-100 px-2.5 py-0.5 rounded-full" id="dirBadge">National Directory</span>
+        <h2 class="font-display text-base font-extrabold text-navy-900 mt-2" id="dirHeading">Pangitaa ang Imong Simbahan</h2>
+        <p class="text-xs text-slate-600 leading-relaxed mt-1" id="dirDesc"></p>
+        <div class="mt-3 space-y-2" id="dirList"></div>
+        <a href="https://ptconline.global/c/pcgami/" target="_blank" rel="noopener" class="mt-3 flex items-center justify-center gap-1.5 w-full bg-slate-100 hover:bg-slate-200 text-navy-900 font-bold text-xs py-3 px-3 rounded-xl transition" id="dirSearchBtn"><span id="dirSearchBtnText">Pangitaa sa tibuok PCGAMI page</span><span aria-hidden="true">↗</span></a>
+        <p class="text-[11px] text-slate-500 mt-2 text-center" id="dirFallbackNote"></p>
+      </div>
+    </section>
+
+    <!-- SHARE / COPY-PASTE BLOCK -->
+    <section class="px-4" id="share-section">
+      <div class="bg-white rounded-2xl border-2 border-dashed border-amber-400 p-4 shadow-sm">
+        <div class="flex items-center gap-2">
+          <span class="text-lg" aria-hidden="true">📋</span>
+          <div>
+            <h2 class="font-display text-sm font-extrabold text-navy-900" id="shareHeading">I-share sa Messenger — Copy &amp; Paste</h2>
+            <p class="text-[11px] text-slate-500" id="shareInstruction">Kopyaha ang mensahe sa ubos ug i-paste sa inyong group chat. Mao ra na — walay laing buhaton.</p>
+          </div>
+        </div>
+
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mt-4 mb-1.5" id="shareLabelCeb">Bisaya — andam i-paste</p>
+        <div class="bg-slate-50 border border-slate-300 rounded-xl p-3">
+          <p class="copybox text-xs text-slate-800 leading-relaxed" id="shareTextCeb"></p>
+        </div>
+        <button type="button" onclick="copyShare('ceb')" class="mt-2 w-full bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs py-3 rounded-xl transition" id="copyBtnCeb">Kopyaha ang Bisaya nga Mensahe</button>
+
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mt-4 mb-1.5" id="shareLabelEn">English — ready to paste</p>
+        <div class="bg-slate-50 border border-slate-300 rounded-xl p-3">
+          <p class="copybox text-xs text-slate-800 leading-relaxed" id="shareTextEn"></p>
+        </div>
+        <button type="button" onclick="copyShare('en')" class="mt-2 w-full bg-white hover:bg-slate-100 text-navy-900 font-bold text-xs py-3 rounded-xl border border-slate-300 transition" id="copyBtnEn">Copy the English Message</button>
+
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mt-4 mb-1.5">Tagalog — handang i-paste</p>
+        <div class="bg-slate-50 border border-slate-300 rounded-xl p-3">
+          <p class="copybox text-xs text-slate-800 leading-relaxed" id="shareTextFil"></p>
+        </div>
+        <button type="button" onclick="copyShare('fil')" class="mt-2 w-full bg-white hover:bg-slate-100 text-navy-900 font-bold text-xs py-3 rounded-xl border border-slate-300 transition">Kopyahin ang Tagalog na Mensahe</button>
+      </div>
+    </section>
+
+    <!-- STORIES -->
+    <section id="stories-section" class="px-4">
+      <div class="flex items-end justify-between mb-2.5">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600" id="storiesEyebrow">29 GOSPEL STORIES · GOD'S STORY</span>
+          <h2 class="font-display text-base font-extrabold text-navy-900" id="storiesHeading">Nganong Manglakaw Kita ug Giunsa Paglihok sa Dios</h2>
+        </div>
+        <button type="button" onclick="openAllStoriesGrid()" class="text-xs font-bold text-navy-700 underline underline-offset-2 shrink-0 ml-2 py-2" id="viewAll29Btn">Tan-awa ang 1–29</button>
+      </div>
+      <div id="storyNumberPills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2"></div>
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden" id="activeStoryCard">
+        <div class="bg-navy-900 px-4 py-3 flex items-center justify-between text-white">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="bg-amber-400 text-navy-950 font-display font-extrabold text-xs px-2.5 py-0.5 rounded-full shrink-0" id="storyBadgeNumber">Estorya #1 sa 29</span>
+            <span class="text-xs text-slate-300 font-medium truncate" id="storyLocationTag"></span>
+          </div>
+          <div class="flex items-center gap-1 shrink-0">
+            <button type="button" onclick="prevStory()" aria-label="Previous story" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">‹</button>
+            <button type="button" onclick="nextStory()" aria-label="Next story" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">›</button>
+          </div>
+        </div>
+        <div class="p-4">
+          <h3 class="font-display text-sm font-bold text-navy-900 leading-snug" id="storyTitle"></h3>
+          <p class="text-xs text-slate-600 leading-relaxed mt-2" id="storyExcerpt"></p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+            <button type="button" onclick="openStoryModal()" class="text-xs font-bold text-navy-800 hover:text-amber-600 py-2" id="readFullStoryBtn"><span id="readFullStoryText">Basaha ang Tibuok Estorya</span> →</button>
+            <button type="button" onclick="shareCurrentStory()" class="bg-slate-100 hover:bg-amber-100 text-navy-900 font-semibold text-[11px] px-3 py-2.5 rounded-xl transition" id="shareStoryBtnText">I-share sa Group Chat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINING CELL -->
+    <section id="training-cell-section" class="px-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+        <div class="flex items-start justify-between gap-2 mb-3">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full" id="cellBadge">Libre • Self-Paced</span>
+            <h2 class="font-display text-base font-extrabold text-navy-900 mt-1.5" id="cellHeading">Unsaon Pagsugod og Mission Cell (4 ka Lakang)</h2>
+            <p class="text-xs text-slate-500 mt-0.5" id="cellSubheading">I-tap ang matag lakang aron ma-check ang imong pagpangandam:</p>
+          </div>
+          <span class="text-xs font-bold text-navy-900 bg-amber-100 px-2.5 py-1 rounded-xl shrink-0" id="stepProgressBadge">0/4</span>
+        </div>
+        <div class="space-y-2.5" id="stepsContainer"></div>
+        <div class="mt-4 pt-3 border-t border-slate-100">
+          <button type="button" onclick="openLessonModal()" class="red-btn w-full bg-brandred-600 hover:bg-brandred-700 text-white font-bold text-xs py-3.5 px-4 rounded-xl shadow transition flex items-center justify-center gap-2">
+            <span>▶</span><span id="startLessonBtnText">Sugdi ang Leksyon 1 — Libre</span>
+          </button>
+          <button type="button" onclick="openMessengerDrawer('cell')" class="mt-2 w-full msg-btn bg-messenger hover:bg-blue-600 text-white font-bold text-xs py-3 px-4 rounded-xl transition" id="joinCellBtn">Moapil ko sa Mission Cell — Chat Direkta</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PTC SECOND -->
+    <section class="px-4 space-y-3 pb-2">
+      <div class="bg-gradient-to-br from-amber-50 to-orange-50/70 rounded-2xl border border-amber-200/80 p-4 shadow-sm">
+        <div class="flex items-center gap-2 mb-1.5">
+          <span class="w-7 h-7 rounded-lg bg-amber-500 text-white font-display font-extrabold text-[11px] flex items-center justify-center">PTC</span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800" id="ptcEyebrow">Sunod nga Lakang · Alang sa mga Lider</span>
+        </div>
+        <h3 class="font-display text-base font-extrabold text-navy-900" id="ptcHeading">PTC Mission School</h3>
+        <p class="text-xs text-slate-700 leading-relaxed mt-1.5" id="ptcDesc"></p>
+        <button type="button" onclick="openMessengerDrawer('ptc')" class="mt-3 w-full bg-white hover:bg-amber-100/60 text-navy-900 font-bold text-xs py-3 px-3 rounded-xl border border-amber-300 transition flex items-center justify-center gap-1.5"><span id="ptcCtaText">Pangutana Bahin sa PTC sa Messenger</span><span>→</span></button>
+        <a href="https://ptconline.global/" target="_blank" rel="noopener" class="mt-2 flex items-center justify-center gap-1 text-[11px] font-semibold text-navy-700 underline underline-offset-2 py-2" id="ptcSiteLink">ptconline.global ↗</a>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+        <button type="button" onclick="togglePastorToolkit()" class="w-full px-4 py-3.5 flex items-center justify-between text-left hover:bg-slate-50 transition">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-navy-600" id="pastorBoxTag">Para sa mga Pastor ug Lider</span>
+            <h4 class="font-display text-xs font-extrabold text-navy-900 mt-0.5" id="pastorBoxTitle">Mga Giya ug Resources sa pcgmission.org</h4>
+          </div>
+          <span id="pastorChevron" class="text-slate-400 font-bold text-sm transition-transform">▼</span>
+        </button>
+        <div id="pastorToolkitBody" class="hidden px-4 pb-4 pt-1 border-t border-slate-100 text-xs text-slate-600 space-y-2.5">
+          <p id="pastorBoxDesc"></p>
+          <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200/80 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-navy-800 truncate" id="pcgUrlDisplay">pcgmission.org</span>
+            <a href="https://pcgmission.org" target="_blank" rel="noopener" class="bg-navy-900 text-white text-[11px] font-bold px-3 py-2 rounded-lg shrink-0 inline-flex items-center" id="pastorOpenBtn">Abrihi ↗</a>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-[11px] text-slate-400 pb-2" id="footerNote">In partnership with PCG Global Missions and the Pentecostal Theological Consortium.</p>
+    </section>
+  </main>
+
+  <!-- Sticky Messenger bar -->
+  <div class="absolute bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-slate-200 px-3.5 py-2.5 shadow-[0_-4px_16px_rgba(15,30,58,0.08)]" style="padding-bottom:max(env(safe-area-inset-bottom,0px),10px)">
+    <button type="button" onclick="openMessengerDrawer('general')" class="w-full msg-btn bg-messenger hover:bg-blue-600 text-white rounded-2xl py-2.5 px-4 shadow-md transition flex items-center justify-between gap-2">
+      <span class="flex items-center gap-2.5 min-w-0 text-left">
+        <span class="w-8 h-8 rounded-full bg-white text-messenger flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17.16.13.26.35.27.57l.05 1.78c.04.57.61.94 1.13.71l1.98-.87c.17-.08.36-.1.55-.06.91.25 1.87.38 2.88.38 5.64 0 10-4.13 10-9.7C22 6.13 17.64 2 12 2zm5.89 7.56l-2.88 4.57c-.45.72-1.41.91-2.1.41l-2.3-1.72a.6.6 0 00-.72 0l-3.1 2.35c-.41.31-.95-.18-.68-.62l2.88-4.57c.45-.72 1.41-.91 2.1-.41l2.3 1.72c.21.16.51.16.72 0l3.1-2.35c.41-.31.95.18.68.62z"/></svg>
+        </span>
+        <span class="truncate">
+          <span class="block text-[11px] text-blue-100 leading-tight truncate" id="messengerBarPrompt">Naa kay pangutana? Chat mi direkta.</span>
+          <span class="block text-xs font-extrabold leading-tight truncate" id="messengerBarCta">Messenger sa Simbahan</span>
+        </span>
+      </span>
+      <span class="bg-white/20 text-[11px] font-bold px-2.5 py-1 rounded-xl shrink-0">Chat</span>
+    </button>
+  </div>
+
+  <div id="toastBanner" class="pointer-events-none opacity-0 transition-opacity duration-200 absolute top-14 inset-x-4 z-[60] bg-navy-950 text-white text-xs font-semibold px-3.5 py-2.5 rounded-xl shadow-lg border border-slate-700 flex items-center gap-2">
+    <span class="text-emerald-400">✓</span><span id="toastMessage">Copied!</span>
+  </div>
+
+  <!-- Story modal -->
+  <div id="storyModal" class="hidden absolute inset-0 z-40 bg-navy-950/60 flex items-end">
+    <div class="bg-white w-full max-h-[85%] rounded-t-3xl p-5 flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <span class="bg-amber-400 text-navy-950 font-display font-extrabold text-xs px-2.5 py-0.5 rounded-full" id="modalStoryNum">Story #1</span>
+        <button type="button" onclick="closeModal('storyModal')" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 font-bold flex items-center justify-center" aria-label="Close">✕</button>
+      </div>
+      <div class="overflow-y-auto py-3 space-y-3 flex-1">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-amber-600" id="modalStoryLoc"></p>
+        <h3 class="font-display text-lg font-extrabold text-navy-900 leading-snug" id="modalStoryTitle"></h3>
+        <p class="text-sm text-slate-700 leading-relaxed whitespace-pre-line" id="modalStoryFull"></p>
+      </div>
+      <div class="pt-3 border-t border-slate-100">
+        <button type="button" onclick="shareCurrentStory()" class="w-full bg-navy-900 text-white font-bold text-xs py-3 rounded-xl" id="modalShareBtnText">I-share Kini nga Estorya</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- All stories grid -->
+  <div id="allStoriesModal" class="hidden absolute inset-0 z-40 bg-navy-950/60 flex items-end">
+    <div class="bg-white w-full max-h-[82%] rounded-t-3xl p-5 flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div><h3 class="font-display text-base font-extrabold text-navy-900" id="gridModalTitle">Pilia ang Estorya (1–29)</h3><p class="text-[11px] text-slate-500" id="gridModalSub">I-tap ang numero aron mabasa</p></div>
+        <button type="button" onclick="closeModal('allStoriesModal')" class="w-9 h-9 rounded-full bg-slate-100 font-bold flex items-center justify-center" aria-label="Close">✕</button>
+      </div>
+      <div id="storiesGridContainer" class="overflow-y-auto py-4 grid grid-cols-5 gap-2"></div>
+    </div>
+  </div>
+
+  <!-- Lesson modal -->
+  <div id="lessonModal" class="hidden absolute inset-0 z-40 bg-navy-950/60 flex items-end">
+    <div class="bg-white w-full max-h-[85%] rounded-t-3xl p-5 flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-red-700 bg-red-50 px-2.5 py-1 rounded-full" id="lessonModalTag">Libre nga Leksyon 1</span>
+        <button type="button" onclick="closeModal('lessonModal')" class="w-9 h-9 rounded-full bg-slate-100 font-bold flex items-center justify-center" aria-label="Close">✕</button>
+      </div>
+      <div class="overflow-y-auto py-4 space-y-3">
+        <h3 class="font-display text-base font-extrabold text-navy-900" id="lessonModalTitle">Leksyon 1: Ang Tawag sa Paghimog mga Tinun-an (Mateo 28:18–20)</h3>
+        <p class="text-xs text-slate-600 leading-relaxed" id="lessonModalDesc"></p>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2">
+          <p class="text-xs font-bold text-navy-900" id="lessonOutlineHeader">Sulod niining Leksyon:</p>
+          <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4" id="lessonOutlineList"></ul>
+        </div>
+        <p class="text-[11px] text-slate-500" id="lessonUrlNote"></p>
+      </div>
+      <div class="pt-3 border-t border-slate-100 space-y-2">
+        <button type="button" onclick="confirmLessonLaunch()" class="red-btn w-full bg-brandred-600 hover:bg-brandred-700 text-white font-bold text-xs py-3.5 rounded-xl shadow transition" id="lessonLaunchConfirmBtn">Padayon sa Libre nga Kurso →</button>
+        <button type="button" onclick="closeModal('lessonModal'); openMessengerDrawer('cell')" class="w-full msg-btn bg-messenger text-white font-bold text-xs py-3 rounded-xl" id="lessonJoinBtn">Moapil sa Mission Cell pinaagi sa Chat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Messenger drawer -->
+  <div id="messengerDrawer" class="hidden absolute inset-0 z-50 bg-navy-950/60 flex items-end">
+    <div class="bg-white w-full h-[86%] rounded-t-3xl flex flex-col shadow-2xl overflow-hidden">
+      <div class="bg-messenger text-white px-4 py-3 flex items-center justify-between shadow-sm">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-full bg-white text-messenger font-display font-extrabold text-xs flex items-center justify-center shrink-0" id="msgChurchAvatar">EK</div>
+          <div class="truncate">
+            <p class="text-xs font-extrabold truncate" id="msgChurchTitle">Ekklesia Mission School</p>
+            <p class="text-[10px] text-blue-100 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span><span id="msgStatus">Messenger</span></p>
+          </div>
+        </div>
+        <button type="button" onclick="closeModal('messengerDrawer')" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 font-bold flex items-center justify-center shrink-0" aria-label="Close">✕</button>
+      </div>
+      <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50"></div>
+      <div class="p-3 bg-white border-t border-slate-200 space-y-2">
+        <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400 px-1" id="icebreakerLabel">Kanunayng Gipangutana — i-tap lang:</p>
+        <div id="icebreakerButtons" class="flex flex-wrap gap-1.5"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+var churches={
+  ekklesia:{key:'ekklesia',slug:'ekklesia',url:'https://ptconline.global/c/ekklesia/',initials:'EK',avatar:'EG',
+    name:{ceb:'Ekklesia Mission School',fil:'Ekklesia Mission School',en:'Ekklesia Mission School'},
+    place:{ceb:'Cagayan de Oro',fil:'Cagayan de Oro',en:'Cagayan de Oro'},
+    pastor:{ceb:'Pastor Eyan Galvez',fil:'Pastor Eyan Galvez',en:'Pastor Eyan Galvez'},
+    role:{ceb:'Lead Pastor • Cagayan de Oro',fil:'Lead Pastor • Cagayan de Oro',en:'Lead Pastor • Cagayan de Oro'},
+    welcome:{
+      ceb:'"Maayong pag-abot sa Ekklesia Mission School! Ako si Pastor Eyan. Mag-uban ta — sugdi ang nga Mission Cell training karon, ug magtinabangay kita sa paghimog mga tinun-an dinhi sa Cagayan de Oro hangtod sa kanasuran."',
+      fil:'"Maligayang pagdating sa Ekklesia Mission School! Ako si Pastor Eyan. Samahan ninyo kami — simulan ang Mission Cell training ngayon, at magtulungan tayo sa paggawa ng mga alagad dito sa Cagayan de Oro hanggang sa mga bansa."',
+      en:'"Welcome to Ekklesia Mission School! I\'m Pastor Eyan. Come with us — start the Mission Cell training today, and together let\'s make disciples here in Cagayan de Oro and to the nations."'}},
+  pcgami:{key:'pcgami',slug:'pcgami',url:'https://ptconline.global/c/pcgami/',initials:'PC',avatar:'FL',
+    name:{ceb:'PCGAMI Mission School',fil:'PCGAMI Mission School',en:'PCGAMI Mission School'},
+    place:{ceb:'National Fellowship · Philippines',fil:'National Fellowship · Pilipinas',en:'National Fellowship · Philippines'},
+    pastor:{ceb:'Bishop Felix Labang',fil:'Bishop Felix Labang',en:'Bishop Felix Labang'},
+    role:{ceb:'National Overseer • PCGAMI',fil:'National Overseer • PCGAMI',en:'National Overseer • PCGAMI'},
+    welcome:{
+      ceb:'"Maayong pag-abot sa PCGAMI Mission School! Ako si Bishop Felix Labang. Pangitaa ang imong simbahan sa ubos ug adtoa ang ilang kaugalingong page — didto ka moapil sa Mission Cell ug magsugod sa nga training uban sa imong lokal nga pastor."',
+      fil:'"Maligayang pagdating sa PCGAMI Mission School! Ako si Bishop Felix Labang. Hanapin ang iyong simbahan sa ibaba at pumunta sa kanilang sariling page — doon ka sasali sa Mission Cell at magsisimula ng training kasama ang iyong lokal na pastor."',
+      en:'"Welcome to PCGAMI Mission School! I\'m Bishop Felix Labang. Find your church below and go to its own page — that\'s where you join a Mission Cell and start the training with your local pastor."'}},
+  lagat:{key:'lagat',slug:'lagat',url:'https://ptconline.global/c/lagat/',initials:'BC',avatar:'RL',
+    name:{ceb:'BCC Mission School',fil:'BCC Mission School',en:'BCC Mission School'},
+    place:{ceb:'Buhangin Community Church · Davao City',fil:'Buhangin Community Church · Davao City',en:'Buhangin Community Church · Davao City'},
+    pastor:{ceb:'Pastor Lagat (Rufino Lagat)',fil:'Pastor Lagat (Rufino Lagat)',en:'Pastor Lagat (Rufino Lagat)'},
+    role:{ceb:'Lead Pastor • Buhangin, Davao City',fil:'Lead Pastor • Buhangin, Davao City',en:'Lead Pastor • Buhangin, Davao City'},
+    welcome:{
+      ceb:'"Maayong pag-abot sa BCC Mission School — Buhangin Community Church! Ako si Pastor Lagat. I-tap ang pula nga button ug sugdi ang nga Mission Cell training karon. Mag-uban ta sa paghimog mga tinun-an dinhi sa Davao hangtod sa kanasuran."',
+      fil:'"Maligayang pagdating sa BCC Mission School — Buhangin Community Church! Ako si Pastor Lagat. I-tap ang pulang button at simulan ang Mission Cell training ngayon. Magtulungan tayo sa paggawa ng mga alagad dito sa Davao hanggang sa mga bansa."',
+      en:'"Welcome to BCC Mission School — Buhangin Community Church! I\'m Pastor Lagat. Tap the red button and start the Mission Cell training today. Together, let\'s make disciples here in Davao and to the nations."'}}
+};
+
+var shareMsgs={
+  ceb:function(url){return 'Maayong balita! Abli na ang atong Mission School \u2014 libre nga Mission Cell training para sa tanan. I-tap lang ang link, pilia ang imong pinulongan, ug sugdi ang Unang Leksyon. Walay form, walay bayad.\n'+url;},
+  en:function(url){return 'Good news! Our Mission School is open \u2014 Mission Cell training for everyone. Just tap the link, choose your language, and start Lesson 1. No form, no cost.\n'+url;},
+  fil:function(url){return 'Magandang balita! Bukas na ang ating Mission School \u2014 Mission Cell training para sa lahat. I-tap lang ang link, piliin ang iyong wika, at simulan ang Unang Aralin. Walang form, walang bayad.\n'+url;}
+};
+
+var baseStories=[
+{n:1,loc:{ceb:'Mindanao \u2022 Barangay Cell',fil:'Mindanao \u2022 Barangay Cell',en:'Mindanao \u2022 Barangay Cell'},t:{ceb:'Gikan sa Usa ka Balay Ngadto sa Tulo ka Bag-ong Cell',fil:'Mula sa Isang Bahay Patungo sa Tatlong Bagong Cell',en:'From One Living Room to Three Multiplying Cells'},e:{ceb:'Nagsugod ang usa ka pamilya sa pagbasa sa Biblia uban ang upat ka silingan matag Miyerkules. Sulod sa unom ka bulan, tulo ka panimalay ang nahimong aktibong Mission Cell...',fil:'Nagsimula ang isang pamilya sa pagbabasa ng Biblia kasama ang apat na kapitbahay tuwing Miyerkules. Sa loob ng anim na buwan, tatlong tahanan ang naging aktibong Mission Cell...',en:'One family began reading Scripture with four neighbors every Wednesday. Within six months, three households became active Mission Cells...'},f:{ceb:'Nagsugod sila gamit lang ang selpon ug ang libre nga Leksyon 1.\n\nWala sila maghulat og dakong pondo o bilding. Matag semana, nagtinabangay sila sa pagtubag sa tulo ka yano nga pangutana gikan sa Pulong sa Dios.',fil:'Nagsimula sila gamit lamang ang cellphone at ang libreng Aralin 1.\n\nHindi sila naghintay ng malaking pondo o gusali. Bawat linggo, nagtutulungan sila sa pagsagot ng tatlong simpleng tanong mula sa Salita ng Dios.',en:'They started with only a phone and Free Lesson 1.\n\nThey did not wait for a budget or a building. Each week they answered three simple discovery questions from God\u2019s Word together.'}},
+{n:2,loc:{ceb:'Bukidnon \u2022 Pastor nga Mag-uuma',fil:'Bukidnon \u2022 Pastor na Magsasaka',en:'Bukidnon \u2022 Farmer-Pastor'},t:{ceb:'Pagbansay sa mga Lider Samtang Nag-uma',fil:'Pagsasanay sa mga Lider Habang Nagsasaka',en:'Equipping Leaders While Farming by Day'},e:{ceb:'Lisod ang pagbiyahe paingon sa siyudad alang sa Bible school. Pinaagi sa self-paced nga training sa selpon, nakatuon siya sa gabii uban ang iyang mga lider...',fil:'Mahirap ang bumiyahe patungong siyudad para sa Bible school. Sa self-paced na training sa cellphone, nakapag-aral siya sa gabi kasama ang kanyang mga lider...',en:'Travel to the city for Bible school was out of reach. With self-paced training on his phone, he studied at night alongside his leaders...'},f:{ceb:'Pinaagi sa self-paced nga mga leksyon, nakatuon siya sa gabii uban ang upat ka batan-ong lider.\n\nKaron, ang ilang gamay nga simbahan nagpadala na og duha ka church planters sa kasikbit nga lungsod.',fil:'Sa self-paced na mga aralin, nakapag-aral siya sa gabi kasama ang apat na kabataang lider.\n\nNgayon, ang kanilang maliit na simbahan ay nagpadala na ng dalawang church planters sa kalapit na bayan.',en:'With self-paced lessons, he studied at night with four young leaders.\n\nToday their small church has sent out two church planters to neighboring towns.'}},
+{n:3,loc:{ceb:'Island Outreach \u2022 Youth',fil:'Island Outreach \u2022 Youth',en:'Island Outreach \u2022 Youth'},t:{ceb:'Mga Batan-on nga Nagdala sa Maayong Balita sa Isla',fil:'Mga Kabataang Nagdala ng Mabuting Balita sa Isla',en:'Young People Carrying the Good News to an Island'},e:{ceb:'Lima ka batan-ong propesyonal ang naghiusa human sa trabaho. Ang ilang tumong: maabot ang usa ka isla nga walay lokal nga simbahan...',fil:'Limang kabataang propesyonal ang nagkaisa pagkatapos ng trabaho. Layunin nila: maabot ang isang islang wala pang lokal na simbahan...',en:'Five young professionals met after work with one vision: reaching an island community with no local church...'},f:{ceb:'Matag Biyernes nagtigom sila, nagtuon, ug nagtigom alang sa binulan nga pagbisita sa isla.\n\nSulod sa usa ka tuig, naporma ang unang panimalay nga simbahan sa maong isla.',fil:'Tuwing Biyernes nagtitipon sila, nag-aaral, at nag-iipon para sa buwanang pagbisita sa isla.\n\nSa loob ng isang taon, nabuo ang unang house church sa islang iyon.',en:'Every Friday they met, studied, and saved for monthly ferry trips to the island.\n\nWithin a year, the island\u2019s first house church was born.'}}
+];
+var stories29=[];
+for(var i=1;i<=29;i++){var ex=null;for(var j=0;j<baseStories.length;j++){if(baseStories[j].n===i)ex=baseStories[j];}
+ if(ex){stories29.push(ex);}else{stories29.push({n:i,loc:{ceb:'Lokal & Kanasuran \u2022 Estorya #'+i,fil:'Lokal & Mga Bansa \u2022 Kuwento #'+i,en:'Local & Global \u2022 Story #'+i},t:{ceb:'Estorya #'+i+': Ang Gahum sa Yano nga Pagsunod',fil:'Kuwento #'+i+': Ang Kapangyarihan ng Simpleng Pagsunod',en:'Story #'+i+': The Power of Simple Obedience'},e:{ceb:'Usa ka pagpamatuod kon giunsa paggamit sa Dios ang ordinaryong mga magtutuo sa Mission Cell aron magdala og paglaum sa ilang komunidad...',fil:'Isang patotoo kung paano ginamit ng Dios ang mga ordinaryong mananampalataya sa Mission Cell upang magdala ng pag-asa sa kanilang komunidad...',en:'A testimony of how God used ordinary believers in a Mission Cell to bring hope to their community...'},f:{ceb:'Estorya #'+i+' sa serye nga \u201CMga Tinun-an Hangtod sa Kinatumyan sa Yuta.\u201D\n\nSa dihang ang gamay nga grupo magtigom aron maminaw sa Pulong sa Dios ug motuman dayon, ang Espiritu Santo magabuhat. I-share kini sa inyong group chat karong semanaha!',fil:'Kuwento #'+i+' sa seryeng \u201CMga Alagad Hanggang sa Dulo ng Daigdig.\u201D\n\nKapag ang maliit na grupo ay nagtitipon upang makinig sa Salita ng Dios at sumunod agad, kumikilos ang Banal na Espiritu. I-share ito sa inyong group chat ngayong linggo!',en:'Story #'+i+' in the \u201CDisciples to the Ends of the Earth\u201D series.\n\nWhen a small group gathers to hear God\u2019s Word and obeys right away, the Holy Spirit moves. Share this in your group chat this week!'}});}}
+
+var i18n={
+ceb:{umbrella:'Mga Tinun-an Hangtod sa Kinatumyan sa Yuta',heroBtn:'Sugdi ang Libre nga Training \u2014 Leksyon 1',heroNote:'Libre \u00b7 Walay form \u00b7 Direkta sa imong pinulongan',dirBadge:'National Directory',dirHeading:'Pangitaa ang Imong Simbahan',dirDesc:'Ang PCGAMI mao ang national nga front door. Pilia ang imong simbahan \u2014 didto ka moapil sa Mission Cell uban sa imong lokal nga pastor. Wala pa ang imong simbahan? Sugdi ang Leksyon 1 nga libre, ug i-chat ang PCGAMI aron makonektar ka sa labing duol nga simbahan.',dirSearch:'Pangitaa sa tibuok PCGAMI page',dirFallback:'Wala pa ang imong simbahan? Sugdi ang Leksyon 1 \u2191 ug chat sa PCGAMI \u2014 ikonektar ka namo.',shareHeading:'I-share sa Messenger \u2014 Copy & Paste',shareInstr:'Kopyaha ang mensahe sa kahon ug i-paste sa inyong group chat. Mao ra na.',storiesEyebrow:'29 GOSPEL STORIES \u00b7 GOD\u2019S STORY',storiesHeading:'Nganong Manglakaw Kita ug Giunsa Paglihok sa Dios',viewAll:'Tan-awa ang 1\u201329',badge:function(n){return 'Estorya #'+n+' sa 29';},readFull:'Basaha ang Tibuok Estorya',shareStory:'I-share sa Group Chat',cellBadge:'Libre \u2022 Self-Paced',cellHeading:'Unsaon Pagsugod og Mission Cell (4 ka Lakang)',cellSub:'I-tap ang matag lakang aron ma-check ang imong pagpangandam:',steps:[{t:'1. Tigoma ang 3\u20135 ka Tawo',d:'Imbitaha ang mga higala, silingan, o kauban sa simbahan.'},{t:'2. Pagpili og Oras ug Lugar Matag Semana',d:'45\u201360 minutos sa balay, kapehan, o Messenger call.'},{t:'3. Ablihi ang Leksyon 1 \u2014 Libre ug Sayon',d:'Walay bayad, walay form. Basaha ug tubaga ang 3 ka pangutana.'},{t:'4. Pagpadaghan og Bag-ong mga Cell',d:'Human sa pipila ka semana, andam na ang matag usa magsugod og bag-o.'}],startLesson:'Sugdi ang Leksyon 1 \u2014 Libre',joinCell:'Moapil ko sa Mission Cell \u2014 Chat Direkta',ptcEyebrow:'Sunod nga Lakang \u00b7 Alang sa mga Lider',ptcHeading:'PTC Mission School',ptcDesc:'Human sa Mission Cell training, mahimo kang mopadayon sa PTC Mission School \u2014 mas lawom nga pagbansay alang sa mga lider ug mga nag-alagad, haom sa mga nagtrabaho. Libre ang tanang leksyon.',ptcCta:'Pangutana Bahin sa PTC sa Messenger',pastorTag:'Para sa mga Pastor ug Lider',pastorTitle:'Mga Giya ug Resources sa pcgmission.org',pastorDesc:'Mga praktikal nga giya aron matabangan ang tibuok kongregasyon sa paghimog mga tinun-an \u2014 gikan sa barangay hangtod sa kanasuran.',pastorOpen:'Abrihi',barPrompt:'Naa kay pangutana? Chat mi direkta.',barCta:'Messenger sa Simbahan',gridTitle:'Pilia ang Estorya (1\u201329)',gridSub:'I-tap ang numero aron mabasa',modalShare:'I-share Kini nga Estorya sa Group Chat',lessonTag:'Libre nga Leksyon 1',lessonTitle:'Leksyon 1: Ang Tawag sa Paghimog mga Tinun-an (Mateo 28:18\u201320)',lessonDesc:'Walay password, walay bayad, walay form. Basaha o paminawa uban sa 3\u20135 ka higala sulod sa 30 minutos.',lessonHead:'Sulod niining Leksyon:',lessonOutline:['1. Pag-ampo ug Pagkumusta (5 mins)','2. Pagbasa sa Pulong sa Dios (10 mins)','3. Tulo ka Pangutana sa Pagsabot ug Pagtuman (15 mins)'],lessonConfirm:'Padayon sa Libre nga Kurso \u2192',lessonJoin:'Moapil sa Mission Cell pinaagi sa Chat',faqLabel:'Kanunayng Gipangutana \u2014 i-tap lang:',welcome:function(c){return 'Maayong adlaw! Welcome sa '+c+'. Mensahe kini gikan sa among Page. I-tap ang pangutana sa ubos, o pagsulat lang dinhi \u2014 motubag ang among team.';},faqs:[{k:'cell',label:'1. Unsaon pag-apil sa Mission Cell?',user:'Gusto ko moapil sa Mission Cell. Unsaon?',bot:'Maayo kaayo! Aron moapil: i-reply lang dinhi ang imong TIBUOK NGALAN ug BARANGAY (pananglitan: Juan Dela Cruz, Buhangin). Ikonektar ka sa among cell coordinator sa labing duol nga cell \u2014 dinhi ra sa chat, walay form.'},{k:'lesson',label:'2. Asa magsugod ang training?',user:'Asa nako sugdan ang libre nga training?',bot:'I-tap ang pula nga button sa page: \u201CSugdi ang Libre nga Training \u2014 Leksyon 1.\u201D Direkta ka sa Leksyon 1 sa Bisaya, libre ug walay form.'},{k:'ptc',label:'3. Bahin sa PTC Mission School',user:'Unsa ang sunod human sa Mission Cell? Bahin sa PTC?',bot:'Human sa Mission Cell training, ang PTC Mission School mao ang sunod nga lakang alang sa mga lider \u2014 mas lawom nga pagbansay, libre ang mga leksyon. Pagsulat lang dinhi ug ikonektar ka namo sa simbahan.'},{k:'church',label:'4. Pangitaa ang akong simbahan / makig-estorya sa pastor',user:'Gusto ko makig-estorya sa pastor / pangitaon ang akong simbahan.',bot:'Pagsulat lang dinhi sa chat sa imong pangutana ug ang imong barangay \u2014 ipasa namo kini sa pastor ug sa labing duol nga simbahan. Para sa tanang PCGAMI churches, tan-awa ang https://ptconline.global/c/pcgami/'}],copied:'Nakopya na! I-paste na sa Messenger.',lessonOpened:'Giablihan: ptconline.global/ceb/ \u2014 Leksyon 1',storyCopied:function(n){return 'Nakopya ang link sa Estorya #'+n+'!';}},
+fil:{umbrella:'Mga Alagad Hanggang sa Dulo ng Daigdig',heroBtn:'Simulan ang Training \u2014 Aralin 1',heroNote:'Libre \u00b7 Walang form \u00b7 Diretso sa iyong wika',dirBadge:'National Directory',dirHeading:'Hanapin ang Iyong Simbahan',dirDesc:'Ang PCGAMI ang national na front door. Piliin ang iyong simbahan \u2014 doon ka sasali sa Mission Cell kasama ang iyong lokal na pastor. Wala pa ang iyong simbahan? Simulan ang Aralin 1 nang libre, at mag-chat sa PCGAMI upang maikonekta ka sa pinakamalapit na simbahan.',dirSearch:'Maghanap sa buong PCGAMI page',dirFallback:'Wala pa ang iyong simbahan? Simulan ang Aralin 1 \u2191 at mag-chat sa PCGAMI \u2014 ikokonekta ka namin.',shareHeading:'I-share sa Messenger \u2014 Copy & Paste',shareInstr:'Kopyahin ang mensahe sa kahon at i-paste sa inyong group chat. Iyon lang.',storiesEyebrow:'29 GOSPEL STORIES \u00b7 GOD\u2019S STORY',storiesHeading:'Bakit Tayo Humahayo at Paano Kumikilos ang Dios',viewAll:'Tingnan ang 1\u201329',badge:function(n){return 'Kuwento #'+n+' ng 29';},readFull:'Basahin ang Buong Kuwento',shareStory:'I-share sa Group Chat',cellBadge:'Libre \u2022 Self-Paced',cellHeading:'Paano Magsimula ng Mission Cell (4 na Hakbang)',cellSub:'I-tap ang bawat hakbang upang ma-check ang iyong paghahanda:',steps:[{t:'1. Magtipon ng 3\u20135 Katao',d:'Mag-imbita ng mga kaibigan, kapitbahay, o kasama sa simbahan.'},{t:'2. Pumili ng Oras at Lugar Bawat Linggo',d:'45\u201360 minuto sa tahanan, kapehan, o Messenger call.'},{t:'3. Buksan ang Aralin 1 \u2014 Libre at Madali',d:'Walang bayad, walang form. Basahin at sagutin ang 3 tanong.'},{t:'4. Magparami ng Bagong mga Cell',d:'Pagkalipas ng ilang linggo, handa na ang bawat isa na magsimula ng bago.'}],startLesson:'Simulan ang Aralin 1 \u2014 Libre',joinCell:'Sasali ako sa Mission Cell \u2014 Chat Agad',ptcEyebrow:'Susunod na Hakbang \u00b7 Para sa mga Lider',ptcHeading:'PTC Mission School',ptcDesc:'Pagkatapos ng Mission Cell training, maaari kang magpatuloy sa PTC Mission School \u2014 mas malalim na pagsasanay para sa mga lider at naglilingkod, para sa mga nagtatrabaho. Libre ang lahat ng aralin.',ptcCta:'Magtanong Tungkol sa PTC sa Messenger',pastorTag:'Para sa mga Pastor at Lider',pastorTitle:'Mga Gabay at Resources sa pcgmission.org',pastorDesc:'Mga praktikal na gabay upang tulungan ang buong kongregasyon sa paggawa ng mga alagad \u2014 mula sa komunidad hanggang sa mga bansa.',pastorOpen:'Buksan',barPrompt:'May tanong ka ba? Mag-chat lang dito.',barCta:'Messenger ng Simbahan',gridTitle:'Piliin ang Kuwento (1\u201329)',gridSub:'I-tap ang numero upang basahin',modalShare:'I-share ang Kuwentong Ito sa Group Chat',lessonTag:'Libreng Aralin 1',lessonTitle:'Aralin 1: Ang Tawag sa Paggawa ng mga Alagad (Mateo 28:18\u201320)',lessonDesc:'Walang password, walang bayad, walang form. Basahin o pakinggan kasama ang 3\u20135 kaibigan sa loob ng 30 minuto.',lessonHead:'Nilalaman ng Araling Ito:',lessonOutline:['1. Panalangin at Kumustahan (5 mins)','2. Pagbasa ng Salita ng Dios (10 mins)','3. Tatlong Tanong sa Pag-unawa at Pagsunod (15 mins)'],lessonConfirm:'Magpatuloy sa Libreng Kurso \u2192',lessonJoin:'Sumali sa Mission Cell sa pamamagitan ng Chat',faqLabel:'Madalas Itanong \u2014 i-tap lang:',welcome:function(c){return 'Magandang araw! Welcome sa '+c+'. Mensahe ito mula sa aming Page. I-tap ang tanong sa ibaba, o magsulat lang dito \u2014 sasagot ang aming team.';},faqs:[{k:'cell',label:'1. Paano sumali sa Mission Cell?',user:'Gusto kong sumali sa Mission Cell. Paano?',bot:'Maganda iyan! Para sumali: i-reply lang dito ang iyong BUONG PANGALAN at BARANGAY (halimbawa: Juan Dela Cruz, Buhangin). Ikokonekta ka ng aming cell coordinator sa pinakamalapit na cell \u2014 dito lang sa chat, walang form.'},{k:'lesson',label:'2. Saan magsisimula ang training?',user:'Saan ko sisimulan ang libreng training?',bot:'I-tap ang pulang button sa page: \u201CSimulan ang Training \u2014 Aralin 1.\u201D Diretso ka sa Aralin 1 sa Tagalog, libre at walang form.'},{k:'ptc',label:'3. Tungkol sa PTC Mission School',user:'Ano ang susunod pagkatapos ng Mission Cell? Tungkol sa PTC?',bot:'Pagkatapos ng Mission Cell training, ang PTC Mission School ang susunod na hakbang para sa mga lider \u2014 mas malalim na pagsasanay, libre ang mga aralin. Magsulat lang dito at ikokonekta ka namin sa simbahan.'},{k:'church',label:'4. Hanapin ang aking simbahan / kausapin ang pastor',user:'Gusto kong kausapin ang pastor / hanapin ang aking simbahan.',bot:'Magsulat lang dito sa chat ng iyong tanong at ang iyong barangay \u2014 ipapasa namin ito sa pastor at sa pinakamalapit na simbahan. Para sa lahat ng PCGAMI churches, tingnan ang https://ptconline.global/c/pcgami/'}],copied:'Nakopya na! I-paste na sa Messenger.',lessonOpened:'Binuksan: ptconline.global/fil/ \u2014 Aralin 1',storyCopied:function(n){return 'Nakopya ang link ng Kuwento #'+n+'!';}},
+en:{umbrella:'Disciples to the Ends of the Earth',heroBtn:'Start Training \u2014 Lesson 1',heroNote:'Free \u00b7 No form \u00b7 Straight in, in your language',dirBadge:'National Directory',dirHeading:'Find Your Church',dirDesc:'PCGAMI is the national front door. Choose your church \u2014 that is where you join a Mission Cell with your local pastor. Church not listed yet? Start Lesson 1 free, and chat with PCGAMI so we can connect you to the nearest church.',dirSearch:'Search the wider PCGAMI page',dirFallback:'Church not listed yet? Start Lesson 1 above and chat with PCGAMI \u2014 we will connect you.',shareHeading:'Share on Messenger \u2014 Copy & Paste',shareInstr:'Copy the message in the box and paste it into your group chat. That is all.',storiesEyebrow:'29 GOSPEL STORIES \u00b7 GOD\u2019S STORY',storiesHeading:'Why We Go & How God Moves',viewAll:'Browse 1\u201329',badge:function(n){return 'Story #'+n+' of 29';},readFull:'Read Full Story',shareStory:'Share in Group Chat',cellBadge:'Free \u2022 Self-Paced',cellHeading:'How to Start a Mission Cell (4 Steps)',cellSub:'Tap each step to check off your preparation:',steps:[{t:'1. Gather 3\u20135 People',d:'Invite friends, neighbors, or church members.'},{t:'2. Pick a Weekly Time & Place',d:'45\u201360 minutes in a home, coffee shop, or Messenger call.'},{t:'3. Open Lesson 1 \u2014 Free & Simple',d:'No cost, no form. Read together and answer 3 questions.'},{t:'4. Multiply into New Cells',d:'After a few weeks, each member is ready to start a new one.'}],startLesson:'Start Lesson 1 \u2014 Free',joinCell:'Join a Mission Cell \u2014 Chat Now',ptcEyebrow:'Next Step \u00b7 For Leaders',ptcHeading:'PTC Mission School',ptcDesc:'After Mission Cell training, step into the PTC Mission School \u2014 deeper training for leaders and workers, built for people who work and serve. Every lesson is free.',ptcCta:'Ask About PTC on Messenger',pastorTag:'For Pastors & Leaders',pastorTitle:'Guides & Resources at pcgmission.org',pastorDesc:'Practical guides to help the whole congregation make disciples \u2014 from your barangay to the nations.',pastorOpen:'Open',barPrompt:'Have a question? Just chat here.',barCta:'Message the Church',gridTitle:'Jump to Story (1\u201329)',gridSub:'Tap a number to read',modalShare:'Share This Story in Group Chat',lessonTag:'Free Lesson 1',lessonTitle:'Lesson 1: The Call to Make Disciples (Matthew 28:18\u201320)',lessonDesc:'No password, no cost, no form. Read or listen with 3\u20135 friends in 30 minutes.',lessonHead:'Inside This Lesson:',lessonOutline:['1. Prayer & Check-In (5 mins)','2. Reading God\u2019s Word Together (10 mins)','3. Three Questions for Understanding & Obedience (15 mins)'],lessonConfirm:'Continue to the Free Course \u2192',lessonJoin:'Join a Mission Cell via Chat',faqLabel:'Frequently Asked \u2014 just tap:',welcome:function(c){return 'Hello! Welcome to '+c+'. This is a message from our Page. Tap a question below, or just type here \u2014 our team will answer.';},faqs:[{k:'cell',label:'1. How do I join a Mission Cell?',user:'I want to join a Mission Cell. How?',bot:'Wonderful! To join: just reply here with your FULL NAME and BARANGAY (for example: Juan Dela Cruz, Buhangin). Our cell coordinator will connect you to the nearest cell \u2014 right here in chat, no form.'},{k:'lesson',label:'2. Where do I start the training?',user:'Where do I start the training?',bot:'Tap the red button on the page: \u201CStart Training \u2014 Lesson 1.\u201D It takes you straight to Lesson 1 in English, free and with no form.'},{k:'ptc',label:'3. About PTC Mission School',user:'What comes after the Mission Cell? About PTC?',bot:'After Mission Cell training, PTC Mission School is the next step for leaders \u2014 deeper training, and every lesson is free. Just write here and we will connect you with the church.'},{k:'church',label:'4. Find my church / talk to the pastor',user:'I would like to talk to the pastor / find my church.',bot:'Just write your question and your barangay here in chat \u2014 we will pass it to the pastor and the nearest church. For all PCGAMI churches, see https://ptconline.global/c/pcgami/'}],copied:'Copied! Now paste it into Messenger.',lessonOpened:'Opened: ptconline.global/en/ \u2014 Lesson 1',storyCopied:function(n){return 'Copied the link for Story #'+n+'!';}}
+};
+
+var currentLang='ceb',currentChurchKey='ekklesia',currentStoryIdx=0,completedSteps=[false,false,false,false];
+function $(id){return document.getElementById(id);}
+function setLang(lang){currentLang=lang;['ceb','fil','en'].forEach(function(c){var b=$('btn-lang-'+c);if(c===lang){b.className='px-2.5 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-white shadow-sm';}else{b.className='px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600';}});updateAllUI();}
+function switchChurch(key){currentChurchKey=key;$('churchSelector').value=key;updateAllUI();$('mainScroll').scrollTop=0;}
+function updateAllUI(){
+ var t=i18n[currentLang],ch=churches[currentChurchKey];
+ $('urlPreviewLabel').textContent='ptconline.global/c/'+ch.slug+'/';
+ $('churchInitials').textContent=ch.initials;$('stickyChurchName').textContent=ch.name[currentLang];
+ $('umbrellaTitle').textContent=t.umbrella;$('heroChurchTitle').textContent=ch.name[currentLang];
+ $('heroSubBrand').textContent='Mission Cells & Mission School \u00b7 '+ch.place[currentLang];
+ $('fellowshipLine').classList.toggle('hidden',currentChurchKey!=='ekklesia');
+ $('pastorAvatar').textContent=ch.avatar;$('pastorName').textContent=ch.pastor[currentLang];$('pastorRole').textContent=ch.role[currentLang];
+ $('pastorWelcomeText').textContent=ch.welcome[currentLang];
+ $('heroPrimaryBtnText').textContent=t.heroBtn;$('heroPrimaryNote').textContent=t.heroNote;
+ // directory
+ var isDir=currentChurchKey==='pcgami';$('directorySection').classList.toggle('hidden',!isDir);
+ if(isDir){$('dirBadge').textContent=t.dirBadge;$('dirHeading').textContent=t.dirHeading;$('dirDesc').textContent=t.dirDesc;$('dirSearchBtnText').textContent=t.dirSearch;$('dirFallbackNote').textContent=t.dirFallback;
+  $('dirList').innerHTML=['ekklesia','lagat'].map(function(k){var c=churches[k];return '<button type="button" onclick="switchChurch(\''+k+'\')" class="w-full text-left bg-slate-50 hover:bg-amber-50 border border-slate-200 rounded-xl p-3 flex items-center gap-3 transition"><span class="w-10 h-10 rounded-xl bg-navy-900 text-amber-400 font-display font-extrabold text-xs flex items-center justify-center shrink-0">'+c.initials+'</span><span class="min-w-0"><span class="block text-xs font-extrabold text-navy-900 truncate">'+c.name[currentLang]+'</span><span class="block text-[11px] text-slate-500 truncate">'+c.pastor[currentLang]+' \u00b7 '+c.place[currentLang]+'</span><span class="block text-[11px] font-mono text-navy-700 truncate">ptconline.global/c/'+c.slug+'/</span></span><span class="ml-auto text-navy-700 font-bold">\u2192</span></button>';}).join('')+'<div class="rounded-xl border border-dashed border-slate-300 p-3 text-center text-[11px] text-slate-500">'+(currentLang==='ceb'?'Daghang simbahan ang moabot pa \u2014 usa ka bag-ong linya matag bag-ong school.':currentLang==='fil'?'Marami pang simbahan ang darating \u2014 isang bagong linya sa bawat bagong school.':'More churches coming \u2014 one new line for every new school.')+'</div>';}
+ // share block
+ $('shareHeading').textContent=t.shareHeading;$('shareInstruction').textContent=t.shareInstr;
+ $('shareTextCeb').textContent=shareMsgs.ceb(ch.url);$('shareTextEn').textContent=shareMsgs.en(ch.url);$('shareTextFil').textContent=shareMsgs.fil(ch.url);
+ // stories
+ $('storiesEyebrow').textContent=t.storiesEyebrow;$('storiesHeading').textContent=t.storiesHeading;$('viewAll29Btn').textContent=t.viewAll;
+ $('readFullStoryText').textContent=t.readFull;$('shareStoryBtnText').textContent=t.shareStory;$('modalShareBtnText').textContent=t.modalShare;
+ $('gridModalTitle').textContent=t.gridTitle;$('gridModalSub').textContent=t.gridSub;
+ renderActiveStory();highlightPill();
+ // cell
+ $('cellBadge').textContent=t.cellBadge;$('cellHeading').textContent=t.cellHeading;$('cellSubheading').textContent=t.cellSub;
+ $('startLessonBtnText').textContent=t.startLesson;$('joinCellBtn').textContent=t.joinCell;renderSteps();
+ // ptc + pastor
+ $('ptcEyebrow').textContent=t.ptcEyebrow;$('ptcHeading').textContent=t.ptcHeading;$('ptcDesc').textContent=t.ptcDesc;$('ptcCtaText').textContent=t.ptcCta;
+ $('pastorBoxTag').textContent=t.pastorTag;$('pastorBoxTitle').textContent=t.pastorTitle;$('pastorBoxDesc').textContent=t.pastorDesc;$('pastorOpenBtn').firstChild.textContent=t.pastorOpen+' ';
+ $('messengerBarPrompt').textContent=t.barPrompt;$('messengerBarCta').textContent=t.barCta+' \u00b7 '+ch.name[currentLang];
+ // lesson modal
+ $('lessonModalTag').textContent=t.lessonTag;$('lessonModalTitle').textContent=t.lessonTitle;$('lessonModalDesc').textContent=t.lessonDesc;$('lessonOutlineHeader').textContent=t.lessonHead;
+ $('lessonOutlineList').innerHTML=t.lessonOutline.map(function(x){return '<li>'+x+'</li>';}).join('');
+ $('lessonLaunchConfirmBtn').textContent=t.lessonConfirm;$('lessonJoinBtn').textContent=t.lessonJoin;
+ $('lessonUrlNote').textContent='ptconline.global/'+(currentLang==='ceb'?'ceb':currentLang==='fil'?'fil':'en')+'/ \u00b7 '+ch.url;
+ document.documentElement.lang=currentLang==='ceb'?'ceb':currentLang==='fil'?'fil':'en';
+}
+function renderStoryPills(){$('storyNumberPills').innerHTML=stories29.map(function(s,idx){return '<button type="button" onclick="selectStory('+idx+')" id="story-pill-'+idx+'" class="shrink-0 w-9 h-9 rounded-xl text-xs font-bold border transition flex items-center justify-center">'+s.n+'</button>';}).join('');highlightPill();}
+function highlightPill(){stories29.forEach(function(_,idx){var p=$('story-pill-'+idx);if(!p)return;if(idx===currentStoryIdx){p.className='shrink-0 w-9 h-9 rounded-xl text-xs font-extrabold bg-amber-400 text-navy-950 border-amber-500 transition flex items-center justify-center';try{p.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});}catch(e){}}else{p.className='shrink-0 w-9 h-9 rounded-xl text-xs font-semibold bg-white text-slate-600 border-slate-200 transition flex items-center justify-center';}});}
+function renderActiveStory(){var t=i18n[currentLang],s=stories29[currentStoryIdx];$('storyBadgeNumber').textContent=t.badge(s.n);$('storyLocationTag').textContent=s.loc[currentLang];$('storyTitle').textContent=s.t[currentLang];$('storyExcerpt').textContent=s.e[currentLang];}
+function selectStory(idx){currentStoryIdx=idx;renderActiveStory();highlightPill();}
+function nextStory(){selectStory((currentStoryIdx+1)%29);}function prevStory(){selectStory((currentStoryIdx+28)%29);}
+function openStoryModal(){var t=i18n[currentLang],s=stories29[currentStoryIdx];$('modalStoryNum').textContent=t.badge(s.n);$('modalStoryLoc').textContent=s.loc[currentLang];$('modalStoryTitle').textContent=s.t[currentLang];$('modalStoryFull').textContent=s.f[currentLang];$('storyModal').classList.remove('hidden');}
+function renderGrid(){$('storiesGridContainer').innerHTML=stories29.map(function(s,idx){return '<button type="button" onclick="selectStory('+idx+');closeModal(\'allStoriesModal\');openStoryModal();" class="py-2.5 rounded-xl bg-slate-50 hover:bg-amber-100 border border-slate-200 font-display font-bold text-xs text-navy-900">#'+s.n+'</button>';}).join('');}
+function openAllStoriesGrid(){$('allStoriesModal').classList.remove('hidden');}
+function renderSteps(){var t=i18n[currentLang];var done=completedSteps.filter(Boolean).length;$('stepProgressBadge').textContent=done+'/4';$('stepsContainer').innerHTML=t.steps.map(function(st,idx){var d=completedSteps[idx];return '<button type="button" onclick="toggleStep('+idx+')" class="w-full text-left p-3 rounded-xl border transition flex items-start gap-3 '+(d?'bg-emerald-50/70 border-emerald-300':'bg-slate-50 hover:bg-slate-100 border-slate-200')+'"><span class="mt-0.5 w-6 h-6 rounded-md flex items-center justify-center text-xs font-bold shrink-0 '+(d?'bg-emerald-600 text-white':'bg-white border border-slate-300 text-transparent')+'">'+(d?'\u2713':'&nbsp;')+'</span><span><span class="block text-xs font-bold '+(d?'text-emerald-950 line-through':'text-navy-900')+'">'+st.t+'</span><span class="block text-[11px] text-slate-600 leading-relaxed mt-0.5">'+st.d+'</span></span></button>';}).join('');}
+function toggleStep(idx){completedSteps[idx]=!completedSteps[idx];renderSteps();}
+function togglePastorToolkit(){var b=$('pastorToolkitBody'),c=$('pastorChevron');var h=b.classList.contains('hidden');b.classList.toggle('hidden',!h);c.style.transform=h?'rotate(180deg)':'rotate(0deg)';}
+function openLessonModal(){$('lessonModal').classList.remove('hidden');}
+function confirmLessonLaunch(){closeModal('lessonModal');showToast(i18n[currentLang].lessonOpened);}
+function openMessengerDrawer(intent){var t=i18n[currentLang],ch=churches[currentChurchKey];$('msgChurchAvatar').textContent=ch.initials;$('msgChurchTitle').textContent=ch.name[currentLang];$('icebreakerLabel').textContent=t.faqLabel;
+ $('chatMessages').innerHTML='<div class="flex items-start gap-2"><div class="w-7 h-7 rounded-full bg-navy-900 text-amber-400 font-display font-extrabold text-[10px] flex items-center justify-center shrink-0 mt-1">'+ch.initials+'</div><div class="bg-white border border-slate-200 text-slate-800 text-xs leading-relaxed p-3 rounded-2xl shadow-sm max-w-[85%]">'+t.welcome(ch.name[currentLang])+'</div></div>';
+ $('icebreakerButtons').innerHTML=t.faqs.map(function(f){return '<button type="button" onclick="triggerFaq(\''+f.k+'\')" class="text-left text-[11px] font-semibold text-messenger bg-blue-50 hover:bg-blue-100 border border-blue-200 px-3 py-2 rounded-full transition">'+f.label+'</button>';}).join('');
+ $('messengerDrawer').classList.remove('hidden');
+ if(intent&&intent!=='general'){setTimeout(function(){triggerFaq(intent);},300);}}
+function triggerFaq(key){var t=i18n[currentLang],ch=churches[currentChurchKey];var item=null;for(var i=0;i<t.faqs.length;i++){if(t.faqs[i].k===key)item=t.faqs[i];}if(!item)return;var box=$('chatMessages');
+ box.innerHTML+='<div class="flex justify-end"><div class="bg-messenger text-white text-xs leading-relaxed px-3.5 py-2.5 rounded-2xl shadow-sm max-w-[82%]">'+item.user+'</div></div>';box.scrollTop=box.scrollHeight;
+ setTimeout(function(){box.innerHTML+='<div class="flex items-start gap-2"><div class="w-7 h-7 rounded-full bg-navy-900 text-amber-400 font-display font-extrabold text-[10px] flex items-center justify-center shrink-0 mt-1">'+ch.initials+'</div><div class="bg-white border border-slate-200 text-slate-800 text-xs leading-relaxed p-3 rounded-2xl shadow-sm max-w-[85%]">'+item.bot+'</div></div>';box.scrollTop=box.scrollHeight;},350);}
+function closeModal(id){$(id).classList.add('hidden');}
+function copyText(text,doneMsg){function done(){showToast(doneMsg||i18n[currentLang].copied);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else{fallback();}
+ function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}}
+function copyShare(lang){var ch=churches[currentChurchKey];copyText(shareMsgs[lang](ch.url));}
+function copyChurchLink(){var ch=churches[currentChurchKey];copyText(ch.url);}
+function shareCurrentStory(){var ch=churches[currentChurchKey],s=stories29[currentStoryIdx];copyText(ch.url+'#story-'+s.n,i18n[currentLang].storyCopied(s.n));}
+var toastTimer;function showToast(msg){var b=$('toastBanner');$('toastMessage').textContent=msg;b.classList.remove('opacity-0');clearTimeout(toastTimer);toastTimer=setTimeout(function(){b.classList.add('opacity-0');},2800);}
+document.addEventListener('DOMContentLoaded',function(){renderStoryPills();renderGrid();updateAllUI();});
+</script>
+</body>
+</html>

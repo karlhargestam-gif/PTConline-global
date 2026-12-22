@@ -1,0 +1,106 @@
+{
+  "title": {
+    "en": "Start your own school or group with a teacher",
+    "es": "Empiece su propia escuela o grupo con un maestro",
+    "pt": "Comece a sua própria escola ou grupo com um professor"
+  },
+  "description": {
+    "en": "A guide for a church, cell, or class whose own leader or teacher runs the self-paced Missiology course. No live class from PTC and no login.",
+    "es": "Una guía para una iglesia, célula o clase cuyo propio líder o maestro dirige el curso de Misiología a su ritmo. No hay clase en vivo del PTC ni inicio de sesión.",
+    "pt": "Um guia para uma igreja, célula ou turma cujo próprio líder ou professor conduz o curso de Missiologia no seu ritmo. Não há aula ao vivo do PTC nem login."
+  },
+  "kicker": {
+    "en": "Leader’s guide",
+    "es": "Guía para quien dirige",
+    "pt": "Guia para quem conduz"
+  },
+  "intro": {
+    "en": "A church, a cell, or a class can run the self-paced course together with its own leader or teacher. Each person walks the semester on their own device. This page does not keep a group list. There is no account and no dashboard.",
+    "es": "Una iglesia, una célula o una clase puede hacer el curso a su ritmo juntas, con su propio líder o maestro. Cada persona recorre el semestre en su propio dispositivo. Esta página no guarda una lista del grupo. No hay cuenta ni panel.",
+    "pt": "Uma igreja, uma célula ou uma turma pode fazer o curso no seu ritmo juntas, com o próprio líder ou professor. Cada pessoa percorre o semestre no próprio dispositivo. Esta página não guarda uma lista do grupo. Não há conta nem painel."
+  },
+  "honest": {
+    "en": "The leader or teacher is someone in your church, cell, or class. This page does not offer a live class.",
+    "es": "El líder o el maestro es alguien de su iglesia, célula o clase. Esta página no ofrece una clase en vivo.",
+    "pt": "O líder ou o professor é alguém da sua igreja, célula ou turma. Esta página não oferece uma aula ao vivo."
+  },
+  "orderTitle": {
+    "en": "Each meeting",
+    "es": "Cada reunión",
+    "pt": "Cada reunião"
+  },
+  "order": [
+    {"en": "Watch the class recording together, or before you meet.", "es": "Vean juntos la grabación de la clase, o antes de reunirse.", "pt": "Assistam juntos à gravação da aula, ou antes de se reunir."},
+    {"en": "Talk through the three questions for that week.", "es": "Hablen de las tres preguntas de esa semana.", "pt": "Conversem sobre as três perguntas dessa semana."},
+    {"en": "Pray.", "es": "Oren.", "pt": "Orem."},
+    {"en": "Ask each person to write the reflection in the semester on their own device before the next meeting.", "es": "Pida a cada persona que escriba la reflexión en el semestre, en su propio dispositivo, antes de la siguiente reunión.", "pt": "Peça a cada pessoa que escreva a reflexão no semestre, no próprio dispositivo, antes da próxima reunião."}
+  ],
+  "weeksTitle": {
+    "en": "The six weeks",
+    "es": "Las seis semanas",
+    "pt": "As seis semanas"
+  },
+  "q1": {
+    "en": "What did the class recording say about {topic}?",
+    "es": "¿Qué dijo la grabación de la clase sobre {topic}?",
+    "pt": "O que a gravação da aula disse sobre {topic}?"
+  },
+  "q2": {
+    "en": "The syllabus names these readings: {readings}. What do you want to talk through?",
+    "es": "El programa nombra estas lecturas: {readings}. ¿Qué quieren conversar?",
+    "pt": "O programa nomeia estas leituras: {readings}. O que vocês querem conversar?"
+  },
+  "q3": {
+    "en": "What will you write in the reflection on your own device before you meet again?",
+    "es": "¿Qué escribirá en la reflexión, en su propio dispositivo, antes de volver a reunirse?",
+    "pt": "O que você vai escrever na reflexão, no próprio dispositivo, antes de se reunir de novo?"
+  },
+  "weeks": [
+    {
+      "n": 1,
+      "title": {"en": "The Assignment", "es": "La asignación", "pt": "A tarefa"},
+      "topic": {"en": "The Assignment", "es": "La asignación", "pt": "A tarefa"},
+      "readings": {"en": "The Core, pages 7–28; The Assignment, chapters 1–3; the workbook, chapters 1–2", "es": "The Core, páginas 7–28; The Assignment, capítulos 1–3; el cuaderno, capítulos 1–2", "pt": "The Core, páginas 7–28; The Assignment, capítulos 1–3; o caderno, capítulos 1–2"}
+    },
+    {
+      "n": 2,
+      "title": {"en": "Open Heaven", "es": "Cielo abierto", "pt": "Céu aberto"},
+      "topic": {"en": "Open Heaven", "es": "Cielo abierto", "pt": "Céu aberto"},
+      "readings": {"en": "The Core, pages 29–40; The Assignment, chapters 4–6; the workbook, chapters 3–4", "es": "The Core, páginas 29–40; The Assignment, capítulos 4–6; el cuaderno, capítulos 3–4", "pt": "The Core, páginas 29–40; The Assignment, capítulos 4–6; o caderno, capítulos 3–4"}
+    },
+    {
+      "n": 3,
+      "title": {"en": "Jesus Satisfied", "es": "Jesús satisfecho", "pt": "Jesus satisfeito"},
+      "topic": {"en": "Jesus Satisfied", "es": "Jesús satisfecho", "pt": "Jesus satisfeito"},
+      "readings": {"en": "The Core, pages 41–50; The Assignment, chapters 7–9; the workbook, chapters 5–6", "es": "The Core, páginas 41–50; The Assignment, capítulos 7–9; el cuaderno, capítulos 5–6", "pt": "The Core, páginas 41–50; The Assignment, capítulos 7–9; o caderno, capítulos 5–6"}
+    },
+    {
+      "n": 4,
+      "title": {"en": "Unfinished Assignment", "es": "La asignación inconclusa", "pt": "A tarefa inacabada"},
+      "topic": {"en": "Unfinished Assignment", "es": "La asignación inconclusa", "pt": "A tarefa inacabada"},
+      "readings": {"en": "The Core, pages 51–62; The Assignment, chapters 10–12; the workbook, chapters 7–8", "es": "The Core, páginas 51–62; The Assignment, capítulos 10–12; el cuaderno, capítulos 7–8", "pt": "The Core, páginas 51–62; The Assignment, capítulos 10–12; o caderno, capítulos 7–8"}
+    },
+    {
+      "n": 5,
+      "title": {"en": "Gospel Basics", "es": "Fundamentos del evangelio", "pt": "Fundamentos do evangelho"},
+      "topic": {"en": "Gospel Basics", "es": "Fundamentos del evangelio", "pt": "Fundamentos do evangelho"},
+      "readings": {"en": "The Core, pages 63–76; The Assignment, chapters 13–14; the workbook, chapters 9–10", "es": "The Core, páginas 63–76; The Assignment, capítulos 13–14; el cuaderno, capítulos 9–10", "pt": "The Core, páginas 63–76; The Assignment, capítulos 13–14; o caderno, capítulos 9–10"}
+    },
+    {
+      "n": 6,
+      "title": {"en": "He Will Lead", "es": "Él guiará", "pt": "Ele guiará"},
+      "topic": {"en": "He Will Lead", "es": "Él guiará", "pt": "Ele guiará"},
+      "readings": {"en": "The Core, pages 77–88; The Assignment, chapter 15; the workbook, chapters 11–12", "es": "The Core, páginas 77–88; The Assignment, capítulo 15; el cuaderno, capítulos 11–12", "pt": "The Core, páginas 77–88; The Assignment, capítulo 15; o caderno, capítulos 11–12"}
+    }
+  ],
+  "member": {
+    "en": "Each person opens the semester and keeps their own place there.",
+    "es": "Cada persona abre el semestre y guarda allí su propio lugar.",
+    "pt": "Cada pessoa abre o semestre e guarda ali o próprio lugar."
+  },
+  "memberLink": {
+    "en": "Open the semester",
+    "es": "Abrir el semestre",
+    "pt": "Abrir o semestre"
+  }
+}

@@ -5,40 +5,52 @@
   --brand-hover: #9e1b10;
   --on-brand: #ffffff;
   --gutter: 16px;
-  --font-body: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-heading: "Crimson Text", Georgia, "Times New Roman", serif;
-  --size-small: 1rem;
-  --size-body: 1.125rem; /* 18px on phones */
-  --size-lead: 1.375rem;
-  --size-h3: 1.5rem;
-  --size-h2: 1.75rem;
-  --size-h1: 2.25rem;
-  --size-display: 2.75rem;
-  --leading-body: 1.65;
-  --leading-heading: 1.2;
+  /* System faces first. Open Sans is the self-hosted fallback. No CDN requests. */
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, "Open Sans", sans-serif;
+  --font-heading: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, "Open Sans", sans-serif;
+  /* Six-step scale. Mobile first; desktop steps up at 769px. */
+  --fs-xs: 11px;
+  --fs-sm: 13px;
+  --fs-base: 15px;
+  --fs-md: 17px;
+  --fs-lg: 22px;
+  --fs-xl: 28px;
+  --size-small: var(--fs-sm);
+  --size-body: var(--fs-base);
+  --size-lead: var(--fs-md);
+  --size-h3: var(--fs-md);
+  --size-h2: var(--fs-lg);
+  --size-h1: var(--fs-lg);
+  --size-display: var(--fs-xl);
+  --leading-body: 1.58;
+  --leading-heading: 1.12;
+  --tracking-display: -0.028em;
+  --tracking-heading: -0.018em;
   --space-block: 1.75rem;
-  --space-section: 4.5rem;
+  --space-section: 5.25rem;
 }
 
-@media (min-width: 720px) {
-  :root { --size-body: 1.1875rem; } /* 19px on tablet and desktop */
+@media (min-width: 769px) {
+  :root {
+    --fs-xs: 12px;
+    --fs-sm: 14px;
+    --fs-base: 16px;
+    --fs-md: 18px;
+    --fs-lg: 28px;
+    --fs-xl: 40px;
+  }
 }
 
 @media (min-width: 820px) {
   :root {
     --gutter: 28px;
-    --size-h2: 2rem;
-    --size-h1: 2.5rem;
-    --size-display: 3.5rem;
-    --space-section: 5.5rem;
+    --space-section: 6.25rem;
   }
 }
 
 @media (min-width: 1280px) {
   :root {
     --gutter: 48px;
-    --size-h1: 2.75rem;
-    --size-display: 4.25rem;
-    --space-section: 6.5rem;
+    --space-section: 7.25rem;
   }
 }
