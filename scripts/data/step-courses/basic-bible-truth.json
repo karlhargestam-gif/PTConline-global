@@ -1,0 +1,2782 @@
+{
+  "id": "basic-bible-truth",
+  "code": "E104",
+  "title": "Basic Bible Truth",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Basic Bible Truth",
+  "units": [
+    {
+      "title": "Basic Bible Truth",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Basic Bible Truth",
+              "body": {
+                "kind": "article",
+                "title": "Basic Bible Truth",
+                "paragraphs": [
+                  "This course studies the basic Bible doctrines of the Pentecostal revival: God, the Bible, man, sin, Jesus Christ, salvation, holiness, the Holy Spirit, ordinances, the church, the unseen world, the second coming of Christ, and judgment. The textbook is Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit One - God",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1 - God",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 1 - God",
+                "paragraphs": [
+                  "Read chapter 1 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Who is God?",
+              "body": {
+                "kind": "video",
+                "youtube": "Djn_etbdw7g",
+                "videoTitle": "Who is God?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How God Reveals Himself",
+              "body": {
+                "kind": "video",
+                "youtube": "kuu0oTn2g7A",
+                "videoTitle": "How God Reveals Himself"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Doctrine of God",
+              "body": {
+                "kind": "video",
+                "youtube": "2OhezC8u4UI",
+                "videoTitle": "The Doctrine of God"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What is God Like?",
+              "body": {
+                "kind": "video",
+                "youtube": "wLDtzv6VBGg",
+                "videoTitle": "What is God Like?"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What Is the Doctrine of the Trinity?",
+              "body": {
+                "kind": "article",
+                "title": "What Is the Doctrine of the Trinity?",
+                "paragraphs": [
+                  "Read the article named for this chapter: one God in three Persons."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit One - God Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the odd-numbered review questions for this chapter.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit One - God Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Rapha",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 0,
+                    "explain": "heals"
+                  },
+                  {
+                    "text": "Nissi",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 1,
+                    "explain": "banner"
+                  },
+                  {
+                    "text": "Shalom",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 2,
+                    "explain": "peace"
+                  },
+                  {
+                    "text": "Tsidkenu",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 3,
+                    "explain": "righteousness"
+                  },
+                  {
+                    "text": "Jireh",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 4,
+                    "explain": "provides"
+                  },
+                  {
+                    "text": "El Elyon",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 5,
+                    "explain": "Most High"
+                  },
+                  {
+                    "text": "El Shaddai",
+                    "choices": [
+                      "heals",
+                      "banner",
+                      "peace",
+                      "righteousness",
+                      "provides",
+                      "Most High",
+                      "sufficient"
+                    ],
+                    "answer": 6,
+                    "explain": "sufficient"
+                  },
+                  {
+                    "text": "Omnipotent",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
+                    ],
+                    "answer": 0,
+                    "explain": "all powerful"
+                  },
+                  {
+                    "text": "Omnipresent",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
+                    ],
+                    "answer": 1,
+                    "explain": "everywhere"
+                  },
+                  {
+                    "text": "Omniscient",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
+                    ],
+                    "answer": 2,
+                    "explain": "knows everything"
+                  },
+                  {
+                    "text": "Sovereign",
+                    "choices": [
+                      "all powerful",
+                      "everywhere",
+                      "knows everything",
+                      "never abdicates"
+                    ],
+                    "answer": 3,
+                    "explain": "never abdicates"
+                  },
+                  {
+                    "text": "Order the evidences of God's existence",
+                    "choices": [
+                      "Creation → Nature → Miracles → Prophecies → Man's Need",
+                      "Man's Need → Prophecies → Miracles → Nature → Creation",
+                      "Nature → Miracles → Prophecies → Man's Need → Creation"
+                    ],
+                    "answer": 0,
+                    "explain": "Creation → Nature → Miracles → Prophecies → Man's Need"
+                  },
+                  {
+                    "text": "Each method of revelation heightens our understanding of God.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The two divisions of the Law",
+                    "choices": [
+                      "Moral Law and Civil Law"
+                    ],
+                    "answer": 0,
+                    "explain": "Moral Law and Civil Law"
+                  },
+                  {
+                    "text": "Order the steps of revelation",
+                    "choices": [
+                      "Personal Encounters → Covenant and Law → Prophets → Scriptures → Jesus Christ",
+                      "Jesus Christ → Scriptures → Prophets → Covenant and Law → Personal Encounters",
+                      "Covenant and Law → Prophets → Scriptures → Jesus Christ → Personal Encounters"
+                    ],
+                    "answer": 0,
+                    "explain": "Personal Encounters → Covenant and Law → Prophets → Scriptures → Jesus Christ"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Two - The Bible",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2 - The Bible",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2 - The Bible",
+                "paragraphs": [
+                  "Read chapter 2 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Is All Scripture Really God-Breathed",
+              "body": {
+                "kind": "video",
+                "youtube": "gkLRXMyFot0",
+                "videoTitle": "Is All Scripture Really God-Breathed"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Historically Reliable",
+              "body": {
+                "kind": "video",
+                "youtube": "KmA6kOWwfWI",
+                "videoTitle": "Historically Reliable"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "History of Bible Translation",
+              "body": {
+                "kind": "video",
+                "youtube": "rb6ceumPOh4",
+                "videoTitle": "History of Bible Translation"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Biblical Canon",
+              "body": {
+                "kind": "article",
+                "title": "The Biblical Canon",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Biblical Canon."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Two - The Bible Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the even-numbered review questions for this chapter.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Two - The Bible Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Proofs of inspiration",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Inspiration means God-breathed.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Old Testament history writings",
+                    "choices": [
+                      "Writings of Moses, Joshua, and Judges"
+                    ],
+                    "answer": 0,
+                    "explain": "Writings of Moses, Joshua, and Judges"
+                  },
+                  {
+                    "text": "The New Testament canon council",
+                    "choices": [
+                      "Council of Hippo"
+                    ],
+                    "answer": 0,
+                    "explain": "Council of Hippo"
+                  },
+                  {
+                    "text": "The New Testament was written in",
+                    "choices": [
+                      "Greek"
+                    ],
+                    "answer": 0,
+                    "explain": "Greek"
+                  },
+                  {
+                    "text": "The Old Testament was written in",
+                    "choices": [
+                      "Hebrew"
+                    ],
+                    "answer": 0,
+                    "explain": "Hebrew"
+                  },
+                  {
+                    "text": "The writings of Moses are also called",
+                    "choices": [
+                      "Pentateuch, the Law, and the Five Books"
+                    ],
+                    "answer": 0,
+                    "explain": "Pentateuch, the Law, and the Five Books"
+                  },
+                  {
+                    "text": "The number of authors",
+                    "choices": [
+                      "40"
+                    ],
+                    "answer": 0,
+                    "explain": "40"
+                  },
+                  {
+                    "text": "Bible comes from the Greek word",
+                    "choices": [
+                      "Biblos"
+                    ],
+                    "answer": 0,
+                    "explain": "Biblos"
+                  },
+                  {
+                    "text": "Order the New Testament divisions",
+                    "choices": [
+                      "Gospels → History → Pauline Epistles → General Epistles → Prophecy",
+                      "Prophecy → General Epistles → Pauline Epistles → History → Gospels",
+                      "History → Pauline Epistles → General Epistles → Prophecy → Gospels"
+                    ],
+                    "answer": 0,
+                    "explain": "Gospels → History → Pauline Epistles → General Epistles → Prophecy"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Three - Man",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3 - Man",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3 - Man",
+                "paragraphs": [
+                  "Read chapter 3 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Doctrine of Humanity",
+              "body": {
+                "kind": "video",
+                "youtube": "mC8tKu1wRgk",
+                "videoTitle": "Doctrine of Humanity"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Image Bearer",
+              "body": {
+                "kind": "video",
+                "youtube": "yp-Ku-_ekAY",
+                "videoTitle": "Image Bearer"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Find My Purpose",
+              "body": {
+                "kind": "video",
+                "youtube": "NUxeLTWI7oo",
+                "videoTitle": "Find My Purpose"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What is the Fall of Man?",
+              "body": {
+                "kind": "article",
+                "title": "What is the Fall of Man?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What is the Fall of Man? (Genesis 1-3)."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What Was the Effect of the Fall on Humanity?",
+              "body": {
+                "kind": "article",
+                "title": "What Was the Effect of the Fall on Humanity?",
+                "paragraphs": [
+                  "Read the article named for this chapter. Adam is the representative, and the result is death."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Three - Man Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 1, 3, 4, 5, and 6.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Three - Man Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Humanity continues in this until the age ends",
+                    "choices": [
+                      "Spiritual Conflict"
+                    ],
+                    "answer": 0,
+                    "explain": "Spiritual Conflict"
+                  },
+                  {
+                    "text": "The answer is in God's provision, not man's will.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The passage on the dual nature of man",
+                    "choices": [
+                      "Romans 7"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 7"
+                  },
+                  {
+                    "text": "The fall did not mar God's image.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "What is true of man's creation",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Four - Sin",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4 - Sin",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4 - Sin",
+                "paragraphs": [
+                  "Read chapter 4 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What is Sin?",
+              "body": {
+                "kind": "video",
+                "youtube": "ut0StLJU4jk",
+                "videoTitle": "What is Sin?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Doctrine of Sin",
+              "body": {
+                "kind": "video",
+                "youtube": "E5KvKGZBCZE",
+                "videoTitle": "Doctrine of Sin"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Truth About Sin",
+              "body": {
+                "kind": "article",
+                "title": "The Truth About Sin",
+                "paragraphs": [
+                  "Read the article named for this chapter. Hamartiology is the study of sin."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Four - Sin Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 2, 4, 5, 8, and 9.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Four - Sin Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Psychological approach",
+                    "choices": [
+                      "no control",
+                      "society to blame",
+                      "human frailty"
+                    ],
+                    "answer": 0,
+                    "explain": "no control"
+                  },
+                  {
+                    "text": "Humanistic approach",
+                    "choices": [
+                      "no control",
+                      "society to blame",
+                      "human frailty"
+                    ],
+                    "answer": 1,
+                    "explain": "society to blame"
+                  },
+                  {
+                    "text": "Universalism",
+                    "choices": [
+                      "no control",
+                      "society to blame",
+                      "human frailty"
+                    ],
+                    "answer": 2,
+                    "explain": "human frailty"
+                  },
+                  {
+                    "text": "Inherited guilt",
+                    "choices": [
+                      "stains before choice",
+                      "even the careful sin"
+                    ],
+                    "answer": 0,
+                    "explain": "stains before choice"
+                  },
+                  {
+                    "text": "Earned guilt",
+                    "choices": [
+                      "stains before choice",
+                      "even the careful sin"
+                    ],
+                    "answer": 1,
+                    "explain": "even the careful sin"
+                  },
+                  {
+                    "text": "Commission",
+                    "choices": [
+                      "doing the forbidden",
+                      "not doing what we should"
+                    ],
+                    "answer": 0,
+                    "explain": "doing the forbidden"
+                  },
+                  {
+                    "text": "Omission",
+                    "choices": [
+                      "doing the forbidden",
+                      "not doing what we should"
+                    ],
+                    "answer": 1,
+                    "explain": "not doing what we should"
+                  },
+                  {
+                    "text": "God is not measured by human standards.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Justification rests on",
+                    "choices": [
+                      "Faith and fact"
+                    ],
+                    "answer": 0,
+                    "explain": "Faith and fact"
+                  },
+                  {
+                    "text": "Effects of sin",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Nature of sin",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Every sin is",
+                    "choices": [
+                      "Disobedience toward God"
+                    ],
+                    "answer": 0,
+                    "explain": "Disobedience toward God"
+                  },
+                  {
+                    "text": "Temptation does not promise fulfillment.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Satan's appeal to Eve",
+                    "choices": [
+                      "Her desire to be like God"
+                    ],
+                    "answer": 0,
+                    "explain": "Her desire to be like God"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Five - Jesus Christ",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5 - Jesus Christ",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5 - Jesus Christ",
+                "paragraphs": [
+                  "Read chapter 5 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Who is Jesus Christ?",
+              "body": {
+                "kind": "video",
+                "youtube": "HV9EuMMAMyk",
+                "videoTitle": "Who is Jesus Christ?"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Work of Christ",
+              "body": {
+                "kind": "article",
+                "title": "The Work of Christ",
+                "paragraphs": [
+                  "Read the article named for this chapter: the Christ of the Cross, Galatians 6:14."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Proofs of the Resurrection",
+              "body": {
+                "kind": "video",
+                "youtube": "RzNREgNC11k",
+                "videoTitle": "Proofs of the Resurrection"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Four Reasons Jesus' Ascension Matters",
+              "body": {
+                "kind": "article",
+                "title": "Four Reasons Jesus' Ascension Matters",
+                "paragraphs": [
+                  "Read the article named for this chapter: Four Reasons Jesus' Ascension Matters (Ed Stetzer)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Five - Jesus Christ Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 1, 3, 4, 5, and 7.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Five - Jesus Christ Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Christian Science",
+                    "choices": [
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
+                    ],
+                    "answer": 0,
+                    "explain": "Divine Idea"
+                  },
+                  {
+                    "text": "Mormonism",
+                    "choices": [
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
+                    ],
+                    "answer": 1,
+                    "explain": "the Father caused conception"
+                  },
+                  {
+                    "text": "Jehovah's Witnesses",
+                    "choices": [
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
+                    ],
+                    "answer": 2,
+                    "explain": "Spirit Creature"
+                  },
+                  {
+                    "text": "Modernists",
+                    "choices": [
+                      "Divine Idea",
+                      "the Father caused conception",
+                      "Spirit Creature",
+                      "martyr only"
+                    ],
+                    "answer": 3,
+                    "explain": "martyr only"
+                  },
+                  {
+                    "text": "Prophet",
+                    "choices": [
+                      "reveals the message",
+                      "intermediary",
+                      "mediates between men"
+                    ],
+                    "answer": 0,
+                    "explain": "reveals the message"
+                  },
+                  {
+                    "text": "Priest",
+                    "choices": [
+                      "reveals the message",
+                      "intermediary",
+                      "mediates between men"
+                    ],
+                    "answer": 1,
+                    "explain": "intermediary"
+                  },
+                  {
+                    "text": "King",
+                    "choices": [
+                      "reveals the message",
+                      "intermediary",
+                      "mediates between men"
+                    ],
+                    "answer": 2,
+                    "explain": "mediates between men"
+                  },
+                  {
+                    "text": "Betrayed by a friend",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 0,
+                    "explain": "Psalm 41:9"
+                  },
+                  {
+                    "text": "Thirty pieces of silver",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 1,
+                    "explain": "Zechariah 11:12"
+                  },
+                  {
+                    "text": "False witnesses",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 2,
+                    "explain": "Psalm 27:12"
+                  },
+                  {
+                    "text": "Silent",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 3,
+                    "explain": "Isaiah 53:7"
+                  },
+                  {
+                    "text": "Crucified with sinners",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 4,
+                    "explain": "Isaiah 53:12"
+                  },
+                  {
+                    "text": "Hands and feet pierced",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 5,
+                    "explain": "Psalm 22:16"
+                  },
+                  {
+                    "text": "Side pierced",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 6,
+                    "explain": "Zechariah 12:10"
+                  },
+                  {
+                    "text": "Lots cast for his clothes",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 7,
+                    "explain": "Psalm 22:18"
+                  },
+                  {
+                    "text": "No bones broken",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 8,
+                    "explain": "Psalm 34:20"
+                  },
+                  {
+                    "text": "Buried with the wealthy",
+                    "choices": [
+                      "Psalm 41:9",
+                      "Zechariah 11:12",
+                      "Psalm 27:12",
+                      "Isaiah 53:7",
+                      "Isaiah 53:12",
+                      "Psalm 22:16",
+                      "Zechariah 12:10",
+                      "Psalm 22:18",
+                      "Psalm 34:20",
+                      "Isaiah 53:9"
+                    ],
+                    "answer": 9,
+                    "explain": "Isaiah 53:9"
+                  },
+                  {
+                    "text": "The kingdom is earthly.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The resurrection confirmed his identity and authority.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The title for identification with humanity",
+                    "choices": [
+                      "Son of Man"
+                    ],
+                    "answer": 0,
+                    "explain": "Son of Man"
+                  },
+                  {
+                    "text": "He is fully God and only partially human.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "What is not evidence of the divine nature",
+                    "choices": [
+                      "Practice of silence and solitude"
+                    ],
+                    "answer": 0,
+                    "explain": "Practice of silence and solitude"
+                  },
+                  {
+                    "text": "Son-of-God claims",
+                    "choices": [
+                      "Matthew 11:27, John 17:5, and John 3:16"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 11:27, John 17:5, and John 3:16"
+                  },
+                  {
+                    "text": "John teaches pre-existence and creation.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Six - Salvation",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6 - Salvation",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6 - Salvation",
+                "paragraphs": [
+                  "Read chapter 6 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What is Salvation?",
+              "body": {
+                "kind": "video",
+                "youtube": "JcwwAx5OSwk",
+                "videoTitle": "What is Salvation?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Doctrine of Salvation",
+              "body": {
+                "kind": "video",
+                "youtube": "kr72KrMIyR0",
+                "videoTitle": "Doctrine of Salvation"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Saved by Grace Through Faith?",
+              "body": {
+                "kind": "article",
+                "title": "Saved by Grace Through Faith?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Ephesians 2:8-9."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Six - Salvation Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 1, 3, 5, 7, and 10.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Six - Salvation Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Spiritism",
+                    "choices": [
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
+                    ],
+                    "answer": 0,
+                    "explain": "atonement immoral"
+                  },
+                  {
+                    "text": "Christian Science",
+                    "choices": [
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
+                    ],
+                    "answer": 1,
+                    "explain": "blood has no power"
+                  },
+                  {
+                    "text": "Jehovah's Witnesses",
+                    "choices": [
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
+                    ],
+                    "answer": 2,
+                    "explain": "no guarantee of eternal life"
+                  },
+                  {
+                    "text": "Roman Catholicism",
+                    "choices": [
+                      "atonement immoral",
+                      "blood has no power",
+                      "no guarantee of eternal life",
+                      "faith in the church"
+                    ],
+                    "answer": 3,
+                    "explain": "faith in the church"
+                  },
+                  {
+                    "text": "Calvinism",
+                    "choices": [
+                      "limited atonement, irresistible grace, perseverance",
+                      "grace enables cooperation"
+                    ],
+                    "answer": 0,
+                    "explain": "limited atonement, irresistible grace, perseverance"
+                  },
+                  {
+                    "text": "Arminianism",
+                    "choices": [
+                      "limited atonement, irresistible grace, perseverance",
+                      "grace enables cooperation"
+                    ],
+                    "answer": 1,
+                    "explain": "grace enables cooperation"
+                  },
+                  {
+                    "text": "Regeneration",
+                    "choices": [
+                      "create anew",
+                      "sins removed for good"
+                    ],
+                    "answer": 0,
+                    "explain": "create anew"
+                  },
+                  {
+                    "text": "Justification",
+                    "choices": [
+                      "create anew",
+                      "sins removed for good"
+                    ],
+                    "answer": 1,
+                    "explain": "sins removed for good"
+                  },
+                  {
+                    "text": "Conversion",
+                    "choices": [
+                      "ask forgiveness",
+                      "walk in obedience",
+                      "finishing the race"
+                    ],
+                    "answer": 0,
+                    "explain": "ask forgiveness"
+                  },
+                  {
+                    "text": "Continuation",
+                    "choices": [
+                      "ask forgiveness",
+                      "walk in obedience",
+                      "finishing the race"
+                    ],
+                    "answer": 1,
+                    "explain": "walk in obedience"
+                  },
+                  {
+                    "text": "Consummation",
+                    "choices": [
+                      "ask forgiveness",
+                      "walk in obedience",
+                      "finishing the race"
+                    ],
+                    "answer": 2,
+                    "explain": "finishing the race"
+                  },
+                  {
+                    "text": "One failure means a person is backslidden.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The cross became an object of glory.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The redemption-price cry",
+                    "choices": [
+                      "It is Finished"
+                    ],
+                    "answer": 0,
+                    "explain": "It is Finished"
+                  },
+                  {
+                    "text": "The high priest is of the order of",
+                    "choices": [
+                      "Melchizedec"
+                    ],
+                    "answer": 0,
+                    "explain": "Melchizedec"
+                  },
+                  {
+                    "text": "Sacrifices for the whole nation",
+                    "choices": [
+                      "Day of Atonement"
+                    ],
+                    "answer": 0,
+                    "explain": "Day of Atonement"
+                  },
+                  {
+                    "text": "The central theme of the covenants",
+                    "choices": [
+                      "Blood"
+                    ],
+                    "answer": 0,
+                    "explain": "Blood"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven - Holiness",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7 - Holiness",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 7 - Holiness",
+                "paragraphs": [
+                  "Read chapter 7 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Holiness",
+              "body": {
+                "kind": "video",
+                "youtube": "l9vn5UvsHvM",
+                "videoTitle": "Holiness"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "John Wesley on Holiness and Grace",
+              "body": {
+                "kind": "video",
+                "youtube": "EBWNsSMtou4",
+                "videoTitle": "John Wesley on Holiness and Grace"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What is holiness according to the Bible?",
+              "body": {
+                "kind": "article",
+                "title": "What is holiness according to the Bible?",
+                "paragraphs": [
+                  "Read the article named for this chapter. Holiness is to be set apart. 1 Peter 1:16."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Seven - Holiness Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 2, 3, 6, 9, and 10.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Seven - Holiness Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u7",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Order the priorities",
+                    "choices": [
+                      "Accept Christ → spiritual growth → hunger for spiritual things → become like Jesus → identify with believers → fulfill the commission",
+                      "fulfill the commission → identify with believers → become like Jesus → hunger for spiritual things → spiritual growth → Accept Christ",
+                      "spiritual growth → hunger for spiritual things → become like Jesus → identify with believers → fulfill the commission → Accept Christ"
+                    ],
+                    "answer": 0,
+                    "explain": "Accept Christ → spiritual growth → hunger for spiritual things → become like Jesus → identify with believers → fulfill the commission"
+                  },
+                  {
+                    "text": "Positional holiness",
+                    "choices": [
+                      "relationship to God",
+                      "responsibility to God and others"
+                    ],
+                    "answer": 0,
+                    "explain": "relationship to God"
+                  },
+                  {
+                    "text": "Personal holiness",
+                    "choices": [
+                      "relationship to God",
+                      "responsibility to God and others"
+                    ],
+                    "answer": 1,
+                    "explain": "responsibility to God and others"
+                  },
+                  {
+                    "text": "The Spirit's role",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Body, soul, and spirit are involved.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What is true about holiness",
+                    "choices": [
+                      "attainable",
+                      "help is available",
+                      "attainable and help is available"
+                    ],
+                    "answer": 2,
+                    "explain": "attainable and help is available"
+                  },
+                  {
+                    "text": "New Testament aspects",
+                    "choices": [
+                      "Separation and purity"
+                    ],
+                    "answer": 0,
+                    "explain": "Separation and purity"
+                  },
+                  {
+                    "text": "Sanctification",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Holiness needs a standard.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight - Holy Spirit",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8 - Holy Spirit",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 8 - Holy Spirit",
+                "paragraphs": [
+                  "Read chapter 8 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Holy Spirit Session 1",
+              "body": {
+                "kind": "video",
+                "youtube": "Mx75BWF6n2U",
+                "videoTitle": "Holy Spirit Session 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Holy Spirit Session 2",
+              "body": {
+                "kind": "video",
+                "youtube": "UU0ikWup9xU",
+                "videoTitle": "Holy Spirit Session 2"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Five Truths About the Holy Spirit",
+              "body": {
+                "kind": "article",
+                "title": "Five Truths About the Holy Spirit",
+                "paragraphs": [
+                  "Read the article named for this chapter: Five Truths About the Holy Spirit (Alistair Begg)."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Baptism in the Holy Spirit",
+              "body": {
+                "kind": "video",
+                "youtube": "XPlYA-10oC0",
+                "videoTitle": "Baptism in the Holy Spirit"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Filled With the Holy Spirit",
+              "body": {
+                "kind": "video",
+                "youtube": "waJRjrmFoz0",
+                "videoTitle": "Filled With the Holy Spirit"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Descent of the Dove and the Meaning of Pentecost",
+              "body": {
+                "kind": "article",
+                "title": "Descent of the Dove and the Meaning of Pentecost",
+                "paragraphs": [
+                  "Read the article named for this chapter: Descent of the Dove and the Meaning of Pentecost (Dale Coulter)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Eight - Holy Spirit Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer all 10 review questions for this chapter.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Eight - Holy Spirit Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u8",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Unbeliever's sins against the Spirit",
+                    "choices": [
+                      "despise, resist, blaspheme",
+                      "lie, quench, grieve"
+                    ],
+                    "answer": 0,
+                    "explain": "despise, resist, blaspheme"
+                  },
+                  {
+                    "text": "Believer's sins against the Spirit",
+                    "choices": [
+                      "despise, resist, blaspheme",
+                      "lie, quench, grieve"
+                    ],
+                    "answer": 1,
+                    "explain": "lie, quench, grieve"
+                  },
+                  {
+                    "text": "Information gifts",
+                    "choices": [
+                      "knowledge, wisdom, discerning",
+                      "tongues, interpretation, prophecy",
+                      "faith, miracles, healing"
+                    ],
+                    "answer": 0,
+                    "explain": "knowledge, wisdom, discerning"
+                  },
+                  {
+                    "text": "Communication gifts",
+                    "choices": [
+                      "knowledge, wisdom, discerning",
+                      "tongues, interpretation, prophecy",
+                      "faith, miracles, healing"
+                    ],
+                    "answer": 1,
+                    "explain": "tongues, interpretation, prophecy"
+                  },
+                  {
+                    "text": "Intervention gifts",
+                    "choices": [
+                      "knowledge, wisdom, discerning",
+                      "tongues, interpretation, prophecy",
+                      "faith, miracles, healing"
+                    ],
+                    "answer": 2,
+                    "explain": "faith, miracles, healing"
+                  },
+                  {
+                    "text": "Tongues as initial evidence",
+                    "choices": [
+                      "Acts 2:4"
+                    ],
+                    "answer": 0,
+                    "explain": "Acts 2:4"
+                  },
+                  {
+                    "text": "Paraclete",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Pentecost is also called",
+                    "choices": [
+                      "Feast of Weeks"
+                    ],
+                    "answer": 0,
+                    "explain": "Feast of Weeks"
+                  },
+                  {
+                    "text": "The Spirit's regenerative work is true.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The creed named in this test",
+                    "choices": [
+                      "Nicene Creed"
+                    ],
+                    "answer": 0,
+                    "explain": "Nicene Creed"
+                  },
+                  {
+                    "text": "The Spirit is not fully divine.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Who was anointed in the Old Testament",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The Spirit in creation",
+                    "choices": [
+                      "Genesis 1"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 1"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Nine - Ordinances",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9 - Ordinances",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 9 - Ordinances",
+                "paragraphs": [
+                  "Read chapter 9 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Sacraments and Ordinances",
+              "body": {
+                "kind": "video",
+                "youtube": "nJDwMwtHZYA",
+                "videoTitle": "Sacraments and Ordinances"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Lord's Supper",
+              "body": {
+                "kind": "article",
+                "title": "The Lord's Supper",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Lord's Supper."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Is Baptism Necessary for Salvation",
+              "body": {
+                "kind": "video",
+                "youtube": "75UDydZly6k",
+                "videoTitle": "Is Baptism Necessary for Salvation"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Significance of Water Baptism",
+              "body": {
+                "kind": "article",
+                "title": "Significance of Water Baptism",
+                "paragraphs": [
+                  "Read the article named for this chapter: Significance of Water Baptism."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Biblical Definition of Marriage",
+              "body": {
+                "kind": "article",
+                "title": "Biblical Definition of Marriage",
+                "paragraphs": [
+                  "Read the article named for this chapter: Biblical Definition of Marriage."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Nine - Ordinances Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 2, 4, 5, 7, 8, and 10.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Nine - Ordinances Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u9",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Order the marriage patterns",
+                    "choices": [
+                      "Unity → Relationships → Sanctity",
+                      "Sanctity → Relationships → Unity",
+                      "Relationships → Sanctity → Unity"
+                    ],
+                    "answer": 0,
+                    "explain": "Unity → Relationships → Sanctity"
+                  },
+                  {
+                    "text": "Catholic view",
+                    "choices": [
+                      "Transubstantiation",
+                      "Consubstantiation"
+                    ],
+                    "answer": 0,
+                    "explain": "Transubstantiation"
+                  },
+                  {
+                    "text": "Lutheran view",
+                    "choices": [
+                      "Transubstantiation",
+                      "Consubstantiation"
+                    ],
+                    "answer": 1,
+                    "explain": "Consubstantiation"
+                  },
+                  {
+                    "text": "Marriage makes the two one.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Purpose of the Supper",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The early church did not understand the bread and the cup.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The feast the Supper is rooted in",
+                    "choices": [
+                      "Passover"
+                    ],
+                    "answer": 0,
+                    "explain": "Passover"
+                  },
+                  {
+                    "text": "The baptism formula verse",
+                    "choices": [
+                      "Matthew 28:19"
+                    ],
+                    "answer": 0,
+                    "explain": "Matthew 28:19"
+                  },
+                  {
+                    "text": "Baptism followed conversion.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "John's baptism",
+                    "choices": [
+                      "repentance",
+                      "accepting the kingdom",
+                      "repentance and accepting the kingdom"
+                    ],
+                    "answer": 2,
+                    "explain": "repentance and accepting the kingdom"
+                  },
+                  {
+                    "text": "Jewish baptism",
+                    "choices": [
+                      "Ceremonial cleansing"
+                    ],
+                    "answer": 0,
+                    "explain": "Ceremonial cleansing"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Ten - The Church",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10 - The Church",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 10 - The Church",
+                "paragraphs": [
+                  "Read chapter 10 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What is the Theological Study of Ecclesiology?",
+              "body": {
+                "kind": "article",
+                "title": "What is the Theological Study of Ecclesiology?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What is the Theological Study of Ecclesiology?"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What is Ecclesiology?",
+              "body": {
+                "kind": "video",
+                "youtube": "W9ds87Br2X4",
+                "videoTitle": "What is Ecclesiology?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Doctrine of the Church",
+              "body": {
+                "kind": "video",
+                "youtube": "TY7eShHadq8",
+                "videoTitle": "Doctrine of the Church"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Organization of the Church",
+              "body": {
+                "kind": "article",
+                "title": "The Organization of the Church",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Organization of the Church."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Ten - The Church Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 1, 3, 4, 5, 7, and 9.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Ten - The Church Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u10",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Order the worship patterns",
+                    "choices": [
+                      "Worshiping the Lord → Proclaiming the Word → Building the Saints → Evangelizing the World",
+                      "Evangelizing the World → Building the Saints → Proclaiming the Word → Worshiping the Lord",
+                      "Proclaiming the Word → Building the Saints → Evangelizing the World → Worshiping the Lord"
+                    ],
+                    "answer": 0,
+                    "explain": "Worshiping the Lord → Proclaiming the Word → Building the Saints → Evangelizing the World"
+                  },
+                  {
+                    "text": "Order the organization history",
+                    "choices": [
+                      "homes and synagogue → persecutions end and it becomes a state religion → Episcopal → Congregational",
+                      "Congregational → Episcopal → persecutions end and it becomes a state religion → homes and synagogue",
+                      "persecutions end and it becomes a state religion → Episcopal → Congregational → homes and synagogue"
+                    ],
+                    "answer": 0,
+                    "explain": "homes and synagogue → persecutions end and it becomes a state religion → Episcopal → Congregational"
+                  },
+                  {
+                    "text": "Episcopal",
+                    "choices": [
+                      "centralized, pastors appointed",
+                      "local choice"
+                    ],
+                    "answer": 0,
+                    "explain": "centralized, pastors appointed"
+                  },
+                  {
+                    "text": "Congregational",
+                    "choices": [
+                      "centralized, pastors appointed",
+                      "local choice"
+                    ],
+                    "answer": 1,
+                    "explain": "local choice"
+                  },
+                  {
+                    "text": "The Congregation",
+                    "choices": [
+                      "covenant body",
+                      "center of worship",
+                      "approach through priests"
+                    ],
+                    "answer": 0,
+                    "explain": "covenant body"
+                  },
+                  {
+                    "text": "The tabernacle",
+                    "choices": [
+                      "covenant body",
+                      "center of worship",
+                      "approach through priests"
+                    ],
+                    "answer": 1,
+                    "explain": "center of worship"
+                  },
+                  {
+                    "text": "The priesthood",
+                    "choices": [
+                      "covenant body",
+                      "center of worship",
+                      "approach through priests"
+                    ],
+                    "answer": 2,
+                    "explain": "approach through priests"
+                  },
+                  {
+                    "text": "God calls those who can become qualified.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What is not an Ephesians ministry",
+                    "choices": [
+                      "Deacons"
+                    ],
+                    "answer": 0,
+                    "explain": "Deacons"
+                  },
+                  {
+                    "text": "Nurturing ways",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "What is not a Great Commission text",
+                    "choices": [
+                      "Romans 8:28"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 8:28"
+                  },
+                  {
+                    "text": "Christ and the Church",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The church began at Pentecost.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Eleven - The Unseen World",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11 - The Unseen World",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 11 - The Unseen World",
+                "paragraphs": [
+                  "Read chapter 11 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Angels",
+              "body": {
+                "kind": "video",
+                "youtube": "0_WNJ_zembs",
+                "videoTitle": "Angels"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Demons",
+              "body": {
+                "kind": "video",
+                "youtube": "4uJ_jQG1wFM",
+                "videoTitle": "Demons"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Suffering and the Reality of Spiritual Warfare",
+              "body": {
+                "kind": "article",
+                "title": "Suffering and the Reality of Spiritual Warfare",
+                "paragraphs": [
+                  "Read the article named for this chapter: Ephesians 6:12 and Daniel."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Eleven - The Unseen World Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 2, 5, 6, 8, and 9.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Eleven - The Unseen World Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u11",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Satanism",
+                    "choices": [
+                      "Satan will overcome God",
+                      "talking with the dead",
+                      "Satan is a myth"
+                    ],
+                    "answer": 0,
+                    "explain": "Satan will overcome God"
+                  },
+                  {
+                    "text": "Spiritism",
+                    "choices": [
+                      "Satan will overcome God",
+                      "talking with the dead",
+                      "Satan is a myth"
+                    ],
+                    "answer": 1,
+                    "explain": "talking with the dead"
+                  },
+                  {
+                    "text": "Modernism",
+                    "choices": [
+                      "Satan will overcome God",
+                      "talking with the dead",
+                      "Satan is a myth"
+                    ],
+                    "answer": 2,
+                    "explain": "Satan is a myth"
+                  },
+                  {
+                    "text": "Possession",
+                    "choices": [
+                      "from a heart open to Satan",
+                      "influence, not control"
+                    ],
+                    "answer": 0,
+                    "explain": "from a heart open to Satan"
+                  },
+                  {
+                    "text": "Oppression",
+                    "choices": [
+                      "from a heart open to Satan",
+                      "influence, not control"
+                    ],
+                    "answer": 1,
+                    "explain": "influence, not control"
+                  },
+                  {
+                    "text": "Roles of angels",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Demons are enemies of redemption.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Egotism was in Lucifer's fall.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The angel hierarchy named in this test",
+                    "choices": [
+                      "Archangel, Seraphim, Cherubim"
+                    ],
+                    "answer": 0,
+                    "explain": "Archangel, Seraphim, Cherubim"
+                  },
+                  {
+                    "text": "What is false about angels",
+                    "choices": [
+                      "They belong to the family of God"
+                    ],
+                    "answer": 0,
+                    "explain": "They belong to the family of God"
+                  },
+                  {
+                    "text": "Order Satan's work",
+                    "choices": [
+                      "Tempter → Hinderer → Accuser → Liar",
+                      "Liar → Accuser → Hinderer → Tempter",
+                      "Hinderer → Accuser → Liar → Tempter"
+                    ],
+                    "answer": 0,
+                    "explain": "Tempter → Hinderer → Accuser → Liar"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Twelve - Second Coming of Christ",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12 - Second Coming of Christ",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 12 - Second Coming of Christ",
+                "paragraphs": [
+                  "Read chapter 12 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Second Coming Explained",
+              "body": {
+                "kind": "video",
+                "youtube": "obw5cTD-XUs",
+                "videoTitle": "Second Coming Explained"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Exposing the Antichrist",
+              "body": {
+                "kind": "video",
+                "youtube": "qBuN-1VBbek",
+                "videoTitle": "Exposing the Antichrist"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Views of the Millennium",
+              "body": {
+                "kind": "article",
+                "title": "Views of the Millennium",
+                "paragraphs": [
+                  "Read the article named for this chapter: Views of the Millennium."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What is the Afterlife Like?",
+              "body": {
+                "kind": "video",
+                "youtube": "61UQgMoF8Z0",
+                "videoTitle": "What is the Afterlife Like?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Twelve - Second Coming of Christ Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer review questions 1, 3, 4, 5, and 8.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Twelve - Second Coming of Christ Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u12",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The view that the thousand years are not literal",
+                    "choices": [
+                      "Amillennialism"
+                    ],
+                    "answer": 0,
+                    "explain": "Amillennialism"
+                  },
+                  {
+                    "text": "The view that the thousand years end before Christ comes",
+                    "choices": [
+                      "Postmillennialism"
+                    ],
+                    "answer": 0,
+                    "explain": "Postmillennialism"
+                  },
+                  {
+                    "text": "The word \"rapture\" is in the Bible.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The return of Christ",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The Old Testament does not foretell the ascension.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "What is not taught about the death of sinners",
+                    "choices": [
+                      "Hope"
+                    ],
+                    "answer": 0,
+                    "explain": "Hope"
+                  },
+                  {
+                    "text": "The death of believers",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Order the end-time events",
+                    "choices": [
+                      "Rapture → Tribulation → Antichrist → Armageddon → Consummation → Christ's reign",
+                      "Christ's reign → Consummation → Armageddon → Antichrist → Tribulation → Rapture",
+                      "Tribulation → Antichrist → Armageddon → Consummation → Christ's reign → Rapture"
+                    ],
+                    "answer": 0,
+                    "explain": "Rapture → Tribulation → Antichrist → Armageddon → Consummation → Christ's reign"
+                  },
+                  {
+                    "text": "Post-tribulation",
+                    "choices": [
+                      "the church goes through it",
+                      "a balance of the views",
+                      "Christ returns before it"
+                    ],
+                    "answer": 0,
+                    "explain": "the church goes through it"
+                  },
+                  {
+                    "text": "Mid-tribulation",
+                    "choices": [
+                      "the church goes through it",
+                      "a balance of the views",
+                      "Christ returns before it"
+                    ],
+                    "answer": 1,
+                    "explain": "a balance of the views"
+                  },
+                  {
+                    "text": "Pre-tribulation",
+                    "choices": [
+                      "the church goes through it",
+                      "a balance of the views",
+                      "Christ returns before it"
+                    ],
+                    "answer": 2,
+                    "explain": "Christ returns before it"
+                  },
+                  {
+                    "text": "Rapture",
+                    "choices": [
+                      "caught up in the air",
+                      "establish the Kingdom"
+                    ],
+                    "answer": 0,
+                    "explain": "caught up in the air"
+                  },
+                  {
+                    "text": "Return to earth",
+                    "choices": [
+                      "caught up in the air",
+                      "establish the Kingdom"
+                    ],
+                    "answer": 1,
+                    "explain": "establish the Kingdom"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Thirteen - Judgment",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 13 - Judgment",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 13 - Judgment",
+                "paragraphs": [
+                  "Read chapter 13 of Basic Bible Truth by Aaron Wilson."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Final Judgment",
+              "body": {
+                "kind": "video",
+                "youtube": "AQteC2x6i_A",
+                "videoTitle": "Final Judgment"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What is the Judgment Seat of Christ?",
+              "body": {
+                "kind": "article",
+                "title": "What is the Judgment Seat of Christ?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What is the Judgment Seat of Christ?"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What is Hell in a Nutshell?",
+              "body": {
+                "kind": "video",
+                "youtube": "FIot0DtBXCs",
+                "videoTitle": "What is Hell in a Nutshell?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit Thirteen - Judgment Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u13-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the odd-numbered review questions for this chapter.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Thirteen - Judgment Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-u13",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Universalism",
+                    "choices": [
+                      "all saved",
+                      "annihilation"
+                    ],
+                    "answer": 0,
+                    "explain": "all saved"
+                  },
+                  {
+                    "text": "Temporary punishment",
+                    "choices": [
+                      "all saved",
+                      "annihilation"
+                    ],
+                    "answer": 1,
+                    "explain": "annihilation"
+                  },
+                  {
+                    "text": "Bema",
+                    "choices": [
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
+                    ],
+                    "answer": 0,
+                    "explain": "believers rewarded"
+                  },
+                  {
+                    "text": "Judgment of the nations",
+                    "choices": [
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
+                    ],
+                    "answer": 1,
+                    "explain": "start of the millennium"
+                  },
+                  {
+                    "text": "Great White Throne",
+                    "choices": [
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
+                    ],
+                    "answer": 2,
+                    "explain": "time separated from eternity"
+                  },
+                  {
+                    "text": "Satan's destiny",
+                    "choices": [
+                      "believers rewarded",
+                      "start of the millennium",
+                      "time separated from eternity",
+                      "final judgment"
+                    ],
+                    "answer": 3,
+                    "explain": "final judgment"
+                  },
+                  {
+                    "text": "Eternal damnation is unjust.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Judgment is not eternal.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The new heaven and the new earth",
+                    "choices": [
+                      "Revelation 21"
+                    ],
+                    "answer": 0,
+                    "explain": "Revelation 21"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Final Project",
+              "body": {
+                "kind": "article",
+                "title": "Final Project",
+                "paragraphs": [
+                  "The final project has three steps."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Origins of the Nicene Creed",
+              "body": {
+                "kind": "article",
+                "title": "Origins of the Nicene Creed",
+                "paragraphs": [
+                  "Read the history article named Origins of the Nicene Creed. It begins in Alexandria in 320 AD."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Nicene Creed",
+              "body": {
+                "kind": "video",
+                "youtube": "jK2ZWvuZWLY",
+                "videoTitle": "The Nicene Creed"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Nicene Creed Essay",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "basic-bible-truth-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 300-500 word essay on why the Nicene Creed still matters.",
+                "minChars": 1500
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

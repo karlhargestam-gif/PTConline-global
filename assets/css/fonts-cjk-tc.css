@@ -1,0 +1,18 @@
+html[lang="zh-Hant"] body,
+html[lang="zh-Hant"] h1,
+html[lang="zh-Hant"] h2,
+html[lang="zh-Hant"] h3,
+html[lang="zh-Hant"] button,
+html[lang="zh-Hant"] input {
+  font-family: "PingFang TC", "Noto Sans TC", "Source Han Sans TC", "Microsoft JhengHei", sans-serif;
+}
+
+html[lang="zh-Hant"] .official-bar,
+html[lang="zh-Hant"] .lang-picker-button,
+html[lang="zh-Hant"] .lang-menu,
+html[lang="zh-Hant"] .lang-menu-help,
+html[lang="zh-Hant"] .site-banner,
+html[lang="zh-Hant"] .site-footer,
+html[lang="zh-Hant"] .footer {
+  font-family: "PingFang TC", "Noto Sans TC", "Source Han Sans TC", "Microsoft JhengHei", sans-serif;
+}

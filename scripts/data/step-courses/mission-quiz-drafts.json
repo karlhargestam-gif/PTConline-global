@@ -1,0 +1,1448 @@
+{
+  "passMark": 80,
+  "retries": "unlimited",
+  "score": "best score kept",
+  "pattern": "5 questions, instant explanation, one reflection",
+  "courses": [
+    {
+      "id": "acts",
+      "title": "Book of Acts",
+      "note": "One quiz for each week in the syllabus chart. Questions are from the Acts chapters that week names. The textbook is in the repo; these questions do not paste it. They use the chapters the syllabus assigns, in the World English Bible.",
+      "weeks": [
+        {
+          "title": "Week 1: Acts 1–2",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "What does Jesus tell the disciples to wait for in Acts 1:4–5?",
+              "choices": [
+                "The baptism in the Holy Spirit, which the Father promised",
+                "A second water baptism by John",
+                "A temple rebuilt in Jerusalem",
+                "A sign that they should leave and never speak"
+              ],
+              "answer": 0,
+              "explain": "Acts 1:4–5. John baptized with water. Jesus says they will be baptized in the Holy Spirit. The person still waits and then receives.",
+              "source": "Acts 1:4–5, World English Bible. Syllabus week 1, chapters 1–2."
+            },
+            {
+              "text": "Acts 1:8 says the Holy Spirit comes upon them so that they will be what?",
+              "choices": [
+                "Witnesses in Jerusalem, Judea, Samaria, and to the ends of the earth",
+                "Silent until a king gives permission",
+                "Witnesses only inside one city",
+                "Finished with the assignment"
+              ],
+              "answer": 0,
+              "explain": "Acts 1:8. The Spirit gives power, and the witness goes outward. The person still goes.",
+              "source": "Acts 1:8, World English Bible."
+            },
+            {
+              "text": "What happened when they were filled with the Holy Spirit in Acts 2:4?",
+              "choices": [
+                "They began to speak with other languages",
+                "They were told the Spirit would not speak",
+                "They left the promise for a later century",
+                "They were filled and then stayed silent"
+              ],
+              "answer": 0,
+              "explain": "Acts 2:4. They were all filled with the Holy Spirit and began to speak with other languages, as the Spirit gave them utterance.",
+              "source": "Acts 2:4, World English Bible."
+            },
+            {
+              "text": "Peter tells the crowd to repent and be baptized. What does Acts 2:41 say the people did first?",
+              "choices": [
+                "They received his word",
+                "They were saved by the water apart from the word",
+                "They refused the name of Jesus and were still added",
+                "They waited until the apostles earned it for them"
+              ],
+              "answer": 0,
+              "explain": "Acts 2:41. Those who received the word were baptized. Receiving the word comes first. The water follows belief. It is not named as the thing that saves.",
+              "source": "Acts 2:41 and Acts 4:12, World English Bible."
+            },
+            {
+              "text": "Acts 4:12, in the same opening story of the church, says people must be saved through what?",
+              "choices": [
+                "The name of Jesus, and no other name",
+                "The skill of the speaker",
+                "Membership in a city that already believes",
+                "A sacrifice the hearer brings"
+              ],
+              "answer": 0,
+              "explain": "Acts 4:12. There is no other name under heaven, given among men, by which we must be saved.",
+              "source": "Acts 4:12, World English Bible."
+            }
+          ],
+          "reflection": "Read Acts 1 and 2 again. Where does the Holy Spirit send witnesses, and what is your answer to that call?",
+          "sources": [
+            "Acts 1–2, World English Bible",
+            "Acts syllabus, week 1"
+          ]
+        },
+        {
+          "title": "Week 2: Acts 3–4",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "At the temple gate, what does Peter say he does not have, and in whose name does he speak?",
+              "choices": [
+                "No silver or gold; he speaks in the name of Jesus Christ of Nazareth",
+                "No name to call on; he trusts the crowd",
+                "No need of Jesus, because the man can rise alone",
+                "Silver enough to buy the healing"
+              ],
+              "answer": 0,
+              "explain": "Acts 3:6. Peter has no silver or gold. He tells the man to walk in the name of Jesus Christ of Nazareth.",
+              "source": "Acts 3:6, World English Bible. Syllabus week 2, chapters 3–4."
+            },
+            {
+              "text": "When the crowd stares, what does Peter refuse to take as the cause?",
+              "choices": [
+                "His own power or godliness",
+                "The name of Jesus",
+                "The God of Abraham, Isaac, and Jacob",
+                "Faith in the name of Jesus"
+              ],
+              "answer": 0,
+              "explain": "Acts 3:12–16. Peter turns their eyes off the apostles and onto Jesus. The man was made strong by faith in Jesus' name.",
+              "source": "Acts 3:12–16, World English Bible."
+            },
+            {
+              "text": "Acts 4:12 is Peter's answer to the council. Salvation is in whom?",
+              "choices": [
+                "Jesus alone",
+                "The council",
+                "The gate of the temple",
+                "The apostles' courage apart from Jesus"
+              ],
+              "answer": 0,
+              "explain": "Acts 4:12. There is salvation in no one else.",
+              "source": "Acts 4:12, World English Bible."
+            },
+            {
+              "text": "After they prayed, Acts 4:31 says the place was shaken and they were filled with the Holy Spirit. What did they do next?",
+              "choices": [
+                "They spoke the word of God with boldness",
+                "They agreed to stop speaking the name",
+                "They left the word for someone more able",
+                "They decided the Spirit had finished his work"
+              ],
+              "answer": 0,
+              "explain": "Acts 4:31. The Spirit fills them, and they still speak. The person answers by speaking the word.",
+              "source": "Acts 4:31, World English Bible."
+            },
+            {
+              "text": "Acts 4:19–20. When they are ordered to be silent, what do Peter and John say?",
+              "choices": [
+                "They must listen to God, and they cannot stop speaking what they have seen and heard",
+                "They will speak only if the council agrees",
+                "They have seen nothing worth telling",
+                "The name of Jesus is for the apostles alone"
+              ],
+              "answer": 0,
+              "explain": "Acts 4:19–20. They had seen and heard. The order to be silent did not cancel their answer.",
+              "source": "Acts 4:19–20, World English Bible."
+            }
+          ],
+          "reflection": "Read Acts 3 and 4. Where are you tempted to take credit for what Jesus did, and what will you say instead?",
+          "sources": [
+            "Acts 3–4, World English Bible",
+            "Acts syllabus, week 2"
+          ]
+        },
+        {
+          "title": "Week 3: Acts 5–7",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "When the council orders them to stop, what does Peter answer in Acts 5:29?",
+              "choices": [
+                "We must obey God rather than men",
+                "We will obey men and leave God for later",
+                "The gospel has already reached every nation",
+                "Suffering means the call was a mistake"
+              ],
+              "answer": 0,
+              "explain": "Acts 5:29. The council commands silence. Peter says they must obey God. The person still chooses whom to obey.",
+              "source": "Acts 5:29, World English Bible. Syllabus week 3, chapters 5–7."
+            },
+            {
+              "text": "After they are beaten, Acts 5:41 says they left rejoicing because of what?",
+              "choices": [
+                "They were counted worthy to suffer dishonor for the Name",
+                "The beating had ended the assignment",
+                "The council had joined them",
+                "They would not have to speak again"
+              ],
+              "answer": 0,
+              "explain": "Acts 5:41. Suffering for the Name did not make them quit.",
+              "source": "Acts 5:41, World English Bible."
+            },
+            {
+              "text": "Stephen, full of the Holy Spirit, looks up in Acts 7:55 and sees what?",
+              "choices": [
+                "The glory of God, and Jesus standing at the right hand of God",
+                "A closed heaven",
+                "Only the council",
+                "A reason to curse the people"
+              ],
+              "answer": 0,
+              "explain": "Acts 7:55. The Spirit fills Stephen, and he sees Jesus at the right hand of God.",
+              "source": "Acts 7:55, World English Bible."
+            },
+            {
+              "text": "What does Stephen ask as he is dying in Acts 7:60?",
+              "choices": [
+                "Lord, do not hold this sin against them",
+                "Lord, pay them back at once",
+                "Lord, I was wrong to speak",
+                "Lord, close the witness at Jerusalem"
+              ],
+              "answer": 0,
+              "explain": "Acts 7:60. Stephen prays for the people who are killing him. He still answers with mercy.",
+              "source": "Acts 7:60, World English Bible."
+            },
+            {
+              "text": "Acts 6:8–10 says Stephen did great wonders, and the people who argued with him could not withstand what?",
+              "choices": [
+                "The wisdom and the Spirit by which he spoke",
+                "A written speech he refused to give",
+                "The council's permission",
+                "His silence"
+              ],
+              "answer": 0,
+              "explain": "Acts 6:10. The wisdom and the Spirit are what they could not withstand.",
+              "source": "Acts 6:8–10, World English Bible."
+            }
+          ],
+          "reflection": "Read Acts 7:54–60. Stephen saw Jesus and still prayed for the people who killed him. Where do you need to answer with that same mercy?",
+          "sources": [
+            "Acts 5–7, World English Bible",
+            "Acts syllabus, week 3"
+          ]
+        },
+        {
+          "title": "Week 4: Acts 8–9",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "Philip meets the Ethiopian at the Scripture in Isaiah. Acts 8:35 says Philip began from that Scripture and told him what?",
+              "choices": [
+                "The good news about Jesus",
+                "A rule that water comes before the word",
+                "That the passage has no meaning",
+                "That only a priest in Jerusalem may explain it"
+              ],
+              "answer": 0,
+              "explain": "Acts 8:35. Philip preaches Jesus from the Scripture. The man believes, and baptism follows. The text puts Jesus first.",
+              "source": "Acts 8:35, World English Bible. Syllabus week 4, chapters 8–9."
+            },
+            {
+              "text": "On the Damascus road, what does the voice say when Saul asks who is speaking?",
+              "choices": [
+                "I am Jesus, whom you persecute",
+                "I am a prophet you have not met",
+                "Your zeal is already the call",
+                "Stop, because the nations are finished"
+              ],
+              "answer": 0,
+              "explain": "Acts 9:5. Saul is still the one who asks, and Jesus answers by name.",
+              "source": "Acts 9:4–5, World English Bible."
+            },
+            {
+              "text": "Ananias is sent to Saul. Acts 9:17 says Saul is to be filled with whom?",
+              "choices": [
+                "The Holy Spirit",
+                "A plan he invents alone",
+                "The approval of the men he had arrested",
+                "Silence about the name of Jesus"
+              ],
+              "answer": 0,
+              "explain": "Acts 9:17. Ananias lays hands on him so that he may regain his sight and be filled with the Holy Spirit. Saul still receives.",
+              "source": "Acts 9:17, World English Bible."
+            },
+            {
+              "text": "Acts 9:15. The Lord tells Ananias that Saul is a chosen vessel to carry his name where?",
+              "choices": [
+                "Before nations and kings, and the children of Israel",
+                "Only back to the road, and no farther",
+                "Nowhere, because Saul had persecuted the church",
+                "To one household and then to stop"
+              ],
+              "answer": 0,
+              "explain": "Acts 9:15. The call reaches a man who had been an enemy. He still has to go.",
+              "source": "Acts 9:15, World English Bible."
+            },
+            {
+              "text": "Acts 8:4. Those who were scattered by the persecution did what?",
+              "choices": [
+                "They went about preaching the word",
+                "They agreed the word would stay in Jerusalem",
+                "They waited for persecution to end before speaking",
+                "They preached only where they already felt safe"
+              ],
+              "answer": 0,
+              "explain": "Acts 8:4. Scattering did not stop the word. They went and preached.",
+              "source": "Acts 8:1–4, World English Bible."
+            }
+          ],
+          "reflection": "Read Acts 9:1–19. Saul had opposed the church, and Jesus still called him by name. What will you do with a call you did not expect?",
+          "sources": [
+            "Acts 8–9, World English Bible",
+            "Acts syllabus, week 4"
+          ]
+        },
+        {
+          "title": "Week 5: Acts 10–11",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "In Cornelius's house, what does Peter say God has shown him?",
+              "choices": [
+                "God shows no partiality. In every nation, the person who fears him and does what is right is acceptable to him",
+                "The good news is only for one nation",
+                "A Gentile must become a Jew before God will hear",
+                "Peter should not enter the house"
+              ],
+              "answer": 0,
+              "explain": "Acts 10:34–35. Peter had not wanted to go. He still went, and he says God shows no partiality.",
+              "source": "Acts 10:34–35, World English Bible. Syllabus week 5, chapters 10–11."
+            },
+            {
+              "text": "When did the Holy Spirit fall on the people who heard Peter?",
+              "choices": [
+                "While Peter was still speaking, before they were baptized in water",
+                "Only after a long proof of their goodness",
+                "Only after they had built a synagogue",
+                "The Spirit did not come to Gentiles"
+              ],
+              "answer": 0,
+              "explain": "Acts 10:44–48. The Holy Spirit fell on all who heard the word. They spoke in other languages. Water baptism came after. The Spirit was given to those who believed.",
+              "source": "Acts 10:44–48, World English Bible."
+            },
+            {
+              "text": "Acts 11:17. When the Jerusalem believers criticize Peter, what does he say he could not do?",
+              "choices": [
+                "Stand in God's way, after God gave them the same gift",
+                "Tell them the name of Jesus",
+                "Admit that he himself had gone",
+                "Let Gentiles hear a single sentence"
+              ],
+              "answer": 0,
+              "explain": "Acts 11:17. God gave the same gift. Peter says he could not stand in God's way. The people had believed.",
+              "source": "Acts 11:15–18, World English Bible."
+            },
+            {
+              "text": "What did the believers in Jerusalem do when they heard that the Gentiles had also received the word?",
+              "choices": [
+                "They glorified God",
+                "They closed the door again",
+                "They said the Spirit had made a mistake",
+                "They sent Peter back to undo the baptism"
+              ],
+              "answer": 0,
+              "explain": "Acts 11:18. They glorified God, because he had also granted repentance to the Gentiles. Repentance is still the person's answer.",
+              "source": "Acts 11:18, World English Bible."
+            },
+            {
+              "text": "Acts 10:43. Peter says that everyone who believes in Jesus receives what?",
+              "choices": [
+                "Remission of sins through his name",
+                "Remission through a nation's pedigree",
+                "Remission only if they never needed to repent",
+                "A promise that belief is unnecessary"
+              ],
+              "answer": 0,
+              "explain": "Acts 10:43. The prophets witness that through his name everyone who believes in him receives remission of sins.",
+              "source": "Acts 10:43, World English Bible."
+            }
+          ],
+          "reflection": "Read Acts 10. Peter had to be persuaded to go to Cornelius. Where is God asking you to go to someone you had kept at a distance?",
+          "sources": [
+            "Acts 10–11, World English Bible",
+            "Acts syllabus, week 5"
+          ]
+        },
+        {
+          "title": "Week 6: Acts 12–13",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "In Acts 12, the church is praying while Peter is in prison. What does the angel do?",
+              "choices": [
+                "He wakes Peter and brings him out past the guards",
+                "He tells the church to stop praying",
+                "He leaves Peter for Herod to decide",
+                "He ends the mission of the church"
+              ],
+              "answer": 0,
+              "explain": "Acts 12:5–11. The church prayed earnestly. The angel brought Peter out. Peter still had to get up and follow.",
+              "source": "Acts 12:5–11, World English Bible. Syllabus week 6, chapters 12–13."
+            },
+            {
+              "text": "In Antioch, while they minister and fast, what does the Holy Spirit say?",
+              "choices": [
+                "Set apart Barnabas and Saul for the work to which I have called them",
+                "Keep both men in Antioch and send no one",
+                "The nations have already heard",
+                "Only one of them may pray"
+              ],
+              "answer": 0,
+              "explain": "Acts 13:2. The Holy Spirit calls. The church still fasts, prays, lays hands on them, and sends them.",
+              "source": "Acts 13:2–3, World English Bible."
+            },
+            {
+              "text": "Acts 13:47. Paul quotes the Lord. What has God set his servant to be?",
+              "choices": [
+                "A light to the nations, so that salvation reaches the uttermost parts of the earth",
+                "A light for one household only",
+                "A judge who refuses the Gentiles",
+                "A messenger who stays home"
+              ],
+              "answer": 0,
+              "explain": "Acts 13:47. The word Paul quotes sends the light to the nations. They still sail.",
+              "source": "Acts 13:47, World English Bible."
+            },
+            {
+              "text": "When some refuse the word, what do Paul and Barnabas do in Acts 13:46?",
+              "choices": [
+                "They say they are turning to the Gentiles, because the Gentiles will listen",
+                "They stop speaking altogether",
+                "They agree the word was only for people who already believed",
+                "They return the call to Antioch as finished"
+              ],
+              "answer": 0,
+              "explain": "Acts 13:46–48. Some refuse. Others believe. The person still answers, and the messengers still go on.",
+              "source": "Acts 13:46–48, World English Bible."
+            },
+            {
+              "text": "Acts 13:52 says the disciples were filled with joy and with whom?",
+              "choices": [
+                "The Holy Spirit",
+                "Fear that canceled the journey",
+                "A decision to speak no further",
+                "Confidence in their own plans alone"
+              ],
+              "answer": 0,
+              "explain": "Acts 13:52. Joy and the Holy Spirit remain with the disciples after opposition.",
+              "source": "Acts 13:52, World English Bible."
+            }
+          ],
+          "reflection": "Read Acts 13:1–3. The Holy Spirit named Barnabas and Saul, and the church sent them. Who are you being asked to set apart and send?",
+          "sources": [
+            "Acts 12–13, World English Bible",
+            "Acts syllabus, week 6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formation",
+      "title": "Spiritual Formation in a Missional Context",
+      "note": "The syllabus assigns Following Jesus by N. T. Wright. This draft does not paste that book. Each quiz uses the Scriptures the syllabus tells the student to read for that week. Week 6 is named Spiritual Warfare; the quiz uses Matthew 4, which the syllabus already assigns, and Ephesians 6, the passage that names that subject.",
+      "weeks": [
+        {
+          "title": "Week 1: Counting the Cost",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "In John 13, what does Jesus do before he tells the disciples to follow his example?",
+              "choices": [
+                "He washes their feet",
+                "He asks them to earn their place first",
+                "He sends them away until they feel worthy",
+                "He refuses to serve"
+              ],
+              "answer": 0,
+              "explain": "John 13:4–15. The Lord washes their feet and says they should do as he has done. The syllabus week 1 says to read John 13.",
+              "source": "John 13:4–15, World English Bible. Formation syllabus, week 1."
+            },
+            {
+              "text": "After Peter denies him, what does Jesus ask three times in John 21?",
+              "choices": [
+                "Do you love me?",
+                "Will you explain why you are qualified?",
+                "Have you finished the work without me?",
+                "Will you pretend the denial did not happen?"
+              ],
+              "answer": 0,
+              "explain": "John 21:15–17. Jesus asks Peter if he loves him, and he tells him to feed the sheep. Peter still answers. Failure did not end the call.",
+              "source": "John 21:15–17, World English Bible. Formation syllabus, week 1."
+            },
+            {
+              "text": "In Luke 18:9–14, who goes home justified?",
+              "choices": [
+                "The tax collector who asked God for mercy",
+                "The Pharisee who listed his good works",
+                "Neither, because both had earned it",
+                "The one who trusted his fasting"
+              ],
+              "answer": 0,
+              "explain": "Luke 18:13–14. The tax collector said, 'God, be merciful to me, a sinner.' Jesus says that man went home justified. Works did not justify the Pharisee.",
+              "source": "Luke 18:9–14, World English Bible. Formation syllabus, week 1."
+            },
+            {
+              "text": "John 15:5. Apart from Jesus, the disciple can do what?",
+              "choices": [
+                "Nothing",
+                "Enough, if the effort is sincere",
+                "The work, and then invite Jesus in",
+                "Whatever the crowd applauds"
+              ],
+              "answer": 0,
+              "explain": "John 15:5. The branch bears fruit only as it abides in the vine. The person still abides.",
+              "source": "John 15:5, World English Bible. Formation syllabus, week 1."
+            },
+            {
+              "text": "John 14:23. The person who loves Jesus does what?",
+              "choices": [
+                "Keeps his word, and the Father and the Son make their home with that person",
+                "Keeps a list of works and needs no word",
+                "Waits until love is no longer asked",
+                "Replaces the word with a private plan"
+              ],
+              "answer": 0,
+              "explain": "John 14:23. Love answers by keeping his word. The keeping does not replace the love. It follows it.",
+              "source": "John 14:23, World English Bible. Formation syllabus, week 1."
+            }
+          ],
+          "reflection": "The syllabus asks: What is a disciple, and what does following Jesus look like? Read John 13 and John 21, and write your answer.",
+          "sources": [
+            "John 13; John 21; Luke 18:9–14; John 14:23; John 15",
+            "Formation syllabus, week 1"
+          ]
+        },
+        {
+          "title": "Week 2: A Responder",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "In John 21, Peter had failed. What does he still get to do?",
+              "choices": [
+                "Answer Jesus and feed his sheep",
+                "Leave the sheep because of the denial",
+                "Wait until the failure is forgotten by everyone",
+                "Replace Jesus as the shepherd"
+              ],
+              "answer": 0,
+              "explain": "John 21:15–17. Jesus does not leave Peter in the denial. Peter still says, 'You know that I love you.'",
+              "source": "John 21:15–17, World English Bible. Formation syllabus, week 2."
+            },
+            {
+              "text": "Acts 2:14. On the day of Pentecost, what does Peter do?",
+              "choices": [
+                "He stands up and speaks the word to the crowd",
+                "He hides because he had denied Jesus",
+                "He tells the crowd the promise is not for them",
+                "He refuses to name Jesus"
+              ],
+              "answer": 0,
+              "explain": "Acts 2:14–36. The same Peter who failed now testifies. The syllabus week 2 points to Acts 2.",
+              "source": "Acts 2:14–41, World English Bible."
+            },
+            {
+              "text": "Acts 4:19–20. Ordered to stop, Peter and John say they cannot stop speaking about what?",
+              "choices": [
+                "What they have seen and heard",
+                "A message they invented",
+                "The council's praise",
+                "A reason to be silent"
+              ],
+              "answer": 0,
+              "explain": "Acts 4:19–20. They had seen and heard Jesus. They still choose to speak.",
+              "source": "Acts 4:19–20, World English Bible. Formation syllabus, week 2."
+            },
+            {
+              "text": "Acts 10. What does Peter do when the Lord sends him to Cornelius, a Gentile?",
+              "choices": [
+                "He goes, and he preaches Jesus",
+                "He refuses because Cornelius is outside Israel",
+                "He sends someone else and stays home",
+                "He tells Cornelius the Spirit will not come"
+              ],
+              "answer": 0,
+              "explain": "Acts 10:23–43. Peter goes into the house and preaches. The Holy Spirit falls on those who hear. Peter still had to go.",
+              "source": "Acts 10, World English Bible. Formation syllabus, week 2."
+            },
+            {
+              "text": "Nehemiah 1. When Nehemiah hears that Jerusalem's wall is broken, what does he do?",
+              "choices": [
+                "He weeps, fasts, and prays, and he confesses the sin of the people",
+                "He decides the news is not his concern",
+                "He blames the remnant and does nothing",
+                "He asks for a call with no prayer"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 1:4–11. He responds to the need by praying first. The syllabus assigns the book of Nehemiah this week.",
+              "source": "Nehemiah 1:4–11, World English Bible. Formation syllabus, week 2."
+            }
+          ],
+          "reflection": "The syllabus asks: Have you felt disqualified by a personal failure? Read John 21 and write what Jesus did with Peter's failure.",
+          "sources": [
+            "John 21; Acts 2; Acts 4; Acts 10; Nehemiah 1",
+            "Formation syllabus, week 2"
+          ]
+        },
+        {
+          "title": "Week 3: Nehemiah",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "Nehemiah 2:4–5. When the king asks what he wants, what has Nehemiah just done, and what does he ask?",
+              "choices": [
+                "He prays, and he asks to go rebuild the city of his fathers",
+                "He asks the king to forget Jerusalem",
+                "He leaves without a word",
+                "He says the wall is someone else's work"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 2:4–5. He prays to the God of heaven and then asks the king for leave to rebuild. He still speaks the request.",
+              "source": "Nehemiah 2:1–8, World English Bible. Formation syllabus, week 3."
+            },
+            {
+              "text": "What does Nehemiah do before he tells anyone his plan?",
+              "choices": [
+                "He inspects the broken walls at night",
+                "He announces a project he has not looked at",
+                "He waits for the need to repair itself",
+                "He returns to the king's table and stays"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 2:11–18. He looks at the ruin, then he tells the people, and they strengthen their hands for the good work.",
+              "source": "Nehemiah 2:11–18, World English Bible."
+            },
+            {
+              "text": "Nehemiah 2:18. How do the people answer when they hear that the hand of God is on the work?",
+              "choices": [
+                "They say, 'Let us rise up and build'",
+                "They say the wall is not their concern",
+                "They leave the city",
+                "They ask Nehemiah to build it alone"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 2:18. God's good hand is named, and the people still rise up and build.",
+              "source": "Nehemiah 2:18, World English Bible."
+            },
+            {
+              "text": "Nehemiah 4:9. When the enemies plot against the builders, what do the people do?",
+              "choices": [
+                "They pray and set a watch",
+                "They stop praying and trust the watch alone",
+                "They take the wall down",
+                "They agree the opposition is a reason to quit"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 4:9. Prayer and a watch go together. They still answer the threat by staying at the work.",
+              "source": "Nehemiah 4:7–9, World English Bible."
+            },
+            {
+              "text": "The syllabus asks how this book relates to peoples who have not heard. Nehemiah's city was in ruins and no one had repaired it. What does he treat that ruin as?",
+              "choices": [
+                "A need he will pray about and then go to meet",
+                "News he can ignore because he is comfortable in the palace",
+                "A wall someone else has already finished",
+                "A reason to stay silent before the king"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 1–2. The ruin is the need in front of him. He prays, asks, and goes. The person still responds.",
+              "source": "Nehemiah 1–2, World English Bible. Formation syllabus, week 3 discussion."
+            }
+          ],
+          "reflection": "The syllabus asks: How did Nehemiah respond to the need, and what needs around you is God asking you to see?",
+          "sources": [
+            "Nehemiah 1–4",
+            "Formation syllabus, week 3"
+          ]
+        },
+        {
+          "title": "Week 4: God's Provision",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "John 13 and Luke 22 show Jesus at the table. What does he take up before the cross?",
+              "choices": [
+                "A towel, and he serves",
+                "A crown he demands from the disciples",
+                "A refusal to touch their need",
+                "A place above them that they must earn for him"
+              ],
+              "answer": 0,
+              "explain": "John 13:4–5. The syllabus week 4 asks what it means for Jesus to lead with a towel. He rises from supper, lays aside his outer garment, and washes their feet.",
+              "source": "John 13:4–15, World English Bible. Formation syllabus, week 4."
+            },
+            {
+              "text": "1 Peter 5:5. God resists the proud and gives grace to whom?",
+              "choices": [
+                "The humble",
+                "The person who will not bend",
+                "Only the person who never needed grace",
+                "The one who boasts of his own work"
+              ],
+              "answer": 0,
+              "explain": "1 Peter 5:5. Humility is the posture that receives grace. Pride resists the grace.",
+              "source": "1 Peter 5:5, World English Bible. Formation syllabus, week 4."
+            },
+            {
+              "text": "Philippians 2:5–8. What mind does Paul say the church should have?",
+              "choices": [
+                "The mind of Christ, who took the form of a servant and became obedient to death",
+                "The mind that grasps a reputation",
+                "The mind that will not stoop",
+                "The mind that sends others and never goes"
+              ],
+              "answer": 0,
+              "explain": "Philippians 2:5–8. Jesus did not cling to his privilege. He humbled himself. The believer is told to have that mind.",
+              "source": "Philippians 2:5–8, World English Bible."
+            },
+            {
+              "text": "Nehemiah 2:8. Nehemiah says the king granted his requests because of what?",
+              "choices": [
+                "The good hand of his God upon him",
+                "Nehemiah's rank alone",
+                "A bribe",
+                "The enemies' kindness"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 2:8. Favor is named as God's hand. Nehemiah still asked.",
+              "source": "Nehemiah 2:4–8, World English Bible. Formation syllabus, week 4."
+            },
+            {
+              "text": "Hebrews 11:6. Without faith it is impossible to do what?",
+              "choices": [
+                "Please God",
+                "Read the promise and ignore it",
+                "Earn God's pleasure by effort with no trust",
+                "Replace faith with a plan"
+              ],
+              "answer": 0,
+              "explain": "Hebrews 11:6. The one who comes to God must believe that he is, and that he rewards those who seek him. The person still believes.",
+              "source": "Hebrews 11:6, World English Bible. Formation syllabus, week 4."
+            }
+          ],
+          "reflection": "The syllabus asks you to read Hebrews 11 and answer: Where will you put your faith, and can you answer the call without it?",
+          "sources": [
+            "John 13; 1 Peter 5:5; Philippians 2; Nehemiah 2; Hebrews 11",
+            "Formation syllabus, week 4"
+          ]
+        },
+        {
+          "title": "Week 5: Follow Me: The Call",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "Nehemiah 4 and 6. How does the opposition change?",
+              "choices": [
+                "From ridicule, to a plotted attack, to a lure to come down off the wall, to a hired accusation",
+                "It ends as soon as the work begins",
+                "It never touches the builders",
+                "It comes only from inside Nehemiah's prayer"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 4:1–8 and 6:1–13. The enemies mock, then plot, then say 'come down,' then hire a prophet to frighten him. Nehemiah stays at the work.",
+              "source": "Nehemiah 4 and 6, World English Bible. Formation syllabus, week 5."
+            },
+            {
+              "text": "Matthew 4. How does Jesus answer the tempter?",
+              "choices": [
+                "With the Scripture: It is written",
+                "By agreeing to one of the offers",
+                "By proving himself without a word",
+                "By turning the stones into bread"
+              ],
+              "answer": 0,
+              "explain": "Matthew 4:4, 4:7, and 4:10. Three times Jesus answers, 'It is written,' and then he tells the tempter to go.",
+              "source": "Matthew 4:1–11, World English Bible. Formation syllabus, week 5."
+            },
+            {
+              "text": "The syllabus points to Acts 16:25. Who does that verse say prayed and sang in the jail?",
+              "choices": [
+                "Paul and Silas",
+                "Peter and Silas",
+                "The jailer alone",
+                "No one, until the doors opened"
+              ],
+              "answer": 0,
+              "explain": "Acts 16:25. The syllabus line says 'Peter and Silas.' The verse names Paul and Silas. About midnight they prayed and sang, and the prisoners heard them.",
+              "source": "Acts 16:25, World English Bible."
+            },
+            {
+              "text": "Nehemiah 6:3. When he is invited to come down and negotiate, what does he answer?",
+              "choices": [
+                "I am doing a great work, and I cannot come down",
+                "The wall can wait",
+                "I will leave the work for a safer city",
+                "The enemies may finish it"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 6:3. He names the work and refuses to come down. He still chooses.",
+              "source": "Nehemiah 6:1–3, World English Bible."
+            },
+            {
+              "text": "Nehemiah 8. After the wall is up, what does he gather the people to hear?",
+              "choices": [
+                "The book of the law, read and explained",
+                "A new law he wrote to replace Scripture",
+                "Nothing, because the building was enough",
+                "Only the list of enemies"
+              ],
+              "answer": 0,
+              "explain": "Nehemiah 8:1–8. Ezra reads the law, and the Levites give the sense. The building is not left without the word.",
+              "source": "Nehemiah 8:1–8, World English Bible. Formation syllabus, week 5, Nehemiah 7–13."
+            }
+          ],
+          "reflection": "The syllabus asks: Read Matthew 4. What was Jesus' response to the enemy, and what will yours be when the call is opposed?",
+          "sources": [
+            "Nehemiah 4–8; Matthew 4; Acts 16:25",
+            "Formation syllabus, week 5"
+          ]
+        },
+        {
+          "title": "Week 6: Spiritual Warfare",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "Matthew 4:10. Jesus' last word to the tempter is what?",
+              "choices": [
+                "Go away. You shall worship the Lord your God, and you shall serve him only",
+                "I will take the kingdoms if the terms are kind",
+                "Worship is a small thing",
+                "The Scripture does not speak to this"
+              ],
+              "answer": 0,
+              "explain": "Matthew 4:10. The week is named Spiritual Warfare. The syllabus already sends the reader to Matthew 4. Jesus refuses the offer and names worship of God alone.",
+              "source": "Matthew 4:10, World English Bible. Formation syllabus, week 6 subject, and week 5 reading of Matthew 4."
+            },
+            {
+              "text": "Ephesians 6:11. Paul tells the church to put on the whole armor of God so that they can do what?",
+              "choices": [
+                "Stand against the devil's schemes",
+                "Avoid the battle by never standing",
+                "Trust their own strength",
+                "Fight as if the enemy were only flesh and blood"
+              ],
+              "answer": 0,
+              "explain": "Ephesians 6:11–12. The struggle is not against flesh and blood. The week is named Spiritual Warfare, and this is the passage that says so.",
+              "source": "Ephesians 6:11–12, World English Bible."
+            },
+            {
+              "text": "Ephesians 6:17. What is the Spirit's sword?",
+              "choices": [
+                "The word of God",
+                "A person's anger",
+                "Silence about Jesus",
+                "A plan with no Scripture"
+              ],
+              "answer": 0,
+              "explain": "Ephesians 6:17. The sword of the Spirit is the word of God. Jesus used that word in Matthew 4.",
+              "source": "Ephesians 6:17, World English Bible."
+            },
+            {
+              "text": "James 4:7. What two steps does the verse put together?",
+              "choices": [
+                "Submit to God, and resist the devil",
+                "Resist God, and submit to the devil",
+                "Submit to no one",
+                "Resist, with no surrender to God"
+              ],
+              "answer": 0,
+              "explain": "James 4:7. Submit to God. Resist the devil, and he will flee. The person still submits and still resists.",
+              "source": "James 4:7, World English Bible."
+            },
+            {
+              "text": "Ephesians 6:18. The armor is worn with what ongoing work?",
+              "choices": [
+                "Prayer in the Spirit, for all the saints",
+                "A decision that prayer is optional",
+                "Silence toward other believers",
+                "Confidence that the battle is already ignored"
+              ],
+              "answer": 0,
+              "explain": "Ephesians 6:18. Prayer is part of the stand. The person still prays.",
+              "source": "Ephesians 6:18, World English Bible."
+            }
+          ],
+          "reflection": "The syllabus names this week Spiritual Warfare and asks for a missionary report, not a scored answer. Read Ephesians 6:10–18 and write where you need to stand, and what you will pray.",
+          "sources": [
+            "Matthew 4:10",
+            "Ephesians 6:10–18",
+            "James 4:7",
+            "Formation syllabus, week 6 title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orality",
+      "title": "Methods of Orality",
+      "note": "Week questions come from The Core, Storytelling lessons, pages 89–118, which the orality syllabus assigns, and from Gospel Stories, the set that week tells the student to memorize. Building on Firm Foundations is assigned by page, and this draft does not paste that book.",
+      "weeks": [
+        {
+          "title": "Week 1: Firm Foundations, stories 1–6",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "The Core says God's story should be told as what kind of story?",
+              "choices": [
+                "One story, with a beginning and an end",
+                "A verse with no setting",
+                "A list of behaviors to copy first",
+                "A story that can start at the end"
+              ],
+              "answer": 0,
+              "explain": "The Core, Firm Foundation, lesson 1, page 89. God's story is one story, with a beginning and an end. The syllabus tells the class to read Acts 16 beside it.",
+              "source": "The Core, pages 89–95. Orality syllabus, week 1."
+            },
+            {
+              "text": "In the account of Alta Bekila among the Tala people, what does The Core say Jesus did with the story?",
+              "choices": [
+                "He confirmed it. Lightning struck the place where the opposing worship was carried on",
+                "He left the story unconfirmed",
+                "He told Alta to leave before he spoke",
+                "He said another story was greater"
+              ],
+              "answer": 0,
+              "explain": "The Core, Firm Foundation, lesson 1. Alta prayed that God would give a sign that his story was the true story. The Core says lightning struck the witch doctors' house, and the prince and the king came to Jesus.",
+              "source": "The Core, pages 89–91."
+            },
+            {
+              "text": "Gospel Stories, story 1. Before heaven and earth, who was there?",
+              "choices": [
+                "God, who was never created and will never die",
+                "Lucifer, who made God",
+                "No one",
+                "The spirits, who existed before God"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 1, 'God and the Spirits.' God existed before everything else. He has no beginning.",
+              "source": "Gospel Stories, story 1. Scripture line in the booklet: Nehemiah 9:6; Colossians 1:16."
+            },
+            {
+              "text": "Gospel Stories, story 1. What did Lucifer choose?",
+              "choices": [
+                "To rebel and to seek worship that belongs to God",
+                "To lead the angels in worship, as he was placed to do",
+                "To ask God for mercy at once",
+                "To stay silent in heaven"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 1. Lucifer was placed as worship leader and chose to want God's place. God cast him and the angels who followed him out of heaven. The person, and the angel, still chose.",
+              "source": "Gospel Stories, story 1. The booklet cites Luke 10:18 and Revelation 12:7–9."
+            },
+            {
+              "text": "Gospel Stories, story 6. Why does the booklet say God sent the flood?",
+              "choices": [
+                "To destroy those who would not repent and trust him, because the punishment of sin is death",
+                "Because Noah refused to listen",
+                "Because the earth had no sin",
+                "To save people who would not trust him"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 6, 'Noah's Ark.' Noah listened and trusted God. The flood is judgment on those who would not repent. The person still trusts.",
+              "source": "Gospel Stories, story 6. Genesis 6–9."
+            }
+          ],
+          "reflection": "The syllabus asks: Read Acts 16. How does that chapter relate to you in reaching unreached tribes, and what does it mean to tell the gospel chronologically?",
+          "sources": [
+            "The Core, pages 89–95",
+            "Gospel Stories 1–6",
+            "Orality syllabus, week 1"
+          ]
+        },
+        {
+          "title": "Week 2: Firm Foundations, stories 7–12",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "The Core's picture of the horse and the cart means what?",
+              "choices": [
+                "Faith in Jesus is the horse. Changed behavior is the cart and follows",
+                "Changed clothing is what saves",
+                "The cart should be pushed ahead of faith",
+                "Behavior is the gospel"
+              ],
+              "answer": 0,
+              "explain": "The Core, Firm Foundation, lesson 3, pages 96–97. Missions goes wrong when it asks for the cart first: dress, songs, and habits, before Jesus.",
+              "source": "The Core, pages 96–100. Orality syllabus, week 2."
+            },
+            {
+              "text": "In the account of the choir robes and the blank books, what question does The Core say the worker must ask?",
+              "choices": [
+                "Are they trusting the blood of Jesus, or a change of clothes and songs?",
+                "Did the robes make them believers?",
+                "Is a beautiful service the gospel?",
+                "Should the books stay empty?"
+              ],
+              "answer": 0,
+              "explain": "The Core, page 97. Karl writes that the pages were blank, and he asks whether their faith is in the changed behavior or in the blood of Jesus.",
+              "source": "The Core, pages 96–97."
+            },
+            {
+              "text": "Gospel Stories, story 9. What saved the Israelite house on the night of the Passover?",
+              "choices": [
+                "The blood of the lamb on the door",
+                "Pharaoh's kindness",
+                "The size of the family",
+                "A mark with no blood"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 9, 'The Passover,' and story 28, which looks back at it. The blood on the door is the sign. The booklet says Jesus' blood pays for sin.",
+              "source": "Gospel Stories, stories 9 and 28. Exodus 12."
+            },
+            {
+              "text": "Gospel Stories, story 8. What did God ask Abraham to offer, and what did Abraham do?",
+              "choices": [
+                "His son Isaac. Abraham obeyed, and God provided the sacrifice",
+                "A plan Abraham preferred",
+                "Nothing, because the promise needed no trust",
+                "Isaac, and Abraham refused to go"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 8, 'Abraham's Sacrifice.' God asked for Isaac. Abraham went. The story points to a substitute. Genesis 22.",
+              "source": "Gospel Stories, story 8. Genesis 22."
+            },
+            {
+              "text": "What does The Core say can happen if behavior is demanded before Jesus is introduced?",
+              "choices": [
+                "Faith can be placed on the wrong thing",
+                "Faith grows stronger because the rules came first",
+                "The blood of Jesus becomes clearer",
+                "Nothing is lost"
+              ],
+              "answer": 0,
+              "explain": "The Core, page 97, and the week 2 discussion. If the cart comes first, faith can rest on the behavior instead of on Jesus.",
+              "source": "The Core, pages 96–97. Orality syllabus, week 2 discussion."
+            }
+          ],
+          "reflection": "The syllabus asks: Do we sometimes expect behavior to change before we introduce a person to Jesus? What can happen if we do?",
+          "sources": [
+            "The Core, pages 96–100",
+            "Gospel Stories 7–12",
+            "Orality syllabus, week 2"
+          ]
+        },
+        {
+          "title": "Week 3: Basis for Faith, stories 13–18",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "The Core says a cultural key is for what purpose?",
+              "choices": [
+                "To tell God's story in a way the hearer can connect with, without replacing the gospel",
+                "To hide the gospel inside local habits",
+                "To skip the beginning of the story",
+                "To make behavior the message"
+              ],
+              "answer": 0,
+              "explain": "The Core's week 3 discussion, assigned by the orality syllabus, asks what cultural key could help tell the gospel so that it is relevant and still the gospel.",
+              "source": "Orality syllabus, week 3 discussion, pointing at The Core. Stories 13–18."
+            },
+            {
+              "text": "Gospel Stories, story 17. What did John tell the people they had to admit?",
+              "choices": [
+                "That they were sinners and needed a savior",
+                "That they were already righteous",
+                "That dipping in water was itself the savior",
+                "That the Deliverer would not come"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 17, 'The Lamb of God, Jesus.' John told the people to admit they were sinners and that they needed a savior from the punishment they deserved. The person still admits it.",
+              "source": "Gospel Stories, story 17."
+            },
+            {
+              "text": "Gospel Stories, story 16. Whom did God send Gabriel to, and what did she do?",
+              "choices": [
+                "Mary, a virgin who trusted God, to be the mother of the Deliverer",
+                "A king who had earned the promise",
+                "No one, because the promise was forgotten",
+                "Mary, who refused the word"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 16, 'Jesus' Birth.' Mary believed God and trusted the promise of the Deliverer. Luke 1.",
+              "source": "Gospel Stories, story 16. Luke 1."
+            },
+            {
+              "text": "Gospel Stories, story 18. After the temptation, what does Jesus tell the people they have to do?",
+              "choices": [
+                "Repent and realize they are sinners who need a Savior",
+                "Wait for a kingdom with no repentance",
+                "Trust their teacher more than the Scriptures",
+                "Earn the kingdom"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 18, 'The Kingdom of God.' Jesus tells them to repent and to see that they need a Savior.",
+              "source": "Gospel Stories, story 18."
+            },
+            {
+              "text": "The short essay in week 3 asks a question this quiz will not answer for you. What is the question?",
+              "choices": [
+                "Does a changed life come before trusting Jesus, or after?",
+                "How many words must the essay be, as the main point?",
+                "Which page of the syllabus is due?",
+                "What grade is an A?"
+              ],
+              "answer": 0,
+              "explain": "Orality syllabus, week 3 short essay. The question is whether behavior must change before a person receives Jesus, or after. The Core's answer, in the next lessons, is that faith comes first and the change follows. This item only asks what the essay is asking.",
+              "source": "Orality syllabus, week 3, short essay prompt."
+            }
+          ],
+          "reflection": "The syllabus asks: In our culture, what could be a key that helps us tell God's story so that it connects, and still stays the gospel?",
+          "sources": [
+            "Gospel Stories 13–18",
+            "Orality syllabus, week 3",
+            "The Core, Basis for Faith"
+          ]
+        },
+        {
+          "title": "Week 4: Basis for Faith, stories 19–24",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "The Core asks whether salvation depends on changing behavior first. What answer does the lesson review give?",
+              "choices": [
+                "Salvation is based on faith, and the change of life follows",
+                "Salvation waits until every habit is corrected",
+                "Water baptism is what saves, apart from faith",
+                "Behavior is the basis, and faith is optional"
+              ],
+              "answer": 0,
+              "explain": "The Core, Basis for Faith, lesson 2 review, page 106. It asks whether salvation or water baptism depends on behavior change, and it answers that salvation is based on faith and the change follows. Water is not named as what saves.",
+              "source": "The Core, pages 104–106. Orality syllabus, week 4."
+            },
+            {
+              "text": "2 Corinthians 3:18, as The Core uses it. How does the change happen?",
+              "choices": [
+                "As a person beholds the Lord, that person is changed into his image",
+                "By copying habits before meeting Jesus",
+                "By leaving the gospel and keeping the culture's worst values",
+                "By a rule that faith is not needed"
+              ],
+              "answer": 0,
+              "explain": "The Core, Basis for Faith, lesson 3, page 107, reading 2 Corinthians 3:18. Change comes from beholding the Lord, from glory to glory. The person still comes.",
+              "source": "The Core, page 107. 2 Corinthians 3:18, World English Bible."
+            },
+            {
+              "text": "Gospel Stories, story 20. Besides forgiving and healing, what else did Jesus want?",
+              "choices": [
+                "That people follow him, know him, and become like him",
+                "That they be healed and then leave",
+                "That they keep their sin and still follow",
+                "That only a crowd would listen, with no one sent"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 20, 'The Good Shepherd.' Jesus forgave and healed, and he called people to follow him and become like him.",
+              "source": "Gospel Stories, story 20."
+            },
+            {
+              "text": "Gospel Stories, story 24. In Gethsemane, what did Jesus do when he knew what was ahead?",
+              "choices": [
+                "He prayed",
+                "He ran from the garden and left the cross",
+                "He asked Judas to decide for him",
+                "He refused the cup with no prayer"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 24, 'Jesus Arrested and Crucified.' He was distressed, and he prayed. He then rose to meet the ones who came to arrest him. Matthew 26.",
+              "source": "Gospel Stories, story 24. Matthew 26."
+            },
+            {
+              "text": "The Core's polygamy account is told to warn against what?",
+              "choices": [
+                "Demanding a behavior change, even baptism, before the people have the gospel",
+                "Praying with the people",
+                "Telling them about Jesus",
+                "Treating every life as precious"
+              ],
+              "answer": 0,
+              "explain": "The Core, pages 105–107. An evangelist required men to send other wives away before baptism. The other wives said they would kill themselves. The Core says their lives mattered, and that the workers turned to prayer and to the gospel.",
+              "source": "The Core, pages 105–107."
+            }
+          ],
+          "reflection": "The syllabus asks you to think about biblical marriage, and about whether a changed life comes before faith or after it. Write your answer from Scripture, not from a rule you invented.",
+          "sources": [
+            "The Core, pages 104–110",
+            "Gospel Stories 19–24",
+            "2 Corinthians 3:18"
+          ]
+        },
+        {
+          "title": "Week 5: Storytelling, stories 25–30",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "The Core says oral communicators retain a story better than what?",
+              "choices": [
+                "Facts and figures with no story",
+                "Nothing, because stories are forgotten",
+                "The gospel itself",
+                "A story told in order"
+              ],
+              "answer": 0,
+              "explain": "The Core, Storytelling, lesson 2, page 114. In an illiterate society a story is remembered and retold. Orality is how tradition is passed on.",
+              "source": "The Core, pages 111–114. Orality syllabus, week 5."
+            },
+            {
+              "text": "Why does The Core say the gospel is told in order?",
+              "choices": [
+                "If Jesus is introduced before the hearer knows the Father, the beginning, and the cost of sin, Jesus does not yet make sense",
+                "The order does not matter",
+                "The end should be told first",
+                "A single verse is enough for a people who have never heard"
+              ],
+              "answer": 0,
+              "explain": "The Core, page 114. Chronology gives the frame: a perfect world, sin, the price of death, the promise, then Jesus the Lamb of God.",
+              "source": "The Core, pages 114–115."
+            },
+            {
+              "text": "Gospel Stories, story 25. Why did Jesus stay on the cross when he had the power to come down?",
+              "choices": [
+                "He was doing something greater: paying for sin",
+                "He had no power",
+                "The crowd's insult changed his mind",
+                "The cross was an accident"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 25, 'Jesus' Death.' He could have stepped down. He did not, because a greater work was in front of him.",
+              "source": "Gospel Stories, story 25."
+            },
+            {
+              "text": "Gospel Stories, story 29. How does a person come into salvation, according to that story?",
+              "choices": [
+                "Admit you are a sinner, believe Jesus died for your sins, and decide in this life",
+                "Wait until after death to decide",
+                "Trust the blood of animals",
+                "Let someone else decide for you"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 29, 'Your Decision.' The booklet says each person must decide in this life to believe in Jesus as Deliverer. It cites Romans 3:23–26 and Romans 10:9–13. The person still decides.",
+              "source": "Gospel Stories, story 29. Romans 3:23–26; Romans 10:9–13."
+            },
+            {
+              "text": "Gospel Stories, story 28, looking back at the Passover. What does it say Jesus' blood did?",
+              "choices": [
+                "It flowed out to pay for our sins and to save us from death",
+                "It was a picture with no effect",
+                "It saved people who put no trust in it",
+                "It replaced the need to believe"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 28. The lamb's blood on the door is set next to Jesus' blood. The people had to trust the blood, not only see it.",
+              "source": "Gospel Stories, story 28. Exodus 12."
+            }
+          ],
+          "reflection": "The syllabus asks: Are there people around you who would hold the gospel better if they heard it as a story? Name one setting and why.",
+          "sources": [
+            "The Core, pages 111–115",
+            "Gospel Stories 25–30",
+            "Romans 10:9–13"
+          ]
+        },
+        {
+          "title": "Week 6: Storytelling, stories 31–34 and the shorthand gospel",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "What does The Core say happens if the stories start at the end?",
+              "choices": [
+                "The hearer has no frame for who Jesus is",
+                "The gospel becomes clearer",
+                "The beginning is unnecessary",
+                "Any order is the same"
+              ],
+              "answer": 0,
+              "explain": "The Core, Storytelling, lesson 2, pages 114–115, and the week 6 discussion. Starting at the end leaves no frame of reference. The stories are not told in just any order.",
+              "source": "The Core, pages 114–118. Orality syllabus, week 6."
+            },
+            {
+              "text": "The Core says every story in this line points to the price of sin. What is that price, and who pays it?",
+              "choices": [
+                "Death, and the Son pays it. Animal blood could not finish the payment",
+                "A fine the hearer pays",
+                "No price",
+                "The hearer's improved behavior"
+              ],
+              "answer": 0,
+              "explain": "The Core, page 114. The stories say the price of sin is death, and blood is shed, until the Son comes and under his death they are forgiven.",
+              "source": "The Core, page 114. Hebrews 9:12."
+            },
+            {
+              "text": "Gospel Stories, story 31. At the temple gate, Peter tells the lame man to look at them and then speaks in whose name?",
+              "choices": [
+                "Jesus Christ of Nazareth",
+                "His own name",
+                "The temple",
+                "The money the man asked for"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 31, 'The Church as a Seedling.' Peter has no silver or gold. He speaks in the name of Jesus Christ of Nazareth. Acts 3:6.",
+              "source": "Gospel Stories, story 31. Acts 3:1–10."
+            },
+            {
+              "text": "Gospel Stories, story 32. Some of the scattered believers began to tell the good news to whom, at Antioch?",
+              "choices": [
+                "Greeks as well as Jews",
+                "No one outside Jerusalem",
+                "Only people who already had a church",
+                "Only their own families"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 32, 'The Church Grows.' Men from Cyprus and Cyrene spoke to Greeks also, and a great number believed. Acts 11:19–21.",
+              "source": "Gospel Stories, story 32. Acts 11:19–21."
+            },
+            {
+              "text": "Gospel Stories, story 33. Why did Paul and Barnabas separate?",
+              "choices": [
+                "They disagreed about taking John Mark, who had left them on an earlier journey",
+                "They disagreed about whether Jesus had risen",
+                "They refused to visit the believers",
+                "The church told them to stop"
+              ],
+              "answer": 0,
+              "explain": "Gospel Stories 33, 'The Church Bears Fruit.' Paul wanted to visit the believers. Barnabas wanted John Mark. They disagreed, and both went on telling the word. Acts 15:36–41.",
+              "source": "Gospel Stories, story 33. Acts 15:36–41."
+            }
+          ],
+          "reflection": "The syllabus asks: Does the order in which you present the gospel matter? Do you tell it before or after you bring aid? Answer from the story, not from a rule of your own.",
+          "sources": [
+            "The Core, pages 114–118",
+            "Gospel Stories 31–33",
+            "Orality syllabus, week 6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trip-path",
+      "title": "Mission trip path",
+      "note": "Adopt an Operation 326 group, six weeks of preparation, the six-week trip, and the debrief. The preparation quizzes are the Missiology semester quizzes. The stories told on the field are quizzed in Methods of Orality, because that syllabus assigns Gospel Stories 1–33. This quiz is only the path the site itself states. There is no separate debrief reading long enough for its own five questions.",
+      "weeks": [
+        {
+          "title": "The path: adopt, prepare, go, debrief",
+          "status": "draft",
+          "passMark": 80,
+          "questions": [
+            {
+              "text": "What does the cell adopt?",
+              "choices": [
+                "One unreached people group from Operation 326",
+                "Every people group at once",
+                "A group that already has a church in its language",
+                "A city the cell has not prayed for"
+              ],
+              "answer": 0,
+              "explain": "Mission disciples path: 'The cell adopts one unreached people group from Operation 326.'",
+              "source": "content/mission-disciples.json, adopt step."
+            },
+            {
+              "text": "What does the same page say the cell does in the survey?",
+              "choices": [
+                "Find the group, pray for it, and fill in the field report",
+                "Skip prayer and go",
+                "Choose a people and never report",
+                "Wait until someone else adopts the group"
+              ],
+              "answer": 0,
+              "explain": "The adopt section says: do the Operation 326 survey, find the group, pray for it, and fill in the field report.",
+              "source": "content/mission-disciples.json, survey step."
+            },
+            {
+              "text": "On Pastor Ian's map, what is Build?",
+              "choices": [
+                "The preparation, weeks 1–6",
+                "The debrief",
+                "The field report after the return",
+                "The new cells only"
+              ],
+              "answer": 0,
+              "explain": "The page says: Build is the preparation. Multiply is the trip. Scatter is the debrief and the new cells. Weeks 1–6 are the preparation.",
+              "source": "content/mission-disciples.json, map.steps Build."
+            },
+            {
+              "text": "What does the page say the cell shares on the field?",
+              "choices": [
+                "God's Story: the 29 Gospel Stories, then stories 30–33",
+                "A summary with no story",
+                "Only story 33",
+                "A message that skips the church stories"
+              ],
+              "answer": 0,
+              "explain": "Multiply, weeks 7–12: on the field, share God's Story, the 29 Gospel Stories, one a week, then stories 30–33. The page states both the six trip weeks and the story list. This question asks only what it says they share.",
+              "source": "content/mission-disciples.json, map.steps Multiply."
+            },
+            {
+              "text": "Stories 30–33 are named as what?",
+              "choices": [
+                "The First Church, The Church as a Seedling, The Church Grows, and The Church Bears Fruit",
+                "Four extra creation stories",
+                "Stories the cell may skip",
+                "A different gospel"
+              ],
+              "answer": 0,
+              "explain": "The adopt section names those four church stories after the 29, and it says local leaders lead the group. It calls this a discipleship-making movement (DMM).",
+              "source": "content/mission-disciples.json, 'Tell God's Story.' Gospel Stories 30–33."
+            }
+          ],
+          "reflection": "When your cell adopts one group from Operation 326, write what you will pray for that people as you do the survey.",
+          "sources": [
+            "content/mission-disciples.json"
+          ]
+        }
+      ]
+    }
+  ],
+  "noQuizYet": [
+    {
+      "title": "Church and Contemporary Moral Issues",
+      "status": "no quiz yet",
+      "reason": "The course file is locked and has no lesson text, no syllabus file, and no Scripture assignment in the repo."
+    },
+    {
+      "title": "Mentoring",
+      "status": "no quiz yet",
+      "reason": "Eleven weeks are titles only. The syllabus item has no file in the repo."
+    },
+    {
+      "title": "Level 2 Track",
+      "status": "no quiz yet",
+      "reason": "Sessions are titles. One note lists videos and a Bible playlist. The named articles are not files in the repo, and the titles alone do not state a Scripture passage clearly enough for a quiz."
+    },
+    {
+      "title": "Practicum: passport, visa, vaccinations, first aid, policies, cultural training",
+      "status": "no quiz yet",
+      "reason": "These items are titles only. They are not a reading, and they are not turned into questions about documents or logistics."
+    },
+    {
+      "title": "Practicum final paper and the debrief as its own quiz",
+      "status": "no quiz yet",
+      "reason": "The practicum file has no paper prompt. The path page says 'Then debrief and come home' and 'The debrief and the new cells.' That is one line inside the path quiz, not a separate five-question quiz."
+    },
+    {
+      "title": "Messenger College overviews",
+      "status": "no quiz yet",
+      "reason": "The catalog says those courses stay overviews until an agreement is in place. Full materials are not in the repo."
+    },
+    {
+      "title": "Missiology items marked Content coming",
+      "status": "no quiz yet",
+      "reason": "Short videos and titled papers with no file stay Content coming. The week quizzes use The Core, which is in the repo. They do not invent the missing videos."
+    }
+  ]
+}

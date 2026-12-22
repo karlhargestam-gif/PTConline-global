@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "Noto Sans Bengali";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-bengali-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans Bengali";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-sans-bengali-700.woff2") format("woff2");
+}
+html[lang="bn"] body,
+html[lang="bn"] h1,
+html[lang="bn"] h2,
+html[lang="bn"] h3,
+html[lang="bn"] button,
+html[lang="bn"] input,
+html[lang="bn"] select,
+html[lang="bn"] textarea {
+  font-family: "Noto Sans Bengali", "Open Sans", sans-serif;
+}
+
+html[lang="bn"] .official-bar,
+html[lang="bn"] .lang-picker-button,
+html[lang="bn"] .lang-menu,
+html[lang="bn"] .lang-menu-help,
+html[lang="bn"] .site-banner,
+html[lang="bn"] .site-footer,
+html[lang="bn"] .footer {
+  font-family: "Noto Sans Bengali", "Open Sans", sans-serif;
+}

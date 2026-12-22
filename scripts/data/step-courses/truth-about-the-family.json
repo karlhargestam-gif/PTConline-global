@@ -1,0 +1,1633 @@
+{
+  "id": "truth-about-the-family",
+  "code": "L201",
+  "title": "Truth about the Family",
+  "level": "Licensed",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "The Truth About the Family",
+  "units": [
+    {
+      "title": "Truth about the Family",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Truth about the Family",
+              "body": {
+                "kind": "article",
+                "title": "Truth about the Family",
+                "paragraphs": [
+                  "The 13 units focus on the biblical patterns laid down by the Creator of the family, God Himself, and deal with every aspect of family life. The textbook for this course is The Truth About the Family by Vernell Ingle. https://www.pcg.org/product/the-truth-about-the-family"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit One (Chapters 1-3)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 1 - Back to the Beginning",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 1 - Back to the Beginning",
+                "paragraphs": [
+                  "Read chapter 1 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "God's Purpose for Marriage",
+              "body": {
+                "kind": "video",
+                "youtube": "iHBrdn1naxg",
+                "videoTitle": "God's Purpose for Marriage"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Three Gifts of Marriage",
+              "body": {
+                "kind": "article",
+                "title": "Three Gifts of Marriage",
+                "paragraphs": [
+                  "With this gift of marriage, He covered our aloneness, providing us with the hope of companionship, and the joy of connected intimacy, with Him and with one another."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter One Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u1c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 1 review: what is the significance of \"Let us make man in our image,\" including the plural terms and who God spoke to? What are practical ways to show mutual respect? Why does commitment matter, what leads to a lack of commitment, and how can it be cultivated?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 2 - Why Marriage?",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2 - Why Marriage?",
+                "paragraphs": [
+                  "Read chapter 2 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Loving Your Spouse Through the Seasons of Marriage, Part 1",
+              "body": {
+                "kind": "article",
+                "title": "Loving Your Spouse Through the Seasons of Marriage, Part 1",
+                "paragraphs": [
+                  "Read the episode page, then match the seasons on the next step."
+                ],
+                "source": "https://www.focusonthefamily.com/episodes/broadcast/loving-your-spouse-through-the-seasons-of-marriage-part-1-of-2/"
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Seasons of marriage, part 1",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Spring",
+                    "right": "Affection is high, and emotion is intense"
+                  },
+                  {
+                    "left": "Summer",
+                    "right": "Developing intimacy and really working on that intimacy"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Loving Your Spouse Through the Seasons of Marriage, Part 2",
+              "body": {
+                "kind": "article",
+                "title": "Loving Your Spouse Through the Seasons of Marriage, Part 2",
+                "paragraphs": [
+                  "Read the episode page, then match the seasons on the next step."
+                ],
+                "source": "https://www.focusonthefamily.com/episodes/broadcast/loving-your-spouse-through-the-seasons-of-marriage-part-2-of-2/"
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Seasons of marriage, part 2",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Fall",
+                    "right": "Seeing your differences and facing conflict"
+                  },
+                  {
+                    "left": "Winter",
+                    "right": "A time of identifying things we need to change"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Two Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u1c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 2 review: what is the meaning and value of marriage? What is the Bible's view of the sexual relationship, and what is the effect of sin? How does marriage reflect the image of God?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 3 - The Key to Meaningful Relationships",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3 - The Key to Meaningful Relationships",
+                "paragraphs": [
+                  "Read chapter 3 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "How God's Love Transforms Our Relationships",
+              "body": {
+                "kind": "article",
+                "title": "How God's Love Transforms Our Relationships",
+                "paragraphs": [
+                  "There could be nothing more humble than a servant, and nothing more humbling for Deity to do than take on the lowly role of serving people, all the way to death on a cross."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Love Is the Measure of Spiritual Maturity",
+              "body": {
+                "kind": "video",
+                "youtube": "9r7mCfZfpiQ",
+                "videoTitle": "Love Is the Measure of Spiritual Maturity"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Three Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u1c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 3 review: why is it hard to comprehend God's love? What does it mean for the finite to love the infinite God? What does it mean to love your neighbor as yourself?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit One Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is the product of God's love in us?",
+                    "choices": [
+                      "We attend church regularly",
+                      "We forgive others",
+                      "We reach out to the lost",
+                      "We are generous and grateful before God"
+                    ],
+                    "answer": 1,
+                    "explain": "We forgive others"
+                  },
+                  {
+                    "text": "What is the proof of God's love in us?",
+                    "choices": [
+                      "Being faithful in all things",
+                      "Paying tithe and giving generously",
+                      "We love others",
+                      "Consistency in our prayer life"
+                    ],
+                    "answer": 2,
+                    "explain": "We love others"
+                  },
+                  {
+                    "text": "What is unique about the Christian ethic?",
+                    "choices": [
+                      "Faith",
+                      "Hope",
+                      "God's love",
+                      "Dynamics of the church"
+                    ],
+                    "answer": 2,
+                    "explain": "God's love"
+                  },
+                  {
+                    "text": "God created the human personality with the need for what?",
+                    "choices": [
+                      "Intimacy",
+                      "Commitment",
+                      "Relationship",
+                      "Communication"
+                    ],
+                    "answer": 0,
+                    "explain": "Intimacy"
+                  },
+                  {
+                    "text": "What is the bottom line of the Bible?",
+                    "choices": [
+                      "God is One",
+                      "God is Eternal",
+                      "God is our Father and we are His children",
+                      "God is love"
+                    ],
+                    "answer": 3,
+                    "explain": "God is love"
+                  },
+                  {
+                    "text": "What is the value of marriage?",
+                    "choices": [
+                      "It brings a partner for life",
+                      "It establishes a foundation for family",
+                      "God comes alongside us in the person of our mate",
+                      "It is grounds for meaningful communication"
+                    ],
+                    "answer": 2,
+                    "explain": "God comes alongside us in the person of our mate"
+                  },
+                  {
+                    "text": "God meant marriage to be what?",
+                    "choices": [
+                      "A living illustration of His love for us",
+                      "A dynamic lifelong relationship",
+                      "That two become one",
+                      "That both are heirs together of the grace of life"
+                    ],
+                    "answer": 0,
+                    "explain": "A living illustration of His love for us"
+                  },
+                  {
+                    "text": "What is the first principle of marriage that God established?",
+                    "choices": [
+                      "Replenish the earth (Genesis 1:28)",
+                      "Take dominion over the earth (Genesis 1:28)",
+                      "She shall be called woman (Genesis 2:23)",
+                      "Leave parents and cleave to each other (Genesis 2:24)"
+                    ],
+                    "answer": 3,
+                    "explain": "Leave parents and cleave to each other (Genesis 2:24)"
+                  },
+                  {
+                    "text": "What is the significance of God bringing Eve to Adam?",
+                    "choices": [
+                      "She becomes the First Lady",
+                      "She is the weaker vessel",
+                      "The woman is a gift of the Father to man",
+                      "She was to become Adam's wife"
+                    ],
+                    "answer": 2,
+                    "explain": "The woman is a gift of the Father to man"
+                  },
+                  {
+                    "text": "What was the only thing in creation that God declared was not good?",
+                    "choices": [
+                      "Darkness across the face of the deep",
+                      "That man was alone",
+                      "The serpent tempted Eve",
+                      "Adam and Eve disobeyed"
+                    ],
+                    "answer": 1,
+                    "explain": "That man was alone"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Two (Chapters 4-6)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4 - Biblical Patterns for Living",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4 - Biblical Patterns for Living",
+                "paragraphs": [
+                  "Read chapter 4 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Should We Define Holiness?",
+              "body": {
+                "kind": "video",
+                "youtube": "D_phXU-WiBE",
+                "videoTitle": "How Should We Define Holiness?"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "How Can I Live a Holy Life?",
+              "body": {
+                "kind": "article",
+                "title": "How Can I Live a Holy Life?",
+                "paragraphs": [
+                  "Living a holy life is not a method for us to attempt to earn our salvation. Rather, living a holy life is a natural overflow of our salvation."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Four Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u2c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer the first three review questions at the end of chapter 4.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 5 - Biblical Patterns for the Wife",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5 - Biblical Patterns for the Wife",
+                "paragraphs": [
+                  "Read chapter 5 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Become a Godly Wife",
+              "body": {
+                "kind": "video",
+                "youtube": "YpaWuQ3T73Q",
+                "videoTitle": "How to Become a Godly Wife"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Exploring the Role of a Wife in a Modern and Traditional Christian Marriage",
+              "body": {
+                "kind": "article",
+                "title": "Exploring the Role of a Wife in a Modern and Traditional Christian Marriage",
+                "paragraphs": [
+                  "For any relationship to remain healthy and happy, both partners must be able to take on multiple roles, even if this sometimes means doing the man's job or the woman's job."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Five Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u2c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 5 review: why is submission difficult? Why does a wife submit, including when her husband does not believe? What happens when a couple takes each other for granted?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 6 - Biblical Patterns for the Husband",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6 - Biblical Patterns for the Husband",
+                "paragraphs": [
+                  "Read chapter 6 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Will the Real Man Stand Up",
+              "body": {
+                "kind": "article",
+                "title": "Will the Real Man Stand Up",
+                "paragraphs": [
+                  "Today there is an attack on masculinity. We need to understand that God not only created gender, male and female, but He also created maleness and masculinity, and femaleness and femininity. The file of this article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Husband's Role in Marriage",
+              "body": {
+                "kind": "video",
+                "youtube": "Sw5764VmAJk",
+                "videoTitle": "The Husband's Role in Marriage"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "An example in word and life",
+              "body": {
+                "kind": "article",
+                "title": "An example in word and life",
+                "paragraphs": [
+                  "Be an example to all believers in what you say, in the way you live, in your love, your faith, and your purity."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Six Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u2c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 6 review: what is the primary responsibility of a Christian husband? What are misconceptions about headship? What does it mean for a man to be a priest of the home?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Two Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is a biblical consequence when a husband does not love his wife properly (1 Peter 3:7)?",
+                    "choices": [
+                      "Eternal damnation",
+                      "Stress and tension",
+                      "Spiritual and material impoverishment",
+                      "His prayer life will be hindered"
+                    ],
+                    "answer": 3,
+                    "explain": "His prayer life will be hindered"
+                  },
+                  {
+                    "text": "The husband represents what?",
+                    "choices": [
+                      "The authority of God",
+                      "The priesthood",
+                      "The love of Christ for his church, his bride",
+                      "The leadership of the Church"
+                    ],
+                    "answer": 2,
+                    "explain": "The love of Christ for his church, his bride"
+                  },
+                  {
+                    "text": "What is the first responsibility of the husband?",
+                    "choices": [
+                      "To provide",
+                      "To love his wife",
+                      "To be a priest-leader",
+                      "To maintain goods"
+                    ],
+                    "answer": 1,
+                    "explain": "To love his wife"
+                  },
+                  {
+                    "text": "What is the basic difference between the husband's role and the wife's role?",
+                    "choices": [
+                      "Masculine and feminine",
+                      "Provider and homemaker",
+                      "He is responsible and she is responsive",
+                      "Hair length"
+                    ],
+                    "answer": 2,
+                    "explain": "He is responsible and she is responsive"
+                  },
+                  {
+                    "text": "The wife's submission represents what?",
+                    "choices": [
+                      "God's love and grace",
+                      "The weaker vessel",
+                      "The church's relationship to Christ",
+                      "True femininity"
+                    ],
+                    "answer": 2,
+                    "explain": "The church's relationship to Christ"
+                  },
+                  {
+                    "text": "Submission is in response to what?",
+                    "choices": [
+                      "God's command",
+                      "The husband's love",
+                      "The Holy Spirit",
+                      "Her own heart"
+                    ],
+                    "answer": 0,
+                    "explain": "God's command"
+                  },
+                  {
+                    "text": "What is the wife's first responsibility?",
+                    "choices": [
+                      "To love her husband",
+                      "Submit to her husband's leadership",
+                      "To nurture the children",
+                      "To be a homemaker"
+                    ],
+                    "answer": 1,
+                    "explain": "Submit to her husband's leadership"
+                  },
+                  {
+                    "text": "What does it mean to be filled with the Spirit in Ephesians 5:18?",
+                    "choices": [
+                      "To be baptized",
+                      "To speak in tongues",
+                      "To receive gifts",
+                      "To be controlled by the Spirit on a daily basis"
+                    ],
+                    "answer": 3,
+                    "explain": "To be controlled by the Spirit on a daily basis"
+                  },
+                  {
+                    "text": "What does it mean to live a godly life?",
+                    "choices": [
+                      "To be faithful",
+                      "To be grateful",
+                      "To live a life of love and holiness",
+                      "To be reliable"
+                    ],
+                    "answer": 2,
+                    "explain": "To live a life of love and holiness"
+                  },
+                  {
+                    "text": "What does it mean to have the mind of Christ?",
+                    "choices": [
+                      "To have the same attitude and disposition of Jesus",
+                      "To know hearts",
+                      "To be sensitive",
+                      "To listen"
+                    ],
+                    "answer": 0,
+                    "explain": "To have the same attitude and disposition of Jesus"
+                  },
+                  {
+                    "text": "What is the greatest fact about our Christian experience?",
+                    "choices": [
+                      "What we do",
+                      "Who we are in Christ",
+                      "Heaven",
+                      "Family"
+                    ],
+                    "answer": 1,
+                    "explain": "Who we are in Christ"
+                  },
+                  {
+                    "text": "The more we mature, the more we do what?",
+                    "choices": [
+                      "Become faithful",
+                      "Become grateful",
+                      "Will look like Christ",
+                      "Learn more"
+                    ],
+                    "answer": 2,
+                    "explain": "Will look like Christ"
+                  },
+                  {
+                    "text": "The Christian life is characterized by what?",
+                    "choices": [
+                      "Godly love and godly living",
+                      "Prayer and the Bible",
+                      "Attendance",
+                      "Giving"
+                    ],
+                    "answer": 0,
+                    "explain": "Godly love and godly living"
+                  },
+                  {
+                    "text": "Every relationship involves certain what?",
+                    "choices": [
+                      "Privileges",
+                      "Rights",
+                      "Responsibilities",
+                      "Tensions"
+                    ],
+                    "answer": 2,
+                    "explain": "Responsibilities"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Three (Chapters 7-9)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7 - Biblical Patterns for the Family",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 7 - Biblical Patterns for the Family",
+                "paragraphs": [
+                  "Read chapter 7 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Rediscovering and Enjoying Your Family",
+              "body": {
+                "kind": "article",
+                "title": "Rediscovering and Enjoying Your Family",
+                "paragraphs": [
+                  "Read the article named Rediscovering and Enjoying Your Family (Vernell Ingle). The file is not on this page. Then put the practices in the order given."
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Rediscovering and enjoying your family",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Do out of the ordinary things",
+                  "Promote family roots and identity",
+                  "Build lifelong memories",
+                  "Initiate activities that promote communication",
+                  "Build each other up"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Seven Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u3c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 7 review: what are the four \"whens\" in Deuteronomy 6:7? How do Christian marriages and families break apart? Why does Paul prioritize family for church leadership?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 8 - Biblical Patterns for the Parent",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 8 - Biblical Patterns for the Parent",
+                "paragraphs": [
+                  "Read chapter 8 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Do You Raise Godly Children in Today's Culture?",
+              "body": {
+                "kind": "video",
+                "youtube": "wgFj4m_RFc8",
+                "videoTitle": "How Do You Raise Godly Children in Today's Culture?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Eight Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u3c8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 8 review: in what sense are children a heritage of the Lord? How is self-esteem built? What does discipline mean?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 9 - Families on Parade",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 9 - Families on Parade",
+                "paragraphs": [
+                  "Read chapter 9 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Tips for Building a Healthy Family, Part 1",
+              "body": {
+                "kind": "video",
+                "youtube": "OSe1LvHRQuU",
+                "videoTitle": "Tips for Building a Healthy Family, Part 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Tips for Building a Healthy Family, Part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "p-k7Zh4pT8E",
+                "videoTitle": "Tips for Building a Healthy Family, Part 2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Water Your Grass",
+              "body": {
+                "kind": "video",
+                "youtube": "T5VsLuIa3fE",
+                "videoTitle": "Water Your Grass"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Nine Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u3c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 9 review: how can a home be insulated against evil influences? What does it mean that Abraham would command his family? Why are healthy families made, not born?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Three Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Why was the Rechabite family highlighted in Jeremiah 35?",
+                    "choices": [
+                      "They refused wine",
+                      "They were nomads",
+                      "They were in the lineage of Moses' father-in-law",
+                      "They tenaciously held to faith and family tradition"
+                    ],
+                    "answer": 3,
+                    "explain": "They tenaciously held to faith and family tradition"
+                  },
+                  {
+                    "text": "What does it mean that Abraham would command his family (Genesis 18:19)?",
+                    "choices": [
+                      "He would take charge",
+                      "He was not squeamish about headship",
+                      "He was not timid in directing his family in the ways of the Lord",
+                      "He refused to let Sarah usurp authority"
+                    ],
+                    "answer": 2,
+                    "explain": "He was not timid in directing his family in the ways of the Lord"
+                  },
+                  {
+                    "text": "Why did Isaac and Rebekah have a dysfunctional family?",
+                    "choices": [
+                      "Esau and Jacob were in tension",
+                      "They never settled",
+                      "Divided loyalties and family favoritism",
+                      "Isaac and Rebekah were in tension"
+                    ],
+                    "answer": 2,
+                    "explain": "Divided loyalties and family favoritism"
+                  },
+                  {
+                    "text": "Why was Lot vexed daily?",
+                    "choices": [
+                      "What he saw and heard",
+                      "Ungodly sons-in-law",
+                      "Poor choices",
+                      "His wife looked back"
+                    ],
+                    "answer": 0,
+                    "explain": "What he saw and heard"
+                  },
+                  {
+                    "text": "What has contributed to many societal problems today?",
+                    "choices": [
+                      "Juvenile delinquency",
+                      "The breakdown of the family",
+                      "A drop in church attendance",
+                      "Divorce and remarriage"
+                    ],
+                    "answer": 1,
+                    "explain": "The breakdown of the family"
+                  },
+                  {
+                    "text": "What is evidence that God loves His children (Hebrews 12:5-11)?",
+                    "choices": [
+                      "He applies discipline when needed",
+                      "He comforts",
+                      "He invites us to cast our cares on Him",
+                      "He guides our steps"
+                    ],
+                    "answer": 0,
+                    "explain": "He applies discipline when needed"
+                  },
+                  {
+                    "text": "How can parents provoke or exasperate their children (Ephesians 6:4)?",
+                    "choices": [
+                      "By not giving what they want",
+                      "By inconsistent discipline",
+                      "By nailing them to the floor",
+                      "By over-discipline or under-discipline"
+                    ],
+                    "answer": 3,
+                    "explain": "By over-discipline or under-discipline"
+                  },
+                  {
+                    "text": "What does \"Train up a child\" mean in Proverbs 22:6?",
+                    "choices": [
+                      "In the way the parent determines",
+                      "According to the child's character or tenor of life",
+                      "Raised in church",
+                      "On the straight and narrow"
+                    ],
+                    "answer": 1,
+                    "explain": "According to the child's character or tenor of life"
+                  },
+                  {
+                    "text": "God meant children to be a what, not a burden?",
+                    "choices": [
+                      "Blessing",
+                      "Curse",
+                      "Strength",
+                      "Help"
+                    ],
+                    "answer": 0,
+                    "explain": "Blessing"
+                  },
+                  {
+                    "text": "Godly parenthood is making what of your children?",
+                    "choices": [
+                      "Servants",
+                      "Responsible adults",
+                      "Disciples",
+                      "Believers"
+                    ],
+                    "answer": 2,
+                    "explain": "Disciples"
+                  },
+                  {
+                    "text": "What is the goal of godly discipline?",
+                    "choices": [
+                      "Character that honors God",
+                      "Well-behaved children",
+                      "Conformity to the Word",
+                      "A responsible adult"
+                    ],
+                    "answer": 0,
+                    "explain": "Character that honors God"
+                  },
+                  {
+                    "text": "Why did Moses address parents before the Promised Land?",
+                    "choices": [
+                      "The children were unruly",
+                      "To secure the nation's future",
+                      "So they would remember their distinctive place as God's chosen people",
+                      "So they would not repeat unbelief"
+                    ],
+                    "answer": 2,
+                    "explain": "So they would remember their distinctive place as God's chosen people"
+                  },
+                  {
+                    "text": "The family has been called what?",
+                    "choices": [
+                      "A safe haven",
+                      "The church in miniature",
+                      "A man's palace",
+                      "A nurturing place"
+                    ],
+                    "answer": 1,
+                    "explain": "The church in miniature"
+                  },
+                  {
+                    "text": "What is the first commandment of God in this course's framing?",
+                    "choices": [
+                      "No other gods",
+                      "The tree of the knowledge",
+                      "Replenish the earth and make a family",
+                      "Get out of the garden"
+                    ],
+                    "answer": 2,
+                    "explain": "Replenish the earth and make a family"
+                  },
+                  {
+                    "text": "What is the purpose of the family spiritually?",
+                    "choices": [
+                      "To enrich the church",
+                      "A living faith",
+                      "To transmit the reality of God and His truth to the next generation",
+                      "To preserve the faith"
+                    ],
+                    "answer": 2,
+                    "explain": "To transmit the reality of God and His truth to the next generation"
+                  },
+                  {
+                    "text": "What is the purpose of the family socially?",
+                    "choices": [
+                      "Productivity",
+                      "To nurture the individual and provide stability for society",
+                      "To enrich the church",
+                      "Autonomy"
+                    ],
+                    "answer": 1,
+                    "explain": "To nurture the individual and provide stability for society"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Four (Chapters 10-11)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10 - Crucial Communication",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 10 - Crucial Communication",
+                "paragraphs": [
+                  "Read chapter 10 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Be H.O.T. With Your Spouse",
+              "body": {
+                "kind": "video",
+                "youtube": "OP-tVppbDyk",
+                "videoTitle": "Be H.O.T. With Your Spouse"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "6 Tools for Healthy Communication in Marriage",
+              "body": {
+                "kind": "article",
+                "title": "6 Tools for Healthy Communication in Marriage",
+                "paragraphs": [
+                  "The article names focused attention, clear expectations, second questions, refined technology, streak connecting, and growing wonder."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Ten Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u4c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 10 review: what does it mean to listen with the eyes, and to listen with the face? What is non-verbal communication? What does it mean to cover a matter?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 11 - God's Wedding Gift",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 11 - God's Wedding Gift",
+                "paragraphs": [
+                  "Read chapter 11 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Striking Your Sexual Match",
+              "body": {
+                "kind": "video",
+                "youtube": "aKzkNl_yJPM",
+                "videoTitle": "Striking Your Sexual Match"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Silent Stronghold",
+              "body": {
+                "kind": "article",
+                "title": "The Silent Stronghold",
+                "paragraphs": [
+                  "Read the article named The Silent Stronghold (Vernell Ingle). The file is not on this page. The question key for that article was not in the extract, so it is not asked here."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Eleven Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u4c11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 11 review: what has been the church's view of sex, and where has the church been silent? Why is sexual immorality a problem? What is pornography's impact?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Four Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What does it mean that God inclined His ear (Psalm 116:2)?",
+                    "choices": [
+                      "Tilting the head",
+                      "Bending His ear to hear or perceive",
+                      "He refuses to hear",
+                      "He extends His mercy"
+                    ],
+                    "answer": 1,
+                    "explain": "Bending His ear to hear or perceive"
+                  },
+                  {
+                    "text": "What is a primary truth of the Christian faith in Hebrews 1:1-2?",
+                    "choices": [
+                      "God is Creator",
+                      "Salvation by faith",
+                      "God has spoken",
+                      "There are two destinations"
+                    ],
+                    "answer": 2,
+                    "explain": "God has spoken"
+                  },
+                  {
+                    "text": "What does it mean that the Lord listens with His face (Psalm 34:16)?",
+                    "choices": [
+                      "God turns His face toward us",
+                      "He looks intently",
+                      "He reveals His glory",
+                      "He reveals His anger"
+                    ],
+                    "answer": 0,
+                    "explain": "God turns His face toward us"
+                  },
+                  {
+                    "text": "What communicates more than words?",
+                    "choices": [
+                      "Attitude and looks",
+                      "Facial expression and posture",
+                      "Body language and looks",
+                      "Body language and tone of voice"
+                    ],
+                    "answer": 3,
+                    "explain": "Body language and tone of voice"
+                  },
+                  {
+                    "text": "What is the foundation of effective communication?",
+                    "choices": [
+                      "Love",
+                      "Understanding",
+                      "Patience",
+                      "Talking"
+                    ],
+                    "answer": 0,
+                    "explain": "Love"
+                  },
+                  {
+                    "text": "Effective communication happens when we are doing what?",
+                    "choices": [
+                      "Using the right words",
+                      "Meaning what you say",
+                      "Seeking to understand rather than seeking to be understood",
+                      "Being quiet"
+                    ],
+                    "answer": 2,
+                    "explain": "Seeking to understand rather than seeking to be understood"
+                  },
+                  {
+                    "text": "Misunderstanding often comes because of what?",
+                    "choices": [
+                      "Being stubborn",
+                      "One's own point of view",
+                      "Poor listening skills",
+                      "Always being right"
+                    ],
+                    "answer": 2,
+                    "explain": "Poor listening skills"
+                  },
+                  {
+                    "text": "Be quick to do what?",
+                    "choices": [
+                      "Speak",
+                      "Listen",
+                      "Help",
+                      "Support"
+                    ],
+                    "answer": 1,
+                    "explain": "Listen"
+                  },
+                  {
+                    "text": "What is a word in due season (Proverbs 15:23)?",
+                    "choices": [
+                      "A word spoken at the right time",
+                      "A word after listening",
+                      "A word in anger",
+                      "A word in love"
+                    ],
+                    "answer": 0,
+                    "explain": "A word spoken at the right time"
+                  },
+                  {
+                    "text": "Nagging leads to what?",
+                    "choices": [
+                      "Divorce",
+                      "Resentment",
+                      "Suppressed emotions",
+                      "Faultfinding and blame-fixing"
+                    ],
+                    "answer": 3,
+                    "explain": "Faultfinding and blame-fixing"
+                  },
+                  {
+                    "text": "What does materialism say about sex?",
+                    "choices": [
+                      "Possessions attract",
+                      "Physical only",
+                      "Sexually, anything goes as long as there is mutual consent",
+                      "The flesh only"
+                    ],
+                    "answer": 2,
+                    "explain": "Sexually, anything goes as long as there is mutual consent"
+                  },
+                  {
+                    "text": "What does asceticism say about sex?",
+                    "choices": [
+                      "A single lifestyle",
+                      "Sex is a necessary evil for propagation only",
+                      "Spiritual only",
+                      "The spiritual side only"
+                    ],
+                    "answer": 1,
+                    "explain": "Sex is a necessary evil for propagation only"
+                  },
+                  {
+                    "text": "What is the Bible's balance about sex?",
+                    "choices": [
+                      "A necessary evil",
+                      "Spiritual only",
+                      "The single life",
+                      "Sex was created by God, therefore it is not evil"
+                    ],
+                    "answer": 3,
+                    "explain": "Sex was created by God, therefore it is not evil"
+                  },
+                  {
+                    "text": "What does it mean that the marriage bed is undefiled (Hebrews 13:4)?",
+                    "choices": [
+                      "Propagation only",
+                      "Pure through sexual fidelity",
+                      "Abstinence",
+                      "No premarital sex"
+                    ],
+                    "answer": 1,
+                    "explain": "Pure through sexual fidelity"
+                  },
+                  {
+                    "text": "What is sexual immorality?",
+                    "choices": [
+                      "Premarital sex",
+                      "Adultery",
+                      "Homosexuality",
+                      "Any sexual relations or activity outside the bond of marriage"
+                    ],
+                    "answer": 3,
+                    "explain": "Any sexual relations or activity outside the bond of marriage"
+                  },
+                  {
+                    "text": "Why are sexual sins especially despicable (1 Corinthians 6:16-20)?",
+                    "choices": [
+                      "They are against God and one's spouse",
+                      "They break the original design",
+                      "The believer's body is now the temple of God",
+                      "They corrupt the flesh"
+                    ],
+                    "answer": 2,
+                    "explain": "The believer's body is now the temple of God"
+                  },
+                  {
+                    "text": "What is the preoccupation or distraction named in this unit?",
+                    "choices": [
+                      "The couple does not take adequate time to be alone",
+                      "They do not care enough",
+                      "It is not a priority",
+                      "They are distracted with someone else"
+                    ],
+                    "answer": 0,
+                    "explain": "The couple does not take adequate time to be alone"
+                  },
+                  {
+                    "text": "What is the first purpose for sex in this course?",
+                    "choices": [
+                      "Pleasure",
+                      "Propagation",
+                      "Prevention of immorality",
+                      "Protection against disease"
+                    ],
+                    "answer": 1,
+                    "explain": "Propagation"
+                  },
+                  {
+                    "text": "What is the second purpose?",
+                    "choices": [
+                      "Pleasure",
+                      "Propagation",
+                      "Prevention of immorality",
+                      "Protection"
+                    ],
+                    "answer": 0,
+                    "explain": "Pleasure"
+                  },
+                  {
+                    "text": "What is the third purpose?",
+                    "choices": [
+                      "Pleasure",
+                      "Propagation",
+                      "Prevention of immorality",
+                      "Protection"
+                    ],
+                    "answer": 2,
+                    "explain": "Prevention of immorality"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit Five (Chapters 12-13)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12 - Family Finances",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 12 - Family Finances",
+                "paragraphs": [
+                  "Read chapter 12 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Proven Biblical Money Principles",
+              "body": {
+                "kind": "video",
+                "youtube": "OC_6WqXA1ps",
+                "videoTitle": "Proven Biblical Money Principles"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "You Need a Written Budget",
+              "body": {
+                "kind": "video",
+                "youtube": "8F0mH84w6e4",
+                "videoTitle": "You Need a Written Budget"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Quick Start Budget",
+              "body": {
+                "kind": "article",
+                "title": "Quick Start Budget",
+                "paragraphs": [
+                  "This unit names the Quick Start Budget. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Twelve Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u5c12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 12 review: what should a Christian's attitude toward money be? How does giving imitate the Father? What does it mean to open your hand wide? What is faithful money management?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Chapter 13 - 21st Century Family Issues",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 13 - 21st Century Family Issues",
+                "paragraphs": [
+                  "Read chapter 13 of The Truth About the Family by Vernell Ingle."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Circling the Wagons",
+              "body": {
+                "kind": "article",
+                "title": "Circling the Wagons",
+                "paragraphs": [
+                  "Strong families communicate and listen. They value each other and what they have to say. There is a sense of safety in the home that you can be yourself and know you will be listened to without being judged."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Do I Forgive My Spouse?",
+              "body": {
+                "kind": "video",
+                "youtube": "-ylUMe6NSB4",
+                "videoTitle": "How Do I Forgive My Spouse?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Find the Gold When Things Are Not So Good",
+              "body": {
+                "kind": "video",
+                "youtube": "IzHcelVxnO8",
+                "videoTitle": "Find the Gold When Things Are Not So Good"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "10 Ways to Prevent Problems in a Blended Family",
+              "body": {
+                "kind": "article",
+                "title": "10 Ways to Prevent Problems in a Blended Family",
+                "paragraphs": [
+                  "The article names these practices: do not assume; prioritize the marriage; stay on the same page about parenting; bond with stepchildren; keep routines and traditions; avoid labels; partner with former spouses; keep communication open; use Christian family counseling; give yourself grace."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter Thirteen Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u5c13-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "From the chapter 13 review: why does divorce happen? What does family ministry in the church look like in the 21st century? What makes a healthy blended family?",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit Five Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-u5-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Debt is a symptom. What is the problem?",
+                    "choices": [
+                      "Selfishness",
+                      "Jealousy",
+                      "Discontent",
+                      "Greed"
+                    ],
+                    "answer": 3,
+                    "explain": "Greed"
+                  },
+                  {
+                    "text": "Self-worth is tied to what, in the problem this question names?",
+                    "choices": [
+                      "Self-image",
+                      "Looks",
+                      "What they possess",
+                      "The number of friends"
+                    ],
+                    "answer": 2,
+                    "explain": "What they possess"
+                  },
+                  {
+                    "text": "What does it mean to open their hands wide (Deuteronomy 15:8)?",
+                    "choices": [
+                      "To receive blessings",
+                      "Giving liberally to the poor without resentment",
+                      "To work diligently",
+                      "Fellowship"
+                    ],
+                    "answer": 1,
+                    "explain": "Giving liberally to the poor without resentment"
+                  },
+                  {
+                    "text": "What are three biblical reasons a Christian works?",
+                    "choices": [
+                      "To provide for the family, to sleep well, and to give to God and His work",
+                      "To make money, prosper, and give",
+                      "To make money, save, and give",
+                      "To prepare for retirement, provide for children, and give"
+                    ],
+                    "answer": 0,
+                    "explain": "To provide for the family, to sleep well, and to give to God and His work"
+                  },
+                  {
+                    "text": "Who is a wise steward?",
+                    "choices": [
+                      "Someone whose income is greater than expenditure",
+                      "Someone who can say, God is the Owner and I am the manager",
+                      "Someone with an emergency fund",
+                      "Someone who diversifies"
+                    ],
+                    "answer": 1,
+                    "explain": "Someone who can say, God is the Owner and I am the manager"
+                  },
+                  {
+                    "text": "What is the secret of contentment in 1 Timothy 6:6-10?",
+                    "choices": [
+                      "Genuine godliness coupled with contentment is great gain",
+                      "Things",
+                      "Wealth",
+                      "Savings"
+                    ],
+                    "answer": 0,
+                    "explain": "Genuine godliness coupled with contentment is great gain"
+                  },
+                  {
+                    "text": "What are Bill Gothard's three facts for a life that is financially sound?",
+                    "choices": [
+                      "Receiving, managing, and saving",
+                      "Managing, saving, and budgeting",
+                      "Giving, receiving, and managing",
+                      "Budgeting, giving, and saving"
+                    ],
+                    "answer": 2,
+                    "explain": "Giving, receiving, and managing"
+                  },
+                  {
+                    "text": "What is a traditional or nuclear family?",
+                    "choices": [
+                      "A home with previous marriages",
+                      "A home made up of the two original parents",
+                      "One parent",
+                      "A same-gender household"
+                    ],
+                    "answer": 1,
+                    "explain": "A home made up of the two original parents"
+                  },
+                  {
+                    "text": "How did God design marriage?",
+                    "choices": [
+                      "A monogamous relationship for a lifetime",
+                      "Entered advisedly",
+                      "Incomparable",
+                      "Balanced"
+                    ],
+                    "answer": 0,
+                    "explain": "A monogamous relationship for a lifetime"
+                  },
+                  {
+                    "text": "What is the only reason Jesus permitted divorce in Matthew 19:3-9?",
+                    "choices": [
+                      "An unsaved spouse",
+                      "Abuse",
+                      "A spouse who refuses God's call",
+                      "Fornication or adultery"
+                    ],
+                    "answer": 3,
+                    "explain": "Fornication or adultery"
+                  },
+                  {
+                    "text": "Why does God hate divorce?",
+                    "choices": [
+                      "It breaks a covenant",
+                      "It is devastating",
+                      "Because it tarnishes His image",
+                      "It is against the divine will"
+                    ],
+                    "answer": 2,
+                    "explain": "Because it tarnishes His image"
+                  },
+                  {
+                    "text": "What is a blended family?",
+                    "choices": [
+                      "Two people come together from previous marriages with their children",
+                      "Two original parents",
+                      "One parent",
+                      "A same-gender household"
+                    ],
+                    "answer": 0,
+                    "explain": "Two people come together from previous marriages with their children"
+                  },
+                  {
+                    "text": "What is the fastest growing segment named in this unit?",
+                    "choices": [
+                      "The blended home",
+                      "The nuclear home",
+                      "The single-parent home",
+                      "A same-gender marriage and family"
+                    ],
+                    "answer": 2,
+                    "explain": "The single-parent home"
+                  },
+                  {
+                    "text": "What is a starting point for a family-oriented church in the 21st century?",
+                    "choices": [
+                      "Compassion without compromise",
+                      "Without criticism",
+                      "Confrontation without compromise",
+                      "Counsel without compromise"
+                    ],
+                    "answer": 0,
+                    "explain": "Compassion without compromise"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Book Review",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "truth-about-the-family-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 750 to 1000 words on The Truth About the Family. Summarize the main points and chapter titles. Give your personal response. Say how you will apply the book to life and ministry. Name the Scripture on marriage or family that impressed you most, and why. Name the principles, content, or texts that changed your views.",
+                "minChars": 3750
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

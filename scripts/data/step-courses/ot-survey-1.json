@@ -1,0 +1,2179 @@
+{
+  "id": "ot-survey-1",
+  "code": "E101",
+  "title": "Old Testament Survey Pt 1",
+  "level": "Exhorter",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Old Testament Survey 1",
+  "units": [
+    {
+      "title": "Old Testament Survey Pt 1",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Old Testament Survey Pt 1",
+              "body": {
+                "kind": "article",
+                "title": "Old Testament Survey Pt 1",
+                "paragraphs": [
+                  "This course surveys Old Testament history from Genesis to Esther. The textbook is Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association (pcg.org/resources)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 1 - Era of Beginnings",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Introduction and Chapter 1",
+              "body": {
+                "kind": "article",
+                "title": "Introduction and Chapter 1",
+                "paragraphs": [
+                  "Read the introduction and chapter 1 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Overview: TaNak/Old Testament",
+              "body": {
+                "kind": "video",
+                "youtube": "ALsluAKBZ-c",
+                "videoTitle": "Overview: TaNak/Old Testament"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Old Testament Main Historical Periods",
+              "body": {
+                "kind": "article",
+                "title": "The Old Testament Main Historical Periods",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Old Testament Main Historical Periods."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Genesis 1-11",
+              "body": {
+                "kind": "video",
+                "youtube": "GQI72THyO5I",
+                "videoTitle": "Genesis 1-11"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 1 - Era of Beginnings Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1-6 on page 113 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 1 - Era of Beginnings Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Messianic line",
+                    "choices": [
+                      "Shem"
+                    ],
+                    "answer": 0,
+                    "explain": "Shem"
+                  },
+                  {
+                    "text": "The flood destroys and renews through a remnant.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Genesis 3:15 is called",
+                    "choices": [
+                      "First Gospel",
+                      "Protoevangelium",
+                      "First Gospel and Protoevangelium"
+                    ],
+                    "answer": 2,
+                    "explain": "First Gospel and Protoevangelium"
+                  },
+                  {
+                    "text": "Break with humanity",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "Non-literal days theory named in the chapter test",
+                    "choices": [
+                      "Day-Age"
+                    ],
+                    "answer": 0,
+                    "explain": "Day-Age"
+                  },
+                  {
+                    "text": "Forming light from darkness is filled by",
+                    "choices": [
+                      "days and seasons",
+                      "sea and sky creatures",
+                      "land creatures"
+                    ],
+                    "answer": 0,
+                    "explain": "days and seasons"
+                  },
+                  {
+                    "text": "Forming waters above and below is filled by",
+                    "choices": [
+                      "days and seasons",
+                      "sea and sky creatures",
+                      "land creatures"
+                    ],
+                    "answer": 1,
+                    "explain": "sea and sky creatures"
+                  },
+                  {
+                    "text": "Forming waters and dry ground is filled by",
+                    "choices": [
+                      "days and seasons",
+                      "sea and sky creatures",
+                      "land creatures"
+                    ],
+                    "answer": 2,
+                    "explain": "land creatures"
+                  },
+                  {
+                    "text": "The creation account is a scientific account.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Order the era of beginnings",
+                    "choices": [
+                      "creation → fall → flood → new beginning",
+                      "new beginning → flood → fall → creation",
+                      "fall → flood → new beginning → creation"
+                    ],
+                    "answer": 0,
+                    "explain": "creation → fall → flood → new beginning"
+                  },
+                  {
+                    "text": "Genesis belongs to",
+                    "choices": [
+                      "Pentateuch",
+                      "Torah",
+                      "Pentateuch and Torah"
+                    ],
+                    "answer": 2,
+                    "explain": "Pentateuch and Torah"
+                  },
+                  {
+                    "text": "Beginnings",
+                    "choices": [
+                      "Genesis 1-11",
+                      "Genesis 12-50",
+                      "Exodus-Deuteronomy",
+                      "Joshua, Judges, Ruth",
+                      "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11",
+                      "1 Kings 12-2 Kings 25, 2 Chronicles 10-36",
+                      "Ezra, Esther, Nehemiah"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 1-11"
+                  },
+                  {
+                    "text": "Patriarchs",
+                    "choices": [
+                      "Genesis 1-11",
+                      "Genesis 12-50",
+                      "Exodus-Deuteronomy",
+                      "Joshua, Judges, Ruth",
+                      "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11",
+                      "1 Kings 12-2 Kings 25, 2 Chronicles 10-36",
+                      "Ezra, Esther, Nehemiah"
+                    ],
+                    "answer": 1,
+                    "explain": "Genesis 12-50"
+                  },
+                  {
+                    "text": "Nation",
+                    "choices": [
+                      "Genesis 1-11",
+                      "Genesis 12-50",
+                      "Exodus-Deuteronomy",
+                      "Joshua, Judges, Ruth",
+                      "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11",
+                      "1 Kings 12-2 Kings 25, 2 Chronicles 10-36",
+                      "Ezra, Esther, Nehemiah"
+                    ],
+                    "answer": 2,
+                    "explain": "Exodus-Deuteronomy"
+                  },
+                  {
+                    "text": "Conquest",
+                    "choices": [
+                      "Genesis 1-11",
+                      "Genesis 12-50",
+                      "Exodus-Deuteronomy",
+                      "Joshua, Judges, Ruth",
+                      "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11",
+                      "1 Kings 12-2 Kings 25, 2 Chronicles 10-36",
+                      "Ezra, Esther, Nehemiah"
+                    ],
+                    "answer": 3,
+                    "explain": "Joshua, Judges, Ruth"
+                  },
+                  {
+                    "text": "United Kingdom",
+                    "choices": [
+                      "Genesis 1-11",
+                      "Genesis 12-50",
+                      "Exodus-Deuteronomy",
+                      "Joshua, Judges, Ruth",
+                      "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11",
+                      "1 Kings 12-2 Kings 25, 2 Chronicles 10-36",
+                      "Ezra, Esther, Nehemiah"
+                    ],
+                    "answer": 4,
+                    "explain": "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11"
+                  },
+                  {
+                    "text": "Divided Kingdom",
+                    "choices": [
+                      "Genesis 1-11",
+                      "Genesis 12-50",
+                      "Exodus-Deuteronomy",
+                      "Joshua, Judges, Ruth",
+                      "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11",
+                      "1 Kings 12-2 Kings 25, 2 Chronicles 10-36",
+                      "Ezra, Esther, Nehemiah"
+                    ],
+                    "answer": 5,
+                    "explain": "1 Kings 12-2 Kings 25, 2 Chronicles 10-36"
+                  },
+                  {
+                    "text": "Post-exilic",
+                    "choices": [
+                      "Genesis 1-11",
+                      "Genesis 12-50",
+                      "Exodus-Deuteronomy",
+                      "Joshua, Judges, Ruth",
+                      "1-2 Samuel, 1 Chronicles, 2 Chronicles 1-9, 1 Kings 1-11",
+                      "1 Kings 12-2 Kings 25, 2 Chronicles 10-36",
+                      "Ezra, Esther, Nehemiah"
+                    ],
+                    "answer": 6,
+                    "explain": "Ezra, Esther, Nehemiah"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2 - The Patriarchs",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 2 - The Patriarchs",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 2 - The Patriarchs",
+                "paragraphs": [
+                  "Read chapter 2 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Genesis 12-50",
+              "body": {
+                "kind": "video",
+                "youtube": "F4isSyennFo",
+                "videoTitle": "Genesis 12-50"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Israel in Egypt",
+              "body": {
+                "kind": "video",
+                "youtube": "Y4M-D2VSMQA",
+                "videoTitle": "Israel in Egypt"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Who Are the Biblical Patriarchs?",
+              "body": {
+                "kind": "article",
+                "title": "Who Are the Biblical Patriarchs?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Who Are the Biblical Patriarchs?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 2 - The Patriarchs Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1-8 on pages 113-114 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 2 - The Patriarchs Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "God never honored Joseph's faithfulness.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "Order Joseph's story",
+                    "choices": [
+                      "sold to Egypt → prison → ruler next to Pharaoh → identifies himself → Jacob buried in Canaan",
+                      "Jacob buried in Canaan → identifies himself → ruler next to Pharaoh → prison → sold to Egypt",
+                      "prison → ruler next to Pharaoh → identifies himself → Jacob buried in Canaan → sold to Egypt"
+                    ],
+                    "answer": 0,
+                    "explain": "sold to Egypt → prison → ruler next to Pharaoh → identifies himself → Jacob buried in Canaan"
+                  },
+                  {
+                    "text": "Jacob's name means",
+                    "choices": [
+                      "All of the above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the above"
+                  },
+                  {
+                    "text": "Order Jacob's story",
+                    "choices": [
+                      "Bethel dream → parting with Laban → reconciled with Esau → worship at Bethel → Isaac's burial",
+                      "Isaac's burial → worship at Bethel → reconciled with Esau → parting with Laban → Bethel dream",
+                      "parting with Laban → reconciled with Esau → worship at Bethel → Isaac's burial → Bethel dream"
+                    ],
+                    "answer": 0,
+                    "explain": "Bethel dream → parting with Laban → reconciled with Esau → worship at Bethel → Isaac's burial"
+                  },
+                  {
+                    "text": "Covenant confirmed",
+                    "choices": [
+                      "Genesis 26:1-5",
+                      "Genesis 26:23-33",
+                      "Genesis 26:34-27:4",
+                      "Genesis 27:5-28:9"
+                    ],
+                    "answer": 0,
+                    "explain": "Genesis 26:1-5"
+                  },
+                  {
+                    "text": "Blessing",
+                    "choices": [
+                      "Genesis 26:1-5",
+                      "Genesis 26:23-33",
+                      "Genesis 26:34-27:4",
+                      "Genesis 27:5-28:9"
+                    ],
+                    "answer": 1,
+                    "explain": "Genesis 26:23-33"
+                  },
+                  {
+                    "text": "Isaac favors Esau",
+                    "choices": [
+                      "Genesis 26:1-5",
+                      "Genesis 26:23-33",
+                      "Genesis 26:34-27:4",
+                      "Genesis 27:5-28:9"
+                    ],
+                    "answer": 2,
+                    "explain": "Genesis 26:34-27:4"
+                  },
+                  {
+                    "text": "Blessing stolen",
+                    "choices": [
+                      "Genesis 26:1-5",
+                      "Genesis 26:23-33",
+                      "Genesis 26:34-27:4",
+                      "Genesis 27:5-28:9"
+                    ],
+                    "answer": 3,
+                    "explain": "Genesis 27:5-28:9"
+                  },
+                  {
+                    "text": "The chapter's definition of covenant is true.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Abraham was conflicted.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Order Abraham's story",
+                    "choices": [
+                      "Egypt → land promised → Ishmael → Isaac → covenant confirmed → bride for Isaac",
+                      "bride for Isaac → covenant confirmed → Isaac → Ishmael → land promised → Egypt",
+                      "land promised → Ishmael → Isaac → covenant confirmed → bride for Isaac → Egypt"
+                    ],
+                    "answer": 0,
+                    "explain": "Egypt → land promised → Ishmael → Isaac → covenant confirmed → bride for Isaac"
+                  },
+                  {
+                    "text": "The patriarchs are",
+                    "choices": [
+                      "Abraham, Isaac, and Jacob"
+                    ],
+                    "answer": 0,
+                    "explain": "Abraham, Isaac, and Jacob"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 3 - God's Holy Nation",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 3 - God's Holy Nation",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 3 - God's Holy Nation",
+                "paragraphs": [
+                  "Read chapter 3 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Exodus 1-18",
+              "body": {
+                "kind": "video",
+                "youtube": "jH_aojNJM3E",
+                "videoTitle": "Exodus 1-18"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Exodus 19-40",
+              "body": {
+                "kind": "video",
+                "youtube": "oNpTha80yyE",
+                "videoTitle": "Exodus 19-40"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Leviticus",
+              "body": {
+                "kind": "video",
+                "youtube": "IJ-FekWUZzE",
+                "videoTitle": "Leviticus"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "OT Codes Oppressive to Women?",
+              "body": {
+                "kind": "video",
+                "youtube": "_qCbwqQKh8o",
+                "videoTitle": "OT Codes Oppressive to Women?"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Is There Any Evidence of the Exodus?",
+              "body": {
+                "kind": "article",
+                "title": "Is There Any Evidence of the Exodus?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Is There Any Evidence of the Exodus?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 3 - God's Holy Nation Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 3-9 on page 114 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 3 - God's Holy Nation Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Day of Atonement in Hebrew",
+                    "choices": [
+                      "Yom Kippur"
+                    ],
+                    "answer": 0,
+                    "explain": "Yom Kippur"
+                  },
+                  {
+                    "text": "Order the feasts and appointed times",
+                    "choices": [
+                      "Sabbath → New Moon/Trumpets → Sabbatical Year → Jubilee → Passover/Unleavened Bread → Weeks → Tabernacles → Atonement",
+                      "Atonement → Tabernacles → Weeks → Passover/Unleavened Bread → Jubilee → Sabbatical Year → New Moon/Trumpets → Sabbath",
+                      "New Moon/Trumpets → Sabbatical Year → Jubilee → Passover/Unleavened Bread → Weeks → Tabernacles → Atonement → Sabbath"
+                    ],
+                    "answer": 0,
+                    "explain": "Sabbath → New Moon/Trumpets → Sabbatical Year → Jubilee → Passover/Unleavened Bread → Weeks → Tabernacles → Atonement"
+                  },
+                  {
+                    "text": "Burnt offering",
+                    "choices": [
+                      "total relationship",
+                      "fellowship",
+                      "guilt removed by substitute",
+                      "restitution"
+                    ],
+                    "answer": 0,
+                    "explain": "total relationship"
+                  },
+                  {
+                    "text": "Peace offering",
+                    "choices": [
+                      "total relationship",
+                      "fellowship",
+                      "guilt removed by substitute",
+                      "restitution"
+                    ],
+                    "answer": 1,
+                    "explain": "fellowship"
+                  },
+                  {
+                    "text": "Sin offering",
+                    "choices": [
+                      "total relationship",
+                      "fellowship",
+                      "guilt removed by substitute",
+                      "restitution"
+                    ],
+                    "answer": 2,
+                    "explain": "guilt removed by substitute"
+                  },
+                  {
+                    "text": "Trespass offering",
+                    "choices": [
+                      "total relationship",
+                      "fellowship",
+                      "guilt removed by substitute",
+                      "restitution"
+                    ],
+                    "answer": 3,
+                    "explain": "restitution"
+                  },
+                  {
+                    "text": "The first high priest",
+                    "choices": [
+                      "Aaron"
+                    ],
+                    "answer": 0,
+                    "explain": "Aaron"
+                  },
+                  {
+                    "text": "Blood is placed on the mercy seat on",
+                    "choices": [
+                      "the Day of Atonement"
+                    ],
+                    "answer": 0,
+                    "explain": "the Day of Atonement"
+                  },
+                  {
+                    "text": "Outer Court",
+                    "choices": [
+                      "altar and laver",
+                      "table, lampstand, and incense",
+                      "the Ark"
+                    ],
+                    "answer": 0,
+                    "explain": "altar and laver"
+                  },
+                  {
+                    "text": "Holy Place",
+                    "choices": [
+                      "altar and laver",
+                      "table, lampstand, and incense",
+                      "the Ark"
+                    ],
+                    "answer": 1,
+                    "explain": "table, lampstand, and incense"
+                  },
+                  {
+                    "text": "Most Holy Place",
+                    "choices": [
+                      "altar and laver",
+                      "table, lampstand, and incense",
+                      "the Ark"
+                    ],
+                    "answer": 2,
+                    "explain": "the Ark"
+                  },
+                  {
+                    "text": "Why a covenant with Israel",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The name revealed to Moses",
+                    "choices": [
+                      "I Am"
+                    ],
+                    "answer": 0,
+                    "explain": "I Am"
+                  },
+                  {
+                    "text": "The Egyptians initially treated Israel well.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Enslavement",
+                    "choices": [
+                      "Exodus 1-2",
+                      "Exodus 3-18",
+                      "Exodus 19-Numbers 10",
+                      "Numbers 10-21",
+                      "Numbers 22-Deuteronomy 34"
+                    ],
+                    "answer": 0,
+                    "explain": "Exodus 1-2"
+                  },
+                  {
+                    "text": "To Sinai",
+                    "choices": [
+                      "Exodus 1-2",
+                      "Exodus 3-18",
+                      "Exodus 19-Numbers 10",
+                      "Numbers 10-21",
+                      "Numbers 22-Deuteronomy 34"
+                    ],
+                    "answer": 1,
+                    "explain": "Exodus 3-18"
+                  },
+                  {
+                    "text": "Sinai encampment",
+                    "choices": [
+                      "Exodus 1-2",
+                      "Exodus 3-18",
+                      "Exodus 19-Numbers 10",
+                      "Numbers 10-21",
+                      "Numbers 22-Deuteronomy 34"
+                    ],
+                    "answer": 2,
+                    "explain": "Exodus 19-Numbers 10"
+                  },
+                  {
+                    "text": "Wanderings",
+                    "choices": [
+                      "Exodus 1-2",
+                      "Exodus 3-18",
+                      "Exodus 19-Numbers 10",
+                      "Numbers 10-21",
+                      "Numbers 22-Deuteronomy 34"
+                    ],
+                    "answer": 3,
+                    "explain": "Numbers 10-21"
+                  },
+                  {
+                    "text": "Plains before Canaan",
+                    "choices": [
+                      "Exodus 1-2",
+                      "Exodus 3-18",
+                      "Exodus 19-Numbers 10",
+                      "Numbers 10-21",
+                      "Numbers 22-Deuteronomy 34"
+                    ],
+                    "answer": 4,
+                    "explain": "Numbers 22-Deuteronomy 34"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4 - Looking Forward to Canaan",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 4 - Looking Forward to Canaan",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 4 - Looking Forward to Canaan",
+                "paragraphs": [
+                  "Read chapter 4 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Map of the Wilderness Wanderings",
+              "body": {
+                "kind": "article",
+                "title": "Map of the Wilderness Wanderings",
+                "paragraphs": [
+                  "This chapter includes the map named Map of the Wilderness Wanderings."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Numbers",
+              "body": {
+                "kind": "video",
+                "youtube": "tp5MIrMZFqo",
+                "videoTitle": "Numbers"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Deuteronomy",
+              "body": {
+                "kind": "video",
+                "youtube": "q5QEH9bH8AU",
+                "videoTitle": "Deuteronomy"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "40 Years of Wandering",
+              "body": {
+                "kind": "video",
+                "youtube": "jbWF0HYli5c",
+                "videoTitle": "40 Years of Wandering"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Why Was Israel Cursed with 40 Years",
+              "body": {
+                "kind": "article",
+                "title": "Why Was Israel Cursed with 40 Years",
+                "paragraphs": [
+                  "Read the article named for this chapter: Why Was Israel Cursed with 40 Years."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 4 - Looking Forward to Canaan Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 3-10 on page 115 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 4 - Looking Forward to Canaan Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c4",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The successor to Moses",
+                    "choices": [
+                      "Joshua"
+                    ],
+                    "answer": 0,
+                    "explain": "Joshua"
+                  },
+                  {
+                    "text": "Deuteronomy is the most influential book in this chapter's test.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The tribes east of the Jordan",
+                    "choices": [
+                      "Reuben, Gad, and Manasseh"
+                    ],
+                    "answer": 0,
+                    "explain": "Reuben, Gad, and Manasseh"
+                  },
+                  {
+                    "text": "Order the wilderness events",
+                    "choices": [
+                      "spies → rebellion → Moses and Aaron's sin → bronze serpent → plains of Moab",
+                      "plains of Moab → bronze serpent → Moses and Aaron's sin → rebellion → spies",
+                      "rebellion → Moses and Aaron's sin → bronze serpent → plains of Moab → spies"
+                    ],
+                    "answer": 0,
+                    "explain": "spies → rebellion → Moses and Aaron's sin → bronze serpent → plains of Moab"
+                  },
+                  {
+                    "text": "Order the camp instructions",
+                    "choices": [
+                      "military census → restrictions → tabernacle worship → second Passover → human responsibility",
+                      "human responsibility → second Passover → tabernacle worship → restrictions → military census",
+                      "restrictions → tabernacle worship → second Passover → human responsibility → military census"
+                    ],
+                    "answer": 0,
+                    "explain": "military census → restrictions → tabernacle worship → second Passover → human responsibility"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5 - Possessing the Promised Land",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 5 - Possessing the Promised Land",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 5 - Possessing the Promised Land",
+                "paragraphs": [
+                  "Read chapter 5 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Map of the 12 Tribes",
+              "body": {
+                "kind": "article",
+                "title": "Map of the 12 Tribes",
+                "paragraphs": [
+                  "This chapter includes the map named Map of the 12 Tribes."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Joshua",
+              "body": {
+                "kind": "video",
+                "youtube": "JqOqJlFF_eU",
+                "videoTitle": "Joshua"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Judges",
+              "body": {
+                "kind": "video",
+                "youtube": "kOYy8iCfIJ4",
+                "videoTitle": "Judges"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ruth",
+              "body": {
+                "kind": "video",
+                "youtube": "kOYy8iCfIJ4",
+                "videoTitle": "Ruth"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Can a Loving God Kill",
+              "body": {
+                "kind": "video",
+                "youtube": "zvV3l_dVvFc",
+                "videoTitle": "How Can a Loving God Kill"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Book of Judges",
+              "body": {
+                "kind": "article",
+                "title": "Book of Judges",
+                "paragraphs": [
+                  "Read the article named for this chapter: Book of Judges (Swindoll)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 5 - Possessing the Promised Land Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1-6 and 13 on pages 115-116 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 5 - Possessing the Promised Land Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c5",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Order Ruth",
+                    "choices": [
+                      "Naomi leaves and returns → Ruth gleans → Boaz prepares to marry → family of David",
+                      "family of David → Boaz prepares to marry → Ruth gleans → Naomi leaves and returns",
+                      "Ruth gleans → Boaz prepares to marry → family of David → Naomi leaves and returns"
+                    ],
+                    "answer": 0,
+                    "explain": "Naomi leaves and returns → Ruth gleans → Boaz prepares to marry → family of David"
+                  },
+                  {
+                    "text": "Othniel",
+                    "choices": [
+                      "Mesopotamia",
+                      "Moab",
+                      "Philistia",
+                      "Canaan (Hazor)",
+                      "Midian",
+                      "Ammon"
+                    ],
+                    "answer": 0,
+                    "explain": "Mesopotamia"
+                  },
+                  {
+                    "text": "Ehud",
+                    "choices": [
+                      "Mesopotamia",
+                      "Moab",
+                      "Philistia",
+                      "Canaan (Hazor)",
+                      "Midian",
+                      "Ammon"
+                    ],
+                    "answer": 1,
+                    "explain": "Moab"
+                  },
+                  {
+                    "text": "Shamgar",
+                    "choices": [
+                      "Mesopotamia",
+                      "Moab",
+                      "Philistia",
+                      "Canaan (Hazor)",
+                      "Midian",
+                      "Ammon"
+                    ],
+                    "answer": 2,
+                    "explain": "Philistia"
+                  },
+                  {
+                    "text": "Deborah and Barak",
+                    "choices": [
+                      "Mesopotamia",
+                      "Moab",
+                      "Philistia",
+                      "Canaan (Hazor)",
+                      "Midian",
+                      "Ammon"
+                    ],
+                    "answer": 3,
+                    "explain": "Canaan (Hazor)"
+                  },
+                  {
+                    "text": "Gideon",
+                    "choices": [
+                      "Mesopotamia",
+                      "Moab",
+                      "Philistia",
+                      "Canaan (Hazor)",
+                      "Midian",
+                      "Ammon"
+                    ],
+                    "answer": 4,
+                    "explain": "Midian"
+                  },
+                  {
+                    "text": "Jephthah",
+                    "choices": [
+                      "Mesopotamia",
+                      "Moab",
+                      "Philistia",
+                      "Canaan (Hazor)",
+                      "Midian",
+                      "Ammon"
+                    ],
+                    "answer": 5,
+                    "explain": "Ammon"
+                  },
+                  {
+                    "text": "Samson",
+                    "choices": [
+                      "Mesopotamia",
+                      "Moab",
+                      "Philistia",
+                      "Canaan (Hazor)",
+                      "Midian",
+                      "Ammon"
+                    ],
+                    "answer": 2,
+                    "explain": "Philistia"
+                  },
+                  {
+                    "text": "Central campaign",
+                    "choices": [
+                      "Joshua 6-8",
+                      "Joshua 9-10",
+                      "Joshua 11:1-15",
+                      "Joshua 5",
+                      "Joshua 11:16-12:24"
+                    ],
+                    "answer": 0,
+                    "explain": "Joshua 6-8"
+                  },
+                  {
+                    "text": "Southern campaign",
+                    "choices": [
+                      "Joshua 6-8",
+                      "Joshua 9-10",
+                      "Joshua 11:1-15",
+                      "Joshua 5",
+                      "Joshua 11:16-12:24"
+                    ],
+                    "answer": 1,
+                    "explain": "Joshua 9-10"
+                  },
+                  {
+                    "text": "Northern campaign",
+                    "choices": [
+                      "Joshua 6-8",
+                      "Joshua 9-10",
+                      "Joshua 11:1-15",
+                      "Joshua 5",
+                      "Joshua 11:16-12:24"
+                    ],
+                    "answer": 2,
+                    "explain": "Joshua 11:1-15"
+                  },
+                  {
+                    "text": "Preparation",
+                    "choices": [
+                      "Joshua 6-8",
+                      "Joshua 9-10",
+                      "Joshua 11:1-15",
+                      "Joshua 5",
+                      "Joshua 11:16-12:24"
+                    ],
+                    "answer": 3,
+                    "explain": "Joshua 5"
+                  },
+                  {
+                    "text": "Tabulation",
+                    "choices": [
+                      "Joshua 6-8",
+                      "Joshua 9-10",
+                      "Joshua 11:1-15",
+                      "Joshua 5",
+                      "Joshua 11:16-12:24"
+                    ],
+                    "answer": 4,
+                    "explain": "Joshua 11:16-12:24"
+                  },
+                  {
+                    "text": "Order the reasons given for \"utterly destroy\"",
+                    "choices": [
+                      "sovereignty → holiness → not total genocide → four centuries to repent",
+                      "four centuries to repent → not total genocide → holiness → sovereignty",
+                      "holiness → not total genocide → four centuries to repent → sovereignty"
+                    ],
+                    "answer": 0,
+                    "explain": "sovereignty → holiness → not total genocide → four centuries to repent"
+                  },
+                  {
+                    "text": "Old Testament history in this chapter test",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  },
+                  {
+                    "text": "The bridge books",
+                    "choices": [
+                      "Joshua and Judges"
+                    ],
+                    "answer": 0,
+                    "explain": "Joshua and Judges"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6 - Time of Transition",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 6 - Time of Transition",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 6 - Time of Transition",
+                "paragraphs": [
+                  "Read chapter 6 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "1 Samuel",
+              "body": {
+                "kind": "video",
+                "youtube": "QJOju5Dw0V0",
+                "videoTitle": "1 Samuel"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Who was King Saul?",
+              "body": {
+                "kind": "article",
+                "title": "Who was King Saul?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Who was King Saul?"
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Who was Samuel?",
+              "body": {
+                "kind": "article",
+                "title": "Who was Samuel?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Who was Samuel?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 6 - Time of Transition Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 2, 5, 7, 13, and 14 on page 116 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 6 - Time of Transition Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c6",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Order Saul and David",
+                    "choices": [
+                      "fame → ensnare → Jonathan → flight → Philistine refuge → Endor → recovers possessions → Saul's death",
+                      "Saul's death → recovers possessions → Endor → Philistine refuge → flight → Jonathan → ensnare → fame",
+                      "ensnare → Jonathan → flight → Philistine refuge → Endor → recovers possessions → Saul's death → fame"
+                    ],
+                    "answer": 0,
+                    "explain": "fame → ensnare → Jonathan → flight → Philistine refuge → Endor → recovers possessions → Saul's death"
+                  },
+                  {
+                    "text": "Saul's character flaws are named in the chapter test.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "Order Samuel's story",
+                    "choices": [
+                      "Ark restored → revival → request for a king → Saul anointed → inauguration",
+                      "inauguration → Saul anointed → request for a king → revival → Ark restored",
+                      "revival → request for a king → Saul anointed → inauguration → Ark restored"
+                    ],
+                    "answer": 0,
+                    "explain": "Ark restored → revival → request for a king → Saul anointed → inauguration"
+                  },
+                  {
+                    "text": "The high priest in this chapter",
+                    "choices": [
+                      "Eli"
+                    ],
+                    "answer": 0,
+                    "explain": "Eli"
+                  },
+                  {
+                    "text": "Twelfth-century BC politics were unstable, according to the chapter test.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7 - The Reign of David",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 7 - The Reign of David",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 7 - The Reign of David",
+                "paragraphs": [
+                  "Read chapter 7 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "2 Samuel",
+              "body": {
+                "kind": "video",
+                "youtube": "YvoWDXNDJgs",
+                "videoTitle": "2 Samuel"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Chronicles",
+              "body": {
+                "kind": "video",
+                "youtube": "HR7xaHv3Ias",
+                "videoTitle": "Chronicles"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "16 Facts About King David",
+              "body": {
+                "kind": "article",
+                "title": "16 Facts About King David",
+                "paragraphs": [
+                  "Read the article named for this chapter: 16 Facts About King David."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 7 - The Reign of David Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1, 3, 4, 7, 10, and 13 on pages 116-117 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 7 - The Reign of David Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c7",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "David's desire",
+                    "choices": [
+                      "build the temple"
+                    ],
+                    "answer": 0,
+                    "explain": "build the temple"
+                  },
+                  {
+                    "text": "Crime and repentance",
+                    "choices": [
+                      "2 Samuel 11-12",
+                      "2 Samuel 13:1-36",
+                      "2 Samuel 13:37-18:33",
+                      "2 Samuel 19-20"
+                    ],
+                    "answer": 0,
+                    "explain": "2 Samuel 11-12"
+                  },
+                  {
+                    "text": "Amnon",
+                    "choices": [
+                      "2 Samuel 11-12",
+                      "2 Samuel 13:1-36",
+                      "2 Samuel 13:37-18:33",
+                      "2 Samuel 19-20"
+                    ],
+                    "answer": 1,
+                    "explain": "2 Samuel 13:1-36"
+                  },
+                  {
+                    "text": "Absalom",
+                    "choices": [
+                      "2 Samuel 11-12",
+                      "2 Samuel 13:1-36",
+                      "2 Samuel 13:37-18:33",
+                      "2 Samuel 19-20"
+                    ],
+                    "answer": 2,
+                    "explain": "2 Samuel 13:37-18:33"
+                  },
+                  {
+                    "text": "Throne recovered",
+                    "choices": [
+                      "2 Samuel 11-12",
+                      "2 Samuel 13:1-36",
+                      "2 Samuel 13:37-18:33",
+                      "2 Samuel 19-20"
+                    ],
+                    "answer": 3,
+                    "explain": "2 Samuel 19-20"
+                  },
+                  {
+                    "text": "The usurper",
+                    "choices": [
+                      "Absalom"
+                    ],
+                    "answer": 0,
+                    "explain": "Absalom"
+                  },
+                  {
+                    "text": "Years David reigned in Hebron",
+                    "choices": [
+                      "7"
+                    ],
+                    "answer": 0,
+                    "explain": "7"
+                  },
+                  {
+                    "text": "2 Samuel",
+                    "choices": [
+                      "rise and consolidation",
+                      "genealogies, David as first king of the dynasty"
+                    ],
+                    "answer": 0,
+                    "explain": "rise and consolidation"
+                  },
+                  {
+                    "text": "1 Chronicles",
+                    "choices": [
+                      "rise and consolidation",
+                      "genealogies, David as first king of the dynasty"
+                    ],
+                    "answer": 1,
+                    "explain": "genealogies, David as first king of the dynasty"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 8 - The Solomonic Kingdom",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 8 - The Solomonic Kingdom",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 8 - The Solomonic Kingdom",
+                "paragraphs": [
+                  "Read chapter 8 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Map of Solomon's Kingdom",
+              "body": {
+                "kind": "article",
+                "title": "Map of Solomon's Kingdom",
+                "paragraphs": [
+                  "This chapter includes the map named Map of Solomon's Kingdom."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "1 and 2 Kings",
+              "body": {
+                "kind": "video",
+                "youtube": "bVFW3wbi9pk",
+                "videoTitle": "1 and 2 Kings"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Temple",
+              "body": {
+                "kind": "video",
+                "youtube": "wTnq6I3vUbU",
+                "videoTitle": "Temple"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Beginner's Guide to King Solomon",
+              "body": {
+                "kind": "article",
+                "title": "Beginner's Guide to King Solomon",
+                "paragraphs": [
+                  "Read the article named for this chapter: Beginner's Guide to King Solomon."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 8 - The Solomonic Kingdom Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1, 3, 6, 9, 11, and 13 on pages 117-118 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 8 - The Solomonic Kingdom Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c8",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The Davidic covenant continued through",
+                    "choices": [
+                      "Judah"
+                    ],
+                    "answer": 0,
+                    "explain": "Judah"
+                  },
+                  {
+                    "text": "The sins of Solomon's downfall",
+                    "choices": [
+                      "Idolatry and foreign wives"
+                    ],
+                    "answer": 0,
+                    "explain": "Idolatry and foreign wives"
+                  },
+                  {
+                    "text": "The dedication feast",
+                    "choices": [
+                      "Tabernacles"
+                    ],
+                    "answer": 0,
+                    "explain": "Tabernacles"
+                  },
+                  {
+                    "text": "The temple was smaller than the tabernacle.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 1,
+                    "explain": "False."
+                  },
+                  {
+                    "text": "The temple location",
+                    "choices": [
+                      "Mount Moriah"
+                    ],
+                    "answer": 0,
+                    "explain": "Mount Moriah"
+                  },
+                  {
+                    "text": "Solomon prayed for",
+                    "choices": [
+                      "Wisdom"
+                    ],
+                    "answer": 0,
+                    "explain": "Wisdom"
+                  },
+                  {
+                    "text": "Characteristics of the reign",
+                    "choices": [
+                      "All of the Above"
+                    ],
+                    "answer": 0,
+                    "explain": "All of the Above"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 9 - The Northern Kingdom",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 9 - The Northern Kingdom",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 9 - The Northern Kingdom",
+                "paragraphs": [
+                  "Read chapter 9 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Kingdom Splits",
+              "body": {
+                "kind": "video",
+                "youtube": "QvnIyEVkk_Y",
+                "videoTitle": "The Kingdom Splits"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Map of Israel and Judah",
+              "body": {
+                "kind": "article",
+                "title": "Map of Israel and Judah",
+                "paragraphs": [
+                  "This chapter includes the map named Map of Israel and Judah."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Genealogy of the Kings of Israel and Judah",
+              "body": {
+                "kind": "article",
+                "title": "Genealogy of the Kings of Israel and Judah",
+                "paragraphs": [
+                  "This chapter includes the chart named Genealogy of the Kings of Israel and Judah."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Kingdom of Israel",
+              "body": {
+                "kind": "article",
+                "title": "The Kingdom of Israel",
+                "paragraphs": [
+                  "Read the article named for this chapter: The Kingdom of Israel (McKenzie)."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 9 - The Northern Kingdom Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c9-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1, 6, 7, 10, and 14 on page 118 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 9 - The Northern Kingdom Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c9",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Elijah's successor",
+                    "choices": [
+                      "Elisha"
+                    ],
+                    "answer": 0,
+                    "explain": "Elisha"
+                  },
+                  {
+                    "text": "The prophet under Ahab",
+                    "choices": [
+                      "Elijah"
+                    ],
+                    "answer": 0,
+                    "explain": "Elijah"
+                  },
+                  {
+                    "text": "The prophet under Baasha",
+                    "choices": [
+                      "Jehu"
+                    ],
+                    "answer": 0,
+                    "explain": "Jehu"
+                  },
+                  {
+                    "text": "The golden-calf cities",
+                    "choices": [
+                      "Dan and Bethel"
+                    ],
+                    "answer": 0,
+                    "explain": "Dan and Bethel"
+                  },
+                  {
+                    "text": "Order the northern dynasties",
+                    "choices": [
+                      "Jeroboam → Baasha → Omri → Jehu → last kings",
+                      "last kings → Jehu → Omri → Baasha → Jeroboam",
+                      "Baasha → Omri → Jehu → last kings → Jeroboam"
+                    ],
+                    "answer": 0,
+                    "explain": "Jeroboam → Baasha → Omri → Jehu → last kings"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 10 - The Kingdom of Judah (Rehoboam-Jotham)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 10 - The Kingdom of Judah (Rehoboam-Jotham)",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 10 - The Kingdom of Judah (Rehoboam-Jotham)",
+                "paragraphs": [
+                  "Read chapter 10 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Timeline of the Prophets",
+              "body": {
+                "kind": "article",
+                "title": "Timeline of the Prophets",
+                "paragraphs": [
+                  "This chapter includes the chart named Timeline of the Prophets."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Dispersion and Captivity",
+              "body": {
+                "kind": "video",
+                "youtube": "7k3taQtklQk",
+                "videoTitle": "Dispersion and Captivity"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 10 - The Kingdom of Judah (Rehoboam-Jotham) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c10-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1, 3, 5, 8, and 15 on pages 118-119 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 10 - The Kingdom of Judah (Rehoboam-Jotham) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c10",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The king who died a leper",
+                    "choices": [
+                      "Uzziah"
+                    ],
+                    "answer": 0,
+                    "explain": "Uzziah"
+                  },
+                  {
+                    "text": "The king who began to reign at age seven",
+                    "choices": [
+                      "Joash"
+                    ],
+                    "answer": 0,
+                    "explain": "Joash"
+                  },
+                  {
+                    "text": "Jehoshaphat's contemporary dynasty",
+                    "choices": [
+                      "Omri"
+                    ],
+                    "answer": 0,
+                    "explain": "Omri"
+                  },
+                  {
+                    "text": "The king who set the tone for renewal",
+                    "choices": [
+                      "Asa"
+                    ],
+                    "answer": 0,
+                    "explain": "Asa"
+                  },
+                  {
+                    "text": "The king who is not exemplary in this chapter test",
+                    "choices": [
+                      "Zedekiah"
+                    ],
+                    "answer": 0,
+                    "explain": "Zedekiah"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 11 - The Kingdom of Judah (Ahaz-Zedekiah)",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 11 - The Kingdom of Judah (Ahaz-Zedekiah)",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 11 - The Kingdom of Judah (Ahaz-Zedekiah)",
+                "paragraphs": [
+                  "Read chapter 11 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Babylonian Captivity",
+              "body": {
+                "kind": "video",
+                "youtube": "ffm5zQEnxvY",
+                "videoTitle": "The Babylonian Captivity"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Map of Babylonian Captivity",
+              "body": {
+                "kind": "article",
+                "title": "Map of Babylonian Captivity",
+                "paragraphs": [
+                  "This chapter includes the map named Map of Babylonian Captivity."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Exile",
+              "body": {
+                "kind": "video",
+                "youtube": "xSua9_WhQFE",
+                "videoTitle": "Exile"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Beginner's Guide to Nebuchadnezzar",
+              "body": {
+                "kind": "article",
+                "title": "Beginner's Guide to Nebuchadnezzar",
+                "paragraphs": [
+                  "Read the article named for this chapter: Beginner's Guide to Nebuchadnezzar."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What was the Babylonian Captivity/Exile?",
+              "body": {
+                "kind": "article",
+                "title": "What was the Babylonian Captivity/Exile?",
+                "paragraphs": [
+                  "Read the article named for this chapter: What was the Babylonian Captivity/Exile?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 11 - The Kingdom of Judah (Ahaz-Zedekiah) Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c11-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 3, 6, 8, 10, 12, and 13 on page 119 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 11 - The Kingdom of Judah (Ahaz-Zedekiah) Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c11",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The prophet of the last decades",
+                    "choices": [
+                      "Jeremiah"
+                    ],
+                    "answer": 0,
+                    "explain": "Jeremiah"
+                  },
+                  {
+                    "text": "The last great reformation",
+                    "choices": [
+                      "Josiah"
+                    ],
+                    "answer": 0,
+                    "explain": "Josiah"
+                  },
+                  {
+                    "text": "The king of the darkest idolatry",
+                    "choices": [
+                      "Manasseh"
+                    ],
+                    "answer": 0,
+                    "explain": "Manasseh"
+                  },
+                  {
+                    "text": "The son of Ahaz",
+                    "choices": [
+                      "Hezekiah"
+                    ],
+                    "answer": 0,
+                    "explain": "Hezekiah"
+                  },
+                  {
+                    "text": "The prophet under Ahaz",
+                    "choices": [
+                      "Isaiah"
+                    ],
+                    "answer": 0,
+                    "explain": "Isaiah"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chapter 12 - Beyond the Exile",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Chapter 12 - Beyond the Exile",
+              "body": {
+                "kind": "article",
+                "title": "Chapter 12 - Beyond the Exile",
+                "paragraphs": [
+                  "Read chapter 12 of Old Testament Survey: Part 1 by Garnett Reid and the Evangelical Training Association."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ezra and Nehemiah",
+              "body": {
+                "kind": "video",
+                "youtube": "MkETkRv9tG8",
+                "videoTitle": "Ezra and Nehemiah"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Esther",
+              "body": {
+                "kind": "video",
+                "youtube": "JydNSlufRIs",
+                "videoTitle": "Esther"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Who Was Ezra?",
+              "body": {
+                "kind": "article",
+                "title": "Who Was Ezra?",
+                "paragraphs": [
+                  "Read the article named for this chapter: Who Was Ezra?"
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Chapter 12 - Beyond the Exile Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c12-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer questions 1, 2, 3, 4, 10, and 12 on page 120 of Old Testament Survey: Part 1.",
+                "minChars": 40
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Chapter 12 - Beyond the Exile Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-c12",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Nehemiah's accomplishment",
+                    "choices": [
+                      "rebuilding the walls"
+                    ],
+                    "answer": 0,
+                    "explain": "rebuilding the walls"
+                  },
+                  {
+                    "text": "Ezra excelled in the law.",
+                    "choices": [
+                      "True",
+                      "False"
+                    ],
+                    "answer": 0,
+                    "explain": "True."
+                  },
+                  {
+                    "text": "The villain in Esther",
+                    "choices": [
+                      "Haman"
+                    ],
+                    "answer": 0,
+                    "explain": "Haman"
+                  },
+                  {
+                    "text": "The temple prophets",
+                    "choices": [
+                      "Haggai and Zechariah"
+                    ],
+                    "answer": 0,
+                    "explain": "Haggai and Zechariah"
+                  },
+                  {
+                    "text": "Jerusalem reestablished",
+                    "choices": [
+                      "539-515 BC",
+                      "483 BC",
+                      "457 BC",
+                      "444 BC"
+                    ],
+                    "answer": 0,
+                    "explain": "539-515 BC"
+                  },
+                  {
+                    "text": "Esther",
+                    "choices": [
+                      "539-515 BC",
+                      "483 BC",
+                      "457 BC",
+                      "444 BC"
+                    ],
+                    "answer": 1,
+                    "explain": "483 BC"
+                  },
+                  {
+                    "text": "Ezra",
+                    "choices": [
+                      "539-515 BC",
+                      "483 BC",
+                      "457 BC",
+                      "444 BC"
+                    ],
+                    "answer": 2,
+                    "explain": "457 BC"
+                  },
+                  {
+                    "text": "Nehemiah",
+                    "choices": [
+                      "539-515 BC",
+                      "483 BC",
+                      "457 BC",
+                      "444 BC"
+                    ],
+                    "answer": 3,
+                    "explain": "444 BC"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Reflection Assignment",
+              "title": "Final Project",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ot-survey-1-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a 350-500 word essay on new learnings, a moment that stood out, your favorite section, and how you will apply it.",
+                "minChars": 1750
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

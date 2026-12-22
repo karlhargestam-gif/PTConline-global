@@ -3,8 +3,8 @@
   "ogImage": "https://ptconline.global/assets/og-image.jpg",
   "name": {
     "en": "Pentecostal Theological Consortium",
-    "es": "Consorcio Teológico Pentecostal",
-    "pt": "Consórcio Teológico Pentecostal"
+    "es": "Pentecostal Theological Consortium",
+    "pt": "Pentecostal Theological Consortium"
   },
   "ogAlt": {
     "en": "A Pentecostal worship gathering",
@@ -12,6 +12,35 @@
     "pt": "Reunião pentecostal de adoração"
   },
   "locale": { "en": "en_US", "es": "es_ES", "pt": "pt_BR" },
+  "homeSeo": {
+    "title": {
+      "en": "PTC Online | Pentecostal Theological Consortium",
+      "es": "PTC Online | Pentecostal Theological Consortium",
+      "pt": "PTC Online | Pentecostal Theological Consortium",
+      "fil": "PTC Online | Pentecostal Theological Consortium",
+      "ceb": "PTC Online | Pentecostal Theological Consortium",
+      "vi": "PTC Online | Pentecostal Theological Consortium",
+      "id": "PTC Online | Pentecostal Theological Consortium"
+    },
+    "description": {
+      "en": "Pentecostal Theological Consortium (PTC) on ptconline.global trains harvest workers with open, self-paced courses from Mission One Eleven and Messenger College.",
+      "es": "El Pentecostal Theological Consortium (PTC) en ptconline.global forma obreros de la cosecha con cursos abiertos, a su ritmo.",
+      "pt": "O Pentecostal Theological Consortium (PTC) em ptconline.global forma trabalhadores da colheita com cursos abertos, no seu ritmo.",
+      "fil": "Ang Pentecostal Theological Consortium (PTC) sa ptconline.global ay nagsasanay ng mga manggagawa sa ani sa mga bukas na kurso, sa sariling bilis.",
+      "ceb": "Ang Pentecostal Theological Consortium (PTC) sa ptconline.global nagbansay sa mga mamumuo sa ani pinaagi sa mga abli nga kurso, sa kaugalingong lakang.",
+      "vi": "Pentecostal Theological Consortium (PTC) trên ptconline.global đào tạo những người làm việc mùa gặt bằng các khóa học mở, theo nhịp riêng.",
+      "id": "Pentecostal Theological Consortium (PTC) di ptconline.global melatih pekerja tuaian dengan kursus terbuka, sesuai ritme sendiri."
+    },
+    "h1": {
+      "en": "Pentecostal Theological Consortium (PTC)",
+      "es": "Pentecostal Theological Consortium (PTC)",
+      "pt": "Pentecostal Theological Consortium (PTC)",
+      "fil": "Pentecostal Theological Consortium (PTC)",
+      "ceb": "Pentecostal Theological Consortium (PTC)",
+      "vi": "Pentecostal Theological Consortium (PTC)",
+      "id": "Pentecostal Theological Consortium (PTC)"
+    }
+  },
   "lockNotice": {
     "en": "Locked regionally pending articulation or partnership agreement",
     "es": "Bloqueado regionalmente hasta un acuerdo de articulación o de colaboración.",
@@ -23,7 +52,7 @@
   "worldMissionsUrl": "https://www.pcgmission.org/world-missions/",
   "usHomeUrl": "https://www.pcg.org/",
   "globalMissionsUrl": "https://pcgmission.org/",
-  "portalSignInUrl": "https://www.pcgmission.org/login",
+  "portalSignInUrl": "https://dashboard.pcgmission.org/login",
   "moeUrl": "https://missiononeeleven.com/",
   "messengerUrl": "https://www.messengercollege.edu/",
   "ui": {
@@ -31,8 +60,8 @@
     "navLabel": { "en": "Primary", "es": "Principal", "pt": "Principal" },
     "bannerName": {
       "en": "Pentecostal Theological Consortium (PTC)",
-      "es": "Consorcio Teológico Pentecostal (PTC)",
-      "pt": "Consórcio Teológico Pentecostal (PTC)"
+      "es": "Pentecostal Theological Consortium (PTC)",
+      "pt": "Pentecostal Theological Consortium (PTC)"
     },
     "flameAlt": {
       "en": "PCG flame",
@@ -56,8 +85,8 @@
     },
     "courseFooterNote": {
       "en": "Pentecostal Theological Consortium (PTC) is an initiative of PCG Global Missions, Pentecostal Church of God.",
-      "es": "El Consorcio Teológico Pentecostal (PTC) es una iniciativa de PCG Global Missions, Pentecostal Church of God.",
-      "pt": "O Consórcio Teológico Pentecostal (PTC) é uma iniciativa do PCG Global Missions, Pentecostal Church of God."
+      "es": "El Pentecostal Theological Consortium (PTC) es una iniciativa de PCG Global Missions, Pentecostal Church of God.",
+      "pt": "O Pentecostal Theological Consortium (PTC) é uma iniciativa do PCG Global Missions, Pentecostal Church of God."
     },
     "home": { "en": "Home", "es": "Inicio", "pt": "Início" },
     "courses": { "en": "Courses", "es": "Cursos", "pt": "Cursos" },
@@ -66,13 +95,18 @@
     "contact": { "en": "Contact", "es": "Contacto", "pt": "Contato" },
     "submit": { "en": "Submit a course", "es": "Enviar un curso", "pt": "Enviar um curso" },
     "resources": { "en": "Resources", "es": "Recursos", "pt": "Recursos" },
+    "dmdMenu": {
+      "en": "Disciples Making Disciples",
+      "es": "Discípulos que hacen discípulos",
+      "pt": "Discípulos que fazem discípulos"
+    },
     "gospelMenu": { "en": "Short-hand Gospel", "es": "Short-hand Gospel", "pt": "Short-hand Gospel" },
     "cqMenu": { "en": "CQ journey", "es": "CQ journey", "pt": "CQ journey" },
     "storyMenu": { "en": "God's Story", "es": "La Historia de Dios", "pt": "A História de Deus" },
     "contributedBy": { "en": "Contributed by", "es": "Aportado por", "pt": "Contribuição de" },
     "licence": { "en": "Licence", "es": "Licencia", "pt": "Licença" },
     "licencePtc": { "en": "Used with permission (PTC licence)", "es": "Usado con permiso (licencia de PTC)", "pt": "Usado com permissão (licença do PTC)" },
-    "ptcCoursesName": { "en": "Pentecostal Theological Consortium", "es": "Consorcio Teológico Pentecostal", "pt": "Consórcio Teológico Pentecostal" },
+    "ptcCoursesName": { "en": "Pentecostal Theological Consortium", "es": "Pentecostal Theological Consortium", "pt": "Pentecostal Theological Consortium" },
     "ptcCoursesLead": { "en": "Courses offered to PTC by churches, teachers and partners, local to global.", "es": "Cursos ofrecidos a PTC por iglesias, maestros y socios, de lo local a lo global.", "pt": "Cursos oferecidos ao PTC por igrejas, professores e parceiros, do local ao global." },
     "privacy": { "en": "Privacy", "es": "Privacidad", "pt": "Privacidade" },
     "terms": { "en": "Terms", "es": "Términos", "pt": "Termos" },
@@ -87,9 +121,9 @@
       "pt": "Sites oficiais da Pentecostal Church of God"
     },
     "schoolOf": {
-      "en": "A school of the Pentecostal Church of God",
-      "es": "Una escuela de la Pentecostal Church of God",
-      "pt": "Uma escola da Pentecostal Church of God"
+      "en": "Hosted by the Pentecostal Church of God",
+      "es": "Hospedado por la Pentecostal Church of God",
+      "pt": "Hospedado pela Pentecostal Church of God"
     },
     "openCanvas": {
       "en": "Open this course in Canvas",
@@ -106,10 +140,45 @@
       "es": "Postule a PTC como universidad, país, escuela o estudiante.",
       "pt": "Candidate-se ao PTC como faculdade, país, escola ou estudante."
     },
+    "startSchool": {
+      "en": "Start a Mission School",
+      "es": "Empiece una escuela de misión",
+      "pt": "Comece uma escola de missão"
+    },
+    "signUpLeader": {
+      "en": "Sign up as school leader",
+      "es": "Regístrese como líder de la escuela",
+      "pt": "Inscreva-se como líder da escola"
+    },
+    "leaderShares": {
+      "en": "The school leader signs up and then shares the join link with students.",
+      "es": "El líder de la escuela se inscribe y luego comparte el enlace con los estudiantes.",
+      "pt": "O líder da escola se inscreve e depois compartilha o link com os alunos."
+    },
+    "groupGuide": {
+      "en": "Group guide",
+      "es": "Guía para el grupo",
+      "pt": "Guia do grupo"
+    },
     "startCourse": {
-      "en": "Start the course, self-paced, free, no login",
-      "es": "Empiece el curso, a su ritmo, gratis, sin iniciar sesión",
-      "pt": "Comece o curso, no seu ritmo, grátis, sem login"
+      "en": "Start the course, self-paced, no login",
+      "es": "Empiece el curso, a su ritmo, sin iniciar sesión",
+      "pt": "Comece o curso, no seu ritmo, sem login"
+    },
+    "startCourseBtn": {
+      "en": "Start course",
+      "es": "Empiece el curso",
+      "pt": "Comece o curso"
+    },
+    "continueCourse": {
+      "en": "Continue where you left off",
+      "es": "Continúe donde lo dejó",
+      "pt": "Continue de onde parou"
+    },
+    "takeCourse": {
+      "en": "Take the course",
+      "es": "Tome el curso",
+      "pt": "Faça o curso"
     },
     "joinCohort": {
       "en": "Join a live, teacher-led cohort in Canvas (Zoom or online classes, discussion, assignments, certificate)",
@@ -117,14 +186,19 @@
       "pt": "Entrar numa turma ao vivo com professor no Canvas (aulas no Zoom ou online, discussão, tarefas, certificado)"
     },
     "openCourseLead": {
-      "en": "This page is the self-paced course. Watch and read here, free, with no login.",
-      "es": "Esta página es el curso a su ritmo. Vea y lea aquí, gratis y sin iniciar sesión.",
-      "pt": "Esta página é o curso no seu ritmo. Assista e leia aqui, grátis e sem login."
+      "en": "This page is the self-paced course. Watch and read here, with no login.",
+      "es": "Esta página es el curso a su ritmo. Vea y lea aquí, sin iniciar sesión.",
+      "pt": "Esta página é o curso no seu ritmo. Assista e leia aqui, sem login."
+    },
+    "oneChanceLine": {
+      "en": "Offered under the One Chance initiative of PCG Global Missions, in partnership with Mission One Eleven.",
+      "es": "Se ofrece bajo la iniciativa One Chance de PCG Global Missions, en colaboración con Mission One Eleven.",
+      "pt": "Oferecido sob a iniciativa One Chance do PCG Global Missions, em parceria com a Mission One Eleven."
     },
     "cohortHowBefore": {
-      "en": "Optional. Canvas is for a live, teacher-led class on Zoom or online. This website is the self-paced course. Create a free Canvas Lite account, choose Student, and enter the join code from ",
-      "es": "Opcional. Canvas es para una clase en vivo con un profesor, por Zoom o en línea. Este sitio es el curso a su ritmo. Cree una cuenta gratuita de Canvas Lite, elija Estudiante (Student) e introduzca el código de unión de ",
-      "pt": "Opcional. O Canvas é para uma aula ao vivo com professor, no Zoom ou online. Este site é o curso no seu ritmo. Crie uma conta gratuita no Canvas Lite, escolha Estudante (Student) e informe o código de acesso da "
+      "en": "Optional. Canvas is for a live, teacher-led class on Zoom or online. This website is the self-paced course. Create a Canvas Lite account, choose Student, and enter the join code from ",
+      "es": "Opcional. Canvas es para una clase en vivo con un profesor, por Zoom o en línea. Este sitio es el curso a su ritmo. Cree una cuenta de Canvas Lite, elija Estudiante (Student) e introduzca el código de unión de ",
+      "pt": "Opcional. O Canvas é para uma aula ao vivo com professor, no Zoom ou online. Este site é o curso no seu ritmo. Crie uma conta no Canvas Lite, escolha Estudante (Student) e informe o código de acesso da "
     },
     "cohortHowAfter": { "en": ".", "es": ".", "pt": "." },
     "cohortMinimumBefore": {
@@ -144,9 +218,9 @@
     },
     "joinCode": { "en": "Join code", "es": "Código de unión", "pt": "Código de acesso" },
     "cardOpen": {
-      "en": "Open the course, self-paced, free, no login",
-      "es": "Abrir el curso, a su ritmo, gratis, sin iniciar sesión",
-      "pt": "Abrir o curso, no seu ritmo, grátis, sem login"
+      "en": "Open the course, self-paced, no login",
+      "es": "Abrir el curso, a su ritmo, sin iniciar sesión",
+      "pt": "Abrir o curso, no seu ritmo, sem login"
     },
     "weekNav": {
       "en": "Move through the course",
@@ -214,8 +288,8 @@
     "messengerName": { "en": "Messenger College", "es": "Messenger College", "pt": "Messenger College" },
     "ptcName": {
       "en": "Pentecostal Theological Consortium",
-      "es": "Consorcio Teológico Pentecostal",
-      "pt": "Consórcio Teológico Pentecostal"
+      "es": "Pentecostal Theological Consortium",
+      "pt": "Pentecostal Theological Consortium"
     },
     "catalogTitle": { "en": "Courses", "es": "Cursos", "pt": "Cursos" },
     "catalogLead": {
@@ -229,9 +303,9 @@
       "pt": "Sete cursos abertos, da missiologia ao estágio e à trilha de nível 2."
     },
     "moePanel": {
-      "en": "These courses are open courseware. Mission One Eleven handles its certificate and enrollment pathway separately. Start each course on this site, self-paced, free, with no login. Canvas is an optional live, teacher-led class on Zoom or online, with discussion, assignments and a certificate.",
-      "es": "Estos cursos son material abierto. Mission One Eleven gestiona por separado el certificado y la inscripción. Empiece cada curso en este sitio, a su ritmo, gratis y sin iniciar sesión. Canvas es una clase opcional en vivo con un profesor, por Zoom o en línea, con discusión, tareas y un certificado.",
-      "pt": "Estes cursos são material aberto. A Mission One Eleven trata à parte o certificado e a inscrição. Comece cada curso neste site, no seu ritmo, grátis e sem login. O Canvas é uma aula opcional ao vivo com professor, no Zoom ou online, com discussão, tarefas e um certificado."
+      "en": "These courses are open courseware. Mission One Eleven handles its certificate and enrollment pathway separately. Start each course on this site, self-paced, with no login. Canvas is an optional live, teacher-led class on Zoom or online, with discussion, assignments and a certificate.",
+      "es": "Estos cursos son material abierto. Mission One Eleven gestiona por separado el certificado y la inscripción. Empiece cada curso en este sitio, a su ritmo y sin iniciar sesión. Canvas es una clase opcional en vivo con un profesor, por Zoom o en línea, con discusión, tareas y un certificado.",
+      "pt": "Estes cursos são material aberto. A Mission One Eleven trata à parte o certificado e a inscrição. Comece cada curso neste site, no seu ritmo e sem login. O Canvas é uma aula opcional ao vivo com professor, no Zoom ou online, com discussão, tarefas e um certificado."
     },
     "messengerLead": {
       "en": "College courses are listed here with a lock badge. This site publishes the overview only.",
@@ -250,7 +324,7 @@
     },
     "overviewLabel": { "en": "Overview", "es": "Resumen", "pt": "Resumo" },
     "labels": {
-      "video": { "en": "Video", "es": "Video", "pt": "Vídeo" },
+      "video": { "en": "Video", "es": "Vídeo", "pt": "Vídeo" },
       "reading": { "en": "Reading", "es": "Lectura", "pt": "Leitura" },
       "workbook": { "en": "Workbook", "es": "Cuaderno", "pt": "Caderno" },
       "slides": { "en": "Lecture slides", "es": "Diapositivas", "pt": "Slides da aula" },

@@ -120,6 +120,21 @@
   var role = document.getElementById("apply-role");
   var roleLabel = document.getElementById("apply-role-label");
   var status = document.getElementById("apply-status");
+  function applyOutreachFromQuery() {
+    var interest = "";
+    try {
+      interest = new URLSearchParams(window.location.search).get("interest") || "";
+    } catch (err) {
+      interest = "";
+    }
+    if (interest === "mission-school" || interest === "mission-disciples") {
+      var lang = form.getAttribute("data-lang") || "en";
+      var prefix = lang === "en" ? "" : "/" + lang;
+      window.location.replace(prefix + "/start-a-mission-school/register/");
+    }
+  }
+
+  applyOutreachFromQuery();
 
   function selectedType() {
     var chosen = form.querySelector('input[name="applicantType"]:checked');

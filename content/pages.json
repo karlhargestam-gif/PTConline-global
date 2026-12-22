@@ -7,8 +7,8 @@
     },
     "description": {
       "en": "What the Pentecostal Theological Consortium is, who the education partners are, and what this website does.",
-      "es": "Qué es el Consorcio Teológico Pentecostal, quiénes son los socios educativos y qué hace este sitio.",
-      "pt": "O que é o Consórcio Teológico Pentecostal, quem são os parceiros educacionais e o que este site faz."
+      "es": "Qué es el Pentecostal Theological Consortium, quiénes son los socios educativos y qué hace este sitio.",
+      "pt": "O que é o Pentecostal Theological Consortium, quem são os parceiros educacionais e o que este site faz."
     },
     "sections": [
       {
@@ -19,11 +19,11 @@
             "The pathway starts with something a leader can use: one course, in a language they understand, walked through with a local mentor and applied in real ministry."
           ],
           "es": [
-            "El Consorcio Teológico Pentecostal (PTC) está tomando forma como una red global de aprendizaje de Pentecostal Church of God Global Missions. El fin es una enseñanza pentecostal confiable que pueda viajar, mientras el idioma, los mentores y el ministerio de cada lugar permanecen.",
+            "El Pentecostal Theological Consortium (PTC) está tomando forma como una red global de aprendizaje de Pentecostal Church of God Global Missions. El fin es una enseñanza pentecostal confiable que pueda viajar, mientras el idioma, los mentores y el ministerio de cada lugar permanecen.",
             "El camino empieza con algo que un líder puede usar: un curso, en un idioma que comprende, recorrido con un mentor local y aplicado en el ministerio real."
           ],
           "pt": [
-            "O Consórcio Teológico Pentecostal (PTC) está tomando forma como uma rede global de aprendizado da Pentecostal Church of God Global Missions. O objetivo é um ensino pentecostal confiável que possa viajar, enquanto o idioma, os mentores e o ministério de cada lugar permanecem.",
+            "O Pentecostal Theological Consortium (PTC) está tomando forma como uma rede global de aprendizado da Pentecostal Church of God Global Missions. O objetivo é um ensino pentecostal confiável que possa viajar, enquanto o idioma, os mentores e o ministério de cada lugar permanecem.",
             "O caminho começa com algo que um líder pode usar: um curso, em um idioma que ele compreende, percorrido com um mentor local e aplicado no ministério real."
           ]
         }
@@ -33,19 +33,19 @@
         "paragraphs": {
           "en": [
             "PTC is the training and education path of PCG Global Missions. Degrees: Messenger College.",
-            "It is AI-first and built on PCG's full intelligence platform.",
+            "It is built for PCG's ministry and missionary training.",
             "Mission One Eleven prepares pioneer missionaries. Its seven courses on this site are open courseware: watch, read and study without an account on ptconline.global.",
             "Messenger College is the academic pathway partner. Its credit courses are listed as overviews. The college keeps the full materials and the admission decision."
           ],
           "es": [
             "PTC es la vía de formación y educación de PCG Global Missions. Títulos: Messenger College.",
-            "Es primero en IA y está construido sobre la plataforma de inteligencia completa de PCG.",
+            "Está construido para el ministerio y la formación misionera de PCG.",
             "Mission One Eleven prepara misioneros pioneros. Sus siete cursos en este sitio son material abierto: se pueden ver, leer y estudiar sin una cuenta en ptconline.global.",
             "Messenger College es el socio de la vía académica. Sus cursos con crédito aparecen como resúmenes. La universidad conserva los materiales completos y la decisión de admisión."
           ],
           "pt": [
             "O PTC é a via de formação e educação do PCG Global Missions. Diplomas: Messenger College.",
-            "É primeiro em IA e está construído sobre a plataforma de inteligência completa da PCG.",
+            "Está construído para o ministério e a formação missionária da PCG.",
             "A Mission One Eleven prepara missionários pioneiros. Seus sete cursos neste site são material aberto: podem ser assistidos, lidos e estudados sem uma conta em ptconline.global.",
             "O Messenger College é o parceiro da via acadêmica. Seus cursos com crédito aparecem como resumos. A faculdade guarda os materiais completos e a decisão de admissão."
           ]
@@ -90,10 +90,10 @@
             "Karl Hargestam is Global Missions Director of the Pentecostal Church of God (PCG), overseeing PCG Global Missions, including the Pentecostal Theological Consortium (PTC)."
           ],
           "es": [
-            "Karl Hargestam es director de Misiones Globales de la Pentecostal Church of God (PCG), supervisando PCG Global Missions, incluido el Consorcio Teológico Pentecostal (PTC)."
+            "Karl Hargestam es director de Misiones Globales de la Pentecostal Church of God (PCG), supervisando PCG Global Missions, incluido el Pentecostal Theological Consortium (PTC)."
           ],
           "pt": [
-            "Karl Hargestam é diretor de Missões Globais da Pentecostal Church of God (PCG), supervisionando o PCG Global Missions, incluindo o Consórcio Teológico Pentecostal (PTC)."
+            "Karl Hargestam é diretor de Missões Globais da Pentecostal Church of God (PCG), supervisionando o PCG Global Missions, incluindo o Pentecostal Theological Consortium (PTC)."
           ]
         },
         "links": [
@@ -110,8 +110,8 @@
     "title": { "en": "Karl Hargestam", "es": "Karl Hargestam", "pt": "Karl Hargestam" },
     "description": {
       "en": "Karl Hargestam is Global Missions Director of the Pentecostal Church of God (PCG), overseeing PCG Global Missions, including the Pentecostal Theological Consortium (PTC).",
-      "es": "Karl Hargestam es director de Misiones Globales de la Pentecostal Church of God (PCG), supervisando PCG Global Missions, incluido el Consorcio Teológico Pentecostal (PTC).",
-      "pt": "Karl Hargestam é diretor de Missões Globais da Pentecostal Church of God (PCG), supervisionando o PCG Global Missions, incluindo o Consórcio Teológico Pentecostal (PTC)."
+      "es": "Karl Hargestam es director de Misiones Globales de la Pentecostal Church of God (PCG), supervisando PCG Global Missions, incluido el Pentecostal Theological Consortium (PTC).",
+      "pt": "Karl Hargestam é diretor de Missões Globais da Pentecostal Church of God (PCG), supervisionando o PCG Global Missions, incluindo o Pentecostal Theological Consortium (PTC)."
     },
     "lead": false,
     "schema": "person",
@@ -123,10 +123,10 @@
             "Karl Hargestam is Global Missions Director of the Pentecostal Church of God (PCG), overseeing PCG Global Missions, including the Pentecostal Theological Consortium (PTC)."
           ],
           "es": [
-            "Karl Hargestam es director de Misiones Globales de la Pentecostal Church of God (PCG), supervisando PCG Global Missions, incluido el Consorcio Teológico Pentecostal (PTC)."
+            "Karl Hargestam es director de Misiones Globales de la Pentecostal Church of God (PCG), supervisando PCG Global Missions, incluido el Pentecostal Theological Consortium (PTC)."
           ],
           "pt": [
-            "Karl Hargestam é diretor de Missões Globais da Pentecostal Church of God (PCG), supervisionando o PCG Global Missions, incluindo o Consórcio Teológico Pentecostal (PTC)."
+            "Karl Hargestam é diretor de Missões Globais da Pentecostal Church of God (PCG), supervisionando o PCG Global Missions, incluindo o Pentecostal Theological Consortium (PTC)."
           ]
         }
       }
@@ -210,15 +210,15 @@
         "paragraphs": {
           "en": [
             "Open the course and use the videos, readings and week outline. You do not create an account on ptconline.global. A local mentor can walk through the same page with you. Watching a course here does not by itself give a certificate or academic credit.",
-            "On each open course, “Start the course, self-paced, free, no login” opens Week 1 on this website. This website is for self-paced, open learning. Links on the page move you from week to week. You do not need a Canvas account to watch and read."
+            "On each open course, “Start the course, self-paced, no login” opens Week 1 on this website. This website is for self-paced, open learning. Links on the page move you from week to week. You do not need a Canvas account to watch and read."
           ],
           "es": [
             "Abra el curso y use los videos, las lecturas y el esquema semanal. No se crea una cuenta en ptconline.global. Un mentor local puede recorrer la misma página con usted. Ver un curso aquí no otorga por sí solo un certificado ni crédito académico.",
-            "En cada curso abierto, «Empiece el curso, a su ritmo, gratis, sin iniciar sesión» abre la semana 1 en este sitio. Este sitio es para el estudio abierto, a su ritmo. Los enlaces de la página permiten pasar de una semana a otra. No hace falta una cuenta de Canvas para ver y leer."
+            "En cada curso abierto, «Empiece el curso, a su ritmo, sin iniciar sesión» abre la semana 1 en este sitio. Este sitio es para el estudio abierto, a su ritmo. Los enlaces de la página permiten pasar de una semana a otra. No hace falta una cuenta de Canvas para ver y leer."
           ],
           "pt": [
             "Abra o curso e use os vídeos, as leituras e o roteiro semanal. Você não cria uma conta em ptconline.global. Um mentor local pode percorrer a mesma página com você. Assistir a um curso aqui não concede, por si só, um certificado nem crédito acadêmico.",
-            "Em cada curso aberto, «Comece o curso, no seu ritmo, grátis, sem login» abre a semana 1 neste site. Este site é para o estudo aberto, no seu ritmo. Os links da página permitem passar de uma semana à outra. Não é preciso uma conta no Canvas para assistir e ler."
+            "Em cada curso aberto, «Comece o curso, no seu ritmo, sem login» abre a semana 1 neste site. Este site é para o estudo aberto, no seu ritmo. Os links da página permitem passar de uma semana à outra. Não é preciso uma conta no Canvas para assistir e ler."
           ]
         },
         "links": [
@@ -231,25 +231,25 @@
           "en": [
             "Mission One Eleven handles enrollment and certificates for its training. Use their sign-up. Canvas, linked from each open course, is where class assignments are turned in when a cohort is running.",
             "Canvas Lite is for a live, teacher-led class that meets on Zoom or online with a teacher. The website is for self-paced, open learning. Use Canvas when you want that live class: Zoom or online classes, discussion, assignments and a certificate.",
-            "To join a live class, create a free Canvas Lite account, choose Student, and enter the join code from Mission One Eleven. Each open course links here for those steps. Until a join code is added on that course, the cohort button opens the current Canvas course page, which asks you to log in.",
+            "To join a live class, create a Canvas Lite account, choose Student, and enter the join code from Mission One Eleven. Each open course links here for those steps. Until a join code is added on that course, the cohort button opens the current Canvas course page, which asks you to log in.",
             "Live cohorts open once at least 10 students sign up. Join the interest list with the sign-up on this page and we'll let you know when yours starts."
           ],
           "es": [
             "Mission One Eleven gestiona la inscripción y los certificados de su formación. Use su formulario de inscripción. Canvas, enlazado desde cada curso abierto, es donde se entregan las tareas cuando hay un grupo en marcha.",
             "Canvas Lite es para una clase en vivo con un profesor, por Zoom o en línea. El sitio web es para el estudio abierto, a su ritmo. Use Canvas cuando quiera esa clase en vivo: clases por Zoom o en línea, discusión, tareas y un certificado.",
-            "Para unirse a una clase en vivo, cree una cuenta gratuita de Canvas Lite, elija Estudiante (Student) e introduzca el código de unión de Mission One Eleven. Cada curso abierto enlaza aquí para esos pasos. Hasta que se añada un código de unión en ese curso, el botón del grupo abre la página actual del curso en Canvas, que pide iniciar sesión.",
+            "Para unirse a una clase en vivo, cree una cuenta de Canvas Lite, elija Estudiante (Student) e introduzca el código de unión de Mission One Eleven. Cada curso abierto enlaza aquí para esos pasos. Hasta que se añada un código de unión en ese curso, el botón del grupo abre la página actual del curso en Canvas, que pide iniciar sesión.",
             "Los grupos en vivo empiezan cuando se inscriben al menos 10 estudiantes. Únase a la lista de interés con la inscripción de esta página y le avisaremos cuando empiece el suyo."
           ],
           "pt": [
             "A Mission One Eleven cuida da inscrição e dos certificados da sua formação. Use a inscrição deles. O Canvas, ligado a partir de cada curso aberto, é onde as tarefas são entregues quando uma turma está em andamento.",
             "O Canvas Lite é para uma aula ao vivo com professor, no Zoom ou online. O site é para o estudo aberto, no seu ritmo. Use o Canvas quando quiser essa aula ao vivo: aulas no Zoom ou online, discussão, tarefas e um certificado.",
-            "Para entrar numa aula ao vivo, crie uma conta gratuita no Canvas Lite, escolha Estudante (Student) e informe o código de acesso da Mission One Eleven. Cada curso aberto liga para cá para esses passos. Até que um código de acesso seja acrescentado nesse curso, o botão da turma abre a página atual do curso no Canvas, que pede login.",
+            "Para entrar numa aula ao vivo, crie uma conta no Canvas Lite, escolha Estudante (Student) e informe o código de acesso da Mission One Eleven. Cada curso aberto liga para cá para esses passos. Até que um código de acesso seja acrescentado nesse curso, o botão da turma abre a página atual do curso no Canvas, que pede login.",
             "As turmas ao vivo abrem quando pelo menos 10 alunos se inscrevem. Entre na lista de interesse com a inscrição desta página e avisaremos quando a sua começar."
           ]
         },
         "links": [
           { "href": "https://www.missiononeeleven.se/home/sign-up/", "label": { "en": "Apply for certificate or enrollment", "es": "Solicitar certificado o inscripción", "pt": "Solicitar certificado ou inscrição" } },
-          { "href": "https://canvaslite.instructure.com/login/canvas", "label": { "en": "Create a free Canvas Lite account", "es": "Crear una cuenta gratuita de Canvas Lite", "pt": "Criar uma conta gratuita no Canvas Lite" } }
+          { "href": "https://canvaslite.instructure.com/login/canvas", "label": { "en": "Create a Canvas Lite account", "es": "Crear una cuenta de Canvas Lite", "pt": "Criar uma conta no Canvas Lite" } }
         ]
       },
       {
@@ -421,12 +421,12 @@
             "Partner names — Messenger College, Mission One Eleven, and Pentecostal Church of God — remain the property of those organizations."
           ],
           "es": [
-            "El texto escrito para ptconline.global pertenece al Consorcio Teológico Pentecostal, en conexión con PCG Global Missions, salvo que una página diga otra cosa.",
+            "El texto escrito para ptconline.global pertenece al Pentecostal Theological Consortium, en conexión con PCG Global Missions, salvo que una página diga otra cosa.",
             "El logotipo de Mission One Eleven en las páginas de sus cursos es el logotipo oficial de Mission One Eleven. Está alojado aquí para que esas páginas no dependan del sitio del socio. No es una marca de PTC, y no se redibuja ni se cambia de color.",
             "Los nombres de los socios — Messenger College, Mission One Eleven y Pentecostal Church of God — siguen siendo propiedad de esas organizaciones."
           ],
           "pt": [
-            "O texto escrito para ptconline.global pertence ao Consórcio Teológico Pentecostal, em conexão com o PCG Global Missions, salvo quando uma página diz outra coisa.",
+            "O texto escrito para ptconline.global pertence ao Pentecostal Theological Consortium, em conexão com o PCG Global Missions, salvo quando uma página diz outra coisa.",
             "O logotipo da Mission One Eleven nas páginas dos cursos dela é o logotipo oficial da Mission One Eleven. Está hospedado aqui para que essas páginas não dependam do site do parceiro. Não é uma marca do PTC, e não é redesenhado nem recolorido.",
             "Os nomes dos parceiros — Messenger College, Mission One Eleven e Pentecostal Church of God — continuam sendo propriedade dessas organizações."
           ]

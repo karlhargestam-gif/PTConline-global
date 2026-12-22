@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "Noto Serif Tibetan";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-serif-tibetan-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Serif Tibetan";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-serif-tibetan-400.woff2") format("woff2");
+}
+html[lang="dz"] body,
+html[lang="dz"] h1,
+html[lang="dz"] h2,
+html[lang="dz"] h3,
+html[lang="dz"] button,
+html[lang="dz"] input,
+html[lang="dz"] select,
+html[lang="dz"] textarea {
+  font-family: "Noto Serif Tibetan", "Open Sans", sans-serif;
+}
+
+html[lang="dz"] .official-bar,
+html[lang="dz"] .lang-picker-button,
+html[lang="dz"] .lang-menu,
+html[lang="dz"] .lang-menu-help,
+html[lang="dz"] .site-banner,
+html[lang="dz"] .site-footer,
+html[lang="dz"] .footer {
+  font-family: "Noto Serif Tibetan", "Open Sans", sans-serif;
+}

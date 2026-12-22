@@ -1,0 +1,1314 @@
+{
+  "id": "forerunner-weeks-6-9",
+  "code": "FXP-26b-INT2",
+  "title": "Forerunner: Weeks 6-9",
+  "level": "Forerunner",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Radical: Taking Back Your Faith from the American Dream",
+  "units": [
+    {
+      "title": "Forerunner: Weeks 6-9",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Forerunner: Weeks 6-9",
+              "body": {
+                "kind": "article",
+                "title": "Forerunner: Weeks 6-9",
+                "paragraphs": [
+                  "Weeks 6-9 move into basic theology and doctrine, helping you understand who God is and what your relationship is to him. The textbook for this course is Radical: Taking Back Your Faith from the American Dream by David Platt. https://www.amazon.com/Radical-Taking-Faith-American-Dream/dp/1601422210"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Weeks 6-9",
+              "body": {
+                "kind": "article",
+                "title": "Weeks 6-9",
+                "paragraphs": [
+                  "These weeks move into basic theology and doctrine: who God is, and what your relationship to him is. The questions include: Is God real? Who is Jesus? Why did he die? Complete Weeks 1-5 first. The textbook for this course is Radical: Taking Back Your Faith from the American Dream by David Platt. https://www.amazon.com/Radical-Taking-Faith-American-Dream/dp/1601422210"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 6 - Is God Real?",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 6 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 6 Objectives",
+                "paragraphs": [
+                  "Study the nature and character of God, the basics of theism, and Old Testament prophecy. We do not have time here to dive deeply into every argument."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Video Chat: Inspire a Shared Vision",
+              "body": {
+                "kind": "article",
+                "title": "Video Chat: Inspire a Shared Vision",
+                "paragraphs": [
+                  "Video Chat: Inspire a Shared Vision is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Is God Real?",
+              "body": {
+                "kind": "article",
+                "title": "Is God Real?",
+                "paragraphs": [
+                  "Basic doctrines this week: Is God real? The lesson sets atheism, agnosticism, and theism side by side."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Dealing with Doubt",
+              "body": {
+                "kind": "article",
+                "title": "Dealing with Doubt",
+                "paragraphs": [
+                  "The lesson takes up the problem of evil and Hebrews 11:6."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Four New Arguments",
+              "body": {
+                "kind": "video",
+                "youtube": "gIorXcloIac",
+                "videoTitle": "Four New Arguments"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Arguments for God's Existence",
+              "body": {
+                "kind": "article",
+                "title": "Arguments for God's Existence",
+                "paragraphs": [
+                  "Arguments for God's Existence is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Science and God",
+              "body": {
+                "kind": "video",
+                "youtube": "UjGPHF5A6Po",
+                "videoTitle": "Science and God"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Understanding God's Nature",
+              "body": {
+                "kind": "article",
+                "title": "Understanding God's Nature",
+                "paragraphs": [
+                  "Understanding God's Nature is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Trinity, part 1",
+              "body": {
+                "kind": "article",
+                "title": "The Trinity, part 1",
+                "paragraphs": [
+                  "The lesson holds three words together: unity, equality, and distinction. God is just and loving and God and powerful."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Trinity, part 2",
+              "body": {
+                "kind": "video",
+                "youtube": "eAvYmE2YYIU",
+                "videoTitle": "The Trinity, part 2"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: Prophecy and Exile",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: Prophecy and Exile",
+                "paragraphs": [
+                  "If we ever hope to hear the prophets, we read them as covenant messengers, not as a puzzle."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Reading the Prophets",
+              "body": {
+                "kind": "video",
+                "youtube": "edcqUu_BtN0",
+                "videoTitle": "Reading the Prophets"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Read the Prophets, extra 1",
+              "body": {
+                "kind": "video",
+                "youtube": "d0A6Uchb1F8",
+                "videoTitle": "How to Read the Prophets, extra 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How to Read the Prophets, extra 2",
+              "body": {
+                "kind": "video",
+                "youtube": "kE6SZ1ogOVU",
+                "videoTitle": "How to Read the Prophets, extra 2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Jeremiah",
+              "body": {
+                "kind": "video",
+                "youtube": "RSK36cHbrk0",
+                "videoTitle": "Jeremiah"
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Jeremiah and the nations",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Jeremiah has no concern for other people groups.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 6 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w6-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "God's love is real, no matter what you do which of these?",
+                    "choices": [
+                      "Feel",
+                      "Think",
+                      "See",
+                      "Hear"
+                    ],
+                    "answer": 0,
+                    "explain": "Feel"
+                  },
+                  {
+                    "text": "Which is not a major concern in the prophets?",
+                    "choices": [
+                      "Covenant",
+                      "Repentance",
+                      "The day of the Lord",
+                      "Legalism"
+                    ],
+                    "answer": 3,
+                    "explain": "Legalism"
+                  },
+                  {
+                    "text": "Which is not one of the three Trinity words from the lesson?",
+                    "choices": [
+                      "Unity",
+                      "Personhood",
+                      "Equality",
+                      "Distinction"
+                    ],
+                    "answer": 1,
+                    "explain": "Personhood"
+                  },
+                  {
+                    "text": "Which is not one of Frank Pastore's four big bangs?",
+                    "choices": [
+                      "Biological",
+                      "Anthropological",
+                      "Psychological",
+                      "Theological"
+                    ],
+                    "answer": 3,
+                    "explain": "Theological"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The exile",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The exile shows a cruel God and no hope.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The prophets' method",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The prophets were called to deliver the message through physical combat.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "One God, three persons",
+              "body": {
+                "kind": "true_false",
+                "prompt": "There is one God in three persons.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "A finely tuned universe",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The videos argue that a finely tuned universe points to an intelligent designer.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Theism",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Theism means that God does not exist.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 6 Conversation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w6-post-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 200 to 250 words for this week's conversation, then reply to two classmates in 100 to 150 words altogether. The class forum is not on this page, so write the post here.",
+                "minChars": 1000
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Radical this week",
+              "body": {
+                "kind": "article",
+                "title": "Radical this week",
+                "paragraphs": [
+                  "There is no chapter review this week. Rest, catch up, or read ahead in chapter 5."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 7 - What Is Faith?",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 7 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 7 Objectives",
+                "paragraphs": [
+                  "Study faith and salvation, and faith in the middle of struggle."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Halfway Meeting",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w7-meet-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Meet your mentor this week or next. Talk about progress on the growth plan, what you are doing well, what needs work, and one key lesson.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What Is Faith?",
+              "body": {
+                "kind": "article",
+                "title": "What Is Faith?",
+                "paragraphs": [
+                  "Basic doctrines this week deal exclusively with faith."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Activate Your Faith",
+              "body": {
+                "kind": "article",
+                "title": "Activate Your Faith",
+                "paragraphs": [
+                  "Activate Your Faith is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Saved by Faith",
+              "body": {
+                "kind": "article",
+                "title": "Saved by Faith",
+                "paragraphs": [
+                  "Saved by Faith is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Finding God When He Feels Far",
+              "body": {
+                "kind": "article",
+                "title": "Finding God When He Feels Far",
+                "paragraphs": [
+                  "Finding God When He Feels Far is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Practicing Confession",
+              "body": {
+                "kind": "article",
+                "title": "Practicing Confession",
+                "paragraphs": [
+                  "Practicing Confession is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: Israel's Rebirth",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: Israel's Rebirth",
+                "paragraphs": [
+                  "The reading is prophecy around the return from exile."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Way of Exile",
+              "body": {
+                "kind": "video",
+                "youtube": "XzWpa0gcPyo",
+                "videoTitle": "The Way of Exile"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Way of Exile, extra 1",
+              "body": {
+                "kind": "video",
+                "youtube": "9cSC9uobtPM",
+                "videoTitle": "The Way of Exile, extra 1"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Way of Exile, extra 2",
+              "body": {
+                "kind": "video",
+                "youtube": "JydNSlufRIs",
+                "videoTitle": "The Way of Exile, extra 2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ezra and Nehemiah",
+              "body": {
+                "kind": "video",
+                "youtube": "MkETkRv9tG8",
+                "videoTitle": "Ezra and Nehemiah"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Resist and Remain",
+              "body": {
+                "kind": "article",
+                "title": "Resist and Remain",
+                "paragraphs": [
+                  "Resist and Remain is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 7 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w7-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who led the spiritual reform after the exile?",
+                    "choices": [
+                      "Zerubbabel",
+                      "Ezra",
+                      "Nehemiah",
+                      "Cyrus"
+                    ],
+                    "answer": 1,
+                    "explain": "Ezra"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "A phone call",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Calling is likened to a telephone conversation.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 7 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w7-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The struggle of the return included what?",
+                    "choices": [
+                      "Leadership",
+                      "Displaced people",
+                      "A ruined land",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "The people were exiled in which place?",
+                    "choices": [
+                      "Egypt",
+                      "Persia",
+                      "Macedonia",
+                      "Babylon"
+                    ],
+                    "answer": 3,
+                    "explain": "Babylon"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Works",
+              "body": {
+                "kind": "true_false",
+                "prompt": "We are saved by works, not by faith.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Loyalty and subversion",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Daniel holds a tension between loyalty and subversion.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Two kinds of faith",
+              "body": {
+                "kind": "true_false",
+                "prompt": "There is no difference between natural faith and spiritual faith.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Faith is a first word and a second word. Put the two words from the lesson in order.",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "decision",
+                  "declaration"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 7 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w7-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Being declared righteous is called what?",
+                    "choices": [
+                      "Adoption",
+                      "Election",
+                      "Justification",
+                      "Sanctification"
+                    ],
+                    "answer": 2,
+                    "explain": "Justification"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Exile and the human condition",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Exile is a symbol of the human condition.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 7 Response",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w7-research-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "There is no group post this week. Research the prompt named with the lesson and respond in 300 to 350 words.",
+                "minChars": 1500
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Radical, chapter 5",
+              "body": {
+                "kind": "article",
+                "title": "Radical, chapter 5",
+                "paragraphs": [
+                  "Read chapter 5 of Radical by David Platt. The review is in Forerunner: Book Reviews."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 8 - Who Is Jesus?",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 8 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 8 Objectives",
+                "paragraphs": [
+                  "Answer the myths about Jesus, solidify the truths, and name the implications."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Second Meeting",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w8-meet-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Schedule the second meeting with your mentor.",
+                "minChars": 80
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Who Is Jesus?",
+              "body": {
+                "kind": "article",
+                "title": "Who Is Jesus?",
+                "paragraphs": [
+                  "Basic doctrines this week ask who Jesus is. The lesson points to the challenge associated with C. S. Lewis."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Case for Christ",
+              "body": {
+                "kind": "article",
+                "title": "The Case for Christ",
+                "paragraphs": [
+                  "The Case for Christ is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What We Can Know about Jesus",
+              "body": {
+                "kind": "article",
+                "title": "What We Can Know about Jesus",
+                "paragraphs": [
+                  "What We Can Know about Jesus is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Christology",
+              "body": {
+                "kind": "article",
+                "title": "Christology",
+                "paragraphs": [
+                  "Christology is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Son of Man",
+              "body": {
+                "kind": "video",
+                "youtube": "z6cWEcqxhlI",
+                "videoTitle": "Son of Man"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Atonement",
+              "body": {
+                "kind": "video",
+                "youtube": "G_OlRWGLdnw",
+                "videoTitle": "Atonement"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: The Gospels",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: The Gospels",
+                "paragraphs": [
+                  "The reading turns to the Gospels."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Israel's Messianic Expectation",
+              "body": {
+                "kind": "article",
+                "title": "Israel's Messianic Expectation",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Jesus Is Messiah",
+              "body": {
+                "kind": "article",
+                "title": "Jesus Is Messiah",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Luke 1-2",
+              "body": {
+                "kind": "video",
+                "youtube": "_OLezoUvOEQ",
+                "videoTitle": "Luke 1-2"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Seasons",
+              "body": {
+                "kind": "video",
+                "youtube": "cFEwV77n1Ng",
+                "videoTitle": "Seasons"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Luke 19-23",
+              "body": {
+                "kind": "video",
+                "youtube": "_unHmAf7INk",
+                "videoTitle": "Luke 19-23"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Luke 24",
+              "body": {
+                "kind": "video",
+                "youtube": "Vb24Lk1Oh5M",
+                "videoTitle": "Luke 24"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Luke's two volumes",
+              "body": {
+                "kind": "article",
+                "title": "Luke's two volumes",
+                "paragraphs": [
+                  "Luke concludes his first volume and points to the second, the book of Acts."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 8 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w8-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "How do we participate in Jesus' death and resurrection?",
+                    "choices": [
+                      "Water baptism",
+                      "Communion",
+                      "Animal sacrifice",
+                      "Water baptism and communion"
+                    ],
+                    "answer": 3,
+                    "explain": "Water baptism and communion"
+                  },
+                  {
+                    "text": "Why is it called gospel, good news?",
+                    "choices": [
+                      "He has authority over death",
+                      "He took the punishment",
+                      "He proved he is the Son of God",
+                      "He opened the way of forgiveness",
+                      "All of these"
+                    ],
+                    "answer": 4,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "How many days passed before the ascension?",
+                    "choices": [
+                      "3",
+                      "7",
+                      "21",
+                      "40"
+                    ],
+                    "answer": 3,
+                    "explain": "40"
+                  },
+                  {
+                    "text": "Reconciliation through sacrifice is called what?",
+                    "choices": [
+                      "Sanctification",
+                      "Atonement",
+                      "Justification",
+                      "Adoption"
+                    ],
+                    "answer": 1,
+                    "explain": "Atonement"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The birth stories",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The birth stories symbolize a wrathful judge.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Good news",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Gospel means good news.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Victory",
+              "body": {
+                "kind": "true_false",
+                "prompt": "He took our sins and was victorious over evil.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 8 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w8-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Jesus came as the what?",
+                    "choices": [
+                      "Friend",
+                      "Judge",
+                      "Messiah",
+                      "Teacher"
+                    ],
+                    "answer": 2,
+                    "explain": "Messiah"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Half and half",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Jesus was 50 percent God and 50 percent man.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 8 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w8-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which theory in the lesson attacks the bodily resurrection? The recorded key is Hallucination Theory.",
+                    "choices": [
+                      "Conspiracy",
+                      "Hallucination Theory",
+                      "Swoon",
+                      "Myth"
+                    ],
+                    "answer": 1,
+                    "explain": "Hallucination Theory"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 8 Response",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w8-research-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "There is no group post this week. Research the prompt named with the lesson and respond in 300 to 350 words.",
+                "minChars": 1500
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Radical this week",
+              "body": {
+                "kind": "article",
+                "title": "Radical this week",
+                "paragraphs": [
+                  "There is no chapter review this week."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Week 9 - The Holy Spirit",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Week 9 Objectives",
+              "body": {
+                "kind": "article",
+                "title": "Week 9 Objectives",
+                "paragraphs": [
+                  "Ask who the Spirit is, and trace the presence of God from the Old Testament to the New. In the Old Testament the Spirit came upon people at certain times."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Upcoming Work",
+              "body": {
+                "kind": "article",
+                "title": "Upcoming Work",
+                "paragraphs": [
+                  "Weeks 10-12 include the final project, the final exam, and the optional spiritual formation journal. Study guides open in that course."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Holy Spirit",
+              "body": {
+                "kind": "article",
+                "title": "The Holy Spirit",
+                "paragraphs": [
+                  "Basic doctrines this week are about the Holy Spirit."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Holy Spirit",
+              "body": {
+                "kind": "video",
+                "youtube": "oNNZO9i1Gjc",
+                "videoTitle": "Holy Spirit"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Pneumatology",
+              "body": {
+                "kind": "article",
+                "title": "Pneumatology",
+                "paragraphs": [
+                  "Pneumatology is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Fruit of the Spirit",
+              "body": {
+                "kind": "article",
+                "title": "Fruit of the Spirit",
+                "paragraphs": [
+                  "Fruit of the Spirit is named in the course. The file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Take a moment",
+              "body": {
+                "kind": "article",
+                "title": "Take a moment",
+                "paragraphs": [
+                  "Take just a moment with the fruit of the Spirit."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Spirit and the Word",
+              "body": {
+                "kind": "article",
+                "title": "The Spirit and the Word",
+                "paragraphs": [
+                  "The lesson is the Spirit's work of illumination."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Studying the Bible",
+              "body": {
+                "kind": "article",
+                "title": "Studying the Bible",
+                "paragraphs": [
+                  "This recording is named in the course. A playable file is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Bible Study: Acts",
+              "body": {
+                "kind": "article",
+                "title": "Bible Study: Acts",
+                "paragraphs": [
+                  "The reading is the book of Acts and the presence of God. The prophets, inspired by the Spirit, pointed ahead. Ezekiel's temple vision is in Ezekiel 40-48."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Day of Pentecost",
+              "body": {
+                "kind": "article",
+                "title": "The Day of Pentecost",
+                "paragraphs": [
+                  "You will be my witnesses to the ends of the earth (Acts 1:8). The people of God become a temple of the Holy Spirit."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Acts 1-7",
+              "body": {
+                "kind": "video",
+                "youtube": "JQhkWmFJKnA",
+                "videoTitle": "Acts 1-7"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Acts 8-12",
+              "body": {
+                "kind": "video",
+                "youtube": "oiVAbkINtRU",
+                "videoTitle": "Acts 8-12"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Week 9 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w9-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Who watched Stephen being stoned?",
+                    "choices": [
+                      "Jesus",
+                      "Saul",
+                      "Peter",
+                      "Satan"
+                    ],
+                    "answer": 1,
+                    "explain": "Saul"
+                  },
+                  {
+                    "text": "What is the purpose of Spirit baptism?",
+                    "choices": [
+                      "Empowerment to witness",
+                      "Tongues for their own sake",
+                      "To make someone perfect",
+                      "To make someone immune"
+                    ],
+                    "answer": 0,
+                    "explain": "Empowerment to witness"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Why Pentecost matters",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The lesson lists Jesus' ascension as a reason Pentecost is significant.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Bookends",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The fruit of the Spirit is bookended by love and self-control.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Pneumatology",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Pneumatology has to keep a balance.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Greater than the temple",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Jesus is greater than the temple.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Seeking tongues",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Spirit baptism comes from seeking tongues.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Earth, wind, and fire",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The symbols of Pentecost are earth, wind, and fire.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Joel's words",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Peter quoted Joel.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Inward and outward",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The fruit is produced inwardly and outwardly.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Week 9 Conversation",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "forerunner-weeks-6-9-w9-post-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 200 to 250 words for this week's conversation, then reply to two classmates in 100 to 150 words altogether. The class forum is not on this page, so write the post here.",
+                "minChars": 1000
+              }
+            },
+            {
+              "type": "Reading",
+              "title": "Radical, chapter 6",
+              "body": {
+                "kind": "article",
+                "title": "Radical, chapter 6",
+                "paragraphs": [
+                  "Read chapter 6 of Radical by David Platt. The review is in Forerunner: Book Reviews."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Next course",
+              "body": {
+                "kind": "article",
+                "title": "Next course",
+                "paragraphs": [
+                  "Weeks 10-12 take up Pentecostal uniqueness."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

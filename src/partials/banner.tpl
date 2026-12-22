@@ -2,21 +2,25 @@
       <a class="banner-brand" href="{{home_href}}" aria-label="{{name}}">
         <span class="banner-name">Theological Consortium</span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav">Explore</button>
-      <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}">
-        <a href="{{home_href}}">{{home_label}}</a>
-        <a href="{{courses_href}}">{{courses_label}}</a>
-        <a href="{{submit_href}}">{{submit_label}}</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="banner-nav" data-chrome="explore">{{explore_label}}</button>
+      <nav class="banner-nav" id="banner-nav" aria-label="{{nav_label}}" data-chrome-aria="primary">
+        <a href="{{home_href}}" data-chrome="home" data-chrome-href="homeHref">{{home_label}}</a>
+        <a href="{{courses_href}}" data-chrome="courses" data-chrome-href="coursesHref">{{courses_label}}</a>
+        <a class="studies-top" href="{{studies_href}}">{{studies_label}}</a>
+        <a href="{{school_href}}" data-chrome="school" data-chrome-href="schoolHref">{{school_label}}</a>
+        <a href="{{submit_href}}" data-chrome="submit">{{submit_label}}</a>
         <details class="resources-menu">
-          <summary>{{resources_label}}</summary>
+          <summary data-chrome="resources">{{resources_label}}</summary>
           <div class="resources-panel">
-            <a class="nav-gospel" href="{{gospel_href}}">{{gospel_label}}</a>
-            <a class="nav-cq" href="{{cq_href}}">{{cq_label}}</a>
-            <a class="nav-story" href="{{story_href}}">{{story_label}}</a>
+            <a href="{{studies_href}}">{{studies_label}}</a>
+            <a class="nav-dmd" href="{{dmd_href}}" data-chrome="dmd" data-chrome-href="dmdHref">{{dmd_label}}</a>
+            <a class="nav-gospel" href="{{gospel_href}}" data-chrome="gospel">{{gospel_label}}</a>
+            <a class="nav-cq" href="{{cq_href}}" data-chrome="cq">{{cq_label}}</a>
+            <a class="nav-story" href="{{story_href}}" data-chrome="story">{{story_label}}</a>
           </div>
         </details>
       </nav>
-      <span class="lang-switch" aria-label="Language">{{lang_switch}}</span>
+      {{lang_switch}}
       <a class="give-button" href="https://www.pcgmission.org/give/" target="_blank" rel="noopener noreferrer">GIVE</a>
       <script>
         (function () {
@@ -43,4 +47,5 @@
           if (mobileResources.addEventListener) mobileResources.addEventListener("change", syncResources);
         })();
       </script>
+      <script src="/assets/js/lang-picker.js" defer></script>
     </header>

@@ -1,0 +1,403 @@
+{
+  "id": "christian-worldview",
+  "code": "O302",
+  "title": "Christian Worldview",
+  "level": "Ordained",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Hidden Worldviews",
+  "units": [
+    {
+      "title": "Christian Worldview",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Christian Worldview",
+              "body": {
+                "kind": "article",
+                "title": "Christian Worldview",
+                "paragraphs": [
+                  "The course helps learners recognize rival cultural stories, including individualism, consumerism, nationalism, moral relativism, scientific naturalism, New Age thinking, postmodern tribalism, and salvation as therapy, and to meet people in honest conversation. The textbook for this course is Hidden Worldviews: Eight Cultural Stories That Shape Our Lives by Steve Wilkens and Mark L. Sanford. https://www.pcg.org/product/hidden-worldviews"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 - Worldviews Over Coffee",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Worldviews Over Coffee",
+              "body": {
+                "kind": "article",
+                "title": "Worldviews Over Coffee",
+                "paragraphs": [
+                  "Read chapter 1. The textbook for this course is Hidden Worldviews: Eight Cultural Stories That Shape Our Lives by Steve Wilkens and Mark L. Sanford. https://www.pcg.org/product/hidden-worldviews"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "How Our Worldview Impacts Our Reading of Scripture",
+              "body": {
+                "kind": "video",
+                "youtube": "HhOPcFcHW3M",
+                "videoTitle": "How Our Worldview Impacts Our Reading of Scripture"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 1 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u1-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer both parts in 150 to 200 words each. First, James Sire's definition of worldview is quoted in Wilkens and Sanford (the Real-Life, Whole-Life Worldviews section). Compare that quotation with N. T. Wright's description in the video. What is your definition of a worldview, and how do you support it? Second, review Worldviews as Story, beginning near page 17. Why does it matter to treat the biblical worldview as an ongoing story rather than only a set of intellectual presuppositions?",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 - Individualism",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Individualism",
+              "body": {
+                "kind": "article",
+                "title": "Individualism",
+                "paragraphs": [
+                  "Read chapter 2, Individualism: I Am the Center of the Universe."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Truth about Expressive Individualism",
+              "body": {
+                "kind": "video",
+                "youtube": "i0EgtiAT1Sc",
+                "videoTitle": "The Truth about Expressive Individualism"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 2 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u2-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer each part in 50 to 100 words. How is individualism at odds with the four cardinal virtues? Review Freedom and Fulfillment Are My Right. Name two or three differences between utilitarian and expressive individualism. What is your reaction to the video's picture of Christian expressive individualism, including the example of Augustine looking back in the Confessions?",
+                "minChars": 250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 - Consumerism",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Consumerism",
+              "body": {
+                "kind": "article",
+                "title": "Consumerism",
+                "paragraphs": [
+                  "Read chapter 3, Consumerism: I Am What I Own."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "I Don't Like That Style of Worship",
+              "body": {
+                "kind": "video",
+                "youtube": "cTE4xtKwx20",
+                "videoTitle": "I Don't Like That Style of Worship"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 3 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u3-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer each part in 150 to 200 words. Define consumerism in your own words from the chapter, beginning with Accumulating and Using Things Brings Fulfillment, and drawing on Money Is Power and I Discard What Ceases to Fulfill Me. Then compare or contrast this pastor's confession with the video: there is a stronghold of music in my church. I like the newer music, but if I ask the team to learn newer songs instead of the old hymns, the people stop giving.",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 - Nationalism",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Nationalism",
+              "body": {
+                "kind": "article",
+                "title": "Nationalism",
+                "paragraphs": [
+                  "Read chapter 4, Nationalism: My Nation, Under God."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Christian Nationalism in Public Debate",
+              "body": {
+                "kind": "video",
+                "youtube": "ubUH8_5l_ps",
+                "videoTitle": "Christian Nationalism in Public Debate"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 4 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u4-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer each part in 150 to 200 words. What are your reactions to the opening of the section on national identity and understanding ourselves? What hot topic do you hear in that paragraph? Then start with the section on nationalism turning what should be measured into the standard of measurement, and contrast it with the video.",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 - Moral Relativism",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Moral Relativism",
+              "body": {
+                "kind": "article",
+                "title": "Moral Relativism",
+                "paragraphs": [
+                  "Read chapter 5."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "No One Is Really a Relativist",
+              "body": {
+                "kind": "video",
+                "youtube": "8UGR6mFVShE",
+                "videoTitle": "No One Is Really a Relativist"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 5 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u5-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer each part in 150 to 200 words. The book says that claiming it is universally true that no universal truth exists is suspect, and that saying there is no absolute truth is itself an attempt to state an absolute truth. Share one or two ways you support the idea of truth. Then, from Sean McDowell's video, state in your own words some problems with moral relativism.",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 - Scientific Naturalism",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Scientific Naturalism",
+              "body": {
+                "kind": "article",
+                "title": "Scientific Naturalism",
+                "paragraphs": [
+                  "Read chapter 6, Only Matter Matters."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Is Determinism the True Nature of Reality?",
+              "body": {
+                "kind": "video",
+                "youtube": "__IhlhAbK7E",
+                "videoTitle": "Is Determinism the True Nature of Reality?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 6 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u6-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer each part in 150 to 200 words. Review Naturalism as Religion. The Humanist Manifesto offers one picture of the good life. How would you respond if a college student in your congregation asked, for a class project, how you define the good life? Then choose only one set: Is the good life predetermined, and if so, by whom? What is your reaction to determinism in the video? Or respond to the claim, America is back, but for how long? What is the good life, or telos, for a nation? Or how might the good life relate to an individual, a church, or a society? Give an example. Telos is the ancient word for an ultimate purpose and the path toward it.",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 - The New Age",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "The New Age",
+              "body": {
+                "kind": "article",
+                "title": "The New Age",
+                "paragraphs": [
+                  "Read chapter 7, Are We Gods or Are We God's?"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "New Age Obsession Takes a Dark Turn",
+              "body": {
+                "kind": "video",
+                "youtube": "jZQoojK-kPM",
+                "videoTitle": "New Age Obsession Takes a Dark Turn"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 7 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u7-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer in 150 to 200 words. Choose one of the four problems with the New Age, beginning at Potential Problems with the New Age. Restate that problem, then say why you chose it or how you would use it in conversation. Then choose one set: Have you seen someone come to faith in Christ after Wicca or the New Age? Can you describe the testimony and how that person matured? Or how has your understanding of the New Age changed, and what are your key takeaways?",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 - Postmodern Tribalism",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Postmodern Tribalism",
+              "body": {
+                "kind": "article",
+                "title": "Postmodern Tribalism",
+                "paragraphs": [
+                  "Read chapter 8, My Tribe, My Worldview."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Is Postmodernism and How Does It Affect Our Culture?",
+              "body": {
+                "kind": "video",
+                "youtube": "F684-pRIv1Y",
+                "videoTitle": "What Is Postmodernism and How Does It Affect Our Culture?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 8 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-u8-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Answer each part in 150 to 200 words. A paradigm shift is not fully felt for a long time. Review the brief history of postmodernism in the book and the video, including Rene Descartes and Jean-Francois Lyotard. What postmodern changes are you witnessing? What changes would you expect if everyone were postmodern, but are not happening? Where has postmodernism not yet left an imprint? Then choose one section of the chapter and join it to knowledge or experience you already have. The book uses mosaic in place of an older picture of many cultures side by side.",
+                "minChars": 750
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 - Salvation by Therapy",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Salvation by Therapy",
+              "body": {
+                "kind": "article",
+                "title": "Salvation by Therapy",
+                "paragraphs": [
+                  "Read chapter 9, Not as Good as It Gets. There is no separate reflection. Use this chapter as you prepare the final essay."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Impact of Dallas Willard on Counseling and Psychotherapy",
+              "body": {
+                "kind": "video",
+                "youtube": "E_XT5cHjnQw",
+                "videoTitle": "The Impact of Dallas Willard on Counseling and Psychotherapy"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 - Developing Your Worldview",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Developing Your Worldview",
+              "body": {
+                "kind": "article",
+                "title": "Developing Your Worldview",
+                "paragraphs": [
+                  "Read chapter 10, The Contours of a Christian Worldview, and chapter 11, Developing a Christian Worldview."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Worldview Essay",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "christian-worldview-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write 500 to 750 words on your worldview. Start with the definition you wrote in unit 1, and say how you would change it now. Draw on your reading and reflections. You may outline the essay in one of three ways from the last chapters: a retelling of the salvation narrative in chapter 10, John Wesley's quadrilateral in chapter 11, or the closing section Prospective: What Should We Expect From a Christian Worldview.",
+                "minChars": 2500
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

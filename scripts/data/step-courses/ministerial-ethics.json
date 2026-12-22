@@ -1,0 +1,659 @@
+{
+  "id": "ministerial-ethics",
+  "code": "O304",
+  "title": "Ministerial Ethics",
+  "level": "Ordained",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "Ministerial Ethics",
+  "units": [
+    {
+      "title": "Ministerial Ethics",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Ministerial Ethics",
+              "body": {
+                "kind": "article",
+                "title": "Ministerial Ethics",
+                "paragraphs": [
+                  "A minister lives and tells the truth of the Bible, following Jesus. Holiness, not a softer trait, is the cornerstone of God's character. Integrity means the minister lives what is preached. The textbook for this course is Ministerial Ethics: A Guide for Spirit-Filled Leaders by T. Burton Pierce. https://www.pcg.org/product/ministerial-ethics"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 - What Is Ethics?",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "What Is Ethics?",
+              "body": {
+                "kind": "article",
+                "title": "What Is Ethics?",
+                "paragraphs": [
+                  "Read chapter 1. Ethics is related to custom. The Greek word ethos points to a foundation. God's holiness is separation and faithfulness. The Ten Commandments and the Sermon on the Mount, with 1 Corinthians 9, Titus 1, and 1 Timothy 3, shape a minister's life. The textbook for this course is Ministerial Ethics: A Guide for Spirit-Filled Leaders by T. Burton Pierce. https://www.pcg.org/product/ministerial-ethics"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Is Christian Ethics?",
+              "body": {
+                "kind": "video",
+                "youtube": "b5F06mWY-88",
+                "videoTitle": "What Is Christian Ethics?"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "The Power of the Cross in Christian Ethics",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-cross-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In about 300 words, how does the power of the cross relate to Christian ethics? Use Scripture without stacking verses. You may describe someone whose life was changed by Christ.",
+                "minChars": 1500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Test",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-u1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What most enables a believer to live ethically?",
+                    "choices": [
+                      "Encouragement",
+                      "Attending church",
+                      "The power of the Holy Spirit",
+                      "Treating others right"
+                    ],
+                    "answer": 2,
+                    "explain": "The power of the Holy Spirit"
+                  },
+                  {
+                    "text": "What is the positive change the cross makes?",
+                    "choices": [
+                      "Spiritually alive and perceptive",
+                      "It causes the person to live a good life",
+                      "It causes a person to treat a neighbor right",
+                      "It causes a person to criticize others who do not follow Christ"
+                    ],
+                    "answer": 0,
+                    "explain": "Spiritually alive and perceptive"
+                  },
+                  {
+                    "text": "Which of the following is not a basis for judging which pleasures are acceptable?",
+                    "choices": [
+                      "When self-love dominates the pleasure-seeker's heart",
+                      "When pleasure is harmful to oneself or to others",
+                      "When the church determines right from wrong",
+                      "When pleasures become obsessive"
+                    ],
+                    "answer": 2,
+                    "explain": "When the church determines right from wrong"
+                  },
+                  {
+                    "text": "What is the major statement of ethics in the Old Testament?",
+                    "choices": [
+                      "The Ten Commandments",
+                      "Psalm 23",
+                      "Genesis",
+                      "The Psalms"
+                    ],
+                    "answer": 0,
+                    "explain": "The Ten Commandments"
+                  },
+                  {
+                    "text": "What is the primary characteristic of God in this study?",
+                    "choices": [
+                      "Joy",
+                      "Love",
+                      "Peace",
+                      "Holiness"
+                    ],
+                    "answer": 3,
+                    "explain": "Holiness"
+                  },
+                  {
+                    "text": "What does the Greek word ethos mean?",
+                    "choices": [
+                      "Biblical",
+                      "Foundation",
+                      "Relational",
+                      "Enthusiasm"
+                    ],
+                    "answer": 1,
+                    "explain": "Foundation"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 - Old and New Testament Roots",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Old and New Testament Roots for Ethics",
+              "body": {
+                "kind": "article",
+                "title": "Old and New Testament Roots for Ethics",
+                "paragraphs": [
+                  "Read chapters 2 and 3. The lecture treats the Ten Commandments, including the larger body of Mosaic commands noted by Higginson, and the Sermon on the Mount with the Golden Rule."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Are the Ten Commandments Still Relevant Today?",
+              "body": {
+                "kind": "article",
+                "title": "Are the Ten Commandments Still Relevant Today?",
+                "paragraphs": [
+                  "Read Jack Wellman's article. A related study is at https://www.whatchristianswanttoknow.com/what-does-the-bible-say-about-lying-a-christian-study/ . If love is quoted, the verse is John 14:15."
+                ],
+                "source": "https://www.whatchristianswanttoknow.com/an-introduction-to-the-ten-commandments/"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Sermon on the Mount",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-sermon-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In about 300 words, describe how the Sermon on the Mount relates to a minister's ethics and personal life.",
+                "minChars": 1500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Test",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-u2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What is God most concerned with when we pray?",
+                    "choices": [
+                      "The length of our praying",
+                      "The sincerity of our praying",
+                      "The amount of our praying",
+                      "The focus of our praying"
+                    ],
+                    "answer": 1,
+                    "explain": "The sincerity of our praying"
+                  },
+                  {
+                    "text": "When did the Law become superseded by the grace of God, in this test?",
+                    "choices": [
+                      "At the giving of the Ten Commandments",
+                      "In Matthew 5:20, when sins of the Law became sins of the heart",
+                      "At the Day of Pentecost",
+                      "In John 3:16"
+                    ],
+                    "answer": 1,
+                    "explain": "In Matthew 5:20, when sins of the Law became sins of the heart"
+                  },
+                  {
+                    "text": "What was Jesus' attitude toward the Old Testament Law?",
+                    "choices": [
+                      "He did not come to abolish the Law but to fulfill it",
+                      "It was no longer needed since he was present",
+                      "Believers must follow the letter of the Law",
+                      "He had no opinion of the Law"
+                    ],
+                    "answer": 0,
+                    "explain": "He did not come to abolish the Law but to fulfill it"
+                  },
+                  {
+                    "text": "What makes the Sermon on the Mount so special?",
+                    "choices": [
+                      "It is found in the Gospel of Matthew",
+                      "It is a systematic statement of the main elements of the Christian ethic",
+                      "It is the longest sermon of Jesus in the Gospels",
+                      "It only repeats the laws of the Old Testament"
+                    ],
+                    "answer": 1,
+                    "explain": "It is a systematic statement of the main elements of the Christian ethic"
+                  },
+                  {
+                    "text": "Why is adultery listed in the Ten Commandments, according to the textbook?",
+                    "choices": [
+                      "It causes grief in the hearts of children",
+                      "It is illegal",
+                      "It involves the violation of up to six other commandments",
+                      "It brings financial disaster"
+                    ],
+                    "answer": 2,
+                    "explain": "It involves the violation of up to six other commandments"
+                  },
+                  {
+                    "text": "Which of the Ten Commandments carries a promise of long life?",
+                    "choices": [
+                      "Honoring father and mother",
+                      "Keeping the Sabbath holy",
+                      "Not stealing",
+                      "Not bearing false witness"
+                    ],
+                    "answer": 0,
+                    "explain": "Honoring father and mother"
+                  },
+                  {
+                    "text": "How many commands were given by Moses, according to Richard Higginson?",
+                    "choices": [
+                      "1000",
+                      "29",
+                      "450",
+                      "613"
+                    ],
+                    "answer": 3,
+                    "explain": "613"
+                  },
+                  {
+                    "text": "What stands out to Israel as the foundation for ethical behavior in the Old Testament?",
+                    "choices": [
+                      "The teachings of David",
+                      "The Passover",
+                      "The Ten Commandments",
+                      "The crossing of the Red Sea"
+                    ],
+                    "answer": 2,
+                    "explain": "The Ten Commandments"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 - Historical Roots",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Ethical Concepts from Church History",
+              "body": {
+                "kind": "article",
+                "title": "Ethical Concepts from Church History",
+                "paragraphs": [
+                  "Read chapters 4 and 5. The lecture moves from the apostolic fathers through Nicaea and Arius of Alexandria, Constantine, and later witnesses including Wycliffe, Huss, Luther, Tyndale, and Wesley, then Edwards, Whitefield, and Moody. Error was propagated when teachers wandered from the apostolic faith. Leaders' reputations were at stake."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Apostolic Fathers",
+              "body": {
+                "kind": "video",
+                "youtube": "az4sztb0Tlc",
+                "videoTitle": "Apostolic Fathers"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Church Leaders in History",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-leaders-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "For each leader, name the passion and what that leader did about it: Polycarp, Ignatius, Augustine, John Wycliffe, John Huss, Martin Luther, William Tyndale, John Wesley, Jonathan Edwards, and D. L. Moody.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Test",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-u3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What was the result of the holiness movement that arose in the late 1800s in opposition to liberal Christianity in America?",
+                    "choices": [
+                      "Mainline churches only grew in opposition",
+                      "At least 25 holiness and Pentecostal groups were born",
+                      "The church became legalistic, stiff, and unspiritual"
+                    ],
+                    "answer": 1,
+                    "explain": "At least 25 holiness and Pentecostal groups were born"
+                  },
+                  {
+                    "text": "Why are the five fundamentals emphasized by D. L. Moody so important?",
+                    "choices": [
+                      "These tenets refuted the early teachings of John Wesley",
+                      "These tenets established the deity of Christ for the first time",
+                      "These tenets answered liberal teaching in America that denied the virgin birth and other tenets of the Christian faith",
+                      "These tenets established a new sect"
+                    ],
+                    "answer": 2,
+                    "explain": "These tenets answered liberal teaching in America that denied the virgin birth and other tenets of the Christian faith"
+                  },
+                  {
+                    "text": "What is the Didache?",
+                    "choices": [
+                      "A brief anonymous early Christian treatise in Koine Greek, dated by modern scholars to the first century",
+                      "A Roman reading of the Ten Commandments",
+                      "Teaching of Paul repeated by Clement of Rome",
+                      "Erroneous teaching on the Trinity"
+                    ],
+                    "answer": 0,
+                    "explain": "A brief anonymous early Christian treatise in Koine Greek, dated by modern scholars to the first century"
+                  },
+                  {
+                    "text": "Why was it important for early church leaders to establish ethics in the lives of believers?",
+                    "choices": [
+                      "Because the Old Testament promoted an ethical lifestyle",
+                      "Because tradition demanded it",
+                      "Because Christians wanted to look more godly than their Jewish neighbors",
+                      "Because the early Christians would be absorbed into a godless culture without ethics"
+                    ],
+                    "answer": 3,
+                    "explain": "Because the early Christians would be absorbed into a godless culture without ethics"
+                  },
+                  {
+                    "text": "What did the teaching of Arius of Alexandria claim?",
+                    "choices": [
+                      "That Jesus was a created being and not equal to the Father",
+                      "That Paul wrote none of the New Testament",
+                      "That the church should worship on the Sabbath",
+                      "That the virgin birth did not happen"
+                    ],
+                    "answer": 0,
+                    "explain": "That Jesus was a created being and not equal to the Father"
+                  },
+                  {
+                    "text": "Who was a mentor to Polycarp?",
+                    "choices": [
+                      "Paul",
+                      "John",
+                      "Stephen",
+                      "Matthew"
+                    ],
+                    "answer": 1,
+                    "explain": "John"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 - Contemporary Moral Issues",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Contemporary Moral Issues",
+              "body": {
+                "kind": "article",
+                "title": "Contemporary Moral Issues",
+                "paragraphs": [
+                  "Read chapter 7. The lesson treats marriage and divorce, the protection of unborn life, sexual purity, and racism. Scripture, not an unverified statistic, is the ground. Marriage begins in Genesis 2. Jeremiah 1:5 says God knew and set Jeremiah apart before birth. On sexual ethics, Romans 1:24-32 and 1 Corinthians 6:9 name practices that do not belong in the life of God's people. Acts 17:26 says God made the nations from one blood to dwell on the earth."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Position Paper on Marriage and Divorce",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-marriage-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Write a personal position paper of fewer than 300 words on marriage and divorce, grounded in Scripture.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Essay on a Contemporary Moral Issue",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-issue-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Choose one issue covered by Pierce. Write 300 to 500 words, grounded in Scripture.",
+                "minChars": 1500
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Test",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-u4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What does Acts 17:26 tell us about racism?",
+                    "choices": [
+                      "It will always be present",
+                      "There is no such thing",
+                      "God created the races and gave each unique attributes",
+                      "God created the nations from one blood to dwell together on the earth"
+                    ],
+                    "answer": 3,
+                    "explain": "God created the nations from one blood to dwell together on the earth"
+                  },
+                  {
+                    "text": "What does God declare when a culture embraces the practices named in Romans 1?",
+                    "choices": [
+                      "He refuses to forgive",
+                      "He gives them over to a reprobate mind",
+                      "He sorrows because there is nothing he can do",
+                      "He destroys the earth"
+                    ],
+                    "answer": 1,
+                    "explain": "He gives them over to a reprobate mind"
+                  },
+                  {
+                    "text": "What are the most striking verses in the New Testament on this sexual ethic?",
+                    "choices": [
+                      "Romans 1:24-32",
+                      "Acts 2:1-4",
+                      "Matthew 23:16-20",
+                      "1 Corinthians 13:1-13"
+                    ],
+                    "answer": 0,
+                    "explain": "Romans 1:24-32"
+                  },
+                  {
+                    "text": "Four factors can lead a minister into sexual sin. Which is not listed?",
+                    "choices": [
+                      "Overwork",
+                      "Ego",
+                      "Opportunities",
+                      "Poor self-image"
+                    ],
+                    "answer": 2,
+                    "explain": "Opportunities"
+                  },
+                  {
+                    "text": "What does Jeremiah 1:5 say God did before Jeremiah was born?",
+                    "choices": [
+                      "God told his parents he would be a prophet",
+                      "God kept him from an early death",
+                      "God was uninvolved in birth",
+                      "God set Jeremiah apart and ordained him while he was in the womb"
+                    ],
+                    "answer": 3,
+                    "explain": "God set Jeremiah apart and ordained him while he was in the womb"
+                  },
+                  {
+                    "text": "Which Scriptures give the beginning of the concept of marriage?",
+                    "choices": [
+                      "Genesis 10:15-30",
+                      "Genesis 2:18-24",
+                      "Exodus 12:14-20",
+                      "Matthew 20:5-10"
+                    ],
+                    "answer": 1,
+                    "explain": "Genesis 2:18-24"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 - Ethics in Practical Ministry",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Ethics in Practical Ministry",
+              "body": {
+                "kind": "article",
+                "title": "Ethics in Practical Ministry",
+                "paragraphs": [
+                  "Read chapters 8 through 14. The lesson gives reasons for high standards and points to Titus 1:5-9 and 1 Timothy 3."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Thesis on Moral Ethics",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-thesis-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "In fewer than 300 words, why does God demand high moral ethics of church leaders? Ground the answer in Scripture.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Requirements for Christian Leaders",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-titus-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "List the requirements in Titus 1:5-8, with a short definition of each. A lexicon will help.",
+                "minChars": 400
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 5 Test",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "ministerial-ethics-u5-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Why should a minister who has fallen be restored through a disciplinary process?",
+                    "choices": [
+                      "The minister's relationship with God and with the family must be repaired",
+                      "The minister should be forgiven at once and placed back in ministry",
+                      "The minister should be restored so pride can be reclaimed",
+                      "The minister should never minister again"
+                    ],
+                    "answer": 0,
+                    "explain": "The minister's relationship with God and with the family must be repaired"
+                  },
+                  {
+                    "text": "Which of these is not a sexual pitfall listed by the author?",
+                    "choices": [
+                      "Be especially cautious when comforting a disillusioned woman",
+                      "Counsel the opposite sex only inside the church building",
+                      "Watch for the adulation of the opposite sex",
+                      "Do not hug a person of the opposite sex"
+                    ],
+                    "answer": 1,
+                    "explain": "Counsel the opposite sex only inside the church building"
+                  },
+                  {
+                    "text": "Why does God demand high moral standards in spiritual leadership? Which answer is incorrect?",
+                    "choices": [
+                      "The leader must be an example",
+                      "Biblical qualifications protect the church from immoral leadership",
+                      "The leader manages God's household and represents him",
+                      "The leader is not bound to be moral because of human failure"
+                    ],
+                    "answer": 3,
+                    "explain": "The leader is not bound to be moral because of human failure"
+                  },
+                  {
+                    "text": "How should a minister speak about a predecessor?",
+                    "choices": [
+                      "Ignore the predecessor",
+                      "Tell the people the predecessor is gone",
+                      "Watch for people who remain loyal to the predecessor",
+                      "Say nothing negative, and honor the predecessor when possible"
+                    ],
+                    "answer": 3,
+                    "explain": "Say nothing negative, and honor the predecessor when possible"
+                  },
+                  {
+                    "text": "Which of these is a major passage on qualifications for spiritual leaders?",
+                    "choices": [
+                      "Acts 2",
+                      "1 Timothy 3",
+                      "Revelation 3",
+                      "Romans 8"
+                    ],
+                    "answer": 1,
+                    "explain": "1 Timothy 3"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

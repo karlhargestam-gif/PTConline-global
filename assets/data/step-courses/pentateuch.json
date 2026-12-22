@@ -1,0 +1,1345 @@
+{
+  "id": "pentateuch",
+  "code": "O305",
+  "title": "Pentateuch",
+  "level": "Ordained",
+  "series": "PCG Minister's Study Series on PTC",
+  "passMark": 80,
+  "rule": "Complete all units.",
+  "completionLine": "Course completed - PCG Minister's Study Series on PTC",
+  "credentialLine": "To receive credentials, apply through your national Pentecostal Church of God leadership.",
+  "partners": [],
+  "book": "An Introduction to the Old Testament Pentateuch",
+  "units": [
+    {
+      "title": "Pentateuch",
+      "chapters": [
+        {
+          "title": "Welcome",
+          "activities": [
+            {
+              "type": "Article",
+              "title": "Pentateuch",
+              "body": {
+                "kind": "article",
+                "title": "Pentateuch",
+                "paragraphs": [
+                  "The first five books introduce the character of God and what he expects of his people. The textbook for this course is An Introduction to the Old Testament Pentateuch by Herbert Wolf. https://www.pcg.org/category/ordained-minister-study-series"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 - Introduction",
+          "activities": [
+            {
+              "type": "Reading",
+              "title": "Introduction to the Pentateuch",
+              "body": {
+                "kind": "article",
+                "title": "Introduction to the Pentateuch",
+                "paragraphs": [
+                  "Read the introduction in An Introduction to the Old Testament Pentateuch by Herbert Wolf. The book is listed with the ordained studies at https://www.pcg.org/category/ordained-minister-study-series"
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Is the Pentateuch?",
+              "body": {
+                "kind": "video",
+                "youtube": "g4mnSY-Ln8I",
+                "videoTitle": "What Is the Pentateuch?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Torah, a Quick Overview",
+              "body": {
+                "kind": "video",
+                "youtube": "7e-z1R62FtI",
+                "videoTitle": "The Torah, a Quick Overview"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Biblical Covenants of God",
+              "body": {
+                "kind": "video",
+                "youtube": "xvvey71pfy0",
+                "videoTitle": "Biblical Covenants of God"
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u1-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What did Moses establish at Mount Sinai?",
+                    "choices": [
+                      "National worship",
+                      "Guidelines for civil relationships",
+                      "The laws of God",
+                      "All of these"
+                    ],
+                    "answer": 0,
+                    "explain": "National worship"
+                  },
+                  {
+                    "text": "From a Jewish perspective, the dominant figure in the Pentateuch is whom?",
+                    "choices": [
+                      "Abraham",
+                      "Joseph",
+                      "Jacob",
+                      "Moses"
+                    ],
+                    "answer": 3,
+                    "explain": "Moses"
+                  },
+                  {
+                    "text": "The main section of law in the Pentateuch is found in which passage?",
+                    "choices": [
+                      "Genesis 15",
+                      "Numbers 23-24",
+                      "Exodus 20-23",
+                      "Deuteronomy 33"
+                    ],
+                    "answer": 2,
+                    "explain": "Exodus 20-23"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Genesis as narrative",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Much of Genesis can be called historical narrative.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u1-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which literary genres are included in the Pentateuch?",
+                    "choices": [
+                      "Fictional narrative",
+                      "Laws; Hymns; Personal archives; Epics; Treaties; Proverbs"
+                    ],
+                    "answer": 1,
+                    "explain": "Laws; Hymns; Personal archives; Epics; Treaties; Proverbs"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The Samaritan Pentateuch",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The Samaritan Pentateuch does not give strong testimony to the unity of the Pentateuch.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Covenants",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Abrahamic covenant",
+                    "right": "The theological high point of Genesis"
+                  },
+                  {
+                    "left": "Noahic covenant",
+                    "right": "God promised never again to destroy the earth with a flood"
+                  },
+                  {
+                    "left": "Mosaic covenant at Sinai",
+                    "right": "At its heart were two tablets of stone with the Ten Commandments"
+                  },
+                  {
+                    "left": "Covenant of peace",
+                    "right": "A guaranteed priesthood for Phinehas"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "What a covenant is",
+              "body": {
+                "kind": "true_false",
+                "prompt": "A covenant is a sworn agreement between two parties where no blood relation exists.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 1 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u1-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of the following is not related to the concept of atonement?",
+                    "choices": [
+                      "Ransom",
+                      "Cover",
+                      "Redeem",
+                      "None of these"
+                    ],
+                    "answer": 2,
+                    "explain": "Redeem"
+                  },
+                  {
+                    "text": "Which Messianic terms are used in the Pentateuch?",
+                    "choices": [
+                      "King",
+                      "Offspring; Scepter; Prophet; Seed"
+                    ],
+                    "answer": 1,
+                    "explain": "Offspring; Scepter; Prophet; Seed"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 - Authorship",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "From the Days of Moses",
+              "body": {
+                "kind": "video",
+                "youtube": "eNi6r44dJ0I",
+                "videoTitle": "From the Days of Moses"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Did Moses Produce the Torah?",
+              "body": {
+                "kind": "video",
+                "youtube": "DwyRGoZBN6w",
+                "videoTitle": "Did Moses Produce the Torah?"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Did Moses Write the Torah? Part 1",
+              "body": {
+                "kind": "article",
+                "title": "Did Moses Write the Torah? Part 1",
+                "paragraphs": [
+                  "Read Travis Campbell's first article on Mosaic authorship and the consistency of the Hebrew. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Did Moses Write the Torah? Part 2",
+              "body": {
+                "kind": "article",
+                "title": "Did Moses Write the Torah? Part 2",
+                "paragraphs": [
+                  "Read the second article on historical attestation, including the Nuzi tablets. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u2-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of the following is not a 20th-century development related to authorship of the Pentateuch?",
+                    "choices": [
+                      "Form criticism",
+                      "Tradition criticism",
+                      "Rhetorical criticism",
+                      "Higher criticism and the verdict of monuments"
+                    ],
+                    "answer": 3,
+                    "explain": "Higher criticism and the verdict of monuments"
+                  },
+                  {
+                    "text": "The documentary hypothesis reached its classical form in the 19th century. What is that form called?",
+                    "choices": [
+                      "J, E, D, and P as a bare list",
+                      "The Graf-Wellhausen hypothesis",
+                      "The De Wette hypothesis",
+                      "The Hupfeld hypothesis"
+                    ],
+                    "answer": 1,
+                    "explain": "The Graf-Wellhausen hypothesis"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Did Moses write most of it?",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Most scholars do not believe that Moses wrote much of the Pentateuch.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 2 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u2-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The claim that Moses used ancient and contemporary records along with revelation is the same thing as the documentary hypothesis. Which label fits that claim?",
+                    "choices": [
+                      "The tablet theory",
+                      "The documentary hypothesis",
+                      "The Wars of the Lord",
+                      "The works of Balaam",
+                      "None of these"
+                    ],
+                    "answer": 4,
+                    "explain": "None of these"
+                  },
+                  {
+                    "text": "Where does Scripture speak explicitly about Mosaic authorship of the Pentateuch?",
+                    "choices": [
+                      "In the rest of the Old Testament",
+                      "In the New Testament",
+                      "In the Pentateuch itself",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "Which of these was not listed by Wolf as one of Moses' qualifications for writing the Pentateuch?",
+                    "choices": [
+                      "Moses' upbringing and training",
+                      "Moses' experiences in the desert",
+                      "Moses' experience with God at Sinai",
+                      "Moses' role as political and religious leader"
+                    ],
+                    "answer": 2,
+                    "explain": "Moses' experience with God at Sinai"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Jewish belief about authorship",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Until fairly recent times, most Jews believed Moses was the author of the Pentateuch.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 - Genesis",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Genesis 1-11",
+              "body": {
+                "kind": "video",
+                "youtube": "GQI72THyO5I",
+                "videoTitle": "Genesis 1-11"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Genesis 12-50",
+              "body": {
+                "kind": "video",
+                "youtube": "F4isSyennFo",
+                "videoTitle": "Genesis 12-50"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Do Creationists Reject Science?",
+              "body": {
+                "kind": "article",
+                "title": "Do Creationists Reject Science?",
+                "paragraphs": [
+                  "Read the Answers in Genesis article. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Understanding the Creation Account in Genesis",
+              "body": {
+                "kind": "video",
+                "youtube": "x7aPnteoW9k",
+                "videoTitle": "Understanding the Creation Account in Genesis"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Was There a Worldwide Flood?",
+              "body": {
+                "kind": "video",
+                "youtube": "MEWh_ztI4z8",
+                "videoTitle": "Was There a Worldwide Flood?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Surprising Cultural Insights from the Tower of Babel",
+              "body": {
+                "kind": "video",
+                "youtube": "3qwTymwN-74",
+                "videoTitle": "Surprising Cultural Insights from the Tower of Babel"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Abrahamic Covenant",
+              "body": {
+                "kind": "article",
+                "title": "The Abrahamic Covenant",
+                "paragraphs": [
+                  "The covenant in Genesis 12:1-3 is unilateral. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Who Were the Biblical Patriarchs?",
+              "body": {
+                "kind": "video",
+                "youtube": "ExdQVev4CCs",
+                "videoTitle": "Who Were the Biblical Patriarchs?"
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "Key narratives of Genesis 12-50",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "The call of Abraham",
+                  "The birth of Ishmael",
+                  "The near-sacrifice of Isaac",
+                  "The birth of the twelve tribes of Israel",
+                  "The Joseph narrative"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u3-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which of the following was not a wife or concubine of Jacob?",
+                    "choices": [
+                      "Rachel",
+                      "Leah",
+                      "Sarah",
+                      "Bilhah"
+                    ],
+                    "answer": 2,
+                    "explain": "Sarah"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The Abrahamic covenant",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The Abrahamic covenant was confirmed with a sign and contained responsibilities for Abraham and his descendants.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u3-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The tower of Babel resembled Mesopotamian temple towers known as what?",
+                    "choices": [
+                      "Idolatrous temples",
+                      "Ziggurats",
+                      "Tabernacles",
+                      "Boneyards"
+                    ],
+                    "answer": 1,
+                    "explain": "Ziggurats"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The flood",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Cases can be made for both a universal flood and a local flood.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The sons of God",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The identity of the sons of God in Genesis 6:2 is easily settled.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 3 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u3-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The theory that a pre-Adamic race was destroyed between Genesis 1:1 and 1:2 is called what?",
+                    "choices": [
+                      "Embryology",
+                      "The gap theory",
+                      "Spontaneous generation",
+                      "Punctuated equilibrium"
+                    ],
+                    "answer": 1,
+                    "explain": "The gap theory"
+                  },
+                  {
+                    "text": "The theory that tries to join the Bible and evolution without denying either is called what?",
+                    "choices": [
+                      "Macroevolution",
+                      "Microevolution",
+                      "Theistic evolution",
+                      "Spontaneous generation"
+                    ],
+                    "answer": 2,
+                    "explain": "Theistic evolution"
+                  },
+                  {
+                    "text": "The theory that changes within a species can lead to new species is called what?",
+                    "choices": [
+                      "Macroevolution",
+                      "Microevolution"
+                    ],
+                    "answer": 1,
+                    "explain": "Microevolution"
+                  },
+                  {
+                    "text": "The teaching that living material came from nonliving matter by spontaneous generation is called what?",
+                    "choices": [
+                      "Abiogenesis",
+                      "Macroevolution",
+                      "Microevolution"
+                    ],
+                    "answer": 0,
+                    "explain": "Abiogenesis"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 - Exodus",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Exodus 1-18",
+              "body": {
+                "kind": "video",
+                "youtube": "jH_aojNJM3E",
+                "videoTitle": "Exodus 1-18"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Exodus 19-40",
+              "body": {
+                "kind": "video",
+                "youtube": "oNpTha80yyE",
+                "videoTitle": "Exodus 19-40"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Moses Bible Study, First Session",
+              "body": {
+                "kind": "video",
+                "youtube": "rkf6XoR5hc8",
+                "videoTitle": "Moses Bible Study, First Session"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Date and Pharaoh of the Exodus",
+              "body": {
+                "kind": "article",
+                "title": "The Date and Pharaoh of the Exodus",
+                "paragraphs": [
+                  "Read the BibleMesh article. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Evidence of the Exodus?",
+              "body": {
+                "kind": "article",
+                "title": "Evidence of the Exodus?",
+                "paragraphs": [
+                  "Read the article on evidence for the exodus. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Ten Commandments Bible Study",
+              "body": {
+                "kind": "video",
+                "youtube": "vgpsLpzQhEQ",
+                "videoTitle": "Ten Commandments Bible Study"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "What Was the Purpose of the Tabernacle?",
+              "body": {
+                "kind": "article",
+                "title": "What Was the Purpose of the Tabernacle?",
+                "paragraphs": [
+                  "Read the article on the tabernacle. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u4-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which terms are associated with the tabernacle?",
+                    "choices": [
+                      "Dwelling place",
+                      "Sanctuary",
+                      "Place of holiness",
+                      "All of these"
+                    ],
+                    "answer": 3,
+                    "explain": "All of these"
+                  },
+                  {
+                    "text": "What date does Wolf give as the strongest possibility for the exodus?",
+                    "choices": [
+                      "1446 BC",
+                      "1290 BC",
+                      "2000 BC",
+                      "None of these"
+                    ],
+                    "answer": 0,
+                    "explain": "1446 BC"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The crossing",
+              "body": {
+                "kind": "true_false",
+                "prompt": "It is easy to pinpoint the exact location of the Red Sea crossing.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u4-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Which feast is closely associated with Passover?",
+                    "choices": [
+                      "The Feast of Tabernacles",
+                      "The Feast of Pentecost",
+                      "The Feast of Purim",
+                      "The Feast of Unleavened Bread"
+                    ],
+                    "answer": 3,
+                    "explain": "The Feast of Unleavened Bread"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "The ten plagues",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "Blood",
+                  "Frogs",
+                  "Gnats",
+                  "Flies",
+                  "Livestock",
+                  "Boils",
+                  "Hail",
+                  "Locusts",
+                  "Darkness",
+                  "Death of the firstborn"
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The plagues and the gods of Egypt",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Many commentators believe some plagues were directed against Egyptian deities to show their impotence.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 4 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u4-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "A theology developed in recent years from Exodus is called what?",
+                    "choices": [
+                      "Systematic theology",
+                      "Liberation theology",
+                      "Pastoral theology",
+                      "Practical theology"
+                    ],
+                    "answer": 1,
+                    "explain": "Liberation theology"
+                  },
+                  {
+                    "text": "Which of the following is not a literary genre used in Exodus?",
+                    "choices": [
+                      "Narrative",
+                      "Poetry",
+                      "Apocalyptic",
+                      "Legal"
+                    ],
+                    "answer": 2,
+                    "explain": "Apocalyptic"
+                  },
+                  {
+                    "text": "What are the two primary reasons Exodus was written?",
+                    "choices": [
+                      "To expound the promises given to Abraham",
+                      "To show the Israelites how to live in relationship with God",
+                      "To describe the difficulties of the Israelites in Egypt; To describe the faithfulness of God"
+                    ],
+                    "answer": 2,
+                    "explain": "To describe the difficulties of the Israelites in Egypt; To describe the faithfulness of God"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The name Exodus",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Exodus means exit or departure.",
+                "answer": true,
+                "explain": "True."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 - Leviticus",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Leviticus",
+              "body": {
+                "kind": "video",
+                "youtube": "IJ-FekWUZzE",
+                "videoTitle": "Leviticus"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "The Bible Explained: Leviticus",
+              "body": {
+                "kind": "video",
+                "youtube": "9UKwweQFOec",
+                "videoTitle": "The Bible Explained: Leviticus"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Learning to Love Leviticus",
+              "body": {
+                "kind": "article",
+                "title": "Learning to Love Leviticus",
+                "paragraphs": [
+                  "Read the sermon Learning to Love Leviticus. The full sermon is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Sacrifice and Atonement",
+              "body": {
+                "kind": "video",
+                "youtube": "G_OlRWGLdnw",
+                "videoTitle": "Sacrifice and Atonement"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "The Five Offerings of Leviticus 1-7",
+              "body": {
+                "kind": "article",
+                "title": "The Five Offerings of Leviticus 1-7",
+                "paragraphs": [
+                  "Read Raymond K. Campbell's chart and outline. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 5 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u5-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "What was the most important day of the year for Israel?",
+                    "choices": [
+                      "Rosh Hashanah",
+                      "Passover",
+                      "Yom Kippur",
+                      "Pentecost"
+                    ],
+                    "answer": 2,
+                    "explain": "Yom Kippur"
+                  },
+                  {
+                    "text": "Which of the following is not a meaning of cleanness?",
+                    "choices": [
+                      "Purity",
+                      "Healthy",
+                      "Sanitized",
+                      "Whole"
+                    ],
+                    "answer": 2,
+                    "explain": "Sanitized"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The priesthood",
+              "body": {
+                "kind": "true_false",
+                "prompt": "The sacrificial system depended on the ministry of a consecrated priesthood.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Offerings",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Burnt offering",
+                    "right": "To make atonement for sin in general"
+                  },
+                  {
+                    "left": "Sin offering",
+                    "right": "To make atonement for specific sins"
+                  },
+                  {
+                    "left": "Guilt offering",
+                    "right": "To make atonement where restitution was possible"
+                  },
+                  {
+                    "left": "Thanksgiving offering",
+                    "right": "To express thanks for a particular blessing"
+                  },
+                  {
+                    "left": "Votive offering",
+                    "right": "To express thanks for answered prayer"
+                  },
+                  {
+                    "left": "Freewill offering",
+                    "right": "To express one's love for God"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Ordering",
+              "title": "The pattern of sacrifice",
+              "body": {
+                "kind": "ordering",
+                "items": [
+                  "A healthy specimen",
+                  "The offerer places a hand on the head",
+                  "It is slaughtered near the altar of burnt offering",
+                  "The priest sprinkles blood on the altar",
+                  "The priest burns all or part on the altar",
+                  "Part is eaten by the priest"
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 5 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u5-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "One basic word for offering comes from a Hebrew verb that means what?",
+                    "choices": [
+                      "To give",
+                      "To bring near",
+                      "To sacrifice",
+                      "To offer"
+                    ],
+                    "answer": 1,
+                    "explain": "To bring near"
+                  },
+                  {
+                    "text": "Without Leviticus, which New Testament book remains closed?",
+                    "choices": [
+                      "Romans",
+                      "Revelation",
+                      "Hebrews",
+                      "James"
+                    ],
+                    "answer": 2,
+                    "explain": "Hebrews"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Sections of Leviticus",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "Chapters 1-7",
+                    "right": "A series of sacrifices and offerings"
+                  },
+                  {
+                    "left": "Chapters 11-15",
+                    "right": "Uncleanness and defilement in food, skin, and bodily discharges"
+                  },
+                  {
+                    "left": "Chapters 17-22 and 24-26",
+                    "right": "Practical dimensions of holy living"
+                  },
+                  {
+                    "left": "Chapter 23",
+                    "right": "A summary of the religious calendar"
+                  },
+                  {
+                    "left": "Chapter 27",
+                    "right": "An appendix on special vows"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "Perfect lives",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Leviticus tells how a holy people can approach a holy God and how they can live perfect lives.",
+                "answer": false,
+                "explain": "False."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 5 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u5-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Leviticus means what?",
+                    "choices": [
+                      "Blood sacrifice",
+                      "Offerings of the tabernacle",
+                      "Relating to the Levites",
+                      "Atonement"
+                    ],
+                    "answer": 2,
+                    "explain": "Relating to the Levites"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 - Numbers",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Numbers",
+              "body": {
+                "kind": "video",
+                "youtube": "tp5MIrMZFqo",
+                "videoTitle": "Numbers"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Is Manna?",
+              "body": {
+                "kind": "video",
+                "youtube": "ZHmXjkxnv-g",
+                "videoTitle": "What Is Manna?"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Book of Numbers Overview",
+              "body": {
+                "kind": "article",
+                "title": "Book of Numbers Overview",
+                "paragraphs": [
+                  "Read Chuck Swindoll's overview. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Unit 6 Reflection",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-numbers-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Choose one passage: Numbers 13, the spies, or Numbers 20, Moses striking the rock. In 250 to 300 words, how does the story fit the theme of rebellion, trust, and obedience? What are the key applications for believers today?",
+                "minChars": 1250
+              }
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 - Deuteronomy",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Deuteronomy",
+              "body": {
+                "kind": "video",
+                "youtube": "q5QEH9bH8AU",
+                "videoTitle": "Deuteronomy"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "What Is Deuteronomy About?",
+              "body": {
+                "kind": "video",
+                "youtube": "4cDoMPO6oG4",
+                "videoTitle": "What Is Deuteronomy About?"
+              }
+            },
+            {
+              "type": "Video",
+              "title": "Covenant in Deuteronomy",
+              "body": {
+                "kind": "video",
+                "youtube": "geRfnQai1mI",
+                "videoTitle": "Covenant in Deuteronomy"
+              }
+            },
+            {
+              "type": "Article",
+              "title": "Deuteronomy: A Theological Manifesto",
+              "body": {
+                "kind": "article",
+                "title": "Deuteronomy: A Theological Manifesto",
+                "paragraphs": [
+                  "Read Jeremy Bouma's article. The full article is not on this page."
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 7 Quiz",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u7-q1",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "The credal statement in Deuteronomy is called what?",
+                    "choices": [
+                      "The Torah",
+                      "The Shema",
+                      "The Logos",
+                      "The Tanakh"
+                    ],
+                    "answer": 1,
+                    "explain": "The Shema"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Matching",
+              "title": "Sections of Deuteronomy",
+              "body": {
+                "kind": "matching",
+                "pairs": [
+                  {
+                    "left": "1:1-5",
+                    "right": "Title and preamble"
+                  },
+                  {
+                    "left": "1:6-4:43",
+                    "right": "Historical prologue"
+                  },
+                  {
+                    "left": "4:44-26:19",
+                    "right": "Stipulations"
+                  },
+                  {
+                    "left": "27-30",
+                    "right": "Blessings and curses"
+                  },
+                  {
+                    "left": "31-34",
+                    "right": "Witnesses"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 7 Quiz (2)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u7-q2",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Deuteronomy is similar to which Gospel?",
+                    "choices": [
+                      "Matthew",
+                      "Mark",
+                      "Luke",
+                      "John"
+                    ],
+                    "answer": 3,
+                    "explain": "John"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "True or false",
+              "title": "The aim of Deuteronomy",
+              "body": {
+                "kind": "true_false",
+                "prompt": "Deuteronomy reminds Israel of God's faithfulness and calls them to love the Lord with all their heart.",
+                "answer": true,
+                "explain": "True."
+              }
+            },
+            {
+              "type": "Quiz",
+              "title": "Unit 7 Quiz (3)",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-u7-q3",
+                "status": "live",
+                "kind": "quiz",
+                "passMark": 80,
+                "questions": [
+                  {
+                    "text": "Deuteronomy means what?",
+                    "choices": [
+                      "Canon",
+                      "A second giving of the law",
+                      "The testimony of Moses",
+                      "Priestly law"
+                    ],
+                    "answer": 1,
+                    "explain": "A second giving of the law"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Final Project",
+          "activities": [
+            {
+              "type": "Video",
+              "title": "Jesus and the Torah",
+              "body": {
+                "kind": "video",
+                "youtube": "4GHcEsIfu2Y",
+                "videoTitle": "Jesus and the Torah"
+              }
+            },
+            {
+              "type": "Reflection Assignment",
+              "title": "Tim Mackie Essay",
+              "body": {
+                "kind": "coming"
+              },
+              "assessment": {
+                "id": "pentateuch-final-reflect",
+                "status": "live",
+                "kind": "assignment",
+                "prompt": "Evaluate Tim Mackie's sermon Jesus and the Torah, on the Sermon on the Mount. In at least 500 words, how does he connect the Sermon on the Mount to the Torah? Be specific, with Scripture. How does the iceberg illustration connect to the message? What are your key takeaways?",
+                "minChars": 2500
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-nastaliq-urdu-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/scripts/noto-nastaliq-urdu-400.woff2") format("woff2");
+}
+html[lang="ur"] body,
+html[lang="ur"] h1,
+html[lang="ur"] h2,
+html[lang="ur"] h3,
+html[lang="ur"] button,
+html[lang="ur"] input,
+html[lang="ur"] select,
+html[lang="ur"] textarea {
+  font-family: "Noto Nastaliq Urdu", "Open Sans", sans-serif;
+}
+
+html[lang="ur"] .lang-picker-button,
+html[lang="ur"] .lang-menu a {
+  line-height: 1.9;
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+}
+
+html[lang="ur"] .lang-current {
+  overflow: visible;
+  line-height: 1.9;
+  text-overflow: unset;
+}
+
+html[lang="ur"] .official-bar a.official-bar-sign-in {
+  line-height: 1.8;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  overflow: visible;
+}
+
+html[lang="ur"] .official-bar,
+html[lang="ur"] .lang-picker-button,
+html[lang="ur"] .lang-menu,
+html[lang="ur"] .lang-menu-help,
+html[lang="ur"] .site-banner,
+html[lang="ur"] .site-footer,
+html[lang="ur"] .footer {
+  font-family: "Noto Nastaliq Urdu", "Open Sans", sans-serif;
+}
