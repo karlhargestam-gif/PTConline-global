@@ -580,19 +580,19 @@ a.button.secondary,
 .page-figure.is-portrait img {
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  object-position: center 16%;
+  object-position: center 22%;
 }
 .bio-speaking {
   margin: var(--space-block) 0 0;
-  max-width: 28rem;
+  max-width: 36rem;
 }
 .bio-speaking img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 28%;
   border-radius: 8px;
 }
 
@@ -624,8 +624,8 @@ a.button.secondary,
     margin: 20px 0 0;
   }
   .page-split .page-figure.is-portrait img {
-    aspect-ratio: 3 / 4;
-    object-position: center 12%;
+    aspect-ratio: 4 / 3;
+    object-position: center 18%;
   }
   .page-split .catalog,
   .page-split .course,

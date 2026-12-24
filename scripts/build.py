@@ -1913,10 +1913,10 @@ class Site:
         host = self.site["host"]
         return {
             "portrait": {
-                "src": "/assets/karl-hargestam-portrait.jpg",
-                "url": host + "/assets/karl-hargestam-portrait.jpg",
-                "width": 1728,
-                "height": 2304,
+                "src": "/assets/karl-hargestam-portrait-warm.jpg",
+                "url": host + "/assets/karl-hargestam-portrait-warm.jpg",
+                "width": 1000,
+                "height": 775,
                 "alt": {
                     "en": "Karl Hargestam, Global Missions Director of the Pentecostal Church of God",
                     "es": "Karl Hargestam, director de Misiones Globales de la Pentecostal Church of God",
@@ -1924,23 +1924,49 @@ class Site:
                 },
             },
             "speaking": {
-                "src": "/assets/karl-hargestam-preaching-stage.jpg",
-                "url": host + "/assets/karl-hargestam-preaching-stage.jpg",
-                "width": 1728,
-                "height": 2304,
+                "src": "/assets/karl-hargestam-speaking.jpg",
+                "url": host + "/assets/karl-hargestam-speaking.jpg",
+                "width": 1170,
+                "height": 780,
                 "alt": {
-                    "en": "Karl Hargestam preaching on stage",
-                    "es": "Karl Hargestam predicando en el escenario",
-                    "pt": "Karl Hargestam pregando no palco",
+                    "en": "Karl Hargestam speaking at a podium",
+                    "es": "Karl Hargestam hablando en un podio",
+                    "pt": "Karl Hargestam falando em um púlpito",
+                },
+            },
+            "podium": {
+                "src": "/assets/karl-hargestam-podium.jpg",
+                "url": host + "/assets/karl-hargestam-podium.jpg",
+                "width": 1179,
+                "height": 787,
+                "alt": {
+                    "en": "Karl Hargestam speaking at a podium in a tuxedo",
+                    "es": "Karl Hargestam hablando en un podio con esmoquin",
+                    "pt": "Karl Hargestam falando em um púlpito de smoking",
                 },
             },
         }
+
+    def person_image_object(self, photo, representative=False):
+        image = {
+            "@type": "ImageObject",
+            "@id": photo["url"] + "#image",
+            "url": photo["url"],
+            "contentUrl": photo["url"],
+            "width": photo["width"],
+            "height": photo["height"],
+            "caption": photo["alt"]["en"],
+        }
+        if representative:
+            image["representativeOfPage"] = True
+        return image
 
     def person_node(self, description):
         host = self.site["host"]
         photos = self.person_portraits()
         portrait = photos["portrait"]
         speaking = photos["speaking"]
+        podium = photos["podium"]
         return {
             "@type": "Person",
             "@id": host + "/about/karl-hargestam#person",
@@ -1948,25 +1974,9 @@ class Site:
             "jobTitle": "Global Missions Director, Pentecostal Church of God",
             "description": description,
             "image": [
-                {
-                    "@type": "ImageObject",
-                    "@id": portrait["url"] + "#image",
-                    "url": portrait["url"],
-                    "contentUrl": portrait["url"],
-                    "width": portrait["width"],
-                    "height": portrait["height"],
-                    "caption": portrait["alt"]["en"],
-                    "representativeOfPage": True,
-                },
-                {
-                    "@type": "ImageObject",
-                    "@id": speaking["url"] + "#image",
-                    "url": speaking["url"],
-                    "contentUrl": speaking["url"],
-                    "width": speaking["width"],
-                    "height": speaking["height"],
-                    "caption": speaking["alt"]["en"],
-                },
+                self.person_image_object(portrait, representative=True),
+                self.person_image_object(speaking),
+                self.person_image_object(podium),
             ],
             "worksFor": {
                 "@type": "Organization",
@@ -2071,14 +2081,17 @@ class Site:
         if page.get("schema") == "person":
             photos = self.person_portraits()
             portrait = photos["portrait"]
-            stage = photos["speaking"]
-            speaking_alt = stage["alt"].get(lang) or stage["alt"]["en"]
-            speaking = (
-                f'<figure class="bio-speaking">'
-                f'<img src="{esc(stage["src"])}" alt="{esc(speaking_alt)}" '
-                f'width="{stage["width"]}" height="{stage["height"]}">'
-                f"</figure>"
-            )
+            figures = []
+            for key in ("speaking", "podium"):
+                photo = photos[key]
+                photo_alt = photo["alt"].get(lang) or photo["alt"]["en"]
+                figures.append(
+                    f'<figure class="bio-speaking">'
+                    f'<img src="{esc(photo["src"])}" alt="{esc(photo_alt)}" '
+                    f'width="{photo["width"]}" height="{photo["height"]}">'
+                    f"</figure>"
+                )
+            speaking = "".join(figures)
             og_image = portrait["url"]
             og_alt = portrait["alt"].get(lang) or portrait["alt"]["en"]
         article_tail = f"\n{speaking}" if speaking else ""
