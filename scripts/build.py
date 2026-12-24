@@ -1909,14 +1909,65 @@ class Site:
         )
         self.emit(self.out_path(lang, "courses/messenger"), page)
 
+    def person_portraits(self):
+        host = self.site["host"]
+        return {
+            "portrait": {
+                "src": "/assets/karl-hargestam-portrait.jpg",
+                "url": host + "/assets/karl-hargestam-portrait.jpg",
+                "width": 1728,
+                "height": 2304,
+                "alt": {
+                    "en": "Karl Hargestam, Global Missions Director of the Pentecostal Church of God",
+                    "es": "Karl Hargestam, director de Misiones Globales de la Pentecostal Church of God",
+                    "pt": "Karl Hargestam, diretor de Missões Globais da Pentecostal Church of God",
+                },
+            },
+            "speaking": {
+                "src": "/assets/karl-hargestam-preaching-stage.jpg",
+                "url": host + "/assets/karl-hargestam-preaching-stage.jpg",
+                "width": 1728,
+                "height": 2304,
+                "alt": {
+                    "en": "Karl Hargestam preaching on stage",
+                    "es": "Karl Hargestam predicando en el escenario",
+                    "pt": "Karl Hargestam pregando no palco",
+                },
+            },
+        }
+
     def person_node(self, description):
         host = self.site["host"]
+        photos = self.person_portraits()
+        portrait = photos["portrait"]
+        speaking = photos["speaking"]
         return {
             "@type": "Person",
             "@id": host + "/about/karl-hargestam#person",
             "name": "Karl Hargestam",
-            "jobTitle": "Global Missions Director",
+            "jobTitle": "Global Missions Director, Pentecostal Church of God",
             "description": description,
+            "image": [
+                {
+                    "@type": "ImageObject",
+                    "@id": portrait["url"] + "#image",
+                    "url": portrait["url"],
+                    "contentUrl": portrait["url"],
+                    "width": portrait["width"],
+                    "height": portrait["height"],
+                    "caption": portrait["alt"]["en"],
+                    "representativeOfPage": True,
+                },
+                {
+                    "@type": "ImageObject",
+                    "@id": speaking["url"] + "#image",
+                    "url": speaking["url"],
+                    "contentUrl": speaking["url"],
+                    "width": speaking["width"],
+                    "height": speaking["height"],
+                    "caption": speaking["alt"]["en"],
+                },
+            ],
             "worksFor": {
                 "@type": "Organization",
                 "name": "Pentecostal Church of God",
@@ -1929,16 +1980,19 @@ class Site:
                 "alternateName": "PTC",
                 "url": host + "/",
             },
-            "url": canonical_for(self.site, "en", "about/karl-hargestam"),
+            "url": "https://karlhargestam.com",
             "sameAs": [
+                "https://www.pcgmission.org",
                 "https://pcgmission.org",
                 "https://www.pcg.org/about/leadership",
                 "https://about.me/hargestam",
+                "https://www.wikidata.org/wiki/Q48471442",
                 "https://karlhargestam.com",
+                "https://www.karlhargestam.com/",
             ],
         }
 
-    def with_figure(self, route, body, provider=None):
+    def with_figure(self, route, body, provider=None, lang="en"):
         figures = {
             "about": "/assets/hero/02-nations-1280.webp",
             "contact": "/assets/ptc-worship-hero.jpg",
@@ -1949,13 +2003,26 @@ class Site:
             "submit": "/assets/messenger-college-classroom.jpg",
         }
         src = figures.get(route)
-        if src is None and str(route).startswith("courses/"):
+        alt = ""
+        figure_class = "page-figure"
+        width_attr = ""
+        if route == "about/karl-hargestam":
+            portrait = self.person_portraits()["portrait"]
+            src = portrait["src"]
+            alt = portrait["alt"].get(lang) or portrait["alt"]["en"]
+            figure_class = "page-figure is-portrait"
+            width_attr = f' width="{portrait["width"]}" height="{portrait["height"]}"'
+        elif src is None and str(route).startswith("courses/"):
             if provider == "messenger":
                 src = "/assets/messenger-college-classroom.jpg"
             elif provider == "moe":
                 src = "/assets/mission-one-eleven-pioneer.jpg"
         if src:
-            figure = f'<figure class="page-figure"><img src="{esc(src)}" alt=""></figure>'
+            figure = (
+                f'<figure class="{figure_class}">'
+                f'<img src="{esc(src)}" alt="{esc(alt)}"{width_attr}>'
+                f"</figure>"
+            )
         else:
             figure = '<figure class="page-figure is-placeholder" aria-hidden="true"></figure>'
         return f'<div class="page-split">{figure}<div class="page-copy">{body}</div></div>'
@@ -1998,10 +2065,27 @@ class Site:
             sections.append(f"<h2>{esc(section['heading'][lang])}</h2>{paras}{gate}{links}{extra}")
         lead = "" if page.get("lead") is False else f"<p class=\"lead\">{esc(description)}</p>"
         opening = ""
+        speaking = ""
+        og_image = None
+        og_alt = None
+        if page.get("schema") == "person":
+            photos = self.person_portraits()
+            portrait = photos["portrait"]
+            stage = photos["speaking"]
+            speaking_alt = stage["alt"].get(lang) or stage["alt"]["en"]
+            speaking = (
+                f'<figure class="bio-speaking">'
+                f'<img src="{esc(stage["src"])}" alt="{esc(speaking_alt)}" '
+                f'width="{stage["width"]}" height="{stage["height"]}">'
+                f"</figure>"
+            )
+            og_image = portrait["url"]
+            og_alt = portrait["alt"].get(lang) or portrait["alt"]["en"]
+        article_tail = f"\n{speaking}" if speaking else ""
         body = f'''<header class="masthead"><p class="kicker">PTC</p><h1>{esc(title)}</h1>{lead}</header>
 <article class="prose catalog">
 {opening}
-{''.join(sections)}
+{''.join(sections)}{article_tail}
 </article>'''
         if page.get("schema") == "person":
             url = canonical_for(self.site, lang, page_id)
@@ -2009,6 +2093,7 @@ class Site:
             org, website = self.org_and_website()
             seo_title = self.head_title(lang, page_id, title)
             seo_desc = self.meta_description(lang, page_id, description)
+            portrait = self.person_portraits()["portrait"]
             data = {
                 "@context": "https://schema.org",
                 "@graph": [
@@ -2024,6 +2109,7 @@ class Site:
                         "inLanguage": lang,
                         "isPartOf": {"@id": self.site["host"] + "/#website"},
                         "mainEntity": {"@id": person["@id"]},
+                        "primaryImageOfPage": {"@id": portrait["url"] + "#image"},
                     },
                 ],
             }
@@ -2034,9 +2120,11 @@ class Site:
         else:
             linked_data = self.jsonld("page", lang, page_id, title, description)
         html_page = self.document(
-            lang, page_id, title, description, self.with_figure(page_id, body),
+            lang, page_id, title, description, self.with_figure(page_id, body, lang=lang),
             linked_data,
             "prose-page",
+            og_image=og_image,
+            og_alt=og_alt,
         )
         self.emit(self.out_path(lang, page_id), html_page)
 

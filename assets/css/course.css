@@ -563,6 +563,7 @@ a.button.secondary,
   display: block;
   width: 100%;
   max-width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 8px;
@@ -575,6 +576,24 @@ a.button.secondary,
   background:
     linear-gradient(135deg, transparent 47%, var(--brand) 47%, var(--brand) 53%, transparent 53%),
     #F5F5F7;
+}
+.page-figure.is-portrait img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 16%;
+}
+.bio-speaking {
+  margin: var(--space-block) 0 0;
+  max-width: 28rem;
+}
+.bio-speaking img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 8px;
 }
 
 .catalog-card {
@@ -603,6 +622,10 @@ a.button.secondary,
     grid-column: 2;
     grid-row: 1;
     margin: 20px 0 0;
+  }
+  .page-split .page-figure.is-portrait img {
+    aspect-ratio: 3 / 4;
+    object-position: center 12%;
   }
   .page-split .catalog,
   .page-split .course,

@@ -932,7 +932,9 @@ def figure_problems(root, pages):
         "courses/index.html": "img",
         "es/enroll/index.html": "img",
         "pt/apply/index.html": "img",
-        "about/karl-hargestam/index.html": "placeholder",
+        "about/karl-hargestam/index.html": "img",
+        "es/about/karl-hargestam/index.html": "img",
+        "pt/about/karl-hargestam/index.html": "img",
         "privacy/index.html": "placeholder",
         "terms/index.html": "placeholder",
         "copyright/index.html": "placeholder",
@@ -948,7 +950,7 @@ def figure_problems(root, pages):
         html = have.get(rel, "")
         if 'class="page-split"' not in html:
             problems.append(f"{rel}: inner page is still a single left column")
-        elif kind == "img" and "<img" not in html.split('class="page-figure"', 1)[-1][:400]:
+        elif kind == "img" and "<img" not in html.split("page-figure", 1)[-1][:400]:
             problems.append(f"{rel}: missing the page image")
         elif kind == "placeholder" and "is-placeholder" not in html:
             problems.append(f"{rel}: missing the marked image placeholder")
