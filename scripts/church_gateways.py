@@ -136,6 +136,11 @@ COPY = {
         "fil": "Sa pakikipagtulungan ng PCG Global Missions at ng Pentecostal Theological Consortium.",
         "en": "In partnership with PCG Global Missions and the Pentecostal Theological Consortium.",
     },
+    "pcgMissionApp": {
+        "ceb": "Kuhaa ang PCG Mission app",
+        "fil": "Kunin ang PCG Mission app",
+        "en": "Get the PCG Mission app",
+    },
 }
 
 LEAD = {
@@ -368,6 +373,7 @@ def _html(site, church):
             f'<p><a class="button" data-link="catalog" data-i18n="programs" href="{catalog}">{esc(copy["programs"]["ceb"])}</a></p>',
             "</section>",
             f'<p class="church-foot" data-i18n="footer">{esc(copy["footer"]["ceb"])}</p>',
+            f'<p class="church-foot"><a href="https://pcgmission.org/app/" target="_blank" rel="noopener noreferrer" data-i18n="pcgMissionApp">{esc(copy["pcgMissionApp"]["ceb"])}</a></p>',
             "</main>",
             ask,
             f'<script type="application/json" id="church-copy">{json.dumps(payload, ensure_ascii=False)}</script>',

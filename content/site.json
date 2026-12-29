@@ -52,6 +52,7 @@
   "worldMissionsUrl": "https://www.pcgmission.org/world-missions/",
   "usHomeUrl": "https://www.pcg.org/",
   "globalMissionsUrl": "https://pcgmission.org/",
+  "pcgMissionAppUrl": "https://pcgmission.org/app/",
   "portalSignInUrl": "https://dashboard.pcgmission.org/login",
   "moeUrl": "https://missiononeeleven.com/",
   "messengerUrl": "https://www.messengercollege.edu/",
@@ -112,6 +113,16 @@
     "terms": { "en": "Terms", "es": "Términos", "pt": "Termos" },
     "copyright": { "en": "Copyright", "es": "Derechos de autor", "pt": "Direitos autorais" },
     "pcg": { "en": "PCG Global Missions", "es": "PCG Global Missions", "pt": "PCG Global Missions" },
+    "pcgMissionApp": {
+      "en": "Get the PCG Mission app",
+      "es": "Obtener la app PCG Mission",
+      "pt": "Obter o app PCG Mission"
+    },
+    "pcgMissionLead": {
+      "en": "A free app for churches: discipleship and mission school tracks, How to Pray, a Soul Winning guide, testimonies, and links to PTC courses.",
+      "es": "Una app gratuita para iglesias: vías de discipulado y de escuela de misión, Cómo orar, una guía para ganar almas, testimonios y enlaces a los cursos de PTC.",
+      "pt": "Um app gratuito para igrejas: trilhas de discipulado e de escola de missão, Como orar, um guia de ganhar almas, testemunhos e links para os cursos do PTC."
+    },
     "usHome": { "en": "US Home", "es": "Inicio EE. UU.", "pt": "Sede EUA" },
     "globalMissions": { "en": "Global Missions", "es": "Misiones Globales", "pt": "Missões Globais" },
     "portalSignIn": { "en": "Portal sign-in", "es": "Acceso al portal", "pt": "Acesso ao portal" },

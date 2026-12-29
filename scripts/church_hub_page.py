@@ -197,6 +197,11 @@ UI = {
         "fil": "In partnership with PCG Global Missions and the Pentecostal Theological Consortium.",
         "en": "In partnership with PCG Global Missions and the Pentecostal Theological Consortium.",
     },
+    "pcgMissionApp": {
+        "ceb": "Kuhaa ang PCG Mission app",
+        "fil": "Kunin ang PCG Mission app",
+        "en": "Get the PCG Mission app",
+    },
     "siteLink": {"ceb": "ptconline.global", "fil": "ptconline.global", "en": "ptconline.global"},
     "ask": {
         "ceb": "Naa kay pangutana? Chat mi.",
@@ -544,6 +549,7 @@ def render_hub(site, church):
 <button type="button" class="hub-msg" data-open="faq" data-i18n="pastorCta">{esc(ui["pastorCta"]["ceb"])}</button>
 </section>
 <p class="hub-foot" data-i18n="footer">{esc(ui["footer"]["ceb"])}</p>
+<p class="hub-quiet"><a href="https://pcgmission.org/app/" target="_blank" rel="noopener noreferrer" data-i18n="pcgMissionApp">{esc(ui["pcgMissionApp"]["ceb"])}</a></p>
 <p class="hub-quiet"><a href="{host}/">ptconline.global</a></p>
 </main>
 <button type="button" class="hub-bar-msg" data-open="faq">
@@ -857,6 +863,7 @@ def _render_national(site, church):
 <button type="button" class="hub-msg" data-open="faq" data-i18n="pastorCta">{esc(_t("pastorCta", code))}</button>
 </section>
 <p class="hub-foot" data-i18n="footer">{esc(_t("footer", code))}</p>
+<p class="hub-quiet"><a href="https://pcgmission.org/app/" target="_blank" rel="noopener noreferrer" data-i18n="pcgMissionApp">{esc(_t("pcgMissionApp", code))}</a></p>
 <p class="hub-quiet"><a href="{host}/">ptconline.global</a></p>
 </main>
 <button type="button" class="hub-bar-msg" data-open="faq">

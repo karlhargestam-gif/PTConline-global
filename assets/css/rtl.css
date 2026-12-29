@@ -12,3 +12,7 @@ html[dir="rtl"] .resources-menu[open] .resources-panel {
 html[dir="rtl"] .gospel-card:has(input:checked) {
   box-shadow: inset -4px 0 0 var(--brand, #d42a1b);
 }
+
+html[dir="rtl"] .mission-app-card {
+  text-align: start;
+}
