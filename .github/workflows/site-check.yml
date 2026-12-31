@@ -24,6 +24,8 @@ jobs:
           python3 .github/scripts/ai_reference_check.py
       - name: Check generated pages match the content model
         run: python3 scripts/build.py --check
+      - name: Check the newsletter signup stays in the footer
+        run: python3 .github/scripts/newsletter_signup_check.py
       - name: Check page size, canonical URLs, structured data, links, robots and sitemap
         run: python3 .github/scripts/site_check.py --host ptconline.global --max-page-kb 1024
       - name: Check ECQ reflection bands

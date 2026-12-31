@@ -254,3 +254,155 @@
   if (!href || samePage(href)) return;
   show(detected, href);
 })();
+
+
+/* Newsletter signup: PCG Global Missions Mailchimp audience, shown above the footer on every page. */
+(function () {
+  if (window.__pcgNewsletterSignup) return;
+  window.__pcgNewsletterSignup = true;
+
+  var ACTION = "https://pcg.us3.list-manage.com/subscribe/post?u=88c9b92be739a7dcb99fb48b7&id=5449fea6cb";
+  var HONEYPOT = "b_88c9b92be739a7dcb99fb48b7_5449fea6cb";
+  var FALLBACK = "http://eepurl.com/jj9uYY";
+
+  /* [heading, button, email label] */
+  var T = {
+    en: ["Stay connected with PCG Global Missions", "Subscribe", "Email address"],
+    es: ["Mantente conectado con PCG Global Missions", "Suscribirse", "Correo electrónico"],
+    pt: ["Fique conectado à PCG Global Missions", "Inscrever-se", "E-mail"],
+    fil: ["Manatiling konektado sa PCG Global Missions", "Mag-subscribe", "Email address"],
+    ceb: ["Magpabiling konektado sa PCG Global Missions", "Mag-subscribe", "Email address"],
+    vi: ["Luôn kết nối với PCG Global Missions", "Đăng ký", "Địa chỉ email"],
+    id: ["Tetap terhubung dengan PCG Global Missions", "Berlangganan", "Alamat email"],
+    fr: ["Restez connecté avec PCG Global Missions", "S’abonner", "Adresse e-mail"],
+    sw: ["Endelea kuwasiliana na PCG Global Missions", "Jisajili", "Barua pepe"],
+    am: ["ከPCG Global Missions ጋር ተገናኝተው ይቆዩ", "ይመዝገቡ", "ኢሜይል አድራሻ"],
+    ht: ["Rete konekte ak PCG Global Missions", "Abòne", "Adrès imèl"],
+    hi: ["PCG Global Missions से जुड़े रहें", "सदस्यता लें", "ईमेल पता"],
+    bn: ["PCG Global Missions-এর সঙ্গে যুক্ত থাকুন", "সাবস্ক্রাইব করুন", "ইমেইল ঠিকানা"],
+    ne: ["PCG Global Missions सँग जोडिएर रहनुहोस्", "सदस्यता लिनुहोस्", "इमेल ठेगाना"],
+    ur: ["PCG Global Missions سے جڑے رہیں", "سبسکرائب کریں", "ای میل پتہ"],
+    my: ["PCG Global Missions နှင့် အဆက်အသွယ်မပြတ်ရှိနေပါ", "စာရင်းသွင်းရန်", "အီးမေးလ်လိပ်စာ"],
+    km: ["រក្សាទំនាក់ទំនងជាមួយ PCG Global Missions", "ជាវ", "អាសយដ្ឋានអ៊ីមែល"],
+    lo: ["ຕິດຕໍ່ກັບ PCG Global Missions ຢູ່ສະເໝີ", "ລົງທະບຽນ", "ທີ່ຢູ່ອີເມວ"],
+    th: ["ติดตามข่าวสารจาก PCG Global Missions", "สมัครรับข่าวสาร", "อีเมล"],
+    "zh-Hans": ["与 PCG Global Missions 保持联系", "订阅", "电子邮箱"],
+    "zh-Hant": ["與 PCG Global Missions 保持聯繫", "訂閱", "電子郵件"],
+    ja: ["PCG Global Missions の最新情報を受け取る", "登録する", "メールアドレス"],
+    ko: ["PCG Global Missions 소식을 받아보세요", "구독하기", "이메일 주소"],
+    ms: ["Kekal berhubung dengan PCG Global Missions", "Langgan", "Alamat e-mel"],
+    dz: ["PCG Global Missions དང་འབྲེལ་བ་འཐབ་སྟེ་སྡོད།", "ཐོ་བཀོད་འབད།", "གློག་འཕྲིན་ཁ་བྱང་།"],
+    ar: ["ابقَ على تواصل مع PCG Global Missions", "اشترك", "البريد الإلكتروني"],
+    ru: ["Оставайтесь на связи с PCG Global Missions", "Подписаться", "Электронная почта"],
+    ro: ["Rămâi conectat cu PCG Global Missions", "Abonează-te", "Adresă de e-mail"],
+    hu: ["Maradjon kapcsolatban a PCG Global Missions munkájával", "Feliratkozás", "E-mail-cím"],
+    mk: ["Останете поврзани со PCG Global Missions", "Претплатете се", "Е-пошта"],
+    de: ["Bleiben Sie mit PCG Global Missions verbunden", "Abonnieren", "E-Mail-Adresse"],
+    sv: ["Håll kontakten med PCG Global Missions", "Prenumerera", "E-postadress"],
+    nv: ["PCG Global Missions", "Subscribe", "Email"],
+    cro: ["PCG Global Missions", "Subscribe", "Email"],
+    lkt: ["PCG Global Missions", "Subscribe", "Email"]
+  };
+
+  var CSS = [
+    ".pcg-newsletter{background:#F5F5F7;border-top:1px solid #E5E5EA;border-bottom:1px solid #E5E5EA;color:#1D1D1F;padding:40px 20px;font-family:-apple-system,BlinkMacSystemFont,\"SF Pro Text\",\"SF Pro Display\",\"Inter\",system-ui,\"Open Sans\",sans-serif;text-align:center;box-sizing:border-box}",
+    ".pcg-newsletter *,.pcg-newsletter *::before,.pcg-newsletter *::after{box-sizing:border-box}",
+    ".pcg-newsletter-inner{max-width:560px;margin:0 auto}",
+    ".pcg-newsletter-title{margin:0 0 18px;font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:500;line-height:1.25;letter-spacing:-.005em;color:#1D1D1F;text-transform:none}",
+    ".pcg-newsletter-row{display:flex;gap:10px;justify-content:center;align-items:stretch}",
+    ".pcg-newsletter input[type=email]{flex:1 1 auto;min-width:0;height:48px;padding:0 16px;border:1px solid #D2D2D7;border-radius:10px;background:#FFFFFF;color:#1D1D1F;font:inherit;font-size:16px;margin:0}",
+    ".pcg-newsletter input[type=email]:focus{outline:2px solid #C8102E;outline-offset:1px;border-color:#C8102E}",
+    ".pcg-newsletter button{flex:0 0 auto;height:48px;min-height:44px;padding:0 22px;border:0;border-radius:10px;background:#C8102E;color:#FFFFFF;font:inherit;font-size:16px;font-weight:600;cursor:pointer;white-space:nowrap}",
+    ".pcg-newsletter button:hover{background:#A50D26}",
+    ".pcg-newsletter button:focus-visible{outline:2px solid #1D1D1F;outline-offset:2px}",
+    ".pcg-newsletter-hp{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}",
+    "@media (max-width:480px){.pcg-newsletter{padding:32px 18px}.pcg-newsletter-row{flex-direction:column}.pcg-newsletter button{width:100%}}"
+  ].join("");
+
+  function lang() {
+    var l = (document.documentElement.getAttribute("lang") || "en").trim();
+    if (T[l]) return l;
+    var base = l.split("-")[0];
+    if (T[base]) return base;
+    var seg = (location.pathname.split("/")[1] || "");
+    if (T[seg]) return seg;
+    return "en";
+  }
+
+  function build() {
+    if (document.querySelector(".pcg-newsletter")) return;
+    var code = lang();
+    var t = T[code];
+    if (!document.getElementById("pcg-newsletter-style")) {
+      var style = document.createElement("style");
+      style.id = "pcg-newsletter-style";
+      style.textContent = CSS;
+      document.head.appendChild(style);
+    }
+    var section = document.createElement("section");
+    section.className = "pcg-newsletter";
+    section.id = "newsletter-signup";
+    section.setAttribute("aria-labelledby", "pcg-newsletter-title");
+    section.setAttribute("lang", code);
+    var uid = "pcg-newsletter-email";
+    section.innerHTML =
+      '<div class="pcg-newsletter-inner">' +
+      '<h2 class="pcg-newsletter-title" id="pcg-newsletter-title"></h2>' +
+      '<form action="' + ACTION.replace(/&/g, "&amp;") + '" method="post" target="_blank" novalidate="novalidate">' +
+      '<div class="pcg-newsletter-row">' +
+      '<label class="pcg-newsletter-hp" for="' + uid + '"></label>' +
+      '<input type="email" name="EMAIL" id="' + uid + '" autocomplete="email" required>' +
+      '<button type="submit"></button>' +
+      '</div>' +
+      '<div class="pcg-newsletter-hp" aria-hidden="true"><input type="text" name="' + HONEYPOT + '" tabindex="-1" value="" autocomplete="off"></div>' +
+      '</form>' +
+      '<noscript><p><a href="' + FALLBACK + '"></a></p></noscript>' +
+      '</div>';
+    section.querySelector(".pcg-newsletter-title").textContent = t[0];
+    section.querySelector("button").textContent = t[1];
+    var input = section.querySelector("input[type=email]");
+    input.placeholder = t[2];
+    section.querySelector("label").textContent = t[2];
+    var ns = section.querySelector("noscript a");
+    if (ns) ns.textContent = t[1];
+
+    var form = section.querySelector("form");
+    form.addEventListener("submit", function (event) {
+      if (!input.checkValidity() || !input.value.trim()) {
+        event.preventDefault();
+        input.reportValidity();
+      }
+    });
+
+    var footer = document.querySelector("footer");
+    if (footer && footer.parentNode) footer.parentNode.insertBefore(section, footer);
+    else document.body.appendChild(section);
+    keepClearOfFixedBars(section);
+  }
+
+  /* Pages with a fixed bottom bar (church hubs and gateways) get room to scroll the button above it. */
+  function keepClearOfFixedBars(section) {
+    function measure() {
+      var extra = 0;
+      var all = document.body.querySelectorAll("*");
+      for (var i = 0; i < all.length; i++) {
+        var el = all[i];
+        if (section.contains(el)) continue;
+        var cs = window.getComputedStyle(el);
+        if (cs.position !== "fixed" || cs.display === "none" || cs.visibility === "hidden") continue;
+        var r = el.getBoundingClientRect();
+        if (r.height < 8 || r.height > window.innerHeight * 0.5 || r.width < window.innerWidth * 0.3) continue;
+        if (Math.abs(r.bottom - window.innerHeight) > 40) continue;
+        if (r.top < window.innerHeight * 0.5) continue;
+        extra = Math.max(extra, window.innerHeight - r.top);
+      }
+      section.style.marginBottom = extra ? Math.ceil(extra + 12) + "px" : "";
+    }
+    measure();
+    window.addEventListener("resize", measure);
+    window.addEventListener("load", measure);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build);
+  else build();
+})();
