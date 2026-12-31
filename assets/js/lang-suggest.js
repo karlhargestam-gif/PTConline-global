@@ -299,9 +299,9 @@
     mk: ["Останете поврзани со PCG Global Missions", "Претплатете се", "Е-пошта"],
     de: ["Bleiben Sie mit PCG Global Missions verbunden", "Abonnieren", "E-Mail-Adresse"],
     sv: ["Håll kontakten med PCG Global Missions", "Prenumerera", "E-postadress"],
-    nv: ["PCG Global Missions", "Subscribe", "Email"],
-    cro: ["PCG Global Missions", "Subscribe", "Email"],
-    lkt: ["PCG Global Missions", "Subscribe", "Email"]
+    nv: ["Stay connected with PCG Global Missions", "Subscribe", "Email address"],
+    cro: ["Stay connected with PCG Global Missions", "Subscribe", "Email address"],
+    lkt: ["Stay connected with PCG Global Missions", "Subscribe", "Email address"]
   };
 
   var CSS = [
