@@ -1466,6 +1466,62 @@
         outline-offset: 4px;
       }
 
+      .mission-app-card {
+        margin: 0;
+        padding: 28px var(--gutter) 32px;
+        background: #F5F5F7;
+        border-top: 1px solid #E5E5EA;
+        color: #111111;
+      }
+
+      .mission-app-card-inner {
+        max-width: 40rem;
+      }
+
+      .mission-app-kicker {
+        margin: 0 0 6px;
+        color: #6E6E73;
+        font-size: var(--fs-xs);
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        line-height: var(--leading-body);
+      }
+
+      .mission-app-title {
+        margin: 0;
+        color: #111111;
+        font-family: var(--font-heading);
+        font-size: var(--fs-md);
+        font-weight: 600;
+        line-height: var(--leading-heading);
+        letter-spacing: var(--tracking-heading);
+      }
+
+      .mission-app-lead {
+        margin: 8px 0 0;
+        color: #6E6E73;
+        font-size: var(--size-body);
+        line-height: var(--leading-body);
+      }
+
+      .mission-app-card a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin-top: 8px;
+        color: #111111;
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .mission-app-card a:hover { color: #C8102E; }
+
+      .mission-app-card a:focus-visible {
+        outline: 2px solid #C8102E;
+        outline-offset: 3px;
+      }
+
       .collaboration-section {
         display: grid;
         grid-template-columns: minmax(190px, 0.58fr) minmax(0, 1.42fr);

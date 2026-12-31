@@ -819,8 +819,10 @@ class Site:
                 "note": esc(self.ui[note_key][lang]),
                 "label": esc(self.ui[label_key][lang]),
                 "world_missions_url": esc(self.site["worldMissionsUrl"]),
+                "pcg_mission_app_url": esc(self.site["pcgMissionAppUrl"]),
                 "pcg_url": esc(self.site["pcgUrl"]),
                 "pcg": esc(self.ui["pcg"][lang]),
+                "pcg_mission_app": esc(self.ui["pcgMissionApp"][lang]),
                 "courses_href": self.catalog_href(lang),
                 "courses_label": esc(self.ui["courses"][lang]),
                 "school_href": self.published_href(lang, "start-a-mission-school"),
@@ -3738,6 +3740,45 @@ class Site:
             return text
         return text.replace(needle, replacement, 1)
 
+    def mission_app_card(self, lang):
+        """Small home card. The official gateway is pcgmission.org/app/."""
+        lead = self.ui["pcgMissionLead"].get(lang) or self.phrase(
+            lang, self.ui["pcgMissionLead"]["en"], "pcgMissionLead"
+        )
+        label = self.ui["pcgMissionApp"].get(lang) or self.phrase(
+            lang, self.ui["pcgMissionApp"]["en"], "pcgMissionApp"
+        )
+        href = esc(self.site["pcgMissionAppUrl"])
+        return (
+            '        <aside class="mission-app-card" aria-labelledby="mission-app-title">\n'
+            '          <div class="mission-app-card-inner">\n'
+            '            <p class="mission-app-kicker">PCG Global Missions</p>\n'
+            '            <p class="mission-app-title" id="mission-app-title">PCG Mission</p>\n'
+            f"            <p class=\"mission-app-lead\">{esc(lead)}</p>\n"
+            f'            <a href="{href}" target="_blank" rel="noopener noreferrer">{esc(label)}'
+            ' <span aria-hidden="true">↗</span></a>\n'
+            "          </div>\n"
+            "        </aside>"
+        )
+
+    def install_mission_app_card(self, text, lang, rel):
+        card = self.mission_app_card(lang)
+        if 'class="mission-app-card"' in text:
+            updated, count = re.subn(
+                r"[ \t]*<aside class=\"mission-app-card\".*?</aside>",
+                card,
+                text,
+                count=1,
+                flags=re.S,
+            )
+            if count != 1:
+                raise SystemExit(f"{rel}: PCG Mission card could not be refreshed")
+            return updated
+        needle = '<section class="collaboration-section"'
+        if needle not in text:
+            raise SystemExit(f"{rel}: collaboration section missing")
+        return text.replace(needle, card + "\n\n        " + needle, 1)
+
     def patch_home(self, lang):
         rel = "index.html" if lang == "en" else f"{lang}/index.html"
         text = self.edition_home(lang) if lang in EDITION_LANGS else (ROOT / rel).read_text(encoding="utf-8")
@@ -3804,6 +3845,7 @@ class Site:
         text = self.install_hero_affiliation(text, lang, rel)
         text = self.apply_home_seo(text, lang)
         text = self.localize_course_links(text, lang)
+        text = self.install_mission_app_card(text, lang, rel)
         self.emit(rel, self.with_face(self.install_lang_suggest(text), lang))
 
     def install_banner(self, text, lang, route, home=False, english_only=False):
@@ -4217,6 +4259,7 @@ class Site:
                 "gospel": pick("Short-hand Gospel", "gospelMenu"),
                 "cq": pick("CQ journey", "cqMenu"),
                 "story": pick("God's Story", "storyMenu"),
+                "pcgMissionApp": pick("Get the PCG Mission app", "pcgMissionApp"),
                 "explore": self.phrase(lang, "Explore"),
                 "skip": pick("Skip to content", "skip"),
                 "primary": self.phrase(lang, "Primary", "navLabel"),

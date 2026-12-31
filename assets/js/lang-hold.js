@@ -47,6 +47,7 @@
       try {
         var url = new URL(link.href, window.location.href);
         if (url.hostname.indexOf("pcgmission.org") === -1) return;
+        if (url.pathname === "/app" || url.pathname === "/app/" || url.pathname.indexOf("/app/") === 0) return;
         if (!url.searchParams.get("lang")) {
           url.searchParams.set("lang", code);
           link.href = url.toString();

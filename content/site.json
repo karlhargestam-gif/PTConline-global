@@ -52,6 +52,7 @@
   "worldMissionsUrl": "https://www.pcgmission.org/world-missions/",
   "usHomeUrl": "https://www.pcg.org/",
   "globalMissionsUrl": "https://pcgmission.org/",
+  "pcgMissionAppUrl": "https://pcgmission.org/app/",
   "portalSignInUrl": "https://dashboard.pcgmission.org/login",
   "moeUrl": "https://missiononeeleven.com/",
   "messengerUrl": "https://www.messengercollege.edu/",
@@ -112,6 +113,16 @@
     "terms": { "en": "Terms", "es": "Términos", "pt": "Termos" },
     "copyright": { "en": "Copyright", "es": "Derechos de autor", "pt": "Direitos autorais" },
     "pcg": { "en": "PCG Global Missions", "es": "PCG Global Missions", "pt": "PCG Global Missions" },
+    "pcgMissionApp": {
+      "en": "Get the PCG Mission app",
+      "es": "Obtener la app PCG Mission",
+      "pt": "Obter o app PCG Mission"
+    },
+    "pcgMissionLead": {
+      "en": "PCG Mission app: tools for your church",
+      "es": "App PCG Mission: herramientas para su iglesia",
+      "pt": "App PCG Mission: ferramentas para a sua igreja"
+    },
     "usHome": { "en": "US Home", "es": "Inicio EE. UU.", "pt": "Sede EUA" },
     "globalMissions": { "en": "Global Missions", "es": "Misiones Globales", "pt": "Missões Globais" },
     "portalSignIn": { "en": "Portal sign-in", "es": "Acceso al portal", "pt": "Acesso ao portal" },

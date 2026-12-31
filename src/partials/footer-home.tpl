@@ -8,6 +8,7 @@
             <a href="{{story_href}}">{{story_label}}</a>
             <a href="{{submit_href}}">{{submit_label}}</a>
             <a href="{{world_missions_url}}" target="_blank" rel="noopener noreferrer">{{pcg}} <span aria-hidden="true">↗</span></a>
+            <a href="{{pcg_mission_app_url}}" target="_blank" rel="noopener noreferrer" data-chrome="pcgMissionApp">{{pcg_mission_app}}</a>
           </nav>
           <nav class="official-sites" aria-label="{{official_label}}" data-chrome-aria="officialBar">
             <span>{{official_sites}}</span>
