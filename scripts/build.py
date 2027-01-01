@@ -3541,6 +3541,13 @@ class Site:
         title = seo["title"][lang]
         description = seo["description"][lang]
         heading = seo["h1"][lang]
+        # Latin-language home heroes drop the repeated "(PTC)" suffix; the small PTC eyebrow remains.
+        latin_home = {
+            "en", "es", "fr", "de", "pt", "sv", "id", "ms", "fil", "ceb",
+            "ht", "hu", "ro", "vi", "sw", "nv", "cro", "lkt",
+        }
+        if lang in latin_home and heading.endswith(" (PTC)"):
+            heading = heading[:-len(" (PTC)")]
         text = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", text, count=1, flags=re.S)
         for attr in ('property="og:title"', 'name="twitter:title"'):
             text = re.sub(rf'(<meta {attr} content=")[^"]*"', rf'\1{esc(title)}"', text, count=1)
