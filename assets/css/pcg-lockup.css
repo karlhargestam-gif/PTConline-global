@@ -1,11 +1,45 @@
-/* Shared top-bar logo. This is the only place its size is set.
-   80% of the live 31×31 mark and 71×25 wordmark. */
+/* Shared top-bar logo. Whole pixels, identical on pcgmission.org and PTC. */
 .official-bar .pcg-lockup .pcg-mark {
-  width: 24.8px;
-  height: 24.8px;
+  width: 22px;
+  height: 22px;
+}
+.official-bar .pcg-lockup .pcg-wordmark {
+  width: 47px;
+  height: 17px;
+}
+@media (min-width: 768px) {
+  .official-bar .pcg-lockup .pcg-mark {
+    width: 25px;
+    height: 25px;
+  }
+  .official-bar .pcg-lockup .pcg-wordmark {
+    width: 57px;
+    height: 20px;
+  }
 }
 
+/* Whole-pixel positions keep the pre-sized logo files crisp. */
+.official-bar .pcg-lockup {
+  align-self: flex-start;
+  margin-top: 12px;
+  height: 22px;
+  gap: 8px;
+}
+.official-bar .pcg-lockup .pcg-mark,
 .official-bar .pcg-lockup .pcg-wordmark {
-  width: 56.8px;
-  height: 20px;
+  align-self: flex-start;
+  object-fit: fill;
+}
+.official-bar .pcg-lockup .pcg-mark { margin-top: 0; }
+.official-bar .pcg-lockup .pcg-wordmark { margin-top: 2px; }
+
+@media (min-width: 768px) {
+  .official-bar .pcg-lockup {
+    margin-top: 11px;
+    height: 25px;
+    gap: 10px;
+  }
+}
+@media (min-width: 1025px) {
+  .official-bar .pcg-lockup { margin-top: 6px; }
 }

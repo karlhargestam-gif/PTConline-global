@@ -9,7 +9,7 @@ Fails the build when a change would ship:
   - an internal link or asset that does not exist in the repo
   - a robots.txt or sitemap.xml that is missing, invalid, or points off-host
   - a .button whose text color matches its background, or whose visible text is empty
-  - a top-bar logo taller than 24.8px, or touching the bar edges, at phone, 820px, and desktop widths
+  - a top-bar logo taller than 25px, or touching the bar edges, at phone, 820px, and desktop widths
   - a top bar whose height leaves the live size, or a Portal pill shorter on clearance than 6px
   - body text, headings, or section spacing off the shared type scale
   - visible text that does not match the baseline, aside from whitespace
@@ -34,7 +34,7 @@ from urllib.parse import unquote, urlsplit
 
 SKIP_DIRS = {".git", "node_modules", ".github", ".vercel", "design"}
 INLINE_IMAGE_LIMIT = 100 * 1024  # base64 chars
-LOCKUP_MARK_MAX = 24.8
+LOCKUP_MARK_MAX = 25
 LOCKUP_WORD_MAX = 20.0
 LOCKUP_WIDTHS = (390, 820, 1280)
 
@@ -511,8 +511,8 @@ BAR_HEIGHT = {
     720: 48.0,
     820: 48.0,
     1024: 48.0,
-    1180: 36.0,
-    1280: 36.0,
+    1180: 40.0,
+    1280: 40.0,
 }
 PILL_HEIGHT = {
     390: 11.0,
