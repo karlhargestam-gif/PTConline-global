@@ -2083,3 +2083,95 @@
 }
 
 
+
+/* PTC home hero: stronger bottom-up shade behind the text, and all hero text centered. */
+html body .hero .hero-shade {
+  background: linear-gradient(0deg,
+    rgba(0, 0, 0, 0.70) 0%,
+    rgba(0, 0, 0, 0.68) 40%,
+    rgba(0, 0, 0, 0.62) 63%,
+    rgba(0, 0, 0, 0.28) 78%,
+    rgba(0, 0, 0, 0.06) 100%) !important;
+}
+html body .hero .hero-copy {
+  justify-self: stretch !important;
+  width: 100%;
+  max-width: none !important;
+  box-sizing: border-box;
+  text-align: center;
+}
+html body .hero .hero-copy .message {
+  max-width: 860px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center;
+}
+html body .hero .hero-copy h1 {
+  font-weight: 400 !important;
+  color: #ffffff !important;
+  text-align: center !important;
+}
+html body .hero .hero-copy .wordmark {
+  color: #ffffff !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+html body .hero .hero-copy .message .status {
+  display: flex;
+  justify-content: center !important;
+  align-items: center;
+  max-width: none !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-weight: 600 !important;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;
+}
+:is(html:lang(en), html:lang(es), html:lang(fr), html:lang(de), html:lang(pt), html:lang(sv), html:lang(id), html:lang(ms), html:lang(fil), html:lang(ceb), html:lang(ht), html:lang(hu), html:lang(ro), html:lang(vi), html:lang(sw), html:lang(nv), html:lang(cro), html:lang(lkt)) body .hero .hero-copy .message .status {
+  letter-spacing: 0.16em !important;
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif !important;
+}
+@media (min-width: 741px) {
+  :is(html:lang(en), html:lang(es), html:lang(fr), html:lang(de), html:lang(pt), html:lang(sv), html:lang(id), html:lang(ms), html:lang(fil), html:lang(ceb), html:lang(ht), html:lang(hu), html:lang(ro), html:lang(vi), html:lang(sw), html:lang(nv), html:lang(cro), html:lang(lkt)) body .hero .hero-copy .message .status {
+    letter-spacing: 0.24em !important;
+    font-size: 13px;
+  }
+}
+html body .hero .hero-copy .message .status::before {
+  flex: 0 0 32px;
+  height: 3px;
+  background: var(--red);
+  box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.35), 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+html body .hero .hero-copy .message .vision,
+html body .hero .hero-copy .message .global-vision {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65) !important;
+}
+html body .hero .hero-affiliation {
+  justify-self: stretch !important;
+  width: 100%;
+  max-width: none !important;
+  box-sizing: border-box;
+  text-align: center !important;
+}
+
+/* Balance the red rule so the eyebrow text itself sits on the center line. */
+html body .hero .hero-copy .message .status::after {
+  content: "";
+  flex: 0 0 32px;
+  height: 3px;
+  visibility: hidden;
+}
+@media (min-width: 1024px) {
+  html body .hero .hero-copy .message .vision,
+  html body .hero .hero-copy .message .global-vision {
+    max-width: 860px !important;
+  }
+}
