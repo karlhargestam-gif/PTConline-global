@@ -466,6 +466,12 @@ class Site:
         self.footer_home_t = (PARTIALS / "footer-home.tpl").read_text(encoding="utf-8")
         self.official_bar_t = (PARTIALS / "official-bar.tpl").read_text(encoding="utf-8")
         self.lockup_t = (PARTIALS / "pcg-lockup.tpl").read_text(encoding="utf-8").strip()
+        self.bar_lockup_t = (
+            '<span class="pcg-lockup">'
+            '<img class="pcg-mark" src="/assets/brand/pcg-icon-white.png" srcset="/assets/brand/pcg-icon-white-25.png 25w, /assets/brand/pcg-icon-white-50.png 50w, /assets/brand/pcg-icon-white-75.png 75w" sizes="24.8px" width="31" height="31" alt="">'
+            '<img class="pcg-wordmark" src="/assets/brand/pcg-wordmark-white.png" srcset="/assets/brand/pcg-wordmark-white-57.png 57w, /assets/brand/pcg-wordmark-white-114.png 114w, /assets/brand/pcg-wordmark-white-170.png 170w" sizes="56.8px" width="71" height="25" alt="Pentecostal Church of God">'
+            '</span>'
+        )
         self.hero_affiliation_t = (PARTIALS / "hero-affiliation.tpl").read_text(encoding="utf-8")
         self.week_t = (PARTIALS / "week.tpl").read_text(encoding="utf-8")
         self.ui = self.site["ui"]
@@ -727,7 +733,7 @@ class Site:
         block = fill(
             self.official_bar_t,
             {
-                "pcg_lockup": self.lockup_t,
+                "pcg_lockup": self.bar_lockup_t,
                 "us_home_url": esc(self.site["usHomeUrl"]),
                 "global_missions_url": esc(self.site["globalMissionsUrl"]),
                 "ptc_url": href_for(lang, ""),
