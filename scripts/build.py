@@ -468,8 +468,8 @@ class Site:
         self.lockup_t = (PARTIALS / "pcg-lockup.tpl").read_text(encoding="utf-8").strip()
         self.bar_lockup_t = (
             '<span class="pcg-lockup">'
-            '<img class="pcg-mark" src="/assets/brand/pcg-icon-white.png" srcset="/assets/brand/pcg-icon-white-25.png 25w, /assets/brand/pcg-icon-white-50.png 50w, /assets/brand/pcg-icon-white-75.png 75w" sizes="24.8px" width="31" height="31" alt="">'
-            '<img class="pcg-wordmark" src="/assets/brand/pcg-wordmark-white.png" srcset="/assets/brand/pcg-wordmark-white-57.png 57w, /assets/brand/pcg-wordmark-white-114.png 114w, /assets/brand/pcg-wordmark-white-170.png 170w" sizes="56.8px" width="71" height="25" alt="Pentecostal Church of God">'
+            '<img class="pcg-mark" src="/assets/brand/pcg-icon-white.png" srcset="/assets/brand/pcg-icon-white-22.png 22w, /assets/brand/pcg-icon-white-25.png 25w, /assets/brand/pcg-icon-white-44.png 44w, /assets/brand/pcg-icon-white-50.png 50w, /assets/brand/pcg-icon-white-66.png 66w, /assets/brand/pcg-icon-white-75.png 75w" sizes="(max-width: 767px) 22px, 25px" width="31" height="31" alt="">'
+            '<img class="pcg-wordmark" src="/assets/brand/pcg-wordmark-white.png" srcset="/assets/brand/pcg-wordmark-white-47.png 47w, /assets/brand/pcg-wordmark-white-57.png 57w, /assets/brand/pcg-wordmark-white-94.png 94w, /assets/brand/pcg-wordmark-white-114.png 114w, /assets/brand/pcg-wordmark-white-141.png 141w, /assets/brand/pcg-wordmark-white-171.png 171w" sizes="(max-width: 767px) 47px, 57px" width="71" height="25" alt="Pentecostal Church of God">'
             '</span>'
         )
         self.hero_affiliation_t = (PARTIALS / "hero-affiliation.tpl").read_text(encoding="utf-8")
